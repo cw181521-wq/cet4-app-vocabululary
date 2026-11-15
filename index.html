@@ -6,8 +6,6 @@
   <meta name="theme-color" content="#ffffff" id="meta-theme-color">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="词根终端">
   <meta name="mobile-web-app-capable" content="yes">
   <!-- PWA 独立清单与多端桌面图标 -->
@@ -1197,7 +1195,7 @@
     .container { max-width: 1180px; padding: 28px; gap: 20px; border-radius: 22px; box-shadow: 0 18px 50px rgba(35,66,66,.10); }
     .header { padding-bottom: 20px; border-bottom: 0; }
     .app-title { font-size: 1.45rem; letter-spacing: -.02em; }
-    .app-title::before { content: "M"; display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 9px; border-radius: 9px; background: var(--primary); color: #fff; font-size: .95rem; vertical-align: middle; }
+    .app-title::before { content: "M"; display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 9px; border-radius: 9px; background: var(--primary); color: #fff; -webkit-text-fill-color: #ffffff !important; background-clip: border-box !important; -webkit-background-clip: border-box !important; font-size: .95rem; vertical-align: middle; }
     .pack-selector { border-width: 1px; border-radius: 10px; background: var(--primary-light); }
     .top-actions { gap: 8px; }
     .daily-target-box { background: var(--primary-light); border-color: transparent; padding: 8px 12px; }
@@ -1828,7 +1826,8 @@
     body.focus-mode {
       padding: 0 !important;
       margin: 0 !important;
-      overflow: hidden !important;
+      overflow-y: auto !important;
+      overflow-x: hidden !important;
       background-color: var(--bg) !important;
     }
 
@@ -1836,7 +1835,7 @@
     body.focus-mode .container {
       max-width: 100vw !important;
       width: 100vw !important;
-      height: 100dvh !important;
+      height: auto !important;
       min-height: 100dvh !important;
       border: none !important;
       border-radius: 0 !important;
@@ -1992,13 +1991,43 @@
       }
     }
 
-    .focus-escape-pill,
+    .focus-escape-pill {
+      display: none;
+      position: fixed;
+      top: max(12px, env(safe-area-inset-top, 12px));
+      right: 16px;
+      z-index: 9990;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--glass-bg);
+      border: 1.5px solid var(--primary);
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: var(--shadow-md);
+      transition: all 0.18s ease;
+    }
+    .focus-escape-pill:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
     body.focus-mode-active .focus-escape-pill,
     body.focus-mode .focus-escape-pill {
-      display: none !important;
-      visibility: hidden !important;
-      opacity: 0 !important;
-      pointer-events: none !important;
+      display: inline-flex !important;
+      align-items: center;
+      gap: 4px;
+    }
+    body.focus-mode-active #card-focus-quick-btn,
+    body.focus-mode #card-focus-quick-btn {
+      display: inline-flex !important;
+      background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
+      color: #ffffff !important;
+      border-color: transparent !important;
+      padding: 3px 9px !important;
+      font-weight: 700 !important;
     }
 
     body.focus-mode-active #box-reinforce-capsule,
@@ -2363,70 +2392,36 @@
       }
 
       #mode-nav-accordion {
-        display: block !important;
-        width: 100% !important;
-        margin-bottom: 6px !important;
-      }
-      #mode-nav-capsule-bar {
         display: none !important;
-      }
-      .mode-group-label {
-        display: none !important;
-      }
-      .mode-nav-accordion .nav-tabs,
-      #utility-nav-panel {
-        display: flex !important;
-        flex-direction: row !important;
-        flex-wrap: nowrap !important;
-        overflow-x: auto !important;
-        overflow-y: hidden !important;
-        -webkit-overflow-scrolling: touch !important;
-        scrollbar-width: none !important;
-        gap: 6px !important;
-        padding: 2px 2px 6px 2px !important;
-        border-bottom: none !important;
-        margin-bottom: 0 !important;
-      }
-      #utility-nav-panel::-webkit-scrollbar {
-        display: none !important;
-      }
-      .nav-tabs .tab-btn {
-        flex: 0 0 auto !important;
-        white-space: nowrap !important;
-        padding: 6px 12px !important;
-        font-size: 0.82rem !important;
-        font-weight: 700 !important;
-        border-radius: 8px !important;
-        background: var(--card-bg) !important;
-        border: 1px solid var(--border) !important;
-        color: var(--text) !important;
-        cursor: pointer !important;
-        touch-action: manipulation !important;
-        user-select: none !important;
-        -webkit-tap-highlight-color: transparent !important;
-        display: inline-flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        min-height: 34px !important;
-        box-sizing: border-box !important;
-        transition: all 0.15s ease !important;
-      }
-      .nav-tabs .tab-btn.active {
-        background: var(--primary) !important;
-        color: #ffffff !important;
-        border-color: var(--primary) !important;
-        box-shadow: 0 2px 8px rgba(15, 118, 110, 0.28) !important;
       }
 
       .mobile-mode-bar {
-        display: none !important;
+        display: flex !important;
       }
 
       #search-panel {
-        display: none !important;
+        display: flex !important;
+        gap: 6px !important;
+      }
+      #search-panel .search-input {
+        padding: 8px 12px !important;
+        font-size: 0.85rem !important;
       }
 
       #leitner-compass-wrap {
+        display: flex !important;
+        padding: 6px 10px !important;
+        margin-bottom: 8px !important;
+      }
+      #leitner-compass-wrap .compass-mobile-fold-bar {
+        display: flex !important;
+      }
+      #leitner-compass-wrap:not(.is-expanded) .compass-nodes-bar,
+      #leitner-compass-wrap:not(.is-expanded) .compass-status-bar {
+        display: none !important;
+      }
+      body.flashcard-mode-active #leitner-compass-wrap,
+      body[data-active-mode="flashcard"] #leitner-compass-wrap {
         display: none !important;
       }
 
@@ -3035,33 +3030,63 @@
       }
     }
 
-    /* 永久隐藏卡片下方多余的红绿操作栏与重复便签栏，释放大量垂直可视空间 */
-    .flashcard-actions,
-    #flashcard-actions,
-    .user-note-box,
-    #user-note-box {
+    /* 作用域化控制闪卡按钮栏与便签栏：桌面端闪卡翻转显示按钮栏，侧边栏展开时隐藏底部重复便签 */
+    body:not(.flashcard-mode-active):not([data-active-mode="flashcard"]) #flashcard-actions {
       display: none !important;
-      height: 0 !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      border: none !important;
-      opacity: 0 !important;
-      pointer-events: none !important;
-      visibility: hidden !important;
-      overflow: hidden !important;
+    }
+    @media (min-width: 769px) {
+      body.flashcard-mode-active #flashcard-actions.is-revealed,
+      body[data-active-mode="flashcard"] #flashcard-actions.is-revealed {
+        display: flex !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        visibility: visible !important;
+      }
+    }
+    body.flashcard-mode-active #user-note-box,
+    body[data-active-mode="flashcard"] #user-note-box {
+      display: none !important;
+    }
+    @media (min-width: 1180px) {
+      .workspace-layout:not(.companion-collapsed) #user-note-box {
+        display: none !important;
+      }
     }
 
-    /* 彻底解除卡片与解析区域的固定高度限制，消除内部一切二级滚动条，随内容自然伸展 */
-    .flashcard-embedded-analysis,
-    #flashcard-embedded-analysis {
-      max-height: none !important;
-      overflow-y: visible !important;
-      scrollbar-width: none !important;
+    /* 盲打设置抽屉折叠样式 */
+    .typing-settings-drawer {
+      width: 100%;
+      margin-top: 6px;
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 6px 12px;
+      background: var(--card-subtle);
+      text-align: center;
     }
-    .stage-card,
-    #main-card {
-      max-height: none !important;
-      overflow-y: visible !important;
+    .typing-settings-drawer > summary {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      user-select: none;
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .typing-settings-drawer > summary::-webkit-details-marker {
+      display: none;
+    }
+    .typing-settings-drawer > summary:hover {
+      color: var(--primary);
+    }
+    .typing-settings-drawer[open] > summary {
+      color: var(--primary);
+      margin-bottom: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px dashed var(--border);
+      width: 100%;
+      justify-content: center;
     }
 
     /* 紧凑化近反义词标签与胶囊微排版，进一步消除折行溢出 */
@@ -3218,6 +3243,7 @@
   </style>
 </head>
 <body>
+<button type="button" id="focus-escape-pill" class="focus-escape-pill" onclick="toggleFocusMode(false)" title="退出沉浸模式 (快捷键: Esc)">↩️ 退出沉浸</button>
 <div class="container">
   <!-- 顶栏与主题 -->
   <div class="header">
@@ -3264,8 +3290,8 @@
         <select id="daily-target-select" class="theme-select" onchange="changeDailyTarget(this.value)" title="每日学习目标">
           <option value="20">目标 20 词</option><option value="30">目标 30 词</option><option value="50" selected>目标 50 词</option><option value="100">目标 100 词</option>
         </select>
-        <button class="utility-toggle-btn mobile-only-btn" id="mobile-tools-btn" onclick="toggleMobileToolsSheet(true)">🛠️ 快捷工具箱</button>
       </div>
+      <button class="utility-toggle-btn mobile-only-btn" id="mobile-tools-btn" style="flex:0 0 auto; width:auto !important; height:32px; padding:4px 10px !important; font-size:0.75rem !important;" onclick="toggleMobileToolsSheet(true)">🛠️ 快捷工具箱</button>
     </div>
   </div>
 
@@ -3569,7 +3595,7 @@
   <div class="search-panel" id="search-panel">
     <input type="text" id="search-input" class="search-input" placeholder="输入英文或中文释义秒查当前大单元..." oninput="handleSearch(this.value)">
     <button class="btn" style="padding: 8px 14px; background:var(--bg); border:1px solid var(--border); color:var(--text); white-space:nowrap;" onclick="clearScopeFilter()">重置全库</button>
-    <button class="btn companion-toggle-btn" id="companion-toggle-btn-quick" style="padding: 8px 14px; background:var(--card-bg); border:1px solid var(--border); color:var(--text); white-space:nowrap; cursor:pointer;" onclick="toggleCompanionPanel()" title="收起或展开右侧辅助栏 (快捷键: ])">▣ 辅助栏</button>
+    <button class="btn companion-toggle-btn" id="companion-toggle-btn-quick" style="display:none;" onclick="toggleCompanionPanel()" title="收起或展开右侧辅助栏 (快捷键: \)">▣ 辅助栏</button>
   </div>
   <!-- 1. 主测试舞台 -->
   <div id="stage-area">
@@ -3694,6 +3720,7 @@
             <div class="word-phonetic-row">
               <span class="word-sub" id="display-sub">/ænˈtɪsɪpeɪt/</span>
               <button class="audio-btn" onclick="speakCurrentWord()" title="发音 (快捷键: P)">🔊</button>
+              <button class="btn-mini slow-btn" id="slow-repeat-btn" onclick="speakCurrentWordSlowly()" title="0.75x 慢速跟读发音" style="border-radius:999px; padding:3px 9px; font-size:0.74rem;">🐢 0.75x</button>
             </div>
           </div>
 
@@ -3858,7 +3885,7 @@
             <div><kbd>P</kbd> 发音 | <kbd>[</kbd>/<kbd>]</kbd> 调速</div>
             <div><kbd>G</kbd> 毕业 | <kbd>R</kbd> 重置</div>
             <div><kbd>H</kbd> 提示 | <kbd>M</kbd> 标错词</div>
-            <div><kbd>N</kbd> 笔记 | <kbd>?</kbd> 快捷键</div>
+            <div><kbd>N</kbd> 笔记 | <kbd>\</kbd> 辅助栏</div>
           </div>
         </div>
       </div>
@@ -3984,8 +4011,11 @@
     <!-- 词组测试区域 -->
     <div id="phrases-test-area" style="display:none;">
       <div style="background:var(--card-bg); border:1px solid var(--border); border-radius:12px; padding:20px; margin-bottom:16px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
-          <span style="font-weight:700; color:var(--text);" id="phrases-progress">第 1 / 20 题</span>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; gap:10px; flex-wrap:wrap;">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span style="font-weight:800; color:var(--text);" id="phrases-progress"><span id="phrases-test-progress">第 1 / 20 题</span></span>
+            <span class="badge-mini" id="phrases-test-score" style="font-size:0.82rem; padding:3px 10px;">得分：0</span>
+          </div>
           <button class="btn" onclick="exitPhrasesTest()" style="padding:4px 12px; font-size:0.8rem; background:var(--bg); border:1px solid var(--border);">退出</button>
         </div>
 
@@ -4004,7 +4034,7 @@
     <!-- 词组浏览区域 -->
     <div id="phrases-browse-area" style="display:none;">
       <div style="margin-bottom:12px;">
-        <input type="text" id="phrases-search-input" placeholder="搜索词组或核心词..." onkeyup="searchPhrases(this.value)" style="width:100%; padding:10px 14px; border:1px solid var(--border); border-radius:8px; background:var(--card-bg); color:var(--text); font-size:0.9rem;">
+        <input type="text" id="phrases-search-input" placeholder="搜索词组或核心词..." oninput="searchPhrases(this.value)" style="width:100%; padding:10px 14px; border:1px solid var(--border); border-radius:8px; background:var(--card-bg); color:var(--text); font-size:0.9rem;">
       </div>
       <div id="phrases-browse-list" style="display:grid; gap:12px;"></div>
     </div>
@@ -4384,76 +4414,79 @@
             直接在键盘敲击英文字母进行盲打，按 <kbd class="typing-kbd">Backspace</kbd> 回退修正；点击卡片任意位置可恢复输入焦点
           </div>
 
-          <div class="typing-sfx-bar" style="display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:4px;">
-            <div style="display:inline-flex; align-items:center; gap:6px;">
-              <span>⌨️ 机械轴体:</span>
-              <select id="typing-sfx-select" class="advance-time-select" tabindex="-1" onchange="changeTypingSfx(this.value)">
-                <option value="blue" selected>机械青轴 (Clicky)</option>
-                <option value="thock">客制化麻将轴 (Thock)</option>
-                <option value="linear">红轴线性 (Linear)</option>
-                <option value="tactile">茶轴微段落 (Tactile)</option>
-                <option value="silent_switch">静音线性轴 (Silent)</option>
-                <option value="silent">静音模式 (Off)</option>
+          <details class="typing-settings-drawer" onclick="event.stopPropagation()">
+            <summary>⚙️ 机械轴体声效与盲打辅助设置 (点击展开/收起)</summary>
+            <div class="typing-sfx-bar" style="display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:4px;">
+              <div style="display:inline-flex; align-items:center; gap:6px;">
+                <span>⌨️ 机械轴体:</span>
+                <select id="typing-sfx-select" class="advance-time-select" tabindex="-1" onchange="changeTypingSfx(this.value)">
+                  <option value="blue" selected>机械青轴 (Clicky)</option>
+                  <option value="thock">客制化麻将轴 (Thock)</option>
+                  <option value="linear">红轴线性 (Linear)</option>
+                  <option value="tactile">茶轴微段落 (Tactile)</option>
+                  <option value="silent_switch">静音线性轴 (Silent)</option>
+                  <option value="silent">静音模式 (Off)</option>
+                </select>
+              </div>
+              
+              <div style="display:inline-flex; align-items:center; gap:6px;">
+                <span id="typing-vol-icon" style="cursor:pointer; user-select:none; font-size:0.95rem;" onclick="toggleTypingSfxMute()" title="点击一键静音/取消静音">🔊</span>
+                <input type="range" id="typing-sfx-volume" min="0" max="200" step="5" value="70" tabindex="-1"
+                       style="width:80px; cursor:pointer; vertical-align:middle;" 
+                       oninput="handleTypingVolumeInput(this.value)" 
+                       onchange="handleTypingVolumeChange(this.value)" 
+                       title="调节按键手感音量大小 (最高支持 200% 强力推力)">
+                <span id="typing-sfx-vol-label" style="font-family:monospace; font-size:0.75rem; min-width:36px; color:var(--text); font-weight:700;">70%</span>
+              </div>
+            </div>
+            <div class="typing-sfx-bar" style="flex-wrap:wrap; margin-top:6px;">
+              <span>👁️ 盲打显示:</span>
+              <label class="ctrl-label" title="关闭后盲打时不显示词根构词提示，提升记忆强度">
+                <input type="checkbox" id="typing-show-analysis-chk" checked onchange="toggleTypingShowAnalysis(this.checked)"> 构词密码
+              </label>
+              <label class="ctrl-label" title="关闭后盲打时不显示音标，仅凭听力与释义盲打">
+                <input type="checkbox" id="typing-show-phonetic-chk" checked onchange="toggleTypingShowPhonetic(this.checked)"> 音标
+              </label>
+            </div>
+            <div class="typing-sfx-bar" style="flex-wrap:wrap; margin-top:6px;" title="连续敲错达到设定次数时显示词根提示或自动揭示答案并即时复习">
+              <input type="checkbox" id="typing-hint-mistake-chk" style="display:none;" checked onchange="toggleTypingHintOnMistake(this.checked)">
+              <label class="ctrl-label" title="连续出错多少次后显示词根形态学提示">
+                <span>💡 提示阈值:</span>
+              </label>
+              <select id="typing-hint-threshold-select" class="advance-time-select" onchange="changeTypingHintThreshold(this.value)" title="连续出错多少次后显示词根形态学提示">
+                <option value="2">2次</option>
+                <option value="3" selected>3次</option>
+                <option value="5">5次</option>
+                <option value="0">关闭</option>
+              </select>
+
+              <input type="checkbox" id="typing-reveal-enabled-chk" style="display:none;" checked onchange="toggleTypingRevealEnabled(this.checked)">
+              <label class="ctrl-label" style="margin-left:10px;" title="连续出错多少次后自动揭示正确单词并触发即时复习">
+                <span>⚠️ 揭示与复习阈值:</span>
+              </label>
+              <select id="typing-reveal-threshold-select" class="advance-time-select" onchange="changeTypingRevealThreshold(this.value)" title="连续出错多少次后自动揭示正确单词并触发即时复习">
+                <option value="4">4次</option>
+                <option value="6" selected>6次</option>
+                <option value="8">8次</option>
+                <option value="10">10次</option>
+                <option value="0">关闭</option>
               </select>
             </div>
-            
-            <div style="display:inline-flex; align-items:center; gap:6px;">
-              <span id="typing-vol-icon" style="cursor:pointer; user-select:none; font-size:0.95rem;" onclick="toggleTypingSfxMute()" title="点击一键静音/取消静音">🔊</span>
-              <input type="range" id="typing-sfx-volume" min="0" max="200" step="5" value="70" tabindex="-1"
-                     style="width:80px; cursor:pointer; vertical-align:middle;" 
-                     oninput="handleTypingVolumeInput(this.value)" 
-                     onchange="handleTypingVolumeChange(this.value)" 
-                     title="调节按键手感音量大小 (最高支持 200% 强力推力)">
-              <span id="typing-sfx-vol-label" style="font-family:monospace; font-size:0.75rem; min-width:36px; color:var(--text); font-weight:700;">70%</span>
+            <div class="typing-sfx-bar" style="flex-wrap:wrap; margin-top:6px;" title="限制当前盲打练习词池的容量">
+              <label class="ctrl-label" title="选择盲打练习词池容量上限">
+                <span>🎯 练习题量:</span>
+              </label>
+              <select id="typing-pool-limit-select" class="advance-time-select" onchange="changeTypingPoolLimit(this.value)" title="选择盲打词池容量（优先轮转历史错题）">
+                <option value="30">30 词</option>
+                <option value="60" selected>60 词 (默认)</option>
+                <option value="100">100 词</option>
+                <option value="150">150 词</option>
+                <option value="300">300 词</option>
+                <option value="500">500 词</option>
+                <option value="9999">全部 (全量覆盖)</option>
+              </select>
             </div>
-          </div>
-          <div class="typing-sfx-bar" style="flex-wrap:wrap; margin-top:6px;">
-            <span>👁️ 盲打显示:</span>
-            <label class="ctrl-label" title="关闭后盲打时不显示词根构词提示，提升记忆强度">
-              <input type="checkbox" id="typing-show-analysis-chk" checked onchange="toggleTypingShowAnalysis(this.checked)"> 构词密码
-            </label>
-            <label class="ctrl-label" title="关闭后盲打时不显示音标，仅凭听力与释义盲打">
-              <input type="checkbox" id="typing-show-phonetic-chk" checked onchange="toggleTypingShowPhonetic(this.checked)"> 音标
-            </label>
-          </div>
-          <div class="typing-sfx-bar" style="flex-wrap:wrap; margin-top:6px;" title="连续敲错达到设定次数时显示词根提示或自动揭示答案并即时复习">
-            <input type="checkbox" id="typing-hint-mistake-chk" style="display:none;" checked onchange="toggleTypingHintOnMistake(this.checked)">
-            <label class="ctrl-label" title="连续出错多少次后显示词根形态学提示">
-              <span>💡 提示阈值:</span>
-            </label>
-            <select id="typing-hint-threshold-select" class="advance-time-select" onchange="changeTypingHintThreshold(this.value)" title="连续出错多少次后显示词根形态学提示">
-              <option value="2">2次</option>
-              <option value="3" selected>3次</option>
-              <option value="5">5次</option>
-              <option value="0">关闭</option>
-            </select>
-
-            <input type="checkbox" id="typing-reveal-enabled-chk" style="display:none;" checked onchange="toggleTypingRevealEnabled(this.checked)">
-            <label class="ctrl-label" style="margin-left:10px;" title="连续出错多少次后自动揭示正确单词并触发即时复习">
-              <span>⚠️ 揭示与复习阈值:</span>
-            </label>
-            <select id="typing-reveal-threshold-select" class="advance-time-select" onchange="changeTypingRevealThreshold(this.value)" title="连续出错多少次后自动揭示正确单词并触发即时复习">
-              <option value="4">4次</option>
-              <option value="6" selected>6次</option>
-              <option value="8">8次</option>
-              <option value="10">10次</option>
-              <option value="0">关闭</option>
-            </select>
-          </div>
-          <div class="typing-sfx-bar" style="flex-wrap:wrap; margin-top:6px;" title="限制当前盲打练习词池的容量">
-            <label class="ctrl-label" title="选择盲打练习词池容量上限">
-              <span>🎯 练习题量:</span>
-            </label>
-            <select id="typing-pool-limit-select" class="advance-time-select" onchange="changeTypingPoolLimit(this.value)" title="选择盲打词池容量（优先轮转历史错题）">
-              <option value="30">30 词</option>
-              <option value="60" selected>60 词 (默认)</option>
-              <option value="100">100 词</option>
-              <option value="150">150 词</option>
-              <option value="300">300 词</option>
-              <option value="500">500 词</option>
-              <option value="9999">全部 (全量覆盖)</option>
-            </select>
-          </div>
+          </details>
 
           <div class="typing-card-progress-bar" id="typing-card-progress-bar">
             <div class="typing-card-progress-fill" id="typing-card-progress-fill" style="width: 0%;"></div>
@@ -5246,7 +5279,7 @@
           return;
         }
 
-        if (e.ctrlKey || e.altKey || e.metaKey) return;
+        if (e.ctrlKey || e.metaKey || (e.altKey && !['1', '2', '3', '4', '5'].includes(e.key))) return;
 
         const reinforceSession = AppState.get('boxReinforceSession');
         if (reinforceSession && reinforceSession.isActive) {
@@ -5526,10 +5559,11 @@
           const sel = document.getElementById('voice-rate-select');
           if (sel) sel.value = '0.75';
           AppState.update('currentVoiceRate', 0.75);
+          Services.Sync.showToast('🔉 发音语速: 0.75x 慢速', 'info', 1000);
           return;
         }
 
-        if (e.key === ']' || e.key === '\\') {
+        if (e.key === '\\') {
           e.preventDefault();
           window.toggleCompanionPanel();
           return;
@@ -5538,6 +5572,7 @@
           const sel = document.getElementById('voice-rate-select');
           if (sel) sel.value = '1.25';
           AppState.update('currentVoiceRate', 1.25);
+          Services.Sync.showToast('🔊 发音语速: 1.25x 快速', 'info', 1000);
           return;
         }
 
@@ -5575,11 +5610,17 @@
 
         if (e.key.toLowerCase() === 'n') {
           e.preventDefault();
+          const compPanel = document.getElementById('desktop-companion-panel');
+          const isCompVisible = compPanel && window.innerWidth >= 1180 && !compPanel.classList.contains('is-collapsed') && compPanel.style.display !== 'none';
+          if (isCompVisible) {
+            const sideNote = document.getElementById('sidebar-word-note');
+            if (sideNote) { sideNote.focus(); sideNote.select(); return; }
+          }
           const content = document.getElementById('note-box-content');
           const hint = document.getElementById('note-expand-hint');
           if (content) content.style.display = 'block';
           if (hint) hint.innerText = '(收起 ▴)';
-          const noteArea = document.getElementById('sidebar-word-note') || document.getElementById('word-user-note');
+          const noteArea = document.getElementById('word-user-note');
           if (noteArea) { noteArea.focus(); noteArea.select(); }
           return;
         }
@@ -6145,7 +6186,7 @@
       nextBtnShownTimestamp: 0,
       currentQuestionRenderTime: Date.now(),
       autoAdvanceEnabled: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_auto_advance') === '1' : false),
-      autoAdvanceDelay: 0.8,
+      autoAdvanceDelay: parseFloat((typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_auto_advance_delay') : null) || '0.8') || 0.8,
       soundEffectsEnabled: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_sfx_enabled') !== '0' : true),
       feedbackSfxStyle: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_sfx_style') : null) || 'chime',
       currentVoiceRate: 1.0,
@@ -10304,10 +10345,11 @@ Gist ID: ${gistId}
               const currentIntermission = document.getElementById('smart-intermission-card');
               const isIntermissionVisible = currentIntermission && currentIntermission.style.display !== 'none';
               if (!isIntermissionVisible) {
+                const delaySec = parseFloat(AppState.get('autoAdvanceDelay')) || 0.8;
                 if (feedbackEl) {
-                  feedbackEl.innerHTML += ` <span style="font-size:0.78rem; color:var(--primary); font-weight:700;">(0.8s自动切题)</span>`;
+                  feedbackEl.innerHTML += ` <span style="font-size:0.78rem; color:var(--primary); font-weight:700;">(${delaySec}s自动切题)</span>`;
                 }
-                autoAdvanceTimeout = LifecycleScheduler.setTimeout(() => { App.nextQuestion(); }, 850);
+                autoAdvanceTimeout = LifecycleScheduler.setTimeout(() => { App.nextQuestion(); }, Math.round(delaySec * 1000));
               }
             }
           };
@@ -12587,6 +12629,21 @@ Gist ID: ${gistId}
         Services.Sync.showToast('已恢复常规背词词池', 'info', 1800);
       },
 
+      removeSingle(wordStr) {
+        if (!wordStr) return;
+        const currentPackId = AppState.get('currentPackId');
+        const now = Date.now();
+        App.broadcastWordStatUpdate(currentPackId, wordStr, (item) => {
+          item.typingMistakes = 0;
+          item.typingKeyErrors = 0;
+          item.lastReviewed = now;
+        });
+        Services.Storage.logEvent('TYPING_MISTAKE_CLEAR', wordStr, currentPackId, { t: now });
+        Services.Sync.scheduleDebouncedSync(1000);
+        this.renderMistakesBoard();
+        Services.Sync.showToast(`已移除【${wordStr}】的盲打错词记录`, 'info', 1500);
+      },
+
       async clearAll() {
         const ok = await UIModal.confirm({
           title: '清空盲打错误记录确认',
@@ -13067,8 +13124,8 @@ Gist ID: ${gistId}
         if (this.filteredPhrases.length === 0) {
           if (typeof UIModal !== 'undefined' && UIModal.alert) {
             UIModal.alert({ title: '词组库为空', message: '当前筛选下没有词组，请先确认词组库已加载或重置筛选条件！' });
-          } else {
-            alert('请先选择词组分类或重置筛选！');
+          } else if (typeof Services !== 'undefined' && Services.Sync) {
+            Services.Sync.showToast('当前筛选下没有词组，请先确认词组库已加载或重置筛选条件！', 'warning', 2500);
           }
           return;
         }
@@ -13099,16 +13156,18 @@ Gist ID: ${gistId}
         }
 
         const phrase = test.phrases[test.currentIndex];
-        const progEl = document.getElementById('phrases-test-progress');
+        const progEl = document.getElementById('phrases-test-progress') || document.getElementById('phrases-progress');
         const scoreEl = document.getElementById('phrases-test-score');
         const questionArea = document.getElementById('phrases-question-area');
         const optionsArea = document.getElementById('phrases-options-area');
         const feedback = document.getElementById('phrases-feedback');
+        const prevBtn = document.getElementById('phrases-prev-btn');
         const nextBtn = document.getElementById('phrases-next-btn');
 
         if (progEl) progEl.innerText = `第 ${test.currentIndex + 1} / ${test.phrases.length} 题`;
         if (scoreEl) scoreEl.innerText = `得分：${test.score}`;
         if (feedback) { feedback.style.display = 'none'; feedback.innerHTML = ''; }
+        if (prevBtn) prevBtn.style.display = test.currentIndex > 0 ? 'inline-flex' : 'none';
         if (nextBtn) nextBtn.style.display = 'none';
 
         if (test.mode === 'choice') {
@@ -13258,7 +13317,7 @@ Gist ID: ${gistId}
         if (AppState.get('flashcardSpeakZh') && typeof Services !== 'undefined' && Services.Audio) {
           const phrase = this.currentTest?.phrases[this.currentTest.currentIndex];
           if (phrase && phrase.meaning) {
-            Services.Audio.playWord(phrase.meaning, 1.0, 'zh-CN');
+            Services.Audio.playFlashcardMeaningZh(phrase.meaning);
           }
         }
       },
@@ -14813,7 +14872,11 @@ Gist ID: ${curId}
 
         const infoEl = document.getElementById('compass-current-info');
         const dueEl = document.getElementById('compass-next-due');
+        const foldSumEl = document.getElementById('compass-fold-summary');
         const cfg = Algorithms.Leitner.getConfig(boxId);
+        if (foldSumEl) {
+          foldSumEl.innerText = `📦 ${cfg.name} · 连对 ${st.streak || 0} 次 (点击展开罗盘)`;
+        }
 
         if (infoEl) {
           const tCount = st.tested || 0;
@@ -17056,7 +17119,7 @@ const App = (function() {
         if (autoAdvChk) autoAdvChk.checked = AppState.get('autoAdvanceEnabled');
 
         const delaySel = document.getElementById('auto-advance-time-select');
-        if (delaySel) delaySel.value = '0.8';
+        if (delaySel) delaySel.value = String(AppState.get('autoAdvanceDelay') || 0.8);
 
         const sfxChk = document.getElementById('sound-effects-chk');
         if (sfxChk) sfxChk.checked = AppState.get('soundEffectsEnabled');
@@ -20226,16 +20289,13 @@ const App = (function() {
               const a = document.getElementById('flashcard-actions');
               const dt = document.getElementById('display-term');
               const ds = document.getElementById('display-sub');
-              const dl = document.getElementById('dict-links-bar');
               const un = document.getElementById('user-note-box');
-              const ac = document.getElementById('audio-autoplay-ctrl');
 
               if (b) { b.style.display = (mode === 'flashcard') ? 'grid' : 'none'; }
               if (h) h.style.display = (mode === 'flashcard') ? 'block' : 'none';
               if (a) { a.style.display = (mode === 'flashcard') ? 'flex' : 'none'; }
               if (dt) dt.style.display = 'block';
               if (ds) ds.style.display = 'block';
-              if (dl) dl.style.display = 'flex';
               if (un) un.style.display = 'block';
               
             }
@@ -20499,18 +20559,43 @@ const App = (function() {
       },
 
       handleSearch(keyword) {
-        const kw = keyword.trim().toLowerCase();
+        const kw = (keyword || '').trim().toLowerCase();
         const curPack = AppState.get('currentPackId');
         const packWords = AppState.get('allPacks')[curPack]?.words || [];
 
         if (!kw) {
-          AppState.update('activePool', [...packWords]);
-        } else {
-          AppState.update('activePool', packWords.filter(w =>
-            w.word.toLowerCase().includes(kw) || w.meaning.toLowerCase().includes(kw)
-          ));
+          AppState.batchUpdate({
+            activePool: [...packWords],
+            shuffleQueue: Algorithms.Shuffle.buildQueue(packWords.length),
+            shufflePointer: 0
+          });
+          this.updateStats();
+          this.nextQuestion();
+          return;
         }
+
+        const matched = packWords.filter(w =>
+          w.word.toLowerCase().includes(kw) || (w.meaning && w.meaning.toLowerCase().includes(kw))
+        );
+
+        if (matched.length === 0) {
+          Services.Sync.showToast(`🔍 未找到包含「${keyword.trim()}」的词汇`, 'warning', 1800);
+          return;
+        }
+
+        AppState.batchUpdate({
+          activePool: matched,
+          sequentialIndex: 0,
+          shuffleQueue: Algorithms.Shuffle.buildQueue(matched.length),
+          shufflePointer: 0,
+          currentWord: matched[0]
+        });
         this.updateStats();
+        this.renderCurrentView({ silent: true });
+        const progEl = typeof document !== 'undefined' ? document.getElementById('order-progress') : null;
+        if (progEl) {
+          progEl.innerText = `🔍 检索匹配: 1 / ${matched.length} 词`;
+        }
       },
 
       handleRootDictSearch(query) {
@@ -20613,6 +20698,32 @@ const App = (function() {
     window.prevQuestion = () => App.prevQuestion();
     window.speakCurrentWord = () => { const w = AppState.get('currentWord'); if (w) Services.Audio.playWord(w.word); };
     window.speakCurrentWordSlowly = () => { const w = AppState.get('currentWord'); if (w) Services.Audio.playWord(w.word, 0.75); };
+    window.playSentenceAudio = () => {
+      const w = AppState.get('currentWord');
+      if (!w) return;
+      const item = Services.Audio.preloadSentence(w.word, w);
+      const sentenceText = (item && item.en) ? item.en : (w.sentenceEn || w.example || '');
+      if (!sentenceText) return;
+      const btn = document.getElementById('sentence-audio-btn');
+      if (btn) btn.classList.add('playing');
+      Services.Audio.stopAll();
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        try {
+          if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(sentenceText);
+          utter.lang = AppState.get('voiceAccent') || 'en-GB';
+          utter.rate = AppState.get('currentVoiceRate') || 1.0;
+          utter.onend = () => { if (btn) btn.classList.remove('playing'); };
+          utter.onerror = () => { if (btn) btn.classList.remove('playing'); };
+          window.speechSynthesis.speak(utter);
+          return;
+        } catch (_) {}
+      }
+      Services.Audio.playWord(sentenceText).finally(() => {
+        if (btn) btn.classList.remove('playing');
+      });
+    };
     window.checkSpelling = () => Views.Spell.check();
     window.giveHint = () => Views.Spell.giveHint();
     window.flipFlashcard = () => Views.Flashcard.flip();
@@ -20626,6 +20737,41 @@ const App = (function() {
     window.exitDueReviewSession = (restore = true) => App.exitDueReviewSession(restore);
     window.dismissDueMilestone = () => App.dismissDueMilestone();
     window.closeLeitnerDrawer = () => Views.Compass.closeDrawer();
+    window.printLeitnerStudySheet = () => {
+      const currentPackId = AppState.get('currentPackId');
+      const packWords = AppState.get('allPacks')[currentPackId]?.words || AppState.get('activePool') || [];
+      const stDict = AppState.get('packStats')[currentPackId] || {};
+      const now = Date.now();
+      let targetWords = packWords.filter(w => {
+        const st = stDict[w.word];
+        return Algorithms.Leitner.isWordDue(st, now) || ((st?.box ?? 1) <= 3 && (st?.tested || 0) > 0);
+      });
+      if (targetWords.length === 0) {
+        targetWords = packWords.slice(0, 60);
+      } else {
+        targetWords = targetWords.slice(0, 80);
+      }
+      const subEl = document.getElementById('print-sheet-sub');
+      if (subEl) {
+        subEl.innerText = `艾宾浩斯抗遗忘专用 · 中间虚线对折自测 · 共 ${targetWords.length} 词 · 打印时间: ${Utils.getLocalDateStr()}`;
+      }
+      const gridEl = document.getElementById('print-sheet-grid');
+      if (gridEl) {
+        gridEl.innerHTML = targetWords.map((w, idx) => `
+          <div class="print-card">
+            <div class="print-fold-line">
+              <div class="print-term">${idx + 1}. ${Utils.escapeHTML(w.word)}</div>
+              <div class="print-phonetic">${Utils.escapeHTML(w.phonetic || '')}</div>
+            </div>
+            <div class="print-meaning-wrap">
+              <div class="print-meaning">${Utils.escapeHTML(w.pos || '')} ${Utils.escapeHTML(w.meaning || '')}</div>
+              <div class="print-root">${Utils.escapeHTML(w.analysis || w.group || '')}</div>
+            </div>
+          </div>
+        `).join('');
+      }
+      window.print();
+    };
     window.jumpBoxFromCompass = (b) => Views.Compass.jumpBox(b);
     window.showCurrentWordProfile = () => App.showWordProfileModal();
 
@@ -20673,9 +20819,10 @@ const App = (function() {
     };
 
     window.toggleUtilityPanel = () => {
-      const panels = [document.getElementById('utility-control-panel'), document.getElementById('utility-nav-panel')].filter(Boolean);
-      const collapsed = panels.some(p => !p.classList.contains('is-collapsed'));
-      panels.forEach(p => p.classList.toggle('is-collapsed', collapsed));
+      const panel = document.getElementById('utility-control-panel');
+      if (!panel) return;
+      const collapsed = !panel.classList.contains('is-collapsed');
+      panel.classList.toggle('is-collapsed', collapsed);
       const btn = document.getElementById('utility-toggle-btn');
       if (btn) {
         btn.setAttribute('aria-expanded', String(!collapsed));
@@ -20896,19 +21043,19 @@ const App = (function() {
     window.switchWordPack = (id) => App.switchWordPack(id);
     function applySystemBarColors(targetTheme) {
       const THEME_COLORS = {
-        light: { bg: '#ffffff', textScheme: 'light', appleStyle: 'default' },
-        dark: { bg: '#182628', textScheme: 'dark', appleStyle: 'black-translucent' },
-        sepia: { bg: '#faf4e6', textScheme: 'light', appleStyle: 'default' }
+        light: { bg: '#f8fafc', textScheme: 'light', appleStyle: 'default' },
+        dark: { bg: '#090d14', textScheme: 'dark', appleStyle: 'black-translucent' },
+        sepia: { bg: '#f5ede0', textScheme: 'light', appleStyle: 'default' }
       };
       const cfg = THEME_COLORS[targetTheme] || THEME_COLORS.light;
 
       if (typeof document !== 'undefined') {
         if (document.documentElement) {
-          document.documentElement.style.backgroundColor = cfg.bg;
+          document.documentElement.style.backgroundColor = '';
           document.documentElement.style.colorScheme = cfg.textScheme;
         }
         if (document.body) {
-          document.body.style.backgroundColor = cfg.bg;
+          document.body.style.backgroundColor = '';
         }
 
         const oldMetas = document.querySelectorAll('meta[name="theme-color"]');
@@ -21122,7 +21269,11 @@ const App = (function() {
       localStorage.setItem('morpho_auto_advance', c ? '1' : '0');
     };
 
-    window.changeAutoAdvanceDelay = (v) => AppState.update('autoAdvanceDelay', parseFloat(v));
+    window.changeAutoAdvanceDelay = (v) => {
+      const val = parseFloat(v) || 0.8;
+      AppState.update('autoAdvanceDelay', val);
+      if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_auto_advance_delay', String(val));
+    };
     window.saveVoiceSetting = () => {
       const v = document.getElementById('accent-select')?.value || 'en-GB';
       AppState.update('voiceAccent', v);
@@ -21443,6 +21594,16 @@ const App = (function() {
     };
 
     window.saveCurrentWordNote = () => App.saveCurrentWordNote();
+    window.handleNoteKeyDown = (event) => {
+      if (!event) return;
+      event.stopPropagation();
+      if (event.key === 'Escape' || ((event.ctrlKey || event.metaKey) && event.key === 'Enter')) {
+        event.preventDefault();
+        if (event.target && typeof event.target.blur === 'function') {
+          event.target.blur();
+        }
+      }
+    };
     window.saveSidebarWordNote = () => Views.Companion.saveNote();
     window.drillCurrentFamily = () => App.drillCurrentFamily();
     window.filterByGroup = (g) => App.filterByGroup(g);
@@ -21480,6 +21641,7 @@ const App = (function() {
     };
     window.searchPhrases = Utils.debounce((kw) => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.searchPhrases(kw);
+    }, 200);
     window.filterPhrasesByParticle = (p) => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.filterByParticle(p);
     };
@@ -21489,7 +21651,6 @@ const App = (function() {
     window.closePhraseMatrixModal = () => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.closeMatrixModal();
     };
-    }, 200);
 
     window.handleLocalPhrasesFile = function(e) {
       const file = e.target.files?.[0];
