@@ -623,7 +623,7 @@
     .compass-node { flex: 1; background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 8px; padding: 6px 4px; text-align: center; cursor: pointer; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.18s ease, border-color 0.18s ease; position: relative; will-change: transform; }
     .compass-node:hover { border-color: var(--primary); transform: translate3d(0, -2px, 0); }
     .compass-node.active { border-color: var(--primary); background: var(--primary-light); box-shadow: 0 0 12px rgba(15, 118, 110, 0.28); transform: scale(1.03); }
-    .compass-node.active::after { content: ''; position: absolute; top: -3px; right: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 6px var(--primary); animation: cnodePulse 1.6s infinite ease-in-out; }
+    .compass-node.active::after { content: ''; position: absolute; top: -3px; right: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 6px var(--primary); animation: cnodePulse 1.6s infinite ease-in-out; pointer-events: none; }
     @keyframes cnodePulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.6; transform: scale(1.2); } }
     .cnode-icon { font-size: 0.95rem; display: block; line-height: 1.1; }
     .cnode-title { font-size: 0.74rem; font-weight: 700; color: var(--text); display: block; margin-top: 2px; }
@@ -1039,14 +1039,27 @@
       margin-bottom: 8px !important;
     }
     .utility-toggle-btn {
+      width: auto;
+      text-align: center;
+      justify-content: center;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      box-sizing: border-box;
+      position: relative;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .utility-toggle-row .utility-toggle-btn {
       width: 100% !important;
-      text-align: center !important;
-      justify-content: center !important;
       padding: 7px 4px !important;
-      font-size: 0.8rem !important;
-      white-space: nowrap !important;
-      display: inline-flex !important;
-      align-items: center !important;
     }
     .utility-toggle-btn.focus-primary-btn {
       background: linear-gradient(135deg, rgba(99, 102, 241, 0.12) 0%, rgba(168, 85, 247, 0.12) 100%) !important;
@@ -1060,7 +1073,6 @@
       background: linear-gradient(135deg, #6366f1, #4f46e5) !important;
       color: #ffffff !important;
     }
-    .utility-toggle-btn { border: 1px solid var(--border); background: var(--bg); color: var(--text); border-radius: 8px; padding: 7px 12px; font-weight: 700; cursor: pointer; transition: all 0.15s ease; }
     .utility-toggle-btn:hover { border-color: var(--primary); color: var(--primary); }
     .utility-panel.is-collapsed { display: none !important; }
 
@@ -1217,7 +1229,7 @@
     .opt-btn:hover:not(:disabled) { transform: translate3d(0, -1px, 0); box-shadow: 0 6px 14px rgba(25,80,75,.10); }
     .btn { border-radius: 10px; }
     .btn-primary { box-shadow: 0 5px 12px rgba(15,118,110,.20); }
-    .leitner-compass-wrap,.workspace-main > div:not(.stage-card) { border-radius: 14px; }
+    .leitner-compass-wrap,.workspace-main > div:not(.stage-card):not(.flashcard-stage-shell) { border-radius: 14px; }
     .utility-toggle-row { gap: 8px; }
     .utility-toggle-btn { border-radius: 9px; }
     @media (max-width: 768px) {
@@ -1471,7 +1483,6 @@
     .audio-btn.loading-pulse { transform: scale(1.15) !important; border-color: var(--primary) !important; box-shadow: 0 0 14px rgba(15, 118, 110, 0.4) !important; transition: all 0.15s ease !important; }
     .audio-btn.playing { border-color: var(--primary) !important; box-shadow: 0 0 16px rgba(15, 118, 110, 0.45) !important; animation: audioPulseWave 0.9s infinite alternate ease-in-out !important; }
     @keyframes audioPulseWave { from { transform: scale(1); filter: brightness(1); } to { transform: scale(1.12); filter: brightness(1.15); } }
-    .slow-btn.playing { border-color: var(--primary) !important; background: var(--primary-light) !important; color: var(--primary) !important; }
     .mobile-mode-bar { display: none; align-items: center; justify-content: space-between; gap: 8px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 7px 10px; margin-bottom: 8px; position: sticky; top: 0; z-index: 40; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
     .mobile-mode-main-btn { display: flex; align-items: center; gap: 6px; background: var(--card-bg); border: 1.5px solid var(--primary); border-radius: 8px; padding: 5px 9px; font-size: 0.82rem; font-weight: 800; color: var(--primary); cursor: pointer; flex-shrink: 0; transition: all 0.15s ease; will-change: transform; }
     .mobile-mode-main-btn:active { background: var(--primary-light); transform: scale(0.98); }
@@ -1481,7 +1492,9 @@
     .mobile-pill-btn { padding: 5px 9px; font-size: 0.76rem; font-weight: 700; border-radius: 7px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: all 0.15s ease; }
     .mobile-pill-btn.active { background: var(--primary); color: #ffffff; border-color: var(--primary); box-shadow: 0 2px 8px rgba(15,118,110,0.25); }
     .mobile-pill-btn.more-btn { background: var(--primary-light); color: var(--primary); border-color: rgba(15, 118, 110, 0.25); }
-    .mobile-only-btn { display: none !important; }
+    @media (min-width: 769px) {
+      .mobile-only-btn { display: none !important; }
+    }
     @keyframes slideUpBottomBar { from { transform: translate3d(0, 100%, 0); opacity: 0; } to { transform: translate3d(0, 0, 0); opacity: 1; } }
     .mobile-mode-overlay,
     #mobile-mode-sheet,
@@ -2175,11 +2188,12 @@
     .card-meta-slot-left {
       display: flex !important;
       align-items: center !important;
-      gap: 8px !important;
-      flex: 0 1 auto !important;
+      flex-wrap: wrap !important;
+      row-gap: 4px !important;
+      gap: 6px !important;
+      flex: 1 1 auto !important;
       min-width: 0 !important;
       overflow: visible !important;
-      white-space: nowrap !important;
     }
     .card-meta-slot-left .mastery-pill,
     .card-meta-slot-left .risk-pill,
@@ -2283,7 +2297,29 @@
       }
     }
 
+    button,
+    .btn,
+    .btn-mini,
+    .btn-sm,
+    .tab-btn,
+    .mobile-pill-btn,
+    .mobile-mode-main-btn,
+    .audio-btn,
+    .sentence-audio-btn,
+    .tap-ribbon-item,
+    .compass-mini-btn,
+    .card-focus-quick-btn,
+    .sheet-close-btn {
+      box-sizing: border-box;
+      position: relative;
+    }
     @media (max-width: 768px) {
+      .opt-btn,
+      .stage-nav-bar .btn,
+      #view-spell > .btn,
+      .tm-actions .btn {
+        min-height: 44px !important;
+      }
       .btn,
       .opt-btn,
       .mobile-pill-btn,
@@ -2292,8 +2328,8 @@
       .advance-time-select,
       .box-action-btn,
       .box-btn-preview,
-      .weak-root-btn {
-        min-height: 44px !important;
+      .weak-root-btn,
+      .tap-ribbon-item {
         touch-action: manipulation !important;
         -webkit-tap-highlight-color: transparent !important;
         transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1),
@@ -2315,13 +2351,14 @@
     @media (max-width: 768px) {
       .typing-capture {
         font-size: 16px !important;
-        width: 100% !important;
-        height: 100% !important;
+        width: 1px !important;
+        height: 1px !important;
         position: absolute !important;
-        inset: 0 !important;
-        opacity: 0 !important;
-        cursor: pointer !important;
-        z-index: 5 !important;
+        opacity: 0.001 !important;
+        pointer-events: none !important;
+      }
+      .typing-slots-wrap {
+        cursor: text !important;
       }
       .typing-hint-text {
         font-size: 0.78rem !important;
@@ -3205,9 +3242,299 @@
     /* 极端超多近反义词情况下的安全天花板与流畅微滚动条 */
     body.flashcard-mode-active .flashcard-embedded-analysis,
     body[data-active-mode="flashcard"] .flashcard-embedded-analysis {
-      max-height: calc(100vh - 310px) !important;
+      max-height: clamp(140px, 28vh, 240px) !important;
       overflow-y: auto !important;
       scrollbar-width: thin !important;
+    }
+
+    /* === 智能闪卡：翻卡后近/反义词卡片两侧翼布局 === */
+    .flashcard-stage-shell {
+      width: 100%;
+      position: relative;
+    }
+    body:not(.flashcard-mode-active):not([data-active-mode="flashcard"]) .flashcard-stage-shell {
+      display: block;
+    }
+    body:not(.flashcard-mode-active):not([data-active-mode="flashcard"]) .flashcard-side-wing,
+    body:not(.flashcard-mode-active):not([data-active-mode="flashcard"]) #flashcard-mobile-wing-bar,
+    body:not(.flashcard-mode-active):not([data-active-mode="flashcard"]) #flashcard-wing-backdrop {
+      display: none !important;
+    }
+
+    .flashcard-side-wing {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 14px;
+      box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.1);
+      text-align: left;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .flashcard-side-wing.wing-left {
+      border-color: rgba(2, 132, 199, 0.28);
+      box-shadow: -6px 12px 28px -12px rgba(2, 132, 199, 0.16);
+    }
+    .flashcard-side-wing.wing-right {
+      border-color: rgba(239, 68, 68, 0.28);
+      box-shadow: 6px 12px 28px -12px rgba(239, 68, 68, 0.16);
+    }
+    :root[data-theme="dark"] .flashcard-side-wing {
+      background: rgba(24, 38, 40, 0.82);
+      border-color: rgba(79, 209, 197, 0.24);
+      box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.5);
+    }
+    :root[data-theme="dark"] .flashcard-side-wing.wing-left {
+      border-color: rgba(56, 189, 248, 0.32);
+    }
+    :root[data-theme="dark"] .flashcard-side-wing.wing-right {
+      border-color: rgba(248, 113, 113, 0.32);
+    }
+    :root[data-theme="sepia"] .flashcard-side-wing {
+      background: rgba(250, 244, 230, 0.88);
+      border-color: rgba(226, 211, 180, 0.9);
+    }
+    .flashcard-wing-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border);
+      flex-shrink: 0;
+    }
+    .flashcard-wing-head .syn-ant-col-header {
+      margin-bottom: 0;
+    }
+    .wing-count-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+      font-size: 0.7rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+    :root[data-theme="dark"] .wing-count-badge {
+      background: rgba(255, 255, 255, 0.14);
+    }
+    .flashcard-wing-body {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      padding-right: 2px;
+    }
+    .flashcard-wing-close-btn {
+      display: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .flashcard-wing-close-btn:hover {
+      color: var(--text);
+      border-color: var(--primary);
+    }
+    .flashcard-mobile-wing-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      width: 100%;
+    }
+    .flashcard-wing-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+      transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+      position: relative;
+      box-sizing: border-box;
+      flex: 0 0 auto;
+    }
+    .flashcard-wing-trigger.trigger-syn {
+      color: #0284c7;
+      border-color: rgba(2, 132, 199, 0.35);
+      background: rgba(2, 132, 199, 0.08);
+    }
+    .flashcard-wing-trigger.trigger-ant {
+      color: #dc2626;
+      border-color: rgba(239, 68, 68, 0.35);
+      background: rgba(239, 68, 68, 0.08);
+      margin-left: auto;
+    }
+    :root[data-theme="dark"] .flashcard-wing-trigger.trigger-syn {
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+    :root[data-theme="dark"] .flashcard-wing-trigger.trigger-ant {
+      color: #f87171;
+      background: rgba(248, 113, 113, 0.14);
+      border-color: rgba(248, 113, 113, 0.35);
+    }
+    .flashcard-wing-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 10020;
+      background: rgba(15, 23, 42, 0.42);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+    }
+    .flashcard-wing-backdrop.is-open {
+      display: block;
+    }
+
+    @media (min-width: 900px) {
+      body.flashcard-mode-active #flashcard-stage-shell,
+      body[data-active-mode="flashcard"] #flashcard-stage-shell {
+        display: grid;
+        grid-template-columns: minmax(175px, 255px) minmax(400px, 560px) minmax(175px, 255px);
+        gap: 16px;
+        align-items: start;
+        justify-content: center;
+        width: 100%;
+      }
+      body.flashcard-mode-active:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell,
+      body[data-active-mode="flashcard"]:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell {
+        grid-template-columns: minmax(150px, 220px) minmax(360px, 1fr) minmax(150px, 220px);
+        gap: 12px;
+      }
+      @media (min-width: 1360px) {
+        body.flashcard-mode-active:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell,
+        body[data-active-mode="flashcard"]:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell {
+          grid-template-columns: minmax(175px, 240px) minmax(400px, 540px) minmax(175px, 240px);
+          gap: 14px;
+        }
+      }
+      body.focus-mode-active.flashcard-mode-active #stage-area,
+      body.focus-mode.flashcard-mode-active #stage-area {
+        max-width: min(1220px, 96vw) !important;
+      }
+      body.focus-mode-active.flashcard-mode-active #flashcard-stage-shell,
+      body.focus-mode.flashcard-mode-active #flashcard-stage-shell {
+        grid-template-columns: minmax(190px, 270px) minmax(430px, 580px) minmax(190px, 270px);
+        gap: 18px;
+      }
+      body.flashcard-mode-active #flashcard-stage-shell > #main-card,
+      body[data-active-mode="flashcard"] #flashcard-stage-shell > #main-card {
+        grid-column: 2;
+        width: 100%;
+        min-width: 0;
+      }
+      body.flashcard-mode-active #flashcard-syn-wing,
+      body[data-active-mode="flashcard"] #flashcard-syn-wing {
+        grid-column: 1;
+        max-height: clamp(320px, 60vh, 520px);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translate3d(16px, 0, 0) scale(0.97);
+        transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                    transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                    visibility 0.22s ease;
+      }
+      body.flashcard-mode-active #flashcard-ant-wing,
+      body[data-active-mode="flashcard"] #flashcard-ant-wing {
+        grid-column: 3;
+        max-height: clamp(320px, 60vh, 520px);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translate3d(-16px, 0, 0) scale(0.97);
+        transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                    transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                    visibility 0.22s ease;
+      }
+      body.flashcard-mode-active #flashcard-stage-shell.is-flipped .flashcard-side-wing[data-has-items="true"],
+      body[data-active-mode="flashcard"] #flashcard-stage-shell.is-flipped .flashcard-side-wing[data-has-items="true"] {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      #flashcard-mobile-wing-bar,
+      #flashcard-wing-backdrop {
+        display: none !important;
+      }
+    }
+
+    @media (max-width: 899px) {
+      body.flashcard-mode-active #flashcard-stage-shell,
+      body[data-active-mode="flashcard"] #flashcard-stage-shell {
+        display: block;
+        width: 100%;
+      }
+      body.flashcard-mode-active #flashcard-stage-shell.is-flipped #flashcard-mobile-wing-bar[data-visible="true"],
+      body[data-active-mode="flashcard"] #flashcard-stage-shell.is-flipped #flashcard-mobile-wing-bar[data-visible="true"] {
+        display: flex;
+      }
+      body.flashcard-mode-active .flashcard-side-wing,
+      body[data-active-mode="flashcard"] .flashcard-side-wing {
+        position: fixed;
+        top: 50%;
+        bottom: auto;
+        width: min(82vw, 330px);
+        max-height: calc(var(--dynamic-viewport-h, 100dvh) - 44px);
+        z-index: 10025;
+        margin: 0;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                    opacity 0.2s ease,
+                    visibility 0.2s ease;
+      }
+      body.flashcard-mode-active .flashcard-side-wing.wing-left,
+      body[data-active-mode="flashcard"] .flashcard-side-wing.wing-left {
+        left: 0;
+        border-radius: 0 18px 18px 0;
+        transform: translate3d(-104%, -50%, 0);
+      }
+      body.flashcard-mode-active .flashcard-side-wing.wing-right,
+      body[data-active-mode="flashcard"] .flashcard-side-wing.wing-right {
+        right: 0;
+        border-radius: 18px 0 0 18px;
+        transform: translate3d(104%, -50%, 0);
+      }
+      body.flashcard-mode-active .flashcard-side-wing.is-drawer-open,
+      body[data-active-mode="flashcard"] .flashcard-side-wing.is-drawer-open {
+        transform: translate3d(0, -50%, 0);
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+      }
+      body.flashcard-mode-active .flashcard-wing-close-btn,
+      body[data-active-mode="flashcard"] .flashcard-wing-close-btn {
+        display: inline-flex;
+      }
     }
 
     /* === 近反义词构词精解速查浮窗 (Quick-Peek Popover) === */
@@ -3367,12 +3694,6 @@
         <option value="en-GB">英音 (British)</option>
         <option value="en-US">美音 (American)</option>
       </select>
-      <span style="margin-left: 8px;">语速:</span>
-      <select id="voice-rate-select" onchange="changeVoiceRate(this.value)">
-        <option value="0.75">0.75x 慢速</option>
-        <option value="1.0" selected>1.0x 标准</option>
-        <option value="1.25">1.25x 快速</option>
-      </select>
       <label class="ctrl-label" style="margin-left: 10px;" title="控制自动朗读环节是否播放英文原音">
         <input type="checkbox" id="speak-en-chk" checked onchange="toggleSpeakEn(this.checked)"> 朗读英文
       </label>
@@ -3448,7 +3769,7 @@
             </div>
             <div style="font-size:0.72rem; color:var(--text-secondary); margin-top:2px;">艾宾浩斯临界复习点单词优先巩固</div>
           </div>
-          <button class="btn btn-warning" style="padding:7px 12px; font-size:0.78rem; white-space:nowrap; border-radius:8px;" onclick="toggleMobileToolsSheet(false); startLeitnerDueReview();">立即冲刺</button>
+          <button class="btn btn-warning" style="padding:7px 12px; font-size:0.78rem; white-space:nowrap; border-radius:8px;" onclick="toggleMobileToolsSheet(false, { replaceHistoryState: true }); startLeitnerDueReview();">立即冲刺</button>
         </div>
 
         <div style="background:var(--card-subtle); border:1px solid var(--border); border-radius:12px; padding:12px 14px;">
@@ -3686,7 +4007,9 @@
           </div>
         </div>
 
-        <div class="stage-card" id="main-card">
+        <div class="flashcard-stage-shell" id="flashcard-stage-shell">
+          <aside class="flashcard-side-wing wing-left" id="flashcard-syn-wing" data-has-items="false" aria-label="近义词拓展"></aside>
+          <div class="stage-card" id="main-card">
           <div class="card-meta-header">
             <div class="card-meta-slot-left" id="card-meta-slot-left">
               <div class="leitner-micro-stepper" id="leitner-micro-stepper" onclick="App.switchMode('leitner_box')" title="艾宾浩斯五盒当前掌握盒位 (点击打开五盒看板)">
@@ -3720,7 +4043,6 @@
             <div class="word-phonetic-row">
               <span class="word-sub" id="display-sub">/ænˈtɪsɪpeɪt/</span>
               <button class="audio-btn" onclick="speakCurrentWord()" title="发音 (快捷键: P)">🔊</button>
-              <button class="btn-mini slow-btn" id="slow-repeat-btn" onclick="speakCurrentWordSlowly()" title="0.75x 慢速跟读发音" style="border-radius:999px; padding:3px 9px; font-size:0.74rem;">🐢 0.75x</button>
             </div>
           </div>
 
@@ -3746,6 +4068,7 @@
           <div class="flashcard-back" id="flashcard-back" style="display:none;">
             <div class="flashcard-back-inner">
               <div class="flashcard-meaning" id="flash-meaning">vt. 预料，预期；期望</div>
+              <div class="flashcard-mobile-wing-bar" id="flashcard-mobile-wing-bar" data-visible="false"></div>
               <div class="flashcard-embedded-analysis" id="flashcard-embedded-analysis" style="display:none;">
                 <span class="flashcard-analysis-tag tag-gouci" id="flashcard-analysis-tag">形态学构词精解</span>
                 <div class="flashcard-analysis-text" id="flashcard-analysis-text"></div>
@@ -3768,7 +4091,10 @@
             </div>
           </div>
           <div class="flashcard-hint" id="flashcard-hint" style="display:none;">点击卡片或按 Space 翻转查看释义与词根</div>
+          </div>
+          <aside class="flashcard-side-wing wing-right" id="flashcard-ant-wing" data-has-items="false" aria-label="反义词对比"></aside>
         </div>
+        <div class="flashcard-wing-backdrop" id="flashcard-wing-backdrop" onclick="Views.Flashcard.closeSideWingDrawer()"></div>
 
         <div id="view-choice" class="options-grid"></div>
 
@@ -3882,7 +4208,7 @@
           <div class="shortcut-quick-list">
             <div><kbd>1</kbd>~<kbd>4</kbd> / <kbd>A</kbd>~<kbd>D</kbd> 选答案</div>
             <div><kbd>Space</kbd> 翻转/下一题</div>
-            <div><kbd>P</kbd> 发音 | <kbd>[</kbd>/<kbd>]</kbd> 调速</div>
+            <div><kbd>P</kbd> / <kbd>V</kbd> 发音</div>
             <div><kbd>G</kbd> 毕业 | <kbd>R</kbd> 重置</div>
             <div><kbd>H</kbd> 提示 | <kbd>M</kbd> 标错词</div>
             <div><kbd>N</kbd> 笔记 | <kbd>\</kbd> 辅助栏</div>
@@ -4667,7 +4993,6 @@
       <div class="shortcut-row"><kbd>1</kbd> ~ <kbd>4</kbd> 或 <kbd>A</kbd> ~ <kbd>D</kbd><span>秒选四选一选项</span></div>
       <div class="shortcut-row"><kbd>Space</kbd> / <kbd>Enter</kbd><span>翻转闪卡 / 下一题</span></div>
       <div class="shortcut-row"><kbd>P</kbd> 或 <kbd>V</kbd><span>标准母语发音朗读</span></div>
-      <div class="shortcut-row"><kbd>[</kbd> / <kbd>]</kbd><span>发音语速减慢 / 加快</span></div>
       <div class="shortcut-row"><kbd>←</kbd> / <kbd>→</kbd><span>上一题 / 下一题 (闪卡: 不熟悉 / 已掌握)</span></div>
       <div class="shortcut-row"><kbd>小键盘 1~5</kbd> / <kbd>Alt+1~5</kbd><span>手动保送进 Box 1 ~ 5 (作答后大键盘 1~5 也可保送)</span></div>
       <div class="shortcut-row"><kbd>G</kbd><span>一键保送毕业到 Box 5</span></div>
@@ -4780,9 +5105,7 @@
   }
   if (typeof window !== 'undefined') window.resilientFetch = resilientFetch;
 
-    function renderSynAntMatrix(word) {
-    if (!word) return '';
-    function cleanAndDedupGroups(groups) {
+    function cleanAndDedupSynAntGroups(groups) {
       if (!Array.isArray(groups)) return [];
       const result = [];
       for (const grp of groups) {
@@ -4800,7 +5123,7 @@
         }
         if (items.length === 0) continue;
         const currentWords = new Set(items.map(it => (typeof it === 'object' && it ? it.word : it || '').toLowerCase().trim()));
-        
+
         let merged = false;
         for (let i = 0; i < result.length; i++) {
           const existingWords = new Set(result[i].items.map(it => (typeof it === 'object' && it ? it.word : it || '').toLowerCase().trim()));
@@ -4840,82 +5163,111 @@
       return result;
     }
 
-    const synGroups = cleanAndDedupGroups(word.synonyms);
-    const antGroups = cleanAndDedupGroups(word.antonyms);
-    if (synGroups.length === 0 && antGroups.length === 0) return '';
-
-    const hasSyn = synGroups.length > 0;
-    const hasAnt = antGroups.length > 0;
-    const isTwoCol = hasSyn && hasAnt;
-
-    let synColHtml = '';
-    if (hasSyn) {
-      synColHtml += `<div class="syn-col-panel">`;
-      if (isTwoCol) {
-        synColHtml += `<div class="syn-ant-col-header syn-header-tag"><span>📘 近义词拓展</span></div>`;
-      }
-      synGroups.forEach(grp => {
-        const senseLabel = (typeof grp === 'object' && grp.sense) ? grp.sense : '近义词';
+    function countSynAntItems(groups) {
+      let total = 0;
+      for (const grp of groups) {
         const items = (typeof grp === 'object' && Array.isArray(grp.items)) ? grp.items : (Array.isArray(grp) ? grp : [grp]);
-        if (items.length > 0) {
-          synColHtml += `
-            <div class="syn-ant-row">
-              <span class="syn-sense-badge">
-                ${Utils.escapeHTML(senseLabel)}
-              </span>
-              <div class="syn-ant-pills-wrap">
-                ${items.map(it => {
-                  const wName = typeof it === 'object' ? it.word : it;
-                  const rawMean = (typeof it === 'object' && it.meaning) ? it.meaning : '';
-                  const wMean = rawMean ? ` <span class="syn-ant-pill-mean">(${Utils.escapeHTML(rawMean)})</span>` : '';
-                  return `<button class="syn-ant-pill-btn syn-pill" onclick="event.stopPropagation(); App.showWordMorphologyModal('${Utils.escapeHTML(wName)}', { originWord: '${Utils.escapeHTML(word.word)}', sense: '${Utils.escapeHTML(senseLabel)}', isAntonym: false, fallbackMeaning: '${Utils.escapeHTML(rawMean)}' });" title="点击查看【${Utils.escapeHTML(wName)}】形态学构词精解与发音"><strong>${Utils.escapeHTML(wName)}</strong>${wMean}</button>`;
-                }).join('')}
-              </div>
-            </div>
-          `;
-        }
-      });
-      synColHtml += `</div>`;
+        total += items.length;
+      }
+      return total;
     }
 
-    let antColHtml = '';
-    if (hasAnt) {
-      antColHtml += `<div class="ant-col-panel">`;
-      if (isTwoCol) {
-        antColHtml += `<div class="syn-ant-col-header ant-header-tag"><span>📙 反义词对比</span></div>`;
-      }
-      antGroups.forEach(grp => {
-        const senseLabel = (typeof grp === 'object' && grp.sense) ? grp.sense : '反义词';
+    function buildSynAntRowsHtml(groups, { originWord, isAntonym }) {
+      const badgeClass = isAntonym ? 'ant-sense-badge' : 'syn-sense-badge';
+      const pillClass = isAntonym ? 'ant-pill' : 'syn-pill';
+      const defaultSense = isAntonym ? '反义词' : '近义词';
+      let rowsHtml = '';
+
+      groups.forEach(grp => {
+        const senseLabel = (typeof grp === 'object' && grp.sense) ? grp.sense : defaultSense;
         const items = (typeof grp === 'object' && Array.isArray(grp.items)) ? grp.items : (Array.isArray(grp) ? grp : [grp]);
-        if (items.length > 0) {
-          antColHtml += `
-            <div class="syn-ant-row">
-              <span class="ant-sense-badge">
-                ${Utils.escapeHTML(senseLabel)}
-              </span>
-              <div class="syn-ant-pills-wrap">
-                ${items.map(it => {
-                  const wName = typeof it === 'object' ? it.word : it;
-                  const rawMean = (typeof it === 'object' && it.meaning) ? it.meaning : '';
-                  const wMean = rawMean ? ` <span class="syn-ant-pill-mean">(${Utils.escapeHTML(rawMean)})</span>` : '';
-                  return `<button class="syn-ant-pill-btn ant-pill" onclick="event.stopPropagation(); App.showWordMorphologyModal('${Utils.escapeHTML(wName)}', { originWord: '${Utils.escapeHTML(word.word)}', sense: '${Utils.escapeHTML(senseLabel)}', isAntonym: true, fallbackMeaning: '${Utils.escapeHTML(rawMean)}' });" title="点击查看【${Utils.escapeHTML(wName)}】形态学构词精解与发音"><strong>${Utils.escapeHTML(wName)}</strong>${wMean}</button>`;
-                }).join('')}
-              </div>
+        if (items.length === 0) return;
+
+        rowsHtml += `
+          <div class="syn-ant-row">
+            <span class="${badgeClass}">
+              ${Utils.escapeHTML(senseLabel)}
+            </span>
+            <div class="syn-ant-pills-wrap">
+              ${items.map(it => {
+                const wName = typeof it === 'object' ? it.word : it;
+                const rawMean = (typeof it === 'object' && it.meaning) ? it.meaning : '';
+                const wMean = rawMean ? ` <span class="syn-ant-pill-mean">(${Utils.escapeHTML(rawMean)})</span>` : '';
+                return `<button type="button" class="syn-ant-pill-btn ${pillClass}" onclick="event.stopPropagation(); App.showWordMorphologyModal('${Utils.escapeHTML(wName)}', { originWord: '${Utils.escapeHTML(originWord)}', sense: '${Utils.escapeHTML(senseLabel)}', isAntonym: ${isAntonym ? 'true' : 'false'}, fallbackMeaning: '${Utils.escapeHTML(rawMean)}' });" title="点击查看【${Utils.escapeHTML(wName)}】形态学构词精解与发音"><strong>${Utils.escapeHTML(wName)}</strong>${wMean}</button>`;
+              }).join('')}
             </div>
-          `;
-        }
+          </div>
+        `;
       });
-      antColHtml += `</div>`;
+
+      return rowsHtml;
     }
 
-    let html = `
-      <div class="syn-ant-matrix ${isTwoCol ? 'two-col-layout' : 'single-col-layout'}">
-        ${synColHtml}
-        ${antColHtml}
-      </div>
-    `;
-    return html;
-  }
+    function renderSynAntSplit(word) {
+      if (!word) return { synHtml: '', antHtml: '', synCount: 0, antCount: 0 };
+      const synGroups = cleanAndDedupSynAntGroups(word.synonyms);
+      const antGroups = cleanAndDedupSynAntGroups(word.antonyms);
+      const originWord = word.word || '';
+      const synCount = countSynAntItems(synGroups);
+      const antCount = countSynAntItems(antGroups);
+
+      const synHtml = synGroups.length > 0
+        ? `<div class="flashcard-wing-head">
+             <span class="syn-ant-col-header syn-header-tag"><span>📘 近义词拓展</span><span class="wing-count-badge">${synCount}</span></span>
+             <button type="button" class="flashcard-wing-close-btn" onclick="event.stopPropagation(); Views.Flashcard.closeSideWingDrawer()" aria-label="关闭近义词侧栏">✕</button>
+           </div>
+           <div class="flashcard-wing-body custom-scroll">${buildSynAntRowsHtml(synGroups, { originWord, isAntonym: false })}</div>`
+        : '';
+
+      const antHtml = antGroups.length > 0
+        ? `<div class="flashcard-wing-head">
+             <span class="syn-ant-col-header ant-header-tag"><span>📙 反义词对比</span><span class="wing-count-badge">${antCount}</span></span>
+             <button type="button" class="flashcard-wing-close-btn" onclick="event.stopPropagation(); Views.Flashcard.closeSideWingDrawer()" aria-label="关闭反义词侧栏">✕</button>
+           </div>
+           <div class="flashcard-wing-body custom-scroll">${buildSynAntRowsHtml(antGroups, { originWord, isAntonym: true })}</div>`
+        : '';
+
+      return { synHtml, antHtml, synCount, antCount };
+    }
+
+    function renderSynAntMatrix(word) {
+      if (!word) return '';
+      const synGroups = cleanAndDedupSynAntGroups(word.synonyms);
+      const antGroups = cleanAndDedupSynAntGroups(word.antonyms);
+      if (synGroups.length === 0 && antGroups.length === 0) return '';
+
+      const originWord = word.word || '';
+      const hasSyn = synGroups.length > 0;
+      const hasAnt = antGroups.length > 0;
+      const isTwoCol = hasSyn && hasAnt;
+
+      let synColHtml = '';
+      if (hasSyn) {
+        synColHtml += `<div class="syn-col-panel">`;
+        if (isTwoCol) {
+          synColHtml += `<div class="syn-ant-col-header syn-header-tag"><span>📘 近义词拓展</span></div>`;
+        }
+        synColHtml += buildSynAntRowsHtml(synGroups, { originWord, isAntonym: false });
+        synColHtml += `</div>`;
+      }
+
+      let antColHtml = '';
+      if (hasAnt) {
+        antColHtml += `<div class="ant-col-panel">`;
+        if (isTwoCol) {
+          antColHtml += `<div class="syn-ant-col-header ant-header-tag"><span>📙 反义词对比</span></div>`;
+        }
+        antColHtml += buildSynAntRowsHtml(antGroups, { originWord, isAntonym: true });
+        antColHtml += `</div>`;
+      }
+
+      return `
+        <div class="syn-ant-matrix ${isTwoCol ? 'two-col-layout' : 'single-col-layout'}">
+          ${synColHtml}
+          ${antColHtml}
+        </div>
+      `;
+    }
 
   const Utils = (function() {
     return {
@@ -5109,21 +5461,30 @@
         }
       },
 
-      dismissModal(modalId, options = { triggerHistoryBack: true }) {
+      dismissModal(modalId, options = {}) {
+        const { triggerHistoryBack = true, replaceHistoryState = false } = options || {};
         const idx = stack.findIndex(m => m.id === modalId);
-        if (idx !== -1) {
-          const [removed] = stack.splice(idx, 1);
-          if (removed && typeof removed.close === 'function') {
-            try { removed.close(false); } catch (_) {}
-          }
-        }
+        if (idx === -1) return false;
+        stack.splice(idx, 1);
 
-        if (options.triggerHistoryBack && typeof window !== 'undefined' && window.history && !HistoryRouter.isHandlingPopState()) {
+        if (typeof window !== 'undefined' && window.history && !HistoryRouter.isHandlingPopState()) {
           const hash = window.location.hash || '';
-          if (hash.includes(`?modal=${encodeURIComponent(modalId)}`) || hash.includes('?modal=')) {
-            window.history.back();
+          const modalQuery = `?modal=${encodeURIComponent(modalId)}`;
+          if (hash.includes(modalQuery)) {
+            if (replaceHistoryState) {
+              const cleanHash = hash.split('?')[0];
+              try {
+                const curState = { ...(window.history.state || {}) };
+                delete curState.modalId;
+                delete curState.isModalVirtualFrame;
+                window.history.replaceState(curState, '', cleanHash);
+              } catch (_) {}
+            } else if (triggerHistoryBack) {
+              window.history.back();
+            }
           }
         }
+        return true;
       },
 
       consumeTopModal() {
@@ -5499,6 +5860,11 @@
         }
 
         if (e.key === 'Escape') {
+          if (typeof Views !== 'undefined' && Views.Flashcard && typeof Views.Flashcard.hasOpenSideWingDrawer === 'function' && Views.Flashcard.hasOpenSideWingDrawer()) {
+            e.preventDefault();
+            Views.Flashcard.closeSideWingDrawer();
+            return;
+          }
           const modal = document.getElementById('shortcut-modal');
           if (modal && modal.style.display === 'flex') {
             window.closeShortcutModal();
@@ -5555,24 +5921,9 @@
           return;
         }
 
-        if (e.key === '[') {
-          const sel = document.getElementById('voice-rate-select');
-          if (sel) sel.value = '0.75';
-          AppState.update('currentVoiceRate', 0.75);
-          Services.Sync.showToast('🔉 发音语速: 0.75x 慢速', 'info', 1000);
-          return;
-        }
-
         if (e.key === '\\') {
           e.preventDefault();
           window.toggleCompanionPanel();
-          return;
-        }
-        if (e.key === ']') {
-          const sel = document.getElementById('voice-rate-select');
-          if (sel) sel.value = '1.25';
-          AppState.update('currentVoiceRate', 1.25);
-          Services.Sync.showToast('🔊 发音语速: 1.25x 快速', 'info', 1000);
           return;
         }
 
@@ -8125,22 +8476,19 @@
         } catch (_) {}
       }
 
-      function setButtonState(state, rateOverride = null) {
+      function setButtonState(state) {
         if (typeof document === 'undefined') return;
         const mainBtn = document.querySelector('.audio-btn');
-        const slowBtn = document.getElementById('slow-repeat-btn');
-        const targetBtn = (rateOverride === 0.75 && slowBtn) ? slowBtn : mainBtn;
 
         if (state === 'loading') {
-          if (targetBtn) targetBtn.classList.add('loading-pulse');
+          if (mainBtn) mainBtn.classList.add('loading-pulse');
         } else if (state === 'playing') {
-          if (targetBtn) {
-            targetBtn.classList.remove('loading-pulse');
-            targetBtn.classList.add('playing');
+          if (mainBtn) {
+            mainBtn.classList.remove('loading-pulse');
+            mainBtn.classList.add('playing');
           }
         } else if (state === 'idle') {
           if (mainBtn) mainBtn.classList.remove('loading-pulse', 'playing');
-          if (slowBtn) slowBtn.classList.remove('loading-pulse', 'playing');
         }
       }
 
@@ -8350,12 +8698,10 @@
             const accent = (typeof document !== 'undefined' ? document.getElementById('accent-select')?.value : null) 
               || (typeof AppState !== 'undefined' ? AppState.get('voiceAccent') : null) 
               || 'en-GB';
-            const rate = rateOverride 
-              || (typeof AppState !== 'undefined' ? AppState.get('currentVoiceRate') : null) 
-              || 1.0;
+            const rate = rateOverride || 1.0;
             const cacheKey = `${cleanWord}_${accent}`;
 
-            setButtonState('loading', rateOverride);
+            setButtonState('loading');
 
             const AudioCtor = (typeof window !== "undefined" && window.Audio) ? window.Audio : null;
             if (!AudioCtor) {
@@ -10441,6 +10787,91 @@ Gist ID: ${gistId}
         }
       },
 
+      closeSideWingDrawer() {
+        const synWing = document.getElementById('flashcard-syn-wing');
+        const antWing = document.getElementById('flashcard-ant-wing');
+        const backdrop = document.getElementById('flashcard-wing-backdrop');
+        if (synWing) synWing.classList.remove('is-drawer-open');
+        if (antWing) antWing.classList.remove('is-drawer-open');
+        if (backdrop) backdrop.classList.remove('is-open');
+      },
+
+      hasOpenSideWingDrawer() {
+        return Boolean(document.querySelector('.flashcard-side-wing.is-drawer-open'));
+      },
+
+      openSideWingDrawer(side) {
+        const targetId = (side === 'ant') ? 'flashcard-ant-wing' : 'flashcard-syn-wing';
+        const targetWing = document.getElementById(targetId);
+        if (!targetWing || targetWing.getAttribute('data-has-items') !== 'true') return;
+
+        const alreadyOpen = targetWing.classList.contains('is-drawer-open');
+        this.closeSideWingDrawer();
+        if (alreadyOpen) return;
+
+        targetWing.classList.add('is-drawer-open');
+        const backdrop = document.getElementById('flashcard-wing-backdrop');
+        if (backdrop) backdrop.classList.add('is-open');
+      },
+
+      updateSideWings(word, revealed) {
+        const shell = document.getElementById('flashcard-stage-shell');
+        const synWing = document.getElementById('flashcard-syn-wing');
+        const antWing = document.getElementById('flashcard-ant-wing');
+        const mobileBar = document.getElementById('flashcard-mobile-wing-bar');
+
+        if (!revealed || !word) {
+          this.closeSideWingDrawer();
+          if (shell) shell.classList.remove('is-flipped');
+          if (synWing) {
+            synWing.innerHTML = '';
+            synWing.setAttribute('data-has-items', 'false');
+          }
+          if (antWing) {
+            antWing.innerHTML = '';
+            antWing.setAttribute('data-has-items', 'false');
+          }
+          if (mobileBar) {
+            mobileBar.innerHTML = '';
+            mobileBar.setAttribute('data-visible', 'false');
+          }
+          return;
+        }
+
+        const split = (typeof renderSynAntSplit === 'function')
+          ? renderSynAntSplit(word)
+          : { synHtml: '', antHtml: '', synCount: 0, antCount: 0 };
+
+        if (synWing) {
+          synWing.innerHTML = split.synHtml;
+          synWing.setAttribute('data-has-items', split.synCount > 0 ? 'true' : 'false');
+        }
+        if (antWing) {
+          antWing.innerHTML = split.antHtml;
+          antWing.setAttribute('data-has-items', split.antCount > 0 ? 'true' : 'false');
+        }
+        if (mobileBar) {
+          if (split.synCount > 0 || split.antCount > 0) {
+            const leftBtn = split.synCount > 0
+              ? `<button type="button" class="flashcard-wing-trigger trigger-syn" id="flashcard-wing-trigger-syn" onclick="event.stopPropagation(); Views.Flashcard.openSideWingDrawer('syn')">📘 近义 · ${split.synCount} ▸</button>`
+              : '';
+            const rightBtn = split.antCount > 0
+              ? `<button type="button" class="flashcard-wing-trigger trigger-ant" id="flashcard-wing-trigger-ant" onclick="event.stopPropagation(); Views.Flashcard.openSideWingDrawer('ant')">◂ 📙 反义 · ${split.antCount}</button>`
+              : '';
+            mobileBar.innerHTML = `${leftBtn}${rightBtn}`;
+            mobileBar.setAttribute('data-visible', 'true');
+          } else {
+            mobileBar.innerHTML = '';
+            mobileBar.setAttribute('data-visible', 'false');
+          }
+        }
+
+        if (shell) {
+          void shell.offsetWidth;
+          shell.classList.add('is-flipped');
+        }
+      },
+
       enter(prevMode) {
         document.body.classList.add('flashcard-mode-active');
         const choiceContainer = document.getElementById('view-choice');
@@ -10506,6 +10937,7 @@ Gist ID: ${gistId}
       render(word) {
         this.cleanup();
         AppState.update('isCardFlipped', false);
+        this.updateSideWings(null, false);
 
         const choiceContainer = document.getElementById('view-choice');
         if (choiceContainer) {
@@ -10550,9 +10982,8 @@ Gist ID: ${gistId}
         if (subEl) subEl.innerText = word.phonetic || '';
 
         if (backEl) {
-          const synAntHtml = renderSynAntMatrix(word);
           let embeddedInitHtml = '';
-          if (word && (word.analysis || word.collocation || synAntHtml)) {
+          if (word && (word.analysis || word.collocation)) {
             const isExt = (word.analysis_type === '引申');
             const tagClass = isExt ? 'tag-yinshen' : 'tag-gouci';
             const tagTitle = isExt ? '语义引申逻辑' : '形态学构词精解';
@@ -10560,7 +10991,6 @@ Gist ID: ${gistId}
               <div class="flashcard-embedded-analysis" id="flashcard-embedded-analysis">
                 ${word.analysis ? `<span class="flashcard-analysis-tag ${tagClass}">${tagTitle}</span><div class="flashcard-analysis-text">${Utils.escapeHTML(word.analysis)}</div>` : ''}
                 ${word.collocation ? `<div class="flashcard-collocation-text">【核心搭配】: ${Utils.escapeHTML(word.collocation)}</div>` : ''}
-                ${synAntHtml}
               </div>
             `;
           }
@@ -10570,6 +11000,7 @@ Gist ID: ${gistId}
           backEl.innerHTML = `
             <div class="flashcard-back-inner">
               <div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(word.pos || '')} ${Utils.escapeHTML(word.meaning || '')}</div>
+              <div class="flashcard-mobile-wing-bar" id="flashcard-mobile-wing-bar" data-visible="false"></div>
               ${embeddedInitHtml}
               <div class="flashcard-tap-ribbon-mobile" id="flashcard-tap-ribbon-mobile" role="group" aria-label="单手极速点按决策栏">
                 <div class="tap-ribbon-item tap-ribbon-left" data-action="fail">
@@ -10663,6 +11094,7 @@ Gist ID: ${gistId}
           }
           if (hintEl) hintEl.style.display = 'none';
           if (actionsEl) actionsEl.style.display = 'none';
+          this.updateSideWings(word, true);
 
           const history = AppState.get('questionHistory') || [];
           const cursor = AppState.get('historyCursor') || 0;
@@ -10704,8 +11136,9 @@ Gist ID: ${gistId}
             <button class="btn" style="background:linear-gradient(135deg, #6366f1, #4f46e5);color:#fff;border:none;box-shadow:0 2px 8px rgba(99,102,241,0.3);" onclick="App.exitReinforceReadOnlyToLatest()" title="返回当前最新出题进度 (快捷键 → 或 Enter)">➔ 返回最新进度</button>
           `;
 
-          if (mainCard && mainCard.parentNode) {
-            mainCard.parentNode.insertBefore(bannerEl, mainCard);
+          const insertRef = document.getElementById('flashcard-stage-shell') || mainCard;
+          if (insertRef && insertRef.parentNode && mainCard) {
+            insertRef.parentNode.insertBefore(bannerEl, insertRef);
             mainCard.appendChild(toolbarEl);
           }
         }
@@ -10786,12 +11219,10 @@ Gist ID: ${gistId}
           const tagClass = isExt ? 'tag-yinshen' : 'tag-gouci';
           const tagTitle = isExt ? '语义引申逻辑' : '形态学构词精解';
 
-          const synAntHtml = (typeof renderSynAntMatrix === 'function') ? renderSynAntMatrix(word) : '';
           embeddedAnalysisHtml = `
             <div class="flashcard-embedded-analysis" id="flashcard-embedded-analysis">
               ${word.analysis ? `<span class="flashcard-analysis-tag ${tagClass}">${tagTitle}</span><div class="flashcard-analysis-text">${Utils.escapeHTML(word.analysis)}</div>` : ''}
               ${word.collocation ? `<div class="flashcard-collocation-text">【核心搭配】: ${Utils.escapeHTML(word.collocation)}</div>` : ''}
-              ${synAntHtml}
             </div>
           `;
         }
@@ -10801,6 +11232,7 @@ Gist ID: ${gistId}
             <div class="flashcard-back-inner">
               ${reinforceChipHtml}
               <div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(word ? (word.pos || '') : '')} ${Utils.escapeHTML(word ? (word.meaning || '') : '')}</div>
+              <div class="flashcard-mobile-wing-bar" id="flashcard-mobile-wing-bar" data-visible="false"></div>
               ${embeddedAnalysisHtml}
               <div class="flashcard-tap-ribbon-mobile" id="flashcard-tap-ribbon-mobile" role="group" aria-label="单手极速点按决策栏">
                 <div class="tap-ribbon-item tap-ribbon-left" data-action="fail">
@@ -10823,6 +11255,8 @@ Gist ID: ${gistId}
             backEl.classList.add('is-revealed');
           });
         }
+
+        this.updateSideWings(word, true);
 
         if (actionsEl && !this.isTouchDevice()) {
           requestAnimationFrame(() => {
@@ -10856,6 +11290,9 @@ Gist ID: ${gistId}
         }
         this.isTransitioning = true;
         this.isSwiping = true;
+        this.closeSideWingDrawer();
+        const shellEl = document.getElementById('flashcard-stage-shell');
+        if (shellEl) shellEl.classList.remove('is-flipped');
 
         Services.Audio.stopAll();
 
@@ -10971,7 +11408,7 @@ Gist ID: ${gistId}
         this.touch.badgeLeft = bLeft;
         this.touch.badgeRight = bRight;
 
-        const isInteractive = (el) => Boolean(el.closest('button, select, textarea, input, a, .audio-btn, .sentence-audio-btn, .user-note-box'));
+        const isInteractive = (el) => Boolean(el.closest('button, select, textarea, input, a, .audio-btn, .sentence-audio-btn, .user-note-box, .mastery-pill, .risk-pill, .tested-history-pill, .leitner-micro-stepper, .preloaded-sentence-box, .tap-ribbon-item, .card-focus-quick-btn, .syn-ant-pill-btn, .group-tip-bottom, .flashcard-mobile-wing-bar, .flashcard-wing-trigger, .flashcard-side-wing'));
 
         card.addEventListener('touchstart', (e) => {
           if (this.isTransitioning || e.touches.length > 1) return;
@@ -11078,63 +11515,8 @@ Gist ID: ${gistId}
               return;
             }
 
-            // === 方案 B 优化版 2.0: 屏幕非对称分区点按与防盲切流控 ===
-            // 1. 防盲切冷却门禁 (260ms): 避免双击连击导致未看释义即跳题
-            if (performance.now() - (this.flipTimestamp || 0) < (this.zoneCooldownMs || 260)) {
-              return;
-            }
-
-            // 2. 长文本构词分析滚动区豁免 (若在嵌入分析框内点击，不误切卡片)
-            if (targetEl && targetEl.closest('.flashcard-embedded-analysis, #flashcard-embedded-analysis')) {
-              return;
-            }
-
-            // 3. 直接命中底部导航微动按钮
-            const ribbonBtn = targetEl ? targetEl.closest('.tap-ribbon-item') : null;
-            if (ribbonBtn) {
-              const action = ribbonBtn.getAttribute('data-action');
-              if (action === 'fail') {
-                this.triggerTapDecision(card, false, endX, endY);
-              } else if (action === 'pass') {
-                this.triggerTapDecision(card, true, endX, endY);
-              }
-              return;
-            }
-
-            // 4. 计算卡片内水平与垂直点击坐标百分比 (支持全卡片盲操分区点按)
-            const rect = card.getBoundingClientRect();
-            const clickRelX = endX - rect.left;
-            const clickRelY = endY - rect.top;
-            const ratioX = clickRelX / Math.max(1, rect.width);
-            const ratioY = clickRelY / Math.max(1, rect.height);
-
-            // 顶部发音/词头安全区 (上部 24% 点击重播发音，避免误判)
-            if (ratioY < 0.24) {
-              const curWord = AppState.get('currentWord');
-              if (curWord && typeof Services !== 'undefined' && Services.Audio) {
-                Services.Audio.playWord(curWord.word);
-              }
-              return;
-            }
-
-            // 非对称人体工程学分区：左 38% (生疏) : 中间 10% (防误触中立死区) : 右 52% (掌握)
-            const isLeftHand = Boolean(AppState.get('flashcardLeftHanded'));
-            const failLimit = isLeftHand ? 0.62 : 0.38;
-            const passLimit = isLeftHand ? 0.72 : 0.48;
-
-            if (isLeftHand) {
-              if (ratioX >= passLimit) {
-                this.triggerTapDecision(card, false, endX, endY);
-              } else if (ratioX <= failLimit) {
-                this.triggerTapDecision(card, true, endX, endY);
-              }
-            } else {
-              if (ratioX <= failLimit) {
-                this.triggerTapDecision(card, false, endX, endY);
-              } else if (ratioX >= passLimit) {
-                this.triggerTapDecision(card, true, endX, endY);
-              }
-            }
+            // 严格收束触发位置：翻面后仅响应实际 UI 按钮（.tap-ribbon-item）与明确滑动手势，
+            // 不再将整张卡片的空白/释义区域作为隐形按钮热区。
             return;
           }
 
@@ -11206,6 +11588,7 @@ Gist ID: ${gistId}
         const ripples = document.querySelectorAll('.card-tap-ripple');
         ripples.forEach(r => r.remove());
         AppState.update('isCardFlipped', false);
+        this.updateSideWings(null, false);
 
         const mainCard = document.getElementById('main-card');
         if (mainCard) {
@@ -12757,6 +13140,9 @@ Gist ID: ${gistId}
         if (nextBtn) {
           nextBtn.style.display = 'block';
           AppState.update('nextBtnShownTimestamp', Date.now());
+        }
+        if (typeof updateMobileNavBarVisibility === 'function') {
+          updateMobileNavBarVisibility();
         }
       },
 
@@ -14847,7 +15233,7 @@ Gist ID: ${curId}
       leave(nextMode) {
         const el = document.getElementById('view-leitner');
         if (el) el.style.display = 'none';
-        this.closeDrawer(false);
+        this.closeDrawer({ replaceHistoryState: true });
       },
 
       render(word) {
@@ -15335,11 +15721,16 @@ Gist ID: ${curId}
         renderBatch(0, 80);
       },
 
-      closeDrawer(isPopState = false) {
+      closeDrawer(opt = false) {
+        const isPopState = typeof opt === 'boolean' ? opt : Boolean(opt && opt.isPopState);
+        const replaceHistoryState = Boolean(opt && typeof opt === 'object' && opt.replaceHistoryState);
         const drawer = document.getElementById('leitner-drawer');
         if (drawer) drawer.style.display = 'none';
         this.selectedDrawerBoxId = null;
-        ModalStackManager.dismissModal('leitner_drawer', { triggerHistoryBack: !isPopState });
+        ModalStackManager.dismissModal('leitner_drawer', {
+          triggerHistoryBack: !isPopState && !replaceHistoryState,
+          replaceHistoryState
+        });
       }
     };
 
@@ -19313,6 +19704,7 @@ const App = (function() {
             box.addEventListener('click', (ev) => {
               if (window.innerWidth > 768) return;
               if (ev.target.closest('button')) return;
+              ev.stopPropagation();
               box._hasManualToggle = true;
               box.classList.toggle('is-collapsed');
             });
@@ -20042,19 +20434,20 @@ const App = (function() {
         Services.Audio.stopAll();
 
         if (typeof window.closeMobileModeSheet === 'function') {
-          try { window.closeMobileModeSheet(true); } catch (_) {}
+          try { window.closeMobileModeSheet({ replaceHistoryState: true }); } catch (_) {}
         }
         if (typeof window.toggleMobileToolsSheet === 'function') {
-          try { window.toggleMobileToolsSheet(false); } catch (_) {}
+          try { window.toggleMobileToolsSheet(false, { replaceHistoryState: true }); } catch (_) {}
         }
         if (typeof document !== 'undefined') {
           ['mobile-mode-sheet', 'mobile-tools-sheet'].forEach(id => {
             const s = document.getElementById(id);
             if (s) {
               s.classList.remove('open');
-              s.style.display = 'none';
-              s.style.pointerEvents = 'none';
-              s.style.visibility = 'hidden';
+              s.style.display = '';
+              s.style.opacity = '';
+              s.style.pointerEvents = '';
+              s.style.visibility = '';
             }
           });
         }
@@ -20697,7 +21090,6 @@ const App = (function() {
     window.nextQuestion = () => App.nextQuestion();
     window.prevQuestion = () => App.prevQuestion();
     window.speakCurrentWord = () => { const w = AppState.get('currentWord'); if (w) Services.Audio.playWord(w.word); };
-    window.speakCurrentWordSlowly = () => { const w = AppState.get('currentWord'); if (w) Services.Audio.playWord(w.word, 0.75); };
     window.playSentenceAudio = () => {
       const w = AppState.get('currentWord');
       if (!w) return;
@@ -20713,7 +21105,7 @@ const App = (function() {
           window.speechSynthesis.cancel();
           const utter = new SpeechSynthesisUtterance(sentenceText);
           utter.lang = AppState.get('voiceAccent') || 'en-GB';
-          utter.rate = AppState.get('currentVoiceRate') || 1.0;
+          utter.rate = 1.0;
           utter.onend = () => { if (btn) btn.classList.remove('playing'); };
           utter.onerror = () => { if (btn) btn.classList.remove('playing'); };
           window.speechSynthesis.speak(utter);
@@ -20852,11 +21244,17 @@ const App = (function() {
       localStorage.setItem('morpho_companion_collapsed', isCollapsed ? '1' : '0');
     };
 
-    window.toggleMobileToolsSheet = function(open, isPopState = false) {
+    window.toggleMobileToolsSheet = function(open, opt = false) {
+      const isPopState = typeof opt === 'boolean' ? opt : Boolean(opt && opt.isPopState);
+      const replaceHistoryState = Boolean(opt && typeof opt === 'object' && opt.replaceHistoryState);
       const sheet = document.getElementById('mobile-tools-sheet');
       if (!sheet) return;
       if (open) {
         syncSheetControls();
+        sheet.style.display = '';
+        sheet.style.opacity = '';
+        sheet.style.pointerEvents = '';
+        sheet.style.visibility = '';
         sheet.classList.add('open');
         ModalStackManager.openModal('mobile_tools_sheet', (isPop) => toggleMobileToolsSheet(false, isPop), sheet);
         KeyRouter.pushModal({
@@ -20865,8 +21263,15 @@ const App = (function() {
         });
       } else {
         sheet.classList.remove('open');
+        sheet.style.display = '';
+        sheet.style.opacity = '';
+        sheet.style.pointerEvents = '';
+        sheet.style.visibility = '';
         KeyRouter.popModal(sheet);
-        ModalStackManager.dismissModal('mobile_tools_sheet', { triggerHistoryBack: !isPopState });
+        ModalStackManager.dismissModal('mobile_tools_sheet', {
+          triggerHistoryBack: !isPopState && !replaceHistoryState,
+          replaceHistoryState
+        });
       }
     };
 
@@ -20946,11 +21351,6 @@ const App = (function() {
 
       document.body.classList.toggle('focus-mode-active', targetState);
       document.body.classList.toggle('focus-mode', targetState);
-
-      const escapeBtn = document.getElementById('focus-escape-pill');
-      if (escapeBtn && escapeBtn.parentNode) {
-        escapeBtn.remove();
-      }
 
       ['focus-mode-btn', 'sheet-focus-btn', 'mobile-focus-pill'].forEach(id => {
         const btn = document.getElementById(id);
@@ -21136,7 +21536,6 @@ const App = (function() {
     }
     window.updateDailyProgressUI = updateDailyProgressUI;
 
-    window.changeVoiceRate = (v) => AppState.update('currentVoiceRate', parseFloat(v));
     window.changeTypingSfx = (m) => {
       AppState.update('typingSfxMode', m);
       localStorage.setItem('morpho_typing_sfx', m);
@@ -21534,9 +21933,11 @@ const App = (function() {
     window.openMobileModeSheet = () => {
       const s = document.getElementById('mobile-mode-sheet');
       if (s) {
+        s.style.display = '';
+        s.style.opacity = '';
+        s.style.pointerEvents = '';
+        s.style.visibility = '';
         s.classList.add('open');
-        s.style.display = 'flex';
-        s.style.opacity = '1';
         try {
           ModalStackManager.openModal('mobile_mode_sheet', (isPop) => window.closeMobileModeSheet(isPop), s);
           KeyRouter.pushModal({
@@ -21549,22 +21950,29 @@ const App = (function() {
       }
     };
 
-    window.closeMobileModeSheet = (isPopState = false) => {
+    window.closeMobileModeSheet = (opt = false) => {
+      const isPopState = typeof opt === 'boolean' ? opt : Boolean(opt && opt.isPopState);
+      const replaceHistoryState = Boolean(opt && typeof opt === 'object' && opt.replaceHistoryState);
       const s = document.getElementById('mobile-mode-sheet');
       if (s) {
         s.classList.remove('open');
-        s.style.display = 'none';
-        s.style.opacity = '0';
-        s.style.pointerEvents = 'none';
-        s.style.visibility = 'hidden';
+        s.style.display = '';
+        s.style.opacity = '';
+        s.style.pointerEvents = '';
+        s.style.visibility = '';
         try { KeyRouter.popModal(s); } catch (_) {}
-        try { ModalStackManager.dismissModal('mobile_mode_sheet', { triggerHistoryBack: !isPopState }); } catch (_) {}
+        try {
+          ModalStackManager.dismissModal('mobile_mode_sheet', {
+            triggerHistoryBack: !isPopState && !replaceHistoryState,
+            replaceHistoryState
+          });
+        } catch (_) {}
       }
     };
 
     window.selectModeFromSheet = (m) => {
       try {
-        window.closeMobileModeSheet(true);
+        window.closeMobileModeSheet({ replaceHistoryState: true });
       } catch (e) {
         console.warn('[Sheet] safe close error:', e);
       }
@@ -21978,18 +22386,27 @@ const App = (function() {
     function initTouchSwipe() {
       const card = document.getElementById('main-card');
       if (!card) return;
-      let startX = 0, startY = 0, startTime = 0;
+      let startX = 0, startY = 0, startTime = 0, trackingSwipe = false;
 
       card.addEventListener('touchstart', (e) => {
         if (AppState.get('currentMode') === 'flashcard') return;
         if (e.touches.length !== 1) return;
+        if (e.target && e.target.closest('button, input, textarea, select, a, .audio-btn, .sentence-audio-btn, .user-note-box, .mastery-pill, .risk-pill, .tested-history-pill, .leitner-micro-stepper, .preloaded-sentence-box, .card-focus-quick-btn, .syn-ant-pill-btn')) {
+          trackingSwipe = false;
+          return;
+        }
+        trackingSwipe = true;
         startX = e.touches[0].clientX;
         startY = e.touches[0].clientY;
         startTime = Date.now();
       }, { passive: true });
 
       card.addEventListener('touchend', (e) => {
-        if (AppState.get('currentMode') === 'flashcard') return;
+        if (!trackingSwipe || AppState.get('currentMode') === 'flashcard') {
+          trackingSwipe = false;
+          return;
+        }
+        trackingSwipe = false;
         if (!e.changedTouches || e.changedTouches.length !== 1) return;
         const dx = e.changedTouches[0].clientX - startX;
         const dy = e.changedTouches[0].clientY - startY;
@@ -22066,11 +22483,25 @@ const App = (function() {
 
       document.addEventListener('click', (e) => {
         if (AppState.get('currentMode') === 'typing') {
-          if (e.target.closest('.typing-card, #typing-slots-wrap')) {
+          if (e.target.closest('.typing-card, #typing-slots-wrap') &&
+              !e.target.closest('button, select, input, textarea, a, summary, details, .typing-settings-drawer, .typing-meta-pill, #typing-vol-icon')) {
             Views.Typing.focusInput();
           }
         } else if (AppState.get('currentMode') === 'flashcard') {
-          if (e.target.closest('#main-card') && !e.target.closest('button, textarea, input, select, a, .audio-btn')) {
+          const ribbonBtn = e.target.closest('.tap-ribbon-item[data-action]');
+          if (ribbonBtn) {
+            if (AppState.get('isCardFlipped') && !Views.Flashcard.isTransitioning &&
+                performance.now() - (Views.Flashcard.flipTimestamp || 0) >= (Views.Flashcard.zoneCooldownMs || 260)) {
+              const mainCard = document.getElementById('main-card');
+              const action = ribbonBtn.getAttribute('data-action');
+              if (mainCard) {
+                Views.Flashcard.triggerTapDecision(mainCard, action === 'pass', e.clientX, e.clientY);
+              }
+            }
+            return;
+          }
+          if (e.target.closest('#main-card') &&
+              !e.target.closest('button, textarea, input, select, a, .audio-btn, .sentence-audio-btn, .user-note-box, .mastery-pill, .risk-pill, .tested-history-pill, .leitner-micro-stepper, .preloaded-sentence-box, .tap-ribbon-item, .card-focus-quick-btn, .syn-ant-pill-btn, .group-tip-bottom, .flashcard-mobile-wing-bar, .flashcard-wing-trigger')) {
             if (!AppState.get('isCardFlipped') && !Views.Flashcard.isTransitioning && !Views.Flashcard.isSwiping) {
               Views.Flashcard.flip();
             }
