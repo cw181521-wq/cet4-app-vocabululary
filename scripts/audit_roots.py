@@ -472,6 +472,22 @@ def main() -> int:
     cet6_hollow_pre = [w["word"] for w in cet6_by_word.values() if hollow_prefix_re.search(w.get("analysis") or "")]
     cet6_bare_root = [w["word"] for w in cet6_by_word.values() if bare_root_re.match((w.get("analysis") or "").strip())]
 
+    # P0 OCR / paren / IPA-leak / merged-headword anti-regression hard gates
+    def _has_unmatched_parens(s: str) -> bool:
+        return s.count("(") != s.count(")") or s.count("（") != s.count("）") or s.count("〔") != s.count("〕")
+
+    ipa_leak_re = re.compile(
+        r"厂\s*[a-zA-Z0]|吓\s*t|巾\s*l\)|陋\s*p/|用田\s*p|刀田\s*[dI]|夷《|"
+        r"ide010|0\s*rrla|bjalant|meubelalz|dsepedarz|sm\s*0\s*asan|d3ens|Oet1k|retraspekt|prokslmet|skeptlk|saoba|ftema"
+    )
+    merged_hw_re = re.compile(
+        r"colonel\s+Tk|encyclop\(a\)edia|appal\(l\)\s+p\s*/|ce\s+n\s+s\s+。\s+r|logistic\(al\)；"
+    )
+    cet6_unm_mean = [w["word"] for w in cet6_by_word.values() if _has_unmatched_parens(str(w.get("meaning") or ""))]
+    cet6_unm_ana = [w["word"] for w in cet6_by_word.values() if _has_unmatched_parens(str(w.get("analysis") or ""))]
+    cet6_ipa_leak = [w["word"] for w in cet6_by_word.values() if ipa_leak_re.search(str(w.get("meaning") or ""))]
+    cet6_merged_hw = [w["word"] for w in cet6_by_word.values() if merged_hw_re.search(str(w.get("meaning") or ""))]
+
     # Checks summary
     checks = {
         "cet4_count_3137": cet4_count_ok,
@@ -481,6 +497,10 @@ def main() -> int:
         "zero_middle_fluff_cet6": len(cet6_mid_fluff) == 0,
         "zero_hollow_prefix_cet6": len(cet6_hollow_pre) == 0,
         "zero_bare_root_cet6": len(cet6_bare_root) == 0,
+        "zero_unmatched_parens_meaning_cet6": len(cet6_unm_mean) == 0,
+        "zero_unmatched_parens_analysis_cet6": len(cet6_unm_ana) == 0,
+        "zero_ipa_leak_in_meaning_cet6": len(cet6_ipa_leak) == 0,
+        "zero_merged_headword_in_meaning_cet6": len(cet6_merged_hw) == 0,
         "zero_garbled_groups_cet4": len(cet4_garbled_groups) == 0,
         "zero_garbled_groups_cet6": len(cet6_garbled_groups) == 0,
         "zero_garbled_roots_cet6": len(cet6_garbled_roots) == 0,

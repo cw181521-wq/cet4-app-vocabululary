@@ -1232,6 +1232,67 @@ def main() -> int:
         by_word[hw] = entry
         added_from_ecdict += 1
 
+    # Restore 3 genuine CET-6 headwords swallowed into neighboring OCR lines (afloat/ape/enclosure)
+    _RESTORED_HEADWORDS: dict[str, dict[str, Any]] = {
+        "aftermath": {
+            "phonetic": "/ˈɑːftəmɑːθ/",
+            "pos": "n.",
+            "meaning": "（战争、风暴、事故等的）后果，余波",
+            "group": "【未归族：待扩展】",
+            "root": "",
+            "analysis_type": "复合",
+            "analysis": "合成词：after（在…之后） + math（古英语 mǣþ，原义：割草；第二次割下的青草） -> 灾变或事件过后留下的后果，余波。",
+            "stressSyllables": "AF·ter·math",
+            "collocation": "in the aftermath of 在…之后/在…的余波中",
+            "synonyms": ["consequence", "outcome", "result"],
+            "antonyms": ["cause", "prelude"],
+            "sourceTag": "cet6_pdf_ocr_restored",
+        },
+        "appall": {
+            "phonetic": "/əˈpɔːl/",
+            "pos": "vt.",
+            "meaning": "使惊骇，使恐惧，使大为震惊（亦作 appal）",
+            "group": "【未归族：待扩展】",
+            "root": "",
+            "analysis_type": "词源",
+            "analysis": "源自古法语 apalir（a- 加强 + palir 变苍白，同源 pale 苍白） -> 吓得面色惨白 -> 使惊骇，使大为震惊。",
+            "stressSyllables": "ap·PALL",
+            "collocation": "be appalled by 对…感到震惊",
+            "synonyms": ["horrify", "shock", "dismay"],
+            "antonyms": ["reassure", "comfort"],
+            "sourceTag": "cet6_pdf_ocr_restored",
+        },
+        "encyclopedia": {
+            "phonetic": "/ɪnˌsaɪkləˈpiːdiə/",
+            "pos": "n.",
+            "meaning": "百科全书（英亦作 encyclopaedia）",
+            "group": "【cycl / circ 圆/环/周期】",
+            "root": "cycl",
+            "analysis_type": "构词",
+            "analysis": "en-（在内） + cycl（圆环/周全） + -pedia（教育/学问，希腊语 paideia） -> 周全的通识教育体系 -> 百科全书。",
+            "stressSyllables": "en·cy·clo·PE·di·a",
+            "collocation": "an online encyclopedia 在线百科全书",
+            "synonyms": ["compendium", "reference"],
+            "antonyms": [],
+            "sourceTag": "cet6_pdf_ocr_restored",
+        },
+    }
+    _restored_cnt = 0
+    for _hw, _spec in _RESTORED_HEADWORDS.items():
+        if _hw in by_word:
+            continue
+        _e = dict(DEFAULT_ENTRY_VALUES)
+        _e.update(_spec)
+        _e["word"] = _hw
+        _e["part"] = "CET-6 六级核心词库"
+        _e["examLevel"] = "cet4+cet6" if _hw in cet4_map else "cet6"
+        _e["isUnexpected"] = _hw in unexpected_set
+        _e["mnemonic_type"] = _normalize_mnemonic_type(_e)
+        by_word[_hw] = _e
+        _restored_cnt += 1
+    if _restored_cnt:
+        print(f"[ocr-restore] restored swallowed CET-6 headwords: {_restored_cnt} -> {sorted(_RESTORED_HEADWORDS)}")
+
     # Build clean known_words map for morpho_analyzer
     known_words: dict[str, dict[str, Any]] = {}
     for hw, e in by_word.items():
@@ -1829,6 +1890,10 @@ def main() -> int:
                 by_word[_hw]["analysis_type"] = _up["analysis_type"]
                 by_word[_hw]["mnemonic_type"] = _normalize_mnemonic_type(by_word[_hw])
                 _deboil_applied["analysis_upgrades"] += 1
+        for _hw, _col in (_db.get("collocation_backfill") or {}).items():
+            if _hw in by_word and not str(by_word[_hw].get("collocation") or "").strip():
+                by_word[_hw]["collocation"] = _col
+                _deboil_applied["collocation_backfill"] += 1
     for _entry in by_word.values():
         _old_a = str(_entry.get("analysis") or "")
         _new_a = _strip_middle_fluff(_old_a)
@@ -1836,6 +1901,21 @@ def main() -> int:
             _entry["analysis"] = _new_a
             _deboil_applied["cet6_fluff_stripped"] += 1
     print(f"[deboil] CET-6 applied: {dict(_deboil_applied)}")
+
+    # Clean inline POS-tag leaks inside CET-6 meanings (e.g. "；adj；" / "；adv；" / "；a；" / "；n；")
+    _POS_LEAK_RE = re.compile(
+        r"\s+(?:adj|adv|ad|vt|vi|prep|conj|pron|num|art|int|pl|aux|n|v|a)\s*[；;：:](?=\s*[\u4e00-\u9fff（(])"
+    )
+    _pos_leak_fixed = 0
+    for _entry in by_word.values():
+        _old_m = str(_entry.get("meaning") or "")
+        _new_m = _POS_LEAK_RE.sub("；", _old_m)
+        if _new_m != _old_m:
+            _new_m = re.sub(r"；{2,}", "；", _new_m).strip("；; ")
+            _entry["meaning"] = _new_m
+            _pos_leak_fixed += 1
+    if _pos_leak_fixed:
+        print(f"[ocr-clean] CET-6 inline POS-tag leaks cleaned: {_pos_leak_fixed}")
 
     # Backfill empty synonyms/antonyms in CET-6 & CET-4 from OEWN2024 same+similar+antonym + curated CET-6
     _wn_extra_path = WORKSPACE / "scripts" / "wn_extra_synant.json"
