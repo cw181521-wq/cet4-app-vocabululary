@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.0_thesaurus" onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.0_thesaurus'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.0_thesaurus'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.4_etym" onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.4_etym'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.4_etym'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
   <!-- 词组库增强引入：若 phrases_data.js 未找到则自动降级尝试 phrases_data_1200_universal.js -->
   <script src="phrases_data.js" onload="window.dispatchEvent(new CustomEvent('phrasesLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='phrases_data_1200_universal.js'; s.onload=function(){window.dispatchEvent(new CustomEvent('phrasesLoaded'))}; s.onerror=function(){/* 可选词组库未就绪时静默忽略 */}; document.head.appendChild(s);"></script>
   <style>
@@ -265,6 +265,11 @@
     .analysis-tag { display: inline-block; font-size: 0.75rem; font-weight: 800; padding: 2px 7px; border-radius: 6px; margin-bottom: 6px; }
     .tag-gouci { background: #dbeafe; color: #1e40af; }
     .tag-yinshen { background: #fef3c7; color: #92400e; }
+    .tag-ciyuan { background: #ede9fe; color: #5b21b6; }
+    .tag-paisheng { background: #dcfce7; color: #166534; }
+    .tag-nisheng { background: #fce7f3; color: #9d174d; }
+.tag-fuhe { background: #fef3c7; color: #92400e; }
+    .tag-cigen { background: #e0f2fe; color: #075985; }
     .analysis-content { font-size: 0.95rem; color: var(--text); line-height: 1.55; }
     .collocation-box { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--border); font-size: 0.9rem; color: #0284c7; font-weight: 600; }
     .user-note-box { margin-top: 14px; background: var(--card-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; text-align: left; }
@@ -3567,6 +3572,255 @@
       from { transform: translate3d(0, 14px, 0) scale(0.96); opacity: 0; }
       to { transform: translate3d(0, 0, 0) scale(1); opacity: 1; }
     }
+
+    /* === 双考纲切换器 & CET-6 进阶组件样式 === */
+    .track-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      padding: 2px;
+      border-radius: 999px;
+      background: var(--card-subtle);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .track-pill {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      line-height: 1.2;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+    .track-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .track-pill:hover:not(.active) {
+      background: var(--border-subtle);
+      color: var(--text);
+    }
+    .exam-compare-bubble {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .pfm-panel {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      margin: 6px auto 4px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--primary-light);
+      border: 1px dashed var(--primary-border);
+      max-width: 420px;
+    }
+    .pfm-panel.is-active { display: flex; }
+    .pfm-outline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: var(--primary);
+    }
+    .pfm-hint { font-size: 0.76rem; color: var(--text-secondary); }
+    .mnemonic-alt-details {
+      margin-top: 8px;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+      padding: 5px 10px;
+      background: var(--card-bg);
+      text-align: left;
+    }
+    .mnemonic-alt-summary {
+      cursor: pointer;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--muted);
+      user-select: none;
+      list-style: none;
+    }
+    .mnemonic-alt-summary::-webkit-details-marker { display: none; }
+    .mnemonic-alt-body {
+      margin-top: 6px;
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+    .writing-upgrade-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #7c3aed;
+      background: #f5f3ff;
+      border: 1px solid #ddd6fe;
+      border-radius: 999px;
+      padding: 2px 9px;
+      margin-left: 6px;
+    }
+    :root[data-theme="dark"] .writing-upgrade-chip {
+      color: #c4b5fd;
+      background: rgba(124, 58, 237, 0.2);
+      border-color: rgba(167, 139, 250, 0.35);
+    }
+    .dual-phonetic-wrap {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+    .rules-cheatsheet-card {
+      width: 100%;
+      margin-top: 8px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--card-bg);
+      padding: 8px 12px;
+      text-align: left;
+    }
+    .rules-cheatsheet-card summary {
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--primary);
+      user-select: none;
+    }
+    .rules-cheatsheet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .rules-box {
+      background: var(--card-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 0.78rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+    .rules-box h4 {
+      margin: 0 0 4px 0;
+      font-size: 0.8rem;
+      color: var(--text);
+    }
+    .confusable-panel {
+      display: none;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .confusable-tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 10px 0 14px;
+    }
+    .confusable-tab-btn {
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .confusable-tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .confusable-compare-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .confusable-item-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      background: var(--card-subtle);
+      cursor: pointer;
+      transition: border-color 0.16s ease, transform 0.12s ease;
+    }
+    .confusable-item-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+    .confusable-item-card.is-target {
+      border-color: var(--success);
+      background: var(--success-light);
+    }
+    .confusable-item-card.is-wrong {
+      border-color: var(--error);
+      background: var(--error-light);
+    }
+    .match-theme-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .mock-cloze-stem {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--text);
+      margin-top: 8px;
+      font-weight: 600;
+    }
+    .mock-pos-chip {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+    }
+    @media (max-width: 768px) {
+      .header .logo-area .pack-selector {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 1 1 100% !important;
+      }
+      .typing-slots-wrap.is-long-word {
+        gap: 3px !important;
+      }
+      .typing-slots-wrap.is-long-word .typing-char-slot {
+        width: 22px !important;
+        height: 36px !important;
+        font-size: 1.15rem !important;
+      }
+      .track-pill {
+        padding: 4px 8px;
+        font-size: 0.7rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -3575,7 +3829,11 @@
   <!-- 顶栏与主题 -->
   <div class="header">
     <div class="logo-area">
-      <div class="app-title">CET-4 科学词根全能终端 Pro</div>
+      <div class="app-title" id="app-title">CET-4 科学词根全能终端 Pro</div>
+      <div class="track-switcher" id="track-switcher" role="group" aria-label="考纲切换">
+        <button type="button" class="track-pill active" id="track-btn-cet4" onclick="switchExamTrack('cet4')" title="四级考纲：125分钟 · 听力25分钟 (短篇新闻7%+长对话8%+篇章20%)">CET-4</button>
+        <button type="button" class="track-pill" id="track-btn-cet6" onclick="switchExamTrack('cet6')" title="六级考纲：130分钟 · 听力30分钟 (长对话8%+篇章7%+讲座/报道/讲话20%)">CET-6</button>
+      </div>
       <select id="pack-dropdown" class="pack-selector" onchange="switchWordPack(this.value)"></select>
       <input type="file" id="local-words-file-input" accept=".js,.json" style="display:none;" onchange="handleLocalWordsFile(event)">
       <button class="utility-toggle-btn" style="cursor:pointer; font-size:0.75rem; padding:4px 8px;" onclick="document.getElementById('local-words-file-input').click()" title="选取本地 words_data.js 或 JSON 文件">📁 载入本地词库</button>
@@ -3615,7 +3873,10 @@
       </div>
       <div class="plan-controls">
         <select id="daily-target-select" class="theme-select" onchange="changeDailyTarget(this.value)" title="每日学习目标">
-          <option value="20">目标 20 词</option><option value="30">目标 30 词</option><option value="50" selected>目标 50 词</option><option value="100">目标 100 词</option>
+          <option value="20">目标 20 词</option><option value="30">目标 30 词</option><option value="50" selected>目标 50 词</option><option value="100">目标 100 词</option><option value="150">目标 150 词</option><option value="200">目标 200 词</option>
+        </select>
+        <select id="daily-new-limit-select" class="theme-select" onchange="changeDailyNewLimit(this.value)" title="每日新词上限">
+          <option value="0">新词不限</option><option value="20" selected>新词 20/天</option><option value="40">新词 40/天</option><option value="60">新词 60/天</option><option value="100">新词 100/天</option><option value="150">新词 150/天</option>
         </select>
       </div>
       <button class="utility-toggle-btn mobile-only-btn" id="mobile-tools-btn" style="flex:0 0 auto; width:auto !important; height:32px; padding:4px 10px !important; font-size:0.75rem !important;" onclick="toggleMobileToolsSheet(true)">🛠️ 快捷工具箱</button>
@@ -3649,11 +3910,17 @@
       <label class="ctrl-label" style="margin-left: 8px;">
         <input type="checkbox" id="reverse-mode-chk" onchange="nextQuestion()"> 中选英反向
       </label>
-      <label class="ctrl-label" style="margin-left: 8px;" title="仅刷考察第二/第三高阶生僻义的四级常考单词">
+      <label class="ctrl-label" id="unexpected-only-label" style="margin-left: 8px;" title="仅刷考察第二/第三高阶生僻义的四级常考单词">
         <input type="checkbox" id="unexpected-only-chk" onchange="toggleUnexpectedMode()"> 仅练熟词生义
+      </label>
+      <label class="ctrl-label" id="hide-basic-label" style="margin-left: 8px;" title="默认软屏蔽小学及初中生活超基础词（B1 + B2 具象词），熟词生义与核心骨干词已受保护；可随时取消勾选恢复显示">
+        <input type="checkbox" id="hide-basic-chk" onchange="toggleHideBasic(this.checked)" checked> 🛡️ 屏蔽基础词
       </label>
       <label class="ctrl-label" style="margin-left: 8px;" title="生词或标记未掌握的单词，自动在 3~5 题后穿插重现进行即时巩固复测">
         <input type="checkbox" id="session-retest-chk" onchange="toggleSessionRetest(this.checked)" checked> ⚡ 穿插复测
+      </label>
+      <label class="ctrl-label" style="margin-left: 8px;" title="P-F-M 听音先行：默认隐藏拼写，先播音+重音音节轮廓，作答或揭晓后补全 Form → Meaning">
+        <input type="checkbox" id="pfm-mode-chk" onchange="togglePfmMode(this.checked)"> 🎧 听音先行(P-F-M)
       </label>
 
       <div class="ctrl-group" style="display:inline-flex; align-items:center; gap:4px; margin-left:8px;" title="答题反馈提示音效与音色风格">
@@ -3704,6 +3971,34 @@
         <input type="checkbox" id="flashcard-speak-zh-chk" checked onchange="toggleFlashcardSpeakZh(this.checked)"> 闪卡读中文
       </label>
     </div>
+    <details class="rules-cheatsheet-card" id="rules-cheatsheet-card">
+      <summary>📘 科学构词速查卡 &amp; 四六级考纲对照 (点击展开)</summary>
+      <div id="rules-cheatsheet-body" class="rules-cheatsheet-grid">
+        <div class="rules-box">
+          <h4>四六级考纲对照</h4>
+          <div><b>CET-4：</b>125 min · 听力 25 min（短篇新闻 7% + 长对话 8% + 篇章 20%）</div>
+          <div><b>CET-6：</b>130 min · 听力 30 min（长对话 8% + 篇章 7% + 讲座/报道/讲话 20%）</div>
+        </div>
+        <div class="rules-box">
+          <h4>双写辅音强化前缀规律</h4>
+          <div><code>ab-/ac-/ad-/af-/ag-/an-/ap-/ar-/as-/at-</code> 加在同辅音词根前（双写辅音），表「一再/一直/趋向」强调动作（如 <b>accommodate, accelerate, address</b>）。</div>
+          <div style="margin-top:4px; color:var(--primary);"><b>例外：</b><code>ad-</code> 遇 <b>h, j, q, k, x, y, z</b> 不双写（如 <b>adhere, adjust, acquaint</b>），仍表强调。</div>
+        </div>
+        <div class="rules-box">
+          <h4>四大词根记忆规律</h4>
+          <div>① <b>首字母象形</b>：<code>_ave</code>（cave凹洞/save保护/wave波浪/grave坟墓）</div>
+          <div>② <b>元音互换 (a/e/i/o/u)</b>：adapt / adept / adopt</div>
+          <div>③ <b>清浊辅音转换 (t-d, p-b, c/k-g)</b>：extend / extent</div>
+          <div>④ <b>首字母同系词性变换 (s-t/s-d)</b>：stable / stand / strict / strain</div>
+        </div>
+        <div class="rules-box">
+          <h4>「看脸 + 看站位」三步法</h4>
+          <div>① <b>看脸</b>：前缀(方向/强调) + 词根(DNA) + 后缀(词性)</div>
+          <div>② <b>看站位</b>：n.(冠词/介词后) · adj.(冠词与名词间) · v.(主语后)</div>
+          <div>③ <b>猜语境</b>：结合转折/并列逻辑与正式度锁定答案</div>
+        </div>
+      </div>
+    </details>
   </div>
 
   <!-- 可折叠模式导航栏 (默认折叠以保障下方卡片拥有充裕垂直视口) -->
@@ -3721,6 +4016,7 @@
       <button class="tab-btn" onclick="switchMode('spell')">拼写填空</button>
       <button class="tab-btn" onclick="switchMode('flashcard')">智能闪卡</button>
       <span class="mode-group-label">专项突破</span>
+      <button class="tab-btn" onclick="switchMode('confusables')">⚔️ 易混对决</button>
       <button class="tab-btn" onclick="switchMode('match_game')">🧩 短语消消乐</button>
       <button class="tab-btn" onclick="switchMode('phrases_drill')">📚 词组专练</button>
       <button class="tab-btn" onclick="switchMode('root_dict')">🔍 词根逆向字典</button>
@@ -3786,14 +4082,29 @@
 
         <div style="background:var(--card-subtle); border:1px solid var(--border); border-radius:12px; padding:12px 14px;">
           <div style="font-size:0.78rem; font-weight:700; color:var(--text); margin-bottom:8px;">🎯 学习目标</div>
-          <div>
-            <label style="font-size:0.72rem; color:var(--muted); display:block; margin-bottom:4px;">每日刷题量</label>
-            <select id="sheet-daily-target-select" class="theme-select" style="width:100%;" onchange="changeDailyTarget(this.value); syncSheetControls();">
-              <option value="20">目标 20 词</option>
-              <option value="30">目标 30 词</option>
-              <option value="50" selected>目标 50 词</option>
-              <option value="100">目标 100 词</option>
-            </select>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div>
+              <label style="font-size:0.72rem; color:var(--muted); display:block; margin-bottom:4px;">每日刷题量</label>
+              <select id="sheet-daily-target-select" class="theme-select" style="width:100%;" onchange="changeDailyTarget(this.value); syncSheetControls();">
+                <option value="20">目标 20 词</option>
+                <option value="30">目标 30 词</option>
+                <option value="50" selected>目标 50 词</option>
+                <option value="100">目标 100 词</option>
+                <option value="150">目标 150 词</option>
+                <option value="200">目标 200 词</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:0.72rem; color:var(--muted); display:block; margin-bottom:4px;">每日新词上限</label>
+              <select id="sheet-daily-new-limit-select" class="theme-select" style="width:100%;" onchange="changeDailyNewLimit(this.value); syncSheetControls();">
+                <option value="0">不限</option>
+                <option value="20" selected>20/天</option>
+                <option value="40">40/天</option>
+                <option value="60">60/天</option>
+                <option value="100">100/天</option>
+                <option value="150">150/天</option>
+              </select>
+            </div>
           </div>
         </div>
 
@@ -3865,15 +4176,25 @@
           </div>
         </div>
 
+        <div class="sheet-group-title">🌐 考纲终端切换</div>
+        <div style="display:flex; gap:8px; margin-bottom:10px;">
+          <button type="button" class="track-pill active" id="sheet-track-btn-cet4" style="flex:1; padding:8px; border:1px solid var(--border);" onclick="switchExamTrack('cet4'); closeMobileModeSheet();">CET-4 四级</button>
+          <button type="button" class="track-pill" id="sheet-track-btn-cet6" style="flex:1; padding:8px; border:1px solid var(--border);" onclick="switchExamTrack('cet6'); closeMobileModeSheet();">CET-6 六级</button>
+        </div>
+
         <div class="sheet-group-title">⚡ 专项训练与对决</div>
         <div class="sheet-grid">
+          <div class="sheet-item" id="sheet-item-confusables" onclick="selectModeFromSheet('confusables')">
+            <span class="sheet-item-icon">⚔️</span>
+            <div class="sheet-item-text"><strong>易混对决</strong><span>-er/-ee · 最小对 · 同根</span></div>
+          </div>
           <div class="sheet-item" id="sheet-item-match_game" onclick="selectModeFromSheet('match_game')">
             <span class="sheet-item-icon">🧩</span>
-            <div class="sheet-item-text"><strong>短语消消乐</strong><span>高频介词搭配配对</span></div>
+            <div class="sheet-item-text"><strong>短语消消乐</strong><span>搭配 · 词根 · 双写前缀</span></div>
           </div>
           <div class="sheet-item" id="sheet-item-phrases_drill" onclick="selectModeFromSheet('phrases_drill')">
             <span class="sheet-item-icon">📚</span>
-            <div class="sheet-item-text"><strong>词组专练</strong><span>1200+大纲高频搭配</span></div>
+            <div class="sheet-item-text"><strong>词组专练</strong><span>大纲高频固定搭配</span></div>
           </div>
         </div>
 
@@ -4040,10 +4361,20 @@
 
           <div class="word-hero-wrap">
             <div class="word-main" id="display-term">anticipate</div>
+            <div class="pfm-panel" id="pfm-panel">
+              <div class="pfm-hint">🎧 P-F-M 听音先行 · 先听重音轮廓，再补全词形与词义</div>
+              <div class="pfm-outline" id="pfm-outline">an·TIC·i·pate</div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center;">
+                <button type="button" class="btn btn-primary" style="padding:5px 12px; font-size:0.8rem;" onclick="speakCurrentWord()">🔊 重播发音</button>
+                <button type="button" class="btn" style="padding:5px 12px; font-size:0.8rem; background:var(--card-bg); border:1px solid var(--border); color:var(--text);" onclick="revealPfmSpelling()">👁️ 揭晓拼写 (Form)</button>
+              </div>
+              <div class="pfm-hint" id="pfm-offline-tip" style="display:none; color:#b45309;">提示：如离线静音无法播放，请结合音节重音轮廓回忆词形</div>
+            </div>
             <div class="word-phonetic-row">
               <span class="word-sub" id="display-sub">/ænˈtɪsɪpeɪt/</span>
               <button class="audio-btn" onclick="speakCurrentWord()" title="发音 (快捷键: P)">🔊</button>
             </div>
+            <div id="writing-upgrade-row" style="margin-top:4px; display:none;"></div>
           </div>
 
           <div class="card-bottom-root-wrap" id="card-bottom-root-wrap">
@@ -4218,13 +4549,35 @@
     </div>
   </div>
 
+  <!-- 1.8 双维易混对决 & 同义改写矩阵 -->
+  <div id="view-confusables" class="confusable-panel">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+      <h3 style="margin:0; color:var(--text);" id="view-confusables-title">⚔️ 双维易混对决 &amp; 同义改写矩阵</h3>
+      <button type="button" class="btn" style="padding:6px 12px; font-size:0.82rem; background:var(--bg); border:1px solid var(--border); color:var(--text);" onclick="Views.Confusables.nextRound()">🎲 下一组对决</button>
+    </div>
+    <p style="color:var(--muted); font-size:0.84rem; margin:6px 0 0;">四大高频易混子池，作答后弹出并排对比卡与正式度升阶提示：</p>
+    <div class="confusable-tabs" id="confusable-tabs">
+      <button type="button" class="confusable-tab-btn active" data-pool="er_ee" onclick="Views.Confusables.selectPool('er_ee')">-er / -ee 主被动</button>
+      <button type="button" class="confusable-tab-btn" data-pool="minimal" onclick="Views.Confusables.selectPool('minimal')">形近最小对</button>
+      <button type="button" class="confusable-tab-btn" data-pool="same_root" onclick="Views.Confusables.selectPool('same_root')">同根动词家族</button>
+      <button type="button" class="confusable-tab-btn" data-pool="paraphrase" onclick="Views.Confusables.selectPool('paraphrase')">同义改写/升阶</button>
+      <button type="button" class="confusable-tab-btn" data-pool="bank_dynamic" onclick="Views.Confusables.selectPool('bank_dynamic')">当前词库动态池</button>
+    </div>
+    <div id="confusable-stage" class="stage-card" style="text-align:left; padding:16px;"></div>
+  </div>
+
   <!-- 2. 短语消消乐面板 -->
   <div id="view-match" class="match-panel">
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-      <h3 style="color:var(--text);">🧩 四级核心固定搭配 · 8对8配对消消乐</h3>
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
+      <h3 style="color:var(--text); margin:0;" id="view-match-title">🧩 四级核心固定搭配 · 8对8配对消消乐</h3>
       <button class="btn" style="padding:6px 12px; font-size:0.85rem; background:var(--bg); border:1px solid var(--border); color:var(--text);" onclick="startNewMatchGame()">🔄 换一组</button>
     </div>
-    <p style="color:var(--muted); font-size:0.85rem;">点击左侧动词/形容词，再点击右侧对应的介词搭配，配对成功即消除：</p>
+    <div class="match-theme-bar" id="match-theme-bar">
+      <button type="button" class="confusable-tab-btn active" data-theme="collocation" onclick="Views.MatchGame.setTheme('collocation')">动态词包搭配</button>
+      <button type="button" class="confusable-tab-btn" data-theme="roots" onclick="Views.MatchGame.setTheme('roots')">18组核心词根</button>
+      <button type="button" class="confusable-tab-btn" data-theme="prefixes" onclick="Views.MatchGame.setTheme('prefixes')">15词 a-+双写辅音</button>
+    </div>
+    <p style="color:var(--muted); font-size:0.85rem;" id="match-desc">点击左侧词项，再点击右侧对应含义或搭配，配对成功即消除：</p>
     <div class="match-grid-wrap">
       <div class="match-col" id="match-left-col"></div>
       <div class="match-col" id="match-right-col"></div>
@@ -4247,10 +4600,18 @@
   <div id="view-phrases" class="phrases-panel" style="display:none;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; flex-wrap:wrap; gap:12px;">
       <div>
-        <h3 style="color:var(--text); margin:0 0 6px 0;">📚 CET-4 核心词组专练系统</h3>
+        <h3 style="color:var(--text); margin:0 0 6px 0;" id="view-phrases-title">📚 CET-4 核心词组专练系统</h3>
         <p style="color:var(--muted); font-size:0.85rem; margin:0;">系统化掌握1200+固定搭配 · 完形填空与写作必备</p>
       </div>
       <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+        <label style="font-size:0.85rem; color:var(--text); display:flex; align-items:center; gap:6px;">
+          <span>考纲:</span>
+          <select id="phrases-track-select" onchange="filterPhrasesByTrack(this.value)" style="padding:6px 10px; border:1px solid var(--border); border-radius:6px; background:var(--card-bg); color:var(--text); font-size:0.85rem;">
+            <option value="all">全部词组</option>
+            <option value="cet6">CET-6 专属高频</option>
+            <option value="base">基础通用(1200)</option>
+          </select>
+        </label>
         <label style="font-size:0.85rem; color:var(--text); display:flex; align-items:center; gap:6px;">
           <span>分类筛选:</span>
           <select id="phrases-category-select" onchange="filterPhrasesByCategory(this.value)" style="padding:6px 10px; border:1px solid var(--border); border-radius:6px; background:var(--card-bg); color:var(--text); font-size:0.85rem;">
@@ -4447,11 +4808,11 @@
   <!-- 8. 限时模考 -->
   <div id="view-mock" class="mock-panel">
     <div id="mock-start-screen" class="stage-card">
-      <h2>四级核心词汇限时模拟卷</h2>
-      <p style="color:var(--muted); margin:10px 0 20px;">全真考场环境：做题过程中不提供即时对错与解析，交卷后生成诊断报告。</p>
-      <div style="display:flex; justify-content:center; gap:16px; margin-bottom:20px;">
-        <label>题量: <select id="mock-qty"><option value="20">20 题</option><option value="30" selected>30 题</option><option value="50">50 题</option></select></label>
-        <label>限时: <select id="mock-time"><option value="300">5 分钟</option><option value="600" selected>10 分钟</option><option value="900">15 分钟</option></select></label>
+      <h2 id="mock-start-title">四级核心词汇限时模拟卷</h2>
+      <p style="color:var(--muted); margin:10px 0 20px;">全真考场环境：智能近形/同词性干扰项 + 真题单句挖空（缺失时回退四选一释义），交卷后输出高频错题词根 Top 3。</p>
+      <div style="display:flex; justify-content:center; gap:16px; margin-bottom:20px; flex-wrap:wrap;">
+        <label>题量: <select id="mock-qty"><option value="20">20 题</option><option value="30" selected>30 题</option><option value="40">40 题</option><option value="50">50 题</option><option value="60">60 题</option></select></label>
+        <label>限时: <select id="mock-time"><option value="300">5 分钟</option><option value="600" selected>10 分钟</option><option value="900">15 分钟</option><option value="1200">20 分钟</option></select></label>
       </div>
       <button class="btn btn-primary" style="padding:12px 30px;" onclick="startMockExam()">开始限时模拟考</button>
     </div>
@@ -4464,6 +4825,8 @@
       </div>
       <div class="stage-card">
         <div class="word-main" id="mock-term">word</div>
+        <div class="mock-cloze-stem" id="mock-cloze-stem" style="display:none;"></div>
+        <div class="mock-pos-chip" id="mock-pos-chip" style="display:none;"></div>
         <div class="word-sub" id="mock-sub">/phonetic/</div>
       </div>
       <div class="options-grid" id="mock-options"></div>
@@ -4474,7 +4837,7 @@
 
   <!-- 9. 错题大本营 -->
   <div id="view-mistakes" class="mistakes-panel">
-    <div class="print-only-title">大学英语四级核心词汇 · 待强化生词与错题背诵单</div>
+    <div class="print-only-title" id="mistakes-print-title">大学英语四级核心词汇 · 待强化生词与错题背诵单</div>
     <div class="no-print" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:10px;">
       <div>
         <h3 style="display:inline-block; margin-right:8px;">错题与待强化中心</h3>
@@ -4680,7 +5043,7 @@
     <!-- Anki 专用卡包导出 -->
     <div style="background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:20px;">
       <h3 style="margin-bottom:6px; color:var(--text);">📇 导出为 Anki 专用深度背诵卡包 (.tsv)</h3>
-      <p style="color:var(--muted); font-size:0.85rem; margin-bottom:12px;">将全书 2257 词或当前大单元导出为带排版格式的 TSV 文件，可直接拖入手机/电脑端 Anki 生成精美卡片：</p>
+      <p style="color:var(--muted); font-size:0.85rem; margin-bottom:12px;" id="anki-export-desc">将当前考纲总库或所选单元导出为带排版格式的 TSV 文件，可直接拖入手机/电脑端 Anki 生成精美卡片：</p>
       <button class="btn btn-primary" onclick="exportAnkiTSV()">📇 立即导出当前词库为 Anki 卡包 (.tsv)</button>
     </div>
 
@@ -5107,6 +5470,20 @@
 
     function cleanAndDedupSynAntGroups(groups) {
       if (!Array.isArray(groups)) return [];
+      // Support flat bare-string arrays (e.g. ["ease", "relieve", "mitigate"]) as a single grouped row
+      if (groups.length > 0 && groups.every(g => typeof g === 'string')) {
+        const seenFlat = new Set();
+        const flatItems = [];
+        for (const s of groups) {
+          const w = String(s || '').trim();
+          const wl = w.toLowerCase();
+          if (w && !seenFlat.has(wl)) {
+            seenFlat.add(wl);
+            flatItems.push(w);
+          }
+        }
+        return flatItems.length > 0 ? [{ sense: '', items: flatItems.slice(0, 5) }] : [];
+      }
       const result = [];
       for (const grp of groups) {
         if (!grp) continue;
@@ -5172,6 +5549,43 @@
       return total;
     }
 
+    let _synAntGlossMap = null;
+    let _synAntGlossKey = '';
+    function _lookupWordShortMeaning(wordName) {
+      if (!wordName || typeof window === 'undefined') return '';
+      const c4Len = Array.isArray(window.WORDS_DATA) ? window.WORDS_DATA.length : 0;
+      const c6List = (window.CET6_VOCABULARY_PACKS && window.CET6_VOCABULARY_PACKS.cet6_all && Array.isArray(window.CET6_VOCABULARY_PACKS.cet6_all.words))
+        ? window.CET6_VOCABULARY_PACKS.cet6_all.words
+        : [];
+      const cacheKey = `${c4Len}:${c6List.length}`;
+      if (!_synAntGlossMap || _synAntGlossKey !== cacheKey) {
+        _synAntGlossMap = new Map();
+        _synAntGlossKey = cacheKey;
+        const addList = (arr) => {
+          if (!Array.isArray(arr)) return;
+          for (let i = 0; i < arr.length; i++) {
+            const it = arr[i];
+            if (!it || !it.word || !it.meaning) continue;
+            const k = String(it.word).trim().toLowerCase();
+            if (!_synAntGlossMap.has(k)) {
+              const raw = String(it.meaning).trim()
+                .replace(/^(?:[a-z]+\.\/?)+(?:\s*)/i, '')
+                .replace(/[（(][^）)]*[）)]/g, '')
+                .trim();
+              const parts = raw.split(/[；;，,]/).map(s => s.trim()).filter(Boolean);
+              let gloss = parts.slice(0, 2).join('/');
+              if (gloss.length > 10 && parts[0]) gloss = parts[0];
+              if (gloss.length > 10) gloss = gloss.slice(0, 10);
+              if (gloss) _synAntGlossMap.set(k, gloss);
+            }
+          }
+        };
+        addList(window.WORDS_DATA);
+        addList(c6List);
+      }
+      return _synAntGlossMap.get(String(wordName).trim().toLowerCase()) || '';
+    }
+
     function buildSynAntRowsHtml(groups, { originWord, isAntonym }) {
       const badgeClass = isAntonym ? 'ant-sense-badge' : 'syn-sense-badge';
       const pillClass = isAntonym ? 'ant-pill' : 'syn-pill';
@@ -5190,9 +5604,16 @@
             </span>
             <div class="syn-ant-pills-wrap">
               ${items.map(it => {
-                const wName = typeof it === 'object' ? it.word : it;
-                const rawMean = (typeof it === 'object' && it.meaning) ? it.meaning : '';
-                const wMean = rawMean ? ` <span class="syn-ant-pill-mean">(${Utils.escapeHTML(rawMean)})</span>` : '';
+                const isObj = (typeof it === 'object' && it !== null);
+                const wName = isObj ? it.word : it;
+                const explicitMean = (isObj && it.meaning) ? it.meaning : '';
+                const lookedUpMean = (!explicitMean && wName) ? _lookupWordShortMeaning(wName) : '';
+                const rawMean = explicitMean || lookedUpMean;
+                const wMean = rawMean
+                  ? (explicitMean
+                      ? ` <span class="syn-ant-pill-mean">(${Utils.escapeHTML(rawMean)})</span>`
+                      : ` <span class="syn-ant-pill-mean">· ${Utils.escapeHTML(rawMean)}</span>`)
+                  : '';
                 return `<button type="button" class="syn-ant-pill-btn ${pillClass}" onclick="event.stopPropagation(); App.showWordMorphologyModal('${Utils.escapeHTML(wName)}', { originWord: '${Utils.escapeHTML(originWord)}', sense: '${Utils.escapeHTML(senseLabel)}', isAntonym: ${isAntonym ? 'true' : 'false'}, fallbackMeaning: '${Utils.escapeHTML(rawMean)}' });" title="点击查看【${Utils.escapeHTML(wName)}】形态学构词精解与发音"><strong>${Utils.escapeHTML(wName)}</strong>${wMean}</button>`;
               }).join('')}
             </div>
@@ -5286,6 +5707,20 @@
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
+      },
+
+      getAnalysisMeta(type) {
+        const t = String(type || '构词').trim();
+        const map = {
+          '引申': { cls: 'tag-yinshen', short: '引申', badge: '语义引申', title: '语义引申逻辑' },
+          '词源': { cls: 'tag-ciyuan', short: '词源', badge: '词源溯源', title: '词源语义溯源' },
+          '复合': { cls: 'tag-fuhe', short: '复合', badge: '合成复合', title: '合成/混合构词' },
+          '派生': { cls: 'tag-paisheng', short: '派生', badge: '派生构词', title: '派生构词精解' },
+          '拟声': { cls: 'tag-nisheng', short: '拟声', badge: '拟声造词', title: '拟声造词起源' },
+          '词根': { cls: 'tag-cigen', short: '词根', badge: '词根精解', title: '词根族谱精解' },
+          '构词': { cls: 'tag-gouci', short: '构词', badge: '构词精解', title: '形态学构词精解' }
+        };
+        return map[t] || map['构词'];
       },
 
       getLocalDateStr(d = new Date()) {
@@ -5449,7 +5884,8 @@
         stack.push({ id: modalId, close: closeCallback, element });
 
         if (typeof window !== 'undefined' && window.history && !HistoryRouter.isHandlingPopState()) {
-          const curHash = window.location.hash || '#/pack/all_2257/mode/choice';
+          const defPack = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+          const curHash = window.location.hash || `#/pack/${defPack}/mode/choice`;
           const baseHash = curHash.split('?')[0];
           const modalHash = `${baseHash}?modal=${encodeURIComponent(modalId)}`;
           if (window.location.hash !== modalHash) {
@@ -6457,7 +6893,10 @@
   const AppState = (function() {
     const state = {
       allPacks: {},
-      currentPackId: 'all_2257',
+      currentPackId: (typeof localStorage !== 'undefined' && localStorage.getItem('morpho_active_track') === 'cet6') ? 'cet6_all' : 'all_2257',
+      activeTrack: (typeof localStorage !== 'undefined' && localStorage.getItem('morpho_active_track') === 'cet6') ? 'cet6' : 'cet4',
+      pfmModeEnabled: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_pfm_mode') === '1' : false),
+      hideBasicWords: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_hide_basic') !== '0' : true),
       activePool: [],
       currentWord: null,
 
@@ -7657,7 +8096,7 @@
             Object.assign(memoryStatsCache, idbStats);
             console.log('[Storage] 已从 IndexedDB 成功预热加载词包统计，总词包数:', Object.keys(idbStats).length);
 
-            // 跨词包深度融合五盒统计：确保 all_2257 和 all_3000 均汇聚历史所有词汇进度
+            // 跨词包深度融合五盒统计：按考纲各自独立聚合母包，避免跨考纲分母污染
             const totalCandidateKeys = ['all_2257', 'all_3000', 'all_2800', 'all_3137', 'all_3271', 'all_3535', 'all_3720', 'all_4061'];
             const mergedTotal = {};
             let mergedCount = 0;
@@ -7689,6 +8128,9 @@
               }
               console.log(`[Storage] 成功跨词包融合 ${mergedCount} 个单词历史五盒学习进度！`);
             }
+            if (idbStats['cet6_all']) {
+              memoryStatsCache['cet6_all'] = { ...idbStats['cet6_all'] };
+            }
           } else {
             console.log('[Storage] IndexedDB 为空，正在检查并从 localStorage 平滑迁移...');
             const localStats = this.fallbackLoadFromLocalStorage();
@@ -7713,7 +8155,7 @@
           try {
             const tx = db.transaction(['vocab_cache'], 'readwrite');
             const store = tx.objectStore('vocab_cache');
-            store.put({ id: 'primary_packs', packs, updatedAt: Date.now() });
+            store.put({ id: 'primary_packs', schemaVersion: 2, packs, updatedAt: Date.now() });
           } catch (_) {}
         },
 
@@ -8886,7 +9328,11 @@
           if (sentenceCache[key]) return sentenceCache[key];
 
           if (wordObj && (wordObj.sentenceEn || wordObj.example)) {
-            sentenceCache[key] = { en: wordObj.sentenceEn || wordObj.example, cn: wordObj.sentenceCn || '', source: '四级真题' };
+            const refYear = (Array.isArray(wordObj.examRefs) && wordObj.examRefs[0]?.year) ? wordObj.examRefs[0].year : '';
+            const srcLabel = refYear
+              ? `${refYear} 真题`
+              : (wordObj.sourceTag === 'layerA' || wordObj.sourceTag === 'layerA+B' ? '精选例句' : '高频例句');
+            sentenceCache[key] = { en: wordObj.sentenceEn || wordObj.example, cn: wordObj.sentenceCn || '', source: srcLabel };
             return sentenceCache[key];
           }
 
@@ -9437,6 +9883,8 @@
           }
           const typingPoolLimit = AppState.get('typingPoolLimit') || 60;
 
+          const activeTrack = (typeof getActiveTrack === 'function') ? getActiveTrack() : 'cet4';
+          const lastPackId = (typeof AppState !== 'undefined' ? AppState.get('currentPackId') : '') || '';
           const internalState = {
             snapshot: {
               stats: trimmedStats,
@@ -9444,7 +9892,9 @@
               notes: localNotes,
               dailyUniqueMap: localDailyUnique,
               typingSession: typingSession,
-              typingPoolLimit: typingPoolLimit
+              typingPoolLimit: typingPoolLimit,
+              activeTrack: activeTrack,
+              lastPackId: lastPackId
             },
             typingSession: typingSession,
             recentEvents: eventsToUpload
@@ -9463,6 +9913,8 @@
             deviceId: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_device_id') : null) || Utils.randomId('dev'),
             timestamp: new Date().toISOString(),
             modifiedTime: parseInt((typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_last_modified_time') : null) || String(Date.now()), 10),
+            activeTrack: activeTrack,
+            lastPackId: lastPackId,
             typingSession: typingSession,
             typingPoolLimit: typingPoolLimit,
             payload: isCompressed ? compressedB64 : null,
@@ -9604,15 +10056,20 @@
           const sorted = [...events].sort((a, b) => (a.t || 0) - (b.t || 0));
 
           sorted.forEach(ev => {
-            const originPid = ev.pId || 'all_2257';
+            const originPid = ev.pId || (typeof getTrackTotalPack === 'function' ? getTrackTotalPack() : 'all_2257');
             const w = ev.w;
             if (!w) return;
+            const wKey = String(w).trim().toLowerCase();
 
-            const relatedPacks = (typeof App !== 'undefined' && App.getPacksForWord) ? App.getPacksForWord(w) : [];
+            // 跨考纲共享五盒进度：按归一化小写词形同步映射至四/六级关联包与各自母包
+            const relatedPacks = (typeof App !== 'undefined' && App.getPacksForWord) ? App.getPacksForWord(wKey) : [];
             const targetPacks = new Set(relatedPacks);
             targetPacks.add(originPid);
-            targetPacks.add('all_2257');
-            targetPacks.add('all_2800');
+            const originTrack = (typeof getTrackForPack === 'function') ? getTrackForPack(originPid) : 'cet4';
+            targetPacks.add(originTrack === 'cet6' ? 'cet6_all' : 'all_2257');
+            if (originTrack === 'cet4') targetPacks.add('all_2800');
+            if (relatedPacks.some(p => String(p).startsWith('cet6'))) targetPacks.add('cet6_all');
+            if (relatedPacks.some(p => !String(p).startsWith('cet6'))) targetPacks.add('all_2257');
 
             targetPacks.forEach(pId => {
               if (!targetStats[pId]) targetStats[pId] = {};
@@ -10287,7 +10744,8 @@ Gist ID: ${gistId}
         const match = clean.match(/^pack\/([^\/]+)\/mode\/([^\/]+)$/);
 
         const allPacks = AppState.get('allPacks') || {};
-        const defaultPack = allPacks['all_2257'] ? 'all_2257' : (Object.keys(allPacks)[0] || 'all_2257');
+        const fallbackTrackPack = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const defaultPack = allPacks[fallbackTrackPack] ? fallbackTrackPack : (allPacks['all_2257'] ? 'all_2257' : (Object.keys(allPacks)[0] || fallbackTrackPack));
         const defaultMode = 'choice';
 
         let targetPack = defaultPack;
@@ -10300,6 +10758,9 @@ Gist ID: ${gistId}
 
           if (allPacks[requestedPack]) {
             targetPack = requestedPack;
+          } else if (String(requestedPack).startsWith('cet6') && typeof switchExamTrack === 'function') {
+            targetPack = requestedPack;
+            switchExamTrack('cet6', { targetPackId: requestedPack, skipHistoryPush: true });
           } else {
             needReplace = true;
           }
@@ -10331,13 +10792,20 @@ Gist ID: ${gistId}
         const match = clean.match(/^pack\/([^\/]+)\/mode\/([^\/]+)$/);
 
         const allPacks = AppState.get('allPacks') || {};
-        const defaultPack = allPacks['all_2257'] ? 'all_2257' : (Object.keys(allPacks)[0] || 'all_2257');
+        const fallbackTrackPack = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const defaultPack = allPacks[fallbackTrackPack] ? fallbackTrackPack : (allPacks['all_2257'] ? 'all_2257' : (Object.keys(allPacks)[0] || fallbackTrackPack));
         const defaultMode = 'choice';
 
         let packId = (state && state.packId) ? state.packId : (match ? decodeURIComponent(match[1]) : defaultPack);
         let mode = (state && state.mode) ? state.mode : (match ? decodeURIComponent(match[2]) : defaultMode);
 
-        if (!allPacks[packId]) packId = defaultPack;
+        if (!allPacks[packId]) {
+          if (String(packId).startsWith('cet6') && typeof switchExamTrack === 'function') {
+            switchExamTrack('cet6', { targetPackId: packId, skipHistoryPush: true });
+            return;
+          }
+          packId = defaultPack;
+        }
         if (!VALID_MODES.has(mode)) mode = defaultMode;
 
         if (AppState.get('currentPackId') !== packId) {
@@ -10475,9 +10943,17 @@ Gist ID: ${gistId}
         if (isReverse) {
           if (termEl) termEl.innerText = `${word.pos || ''} ${word.meaning}`;
           if (subEl) subEl.innerText = '[请选择对应的英文单词]';
+          if (typeof updatePfmHero === 'function') updatePfmHero(word, false);
         } else {
           if (termEl) termEl.innerText = word.word;
-          if (subEl) subEl.innerText = word.phonetic || '';
+          if (subEl) subEl.innerText = (typeof formatDualPhonetic === 'function') ? formatDualPhonetic(word) : (word.phonetic || '');
+          if (typeof updatePfmHero === 'function') updatePfmHero(word, Boolean(AppState.get('pfmModeEnabled')));
+        }
+        const wuRow = document.getElementById('writing-upgrade-row');
+        if (wuRow) {
+          const wuHtml = (!isReverse && !AppState.get('pfmModeEnabled') && typeof buildWritingUpgradeHtml === 'function') ? buildWritingUpgradeHtml(word) : '';
+          wuRow.innerHTML = wuHtml;
+          wuRow.style.display = wuHtml ? 'block' : 'none';
         }
 
         const container = document.getElementById('view-choice');
@@ -10540,8 +11016,8 @@ Gist ID: ${gistId}
           let analysisBadge = '';
           let analysisText = '';
           if (opt.analysis) {
-            const isExt = (opt.analysis_type === '引申');
-            analysisBadge = `<span class="opt-badge ${isExt ? 'tag-yinshen' : 'tag-gouci'}">${isExt ? '语义引申' : '构词精解'}</span>`;
+            const meta = Utils.getAnalysisMeta(opt.analysis_type);
+            analysisBadge = `<span class="opt-badge ${meta.cls}">${meta.badge}</span>`;
             analysisText = Utils.escapeHTML(opt.analysis);
           } else {
             analysisBadge = `<span class="opt-badge" style="background:#e2e8f0; color:#475569;">词义基础</span>`;
@@ -10979,18 +11455,21 @@ Gist ID: ${gistId}
         const actionsEl = document.getElementById('flashcard-actions');
 
         if (termEl) termEl.innerText = word.word;
-        if (subEl) subEl.innerText = word.phonetic || '';
+        if (subEl) subEl.innerText = (typeof formatDualPhonetic === 'function') ? formatDualPhonetic(word) : (word.phonetic || '');
+        if (typeof updatePfmHero === 'function') updatePfmHero(word, Boolean(AppState.get('pfmModeEnabled')));
 
         if (backEl) {
           let embeddedInitHtml = '';
-          if (word && (word.analysis || word.collocation)) {
-            const isExt = (word.analysis_type === '引申');
-            const tagClass = isExt ? 'tag-yinshen' : 'tag-gouci';
-            const tagTitle = isExt ? '语义引申逻辑' : '形态学构词精解';
+          if (word && (word.analysis || word.collocation || word.mnemonicAlt)) {
+            const meta = Utils.getAnalysisMeta(word.analysis_type);
+            const tagClass = meta.cls;
+            const tagTitle = meta.title;
+            const altHtml = (typeof buildMnemonicAltHtml === 'function') ? buildMnemonicAltHtml(word) : '';
             embeddedInitHtml = `
               <div class="flashcard-embedded-analysis" id="flashcard-embedded-analysis">
                 ${word.analysis ? `<span class="flashcard-analysis-tag ${tagClass}">${tagTitle}</span><div class="flashcard-analysis-text">${Utils.escapeHTML(word.analysis)}</div>` : ''}
                 ${word.collocation ? `<div class="flashcard-collocation-text">【核心搭配】: ${Utils.escapeHTML(word.collocation)}</div>` : ''}
+                ${altHtml}
               </div>
             `;
           }
@@ -11213,16 +11692,21 @@ Gist ID: ${gistId}
           `;
         }
 
+        if (typeof revealPfmSpelling === 'function' && AppState.get('pfmModeEnabled')) {
+          revealPfmSpelling();
+        }
         let embeddedAnalysisHtml = '';
-        if (word && (word.analysis || word.collocation)) {
-          const isExt = (word.analysis_type === '引申');
-          const tagClass = isExt ? 'tag-yinshen' : 'tag-gouci';
-          const tagTitle = isExt ? '语义引申逻辑' : '形态学构词精解';
+        if (word && (word.analysis || word.collocation || word.mnemonicAlt)) {
+          const meta = Utils.getAnalysisMeta(word.analysis_type);
+          const tagClass = meta.cls;
+          const tagTitle = meta.title;
+          const altHtml = (typeof buildMnemonicAltHtml === 'function') ? buildMnemonicAltHtml(word) : '';
 
           embeddedAnalysisHtml = `
             <div class="flashcard-embedded-analysis" id="flashcard-embedded-analysis">
               ${word.analysis ? `<span class="flashcard-analysis-tag ${tagClass}">${tagTitle}</span><div class="flashcard-analysis-text">${Utils.escapeHTML(word.analysis)}</div>` : ''}
               ${word.collocation ? `<div class="flashcard-collocation-text">【核心搭配】: ${Utils.escapeHTML(word.collocation)}</div>` : ''}
+              ${altHtml}
             </div>
           `;
         }
@@ -11788,7 +12272,7 @@ Gist ID: ${gistId}
         if (!this.correctedMistakeWords) this.correctedMistakeWords = new Set();
 
         this.completedUniqueWords.add(wordStr);
-        const cPack = AppState.get('currentPackId') || 'all_2257';
+        const cPack = AppState.get('currentPackId') || ((typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257');
 
         if (isPerfect) {
           if (!this.correctedMistakeWords.has(wordStr)) {
@@ -12264,6 +12748,7 @@ Gist ID: ${gistId}
         this.slotElements = [];
 
         const targetWord = (word.word || '').toLowerCase();
+        wrap.classList.toggle('is-long-word', targetWord.length >= 13);
         let curInput = AppState.get('typingCurrentInput') || '';
 
         let firstActiveIdx = 0;
@@ -12422,6 +12907,7 @@ Gist ID: ${gistId}
         if (rawWord && rawWord.isGhost) word.isGhost = true;
 
         const targetWord = (word.word || '').toLowerCase();
+        wrap.classList.toggle('is-long-word', targetWord.length >= 13);
         let curInput = AppState.get('typingCurrentInput') || '';
         const oldInputLen = curInput.length;
 
@@ -13092,7 +13578,7 @@ Gist ID: ${gistId}
         const termEl = document.getElementById('display-term');
         const subEl = document.getElementById('display-sub');
         if (termEl) termEl.innerText = `${word.pos || ''} ${word.meaning}`;
-        if (subEl) subEl.innerText = word.phonetic || '';
+        if (subEl) subEl.innerText = (typeof formatDualPhonetic === 'function') ? formatDualPhonetic(word) : (word.phonetic || '');
 
         const input = document.getElementById('spell-input');
         if (input) {
@@ -13120,7 +13606,7 @@ Gist ID: ${gistId}
             feedbackEl.innerText = '✓ 拼写完全准确！';
             feedbackEl.style.color = 'var(--success)';
           }
-        } else if (dist === 1 || (dist === 2 && target.length >= 7)) {
+        } else if (dist === 1 || (dist === 2 && target.length >= 6) || (dist === 3 && target.length >= 11)) {
           App.recordAnswer(false);
           if (feedbackEl) {
             feedbackEl.innerText = `⚠️ 极度接近！(仅差 ${dist} 字母) 输入: "${answer}" → 正确: "${word.word}"`;
@@ -13146,33 +13632,200 @@ Gist ID: ${gistId}
         }
       },
 
+      hintStep: 0,
+      hintWord: '',
       giveHint() {
         const word = AppState.get('currentWord');
         if (!word) return;
         const target = word.word;
         const input = document.getElementById('spell-input');
         if (!input) return;
-        if (target.length <= 3) input.value = target[0];
-        else input.value = target[0] + '_'.repeat(target.length - 2) + target.slice(-1);
+        if (this.hintWord !== target) {
+          this.hintWord = target;
+          this.hintStep = 0;
+        }
+        this.hintStep++;
+        if (target.length <= 3) {
+          input.value = target[0];
+        } else if (target.length >= 9) {
+          // 长词两段式分块提示：第1次给首尾+词干分段，第2次再揭示前半段
+          const mid = Math.ceil(target.length / 2);
+          if (this.hintStep === 1) {
+            input.value = target.slice(0, 2) + '_'.repeat(Math.max(1, mid - 2)) + ' ' + '_'.repeat(Math.max(1, target.length - mid - 2)) + target.slice(-2);
+          } else {
+            input.value = target.slice(0, mid) + '_'.repeat(target.length - mid - 1) + target.slice(-1);
+          }
+        } else {
+          input.value = target[0] + '_'.repeat(target.length - 2) + target.slice(-1);
+        }
         input.focus();
       },
 
       cleanup() {
+        this.hintStep = 0;
+        this.hintWord = '';
         const input = document.getElementById('spell-input');
         if (input) input.value = '';
       }
     };
 
     const Confusables = {
-      enter(prevMode) { Choice.enter(prevMode); },
-      leave(nextMode) { Choice.leave(nextMode); },
-      render(word) { Choice.render(word); },
-      cleanup() { Choice.cleanup(); }
+      activePoolId: 'er_ee',
+      currentGroupIdx: 0,
+      currentTarget: null,
+      answered: false,
+
+      enter(prevMode) {
+        const el = document.getElementById('view-confusables');
+        if (el) el.style.display = 'block';
+        this.render();
+      },
+      leave(nextMode) {
+        const el = document.getElementById('view-confusables');
+        if (el) el.style.display = 'none';
+        this.cleanup();
+      },
+      getPools() {
+        const r = (typeof getRulesData === 'function') ? getRulesData() : DEFAULT_CET6_RULES_DATA;
+        const basePools = Array.isArray(r.confusablePools) ? [...r.confusablePools] : [...DEFAULT_CET6_RULES_DATA.confusablePools];
+        // 动态从当前词包（及同考纲总包）聚合带 confusables 字段的词条，形成纯数据驱动易混池
+        const curPackId = (typeof AppState !== 'undefined') ? AppState.get('currentPackId') : '';
+        const allPacks = (typeof AppState !== 'undefined' && AppState.get('allPacks')) || {};
+        const totalId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const srcWords = (allPacks[curPackId]?.words?.length ? allPacks[curPackId].words : (allPacks[totalId]?.words || []));
+        const dynGroups = [];
+        const seenKey = new Set();
+        for (const w of srcWords) {
+          if (!w || !Array.isArray(w.confusables) || w.confusables.length === 0) continue;
+          const groupWords = [String(w.word || '').toLowerCase(), ...w.confusables.map(x => String(x || '').toLowerCase()).filter(Boolean)];
+          const uniq = [...new Set(groupWords)].slice(0, 4);
+          if (uniq.length < 2) continue;
+          const sig = [...uniq].sort().join('|');
+          if (seenKey.has(sig)) continue;
+          seenKey.add(sig);
+          dynGroups.push({
+            words: uniq,
+            tip: `同池易混词：${uniq.join(' / ')}（源自当前词库 confusables 字段，作答后查看词性与构词对比）`
+          });
+          if (dynGroups.length >= 60) break;
+        }
+        if (dynGroups.length > 0) {
+          basePools.push({
+            id: 'bank_dynamic',
+            title: `当前词库动态易混池 (${dynGroups.length} 组)`,
+            desc: '实时从当前考纲词库的 confusables 关联字段自动聚合，随词包切换动态变化。',
+            groups: dynGroups
+          });
+        }
+        return basePools;
+      },
+      lookupWordMeta(wordStr) {
+        const key = String(wordStr || '').toLowerCase();
+        const packs = AppState.get('allPacks') || {};
+        for (const p of Object.values(packs)) {
+          if (!p || !Array.isArray(p.words)) continue;
+          const found = p.words.find(w => String(w.word || '').toLowerCase() === key);
+          if (found) return found;
+        }
+        return null;
+      },
+      selectPool(poolId) {
+        this.activePoolId = poolId;
+        this.currentGroupIdx = 0;
+        this.answered = false;
+        this.render();
+      },
+      nextRound() {
+        const pools = this.getPools();
+        const pool = pools.find(p => p.id === this.activePoolId) || pools[0];
+        if (pool && Array.isArray(pool.groups) && pool.groups.length > 0) {
+          this.currentGroupIdx = (this.currentGroupIdx + 1) % pool.groups.length;
+        }
+        this.answered = false;
+        this.render();
+      },
+      render() {
+        const stage = document.getElementById('confusable-stage');
+        if (!stage) return;
+        const pools = this.getPools();
+        const pool = pools.find(p => p.id === this.activePoolId) || pools[0];
+        if (!pool || !pool.groups.length) {
+          stage.innerHTML = '<div style="color:var(--muted);">暂无易混词组数据。</div>';
+          return;
+        }
+        document.querySelectorAll('#confusable-tabs .confusable-tab-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.pool === pool.id);
+        });
+        const grp = pool.groups[this.currentGroupIdx % pool.groups.length];
+        const targetWord = grp.words[Math.floor(Math.random() * grp.words.length)];
+        this.currentTarget = targetWord;
+        this.answered = false;
+        const targetMeta = this.lookupWordMeta(targetWord);
+        const targetCue = targetMeta ? `${targetMeta.pos || ''} ${targetMeta.meaning}` : grp.tip;
+
+        stage.innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+            <span class="mock-pos-chip" style="margin-top:0;">${Utils.escapeHTML(pool.title)}</span>
+            <span style="font-size:0.78rem; color:var(--muted);">第 ${(this.currentGroupIdx % pool.groups.length) + 1} / ${pool.groups.length} 组</span>
+          </div>
+          <div style="font-size:0.82rem; color:var(--text-secondary); margin-top:6px;">${Utils.escapeHTML(pool.desc)}</div>
+          <div style="margin-top:12px; padding:10px 14px; border-radius:10px; background:var(--card-subtle); border:1px solid var(--border); font-size:0.96rem; font-weight:700; color:var(--text);">
+            请选择符合以下释义/语境的单词：<br>
+            <span style="color:var(--primary);">${Utils.escapeHTML(targetCue)}</span>
+          </div>
+          <div class="confusable-compare-grid" id="confusable-cards">
+            ${grp.words.map(w => `
+              <div class="confusable-item-card" data-word="${Utils.escapeHTML(w)}" onclick="Views.Confusables.pick('${Utils.escapeHTML(w)}')">
+                <div style="font-size:1.1rem; font-weight:800; color:var(--text);">${Utils.escapeHTML(w)}</div>
+                <div class="confusable-card-detail" style="display:none; margin-top:6px; font-size:0.8rem; color:var(--text-secondary); line-height:1.45;"></div>
+              </div>
+            `).join('')}
+          </div>
+          <div id="confusable-feedback" style="display:none; margin-top:12px; padding:10px 12px; border-radius:10px; background:var(--primary-light); border:1px solid var(--primary-border); font-size:0.84rem; color:var(--text);"></div>
+        `;
+      },
+      pick(chosenWord) {
+        if (this.answered) return;
+        this.answered = true;
+        const ok = (chosenWord === this.currentTarget);
+        const pools = this.getPools();
+        const pool = pools.find(p => p.id === this.activePoolId) || pools[0];
+        const grp = pool.groups[this.currentGroupIdx % pool.groups.length];
+        if (typeof App !== 'undefined' && App.recordAnswerForWord) {
+          App.recordAnswerForWord(this.currentTarget, ok, 2000, 'confusables');
+        }
+        if (typeof Services !== 'undefined' && Services.Audio) {
+          Services.Audio.playWord(this.currentTarget);
+        }
+        document.querySelectorAll('#confusable-cards .confusable-item-card').forEach(card => {
+          const w = card.dataset.word;
+          const meta = this.lookupWordMeta(w);
+          const det = card.querySelector('.confusable-card-detail');
+          if (w === this.currentTarget) card.classList.add('is-target');
+          else if (w === chosenWord && !ok) card.classList.add('is-wrong');
+          if (det) {
+            det.style.display = 'block';
+            det.innerHTML = meta
+              ? `<div>${Utils.escapeHTML(formatDualPhonetic(meta))}</div><div><b>${Utils.escapeHTML(meta.pos || '')}</b> ${Utils.escapeHTML(meta.meaning || '')}</div>${meta.analysis ? `<div style="margin-top:3px; color:var(--muted);">${Utils.escapeHTML(meta.analysis)}</div>` : ''}${buildWritingUpgradeHtml(meta)}`
+              : `<span>${Utils.escapeHTML(grp.tip)}</span>`;
+          }
+        });
+        const fb = document.getElementById('confusable-feedback');
+        if (fb) {
+          fb.style.display = 'block';
+          fb.innerHTML = `<b>${ok ? '✅ 辨析准确！' : `❌ 易混提醒：正确应为 ${Utils.escapeHTML(this.currentTarget)}`}</b><div style="margin-top:4px;">并排辨析：${Utils.escapeHTML(grp.tip)}</div>`;
+        }
+      },
+      cleanup() {
+        this.answered = false;
+      }
     };
 
     const MatchGame = {
       selectedTile: null,
       pairsCount: 0,
+      theme: 'collocation',
+      targetPairsTotal: 8,
       PRESETS: [
         { word: "attribute", match: "... to (把…归因于)" },
         { word: "conform", match: "... to (遵守，符合)" },
@@ -13187,6 +13840,79 @@ Gist ID: ${gistId}
         { word: "accuse", match: "... of (指控，控告)" },
         { word: "cope", match: "... with (妥善应付处理)" }
       ],
+
+      setTheme(theme) {
+        this.theme = theme || 'collocation';
+        document.querySelectorAll('#match-theme-bar .confusable-tab-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.theme === this.theme);
+        });
+        this.render();
+      },
+
+      getThemePairs() {
+        const rules = (typeof getRulesData === 'function') ? getRulesData() : DEFAULT_CET6_RULES_DATA;
+        const curPackId = AppState.get('currentPackId');
+        const allPacks = AppState.get('allPacks') || {};
+        const totalId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const hideBasic = (typeof AppState !== 'undefined') ? AppState.get('hideBasicWords') !== false : true;
+        const filterBasic = (arr) => hideBasic ? arr.filter(w => !w || !w.isBasic) : arr;
+        const packWords = filterBasic(allPacks[curPackId]?.words || []);
+        const fallbackWords = filterBasic(allPacks[totalId]?.words || []);
+
+        if (this.theme === 'roots') {
+          // 优先从当前词包（不足则回退同考纲总包）按结构化 root 字段动态抽取互不重复词根对
+          const extractRootPairs = (words) => {
+            const seenLeft = new Set();
+            const out = [];
+            const shuffled = [...words].sort(() => 0.5 - Math.random());
+            for (const w of shuffled) {
+              if (!w || !w.root) continue;
+              const raw = String(w.root).trim();
+              if (!raw || raw.includes('+') || raw.includes('前缀') || raw.includes('场景')) continue;
+              const m = raw.match(/^([a-zA-Z0-9\s\/,\-]+?)\s+([\u4e00-\u9fa5][\s\S]{1,14})$/);
+              if (!m) continue;
+              const left = m[1].trim();
+              const right = m[2].trim();
+              if (left.length < 2 || left.length > 26 || seenLeft.has(left.toLowerCase())) continue;
+              seenLeft.add(left.toLowerCase());
+              out.push({ word: left, match: right, speakable: false });
+              if (out.length >= 24) break;
+            }
+            return out;
+          };
+          let dynRoots = extractRootPairs(packWords);
+          if (dynRoots.length < 8 && fallbackWords.length) {
+            dynRoots = extractRootPairs(fallbackWords);
+          }
+          if (dynRoots.length >= 8) return dynRoots;
+          const list = Array.isArray(rules.rootMatchPairs) ? rules.rootMatchPairs : DEFAULT_CET6_RULES_DATA.rootMatchPairs;
+          return list.map(p => ({ word: p.left, match: p.right, speakable: false }));
+        }
+        if (this.theme === 'prefixes') {
+          const list = Array.isArray(rules.prefixMatchPairs) ? rules.prefixMatchPairs : DEFAULT_CET6_RULES_DATA.prefixMatchPairs;
+          return list.map(p => ({ word: p.left, match: p.right, speakable: true }));
+        }
+        // Dynamic collocation extraction from active pack -> same-track total pack -> PRESETS fallback
+        const collectCollocs = (words) => {
+          const out = [];
+          const seen = new Set();
+          for (const w of words) {
+            if (!w || !w.collocation) continue;
+            const col = String(w.collocation).split(/[；;]/)[0].trim();
+            if (col.length >= 4 && col.length <= 42 && !seen.has(w.word)) {
+              seen.add(w.word);
+              out.push({ word: w.word, match: col, speakable: true });
+            }
+            if (out.length >= 40) break;
+          }
+          return out;
+        };
+        let dynamic = collectCollocs(packWords);
+        if (dynamic.length < 8 && fallbackWords.length) {
+          dynamic = collectCollocs(fallbackWords);
+        }
+        return dynamic.length >= 8 ? dynamic : this.PRESETS.map(p => ({ ...p, speakable: true }));
+      },
 
       enter(prevMode) {
         const el = document.getElementById('view-match');
@@ -13204,10 +13930,23 @@ Gist ID: ${gistId}
         this.cleanup();
         this.selectedTile = null;
         this.pairsCount = 0;
+        const pool = this.getThemePairs();
+        const chosen = [...pool].sort(() => 0.5 - Math.random()).slice(0, 8);
+        this.targetPairsTotal = chosen.length;
         const statusEl = document.getElementById('match-status');
-        if (statusEl) statusEl.innerText = '进行中：点击左侧词，再点击右侧对应搭配！';
+        if (statusEl) statusEl.innerText = `进行中：点击左侧词项，再点击右侧对应配对！（共 ${this.targetPairsTotal} 组）`;
+        const descEl = document.getElementById('match-desc');
+        if (descEl) {
+          descEl.innerText = this.theme === 'roots'
+            ? '18 组核心词根随机抽取 8 对：点击左侧词根，再点击右侧核心含义：'
+            : (this.theme === 'prefixes'
+              ? '15 词 a-+双写辅音前缀（含不双写例外）：点击左侧单词，再点击右侧构词拆解：'
+              : '动态抽取当前词包高频搭配：点击左侧单词，再点击右侧对应搭配：');
+        }
+        document.querySelectorAll('#match-theme-bar .confusable-tab-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.theme === this.theme);
+        });
 
-        const chosen = [...this.PRESETS].sort(() => 0.5 - Math.random()).slice(0, 8);
         const leftList = [...chosen].sort(() => 0.5 - Math.random());
         const rightList = [...chosen].sort(() => 0.5 - Math.random());
 
@@ -13220,6 +13959,7 @@ Gist ID: ${gistId}
           const tile = document.createElement('div');
           tile.className = 'match-tile';
           tile.dataset.word = item.word;
+          tile.dataset.speakable = item.speakable ? '1' : '0';
           tile.dataset.type = 'left';
           tile.innerText = item.word;
           tile.onclick = () => this.handleClick(tile);
@@ -13230,6 +13970,7 @@ Gist ID: ${gistId}
           const tile = document.createElement('div');
           tile.className = 'match-tile';
           tile.dataset.word = item.word;
+          tile.dataset.speakable = item.speakable ? '1' : '0';
           tile.dataset.type = 'right';
           tile.innerText = item.match;
           tile.onclick = () => this.handleClick(tile);
@@ -13262,13 +14003,15 @@ Gist ID: ${gistId}
             this.selectedTile.classList.add('matched');
             tile.classList.add('matched');
 
-            Services.Audio.playWord(tile.dataset.word);
+            if (tile.dataset.speakable === '1' && typeof Services !== 'undefined' && Services.Audio) {
+              Services.Audio.playWord(tile.dataset.word);
+            }
             this.pairsCount++;
             this.selectedTile = null;
 
-            if (this.pairsCount === 8) {
+            if (this.pairsCount === this.targetPairsTotal) {
               const statusEl = document.getElementById('match-status');
-              if (statusEl) statusEl.innerHTML = '🎉 太棒了！全部 8 组高频搭配已成功消除！';
+              if (statusEl) statusEl.innerHTML = `🎉 太棒了！全部 ${this.targetPairsTotal} 组配对已成功消除！`;
               App.bumpDailyActivity();
               Services.Sync.scheduleDebouncedSync(1000);
             }
@@ -13299,6 +14042,8 @@ Gist ID: ${gistId}
       activeCategoryFilter: 'all',
       activeFrequencyFilter: 'all',
       activeParticleFilter: 'all',
+      activeTrackFilter: 'all',
+      _autoTrackSynced: '',
       searchKeyword: '',
       browseRenderedCount: 25,
       _autoAdvanceTimer: null,
@@ -13347,7 +14092,9 @@ Gist ID: ${gistId}
       },
 
       loadPhrasesFromGlobal() {
-        let loaded = false;
+        const curTrack = (typeof getActiveTrack === 'function') ? getActiveTrack() : 'cet4';
+        const cet6List = (typeof window !== 'undefined' && Array.isArray(window.CET6_PHRASES)) ? window.CET6_PHRASES : [];
+        let baseList = [];
         if (typeof window !== 'undefined') {
           const candidates = [
             window.PHRASES_DATA,
@@ -13357,21 +14104,31 @@ Gist ID: ${gistId}
           ];
           for (const cand of candidates) {
             if (Array.isArray(cand) && cand.length > 0) {
-              this.phrasesData = cand;
-              loaded = true;
+              baseList = cand;
               break;
             }
           }
         }
-        if (!loaded && typeof globalThis !== 'undefined') {
+        if (baseList.length === 0 && typeof globalThis !== 'undefined') {
           const cand = globalThis.PHRASES_DATA || globalThis.CET4_PHRASES || globalThis.phrasesData || globalThis.PHRASES;
-          if (Array.isArray(cand) && cand.length > 0) {
-            this.phrasesData = cand;
-            loaded = true;
-          }
+          if (Array.isArray(cand) && cand.length > 0) baseList = cand;
         }
-        if (loaded) {
+        if (curTrack === 'cet6' && cet6List.length > 0) {
+          this.phrasesData = [...cet6List, ...baseList];
+          console.log('[PhrasesDrill] 已挂载 CET-6 专属词组 + 基础词组库，词条数:', this.phrasesData.length);
+        } else if (baseList.length > 0) {
+          this.phrasesData = baseList;
           console.log('[PhrasesDrill] 成功装载词组全量数据库，词条数:', this.phrasesData.length);
+        } else if (cet6List.length > 0) {
+          this.phrasesData = cet6List;
+        }
+        if (this._autoTrackSynced !== curTrack) {
+          this._autoTrackSynced = curTrack;
+          this.activeTrackFilter = (curTrack === 'cet6' && cet6List.length > 0) ? 'cet6' : 'all';
+          if (typeof document !== 'undefined') {
+            const trSel = document.getElementById('phrases-track-select');
+            if (trSel) trSel.value = this.activeTrackFilter;
+          }
         }
       },
 
@@ -13442,6 +14199,13 @@ Gist ID: ${gistId}
         this.applyFilters();
       },
 
+      filterByTrack(trackFilter) {
+        this.activeTrackFilter = trackFilter || 'all';
+        const sel = document.getElementById('phrases-track-select');
+        if (sel && sel.value !== this.activeTrackFilter) sel.value = this.activeTrackFilter;
+        this.applyFilters();
+      },
+
       filterByParticle(particle) {
         this.activeParticleFilter = particle;
         if (typeof document !== 'undefined') {
@@ -13459,6 +14223,13 @@ Gist ID: ${gistId}
 
       applyFilters() {
         let list = [...(this.phrasesData || [])];
+
+        // 0. Track filter (cet6 dedicated vs base 1200 vs all)
+        if (this.activeTrackFilter === 'cet6') {
+          list = list.filter(p => p.track === 'cet6');
+        } else if (this.activeTrackFilter === 'base') {
+          list = list.filter(p => p.track !== 'cet6');
+        }
 
         // 1. Category filter
         if (this.activeCategoryFilter && this.activeCategoryFilter !== 'all') {
@@ -14163,7 +14934,10 @@ Gist ID: ${gistId}
         const qty = parseInt(document.getElementById('mock-qty')?.value || '30', 10);
         const duration = parseInt(document.getElementById('mock-time')?.value || '600', 10);
 
-        const pool = AppState.get('activePool');
+        const rawPool = AppState.get('activePool') || [];
+        const hideBasic = AppState.get('hideBasicWords') !== false;
+        const filteredPool = hideBasic ? rawPool.filter(w => !w || !w.isBasic) : rawPool;
+        const pool = filteredPool.length > 0 ? filteredPool : rawPool;
         const questions = [...pool].sort(() => 0.5 - Math.random()).slice(0, qty);
 
         this.state = {
@@ -14213,13 +14987,41 @@ Gist ID: ${gistId}
         const indEl = document.getElementById('mock-q-indicator');
         const termEl = document.getElementById('mock-term');
         const subEl = document.getElementById('mock-sub');
+        const clozeEl = document.getElementById('mock-cloze-stem');
+        const posChipEl = document.getElementById('mock-pos-chip');
 
-        if (indEl) indEl.innerText = `第 ${qIdx + 1} / ${this.state.questions.length} 题`;
-        if (termEl) termEl.innerText = qWord.word;
-        if (subEl) subEl.innerText = qWord.phonetic || '';
+        const ref = (Array.isArray(qWord.examRefs) && qWord.examRefs[0]?.sentence) ? qWord.examRefs[0] : null;
+        if (indEl) indEl.innerText = `第 ${qIdx + 1} / ${this.state.questions.length} 题${ref ? ' · 真题单句挖空' : ''}`;
+
+        if (ref) {
+          if (termEl) termEl.innerText = '_______';
+          if (clozeEl) {
+            clozeEl.innerText = `${ref.sentence} (${ref.year})`;
+            clozeEl.style.display = 'block';
+          }
+          if (posChipEl) {
+            posChipEl.innerText = `词性站位提示：${ref.pos || qWord.pos || '核心词'}`;
+            posChipEl.style.display = 'inline-block';
+          }
+          if (subEl) subEl.innerText = '结合「看脸+看站位」选择最恰当单词';
+        } else {
+          if (termEl) termEl.innerText = qWord.word;
+          if (clozeEl) clozeEl.style.display = 'none';
+          if (posChipEl) {
+            if (qWord.pos) {
+              posChipEl.innerText = `词性：${qWord.pos}`;
+              posChipEl.style.display = 'inline-block';
+            } else {
+              posChipEl.style.display = 'none';
+            }
+          }
+          if (subEl) subEl.innerText = (typeof formatDualPhonetic === 'function') ? formatDualPhonetic(qWord) : (qWord.phonetic || '');
+        }
 
         const pool = AppState.get('activePool');
-        const distractors = pool.filter(w => w.word !== qWord.word).sort(() => 0.5 - Math.random()).slice(0, 3);
+        const distractors = (typeof Choice !== 'undefined' && typeof Choice.pickIntelligentDistractors === 'function')
+          ? Choice.pickIntelligentDistractors(pool, qWord, 3)
+          : pool.filter(w => w.word !== qWord.word).sort(() => 0.5 - Math.random()).slice(0, 3);
         const opts = [qWord, ...distractors].sort(() => 0.5 - Math.random());
 
         const container = document.getElementById('mock-options');
@@ -14230,7 +15032,9 @@ Gist ID: ${gistId}
           const btn = document.createElement('button');
           btn.className = 'opt-btn';
           if (this.state.answers[qIdx] === opt.word) btn.style.borderColor = 'var(--primary)';
-          btn.innerHTML = `<span class="opt-key">${idx + 1}</span> <span>${Utils.escapeHTML(opt.pos || '')} ${Utils.escapeHTML(opt.meaning)}</span>`;
+          btn.innerHTML = ref
+            ? `<span class="opt-key">${idx + 1}</span> <span><strong>${Utils.escapeHTML(opt.word)}</strong> <small style="color:var(--muted);">${Utils.escapeHTML(opt.pos || '')}</small></span>`
+            : `<span class="opt-key">${idx + 1}</span> <span>${Utils.escapeHTML(opt.pos || '')} ${Utils.escapeHTML(opt.meaning)}</span>`;
           btn.onclick = () => {
             this.state.answers[qIdx] = opt.word;
             if (this.state.currentIndex < this.state.questions.length - 1) {
@@ -14260,6 +15064,15 @@ Gist ID: ${gistId}
         });
 
         const score = Math.round((correct / this.state.questions.length) * 100);
+        const rootCounter = {};
+        wrongList.forEach(item => {
+          const grp = item.question.root || item.question.group || '其他词族';
+          rootCounter[grp] = (rootCounter[grp] || 0) + 1;
+        });
+        const topRoots = Object.entries(rootCounter).sort((a, b) => b[1] - a[1]).slice(0, 3);
+        const topRootsHtml = topRoots.length > 0
+          ? `<div style="margin-top:10px; font-size:0.84rem; color:var(--text);"><b>🔥 高频错题词根 Top ${topRoots.length}：</b>${topRoots.map(([r, c]) => `<span class="mock-pos-chip" style="margin:2px 4px;">${Utils.escapeHTML(r)} (${c}题)</span>`).join('')}</div>`
+          : '';
         const examScreen = document.getElementById('mock-exam-screen');
         const resScreen = document.getElementById('mock-result-screen');
 
@@ -14270,6 +15083,7 @@ Gist ID: ${gistId}
             <div class="score-banner">
               <h1 style="font-size:3rem; color:var(--primary); margin-bottom:8px;">${score} 分</h1>
               <p style="font-weight:700; color:var(--text);">共 ${this.state.questions.length} 题 | 答对 ${correct} 题 | 答错 ${wrongList.length} 题</p>
+              ${topRootsHtml}
               <p style="color:var(--muted); font-size:0.85rem; margin-top:6px;">错题已自动沉淀入【错题大本营】，可一键打印复习！</p>
               <button class="btn btn-primary" style="margin-top:14px;" onclick="App.switchMode('mock')">返回模考主页</button>
             </div>
@@ -14338,8 +15152,9 @@ Gist ID: ${gistId}
         let stDict = {};
 
         if (isGlobal) {
-          packWords = AppState.get('allPacks')['all_2257']?.words || [];
-          stDict = AppState.get('packStats')['all_2257'] || Services.Storage.getStats('all_2257');
+          const masterId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+          packWords = AppState.get('allPacks')[masterId]?.words || [];
+          stDict = AppState.get('packStats')[masterId] || Services.Storage.getStats(masterId) || {};
         } else {
           const currentPackId = AppState.get('currentPackId');
           packWords = AppState.get('allPacks')[currentPackId]?.words || [];
@@ -14386,8 +15201,9 @@ Gist ID: ${gistId}
       },
 
       drillWeakRoot(groupName, isGlobal) {
-        if (isGlobal && AppState.get('currentPackId') !== 'all_2257') {
-          App.switchWordPack('all_2257');
+        const masterId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        if (isGlobal && AppState.get('currentPackId') !== masterId) {
+          App.switchWordPack(masterId);
         }
         App.filterByGroup(groupName);
       },
@@ -14473,7 +15289,7 @@ Gist ID: ${gistId}
               <td style="color:#64748b;">${Utils.escapeHTML(w.phonetic || '')}</td>
               <td>
                 <div><strong>${Utils.escapeHTML(w.pos || '')}</strong> ${Utils.escapeHTML(w.meaning)}</div>
-                <div style="font-size:0.8rem; color:#475569; margin-top:3px;">${w.analysis ? (w.analysis_type === '引申' ? '【引申】' : '【构词】') + Utils.escapeHTML(w.analysis) : ''}</div>
+                <div style="font-size:0.8rem; color:#475569; margin-top:3px;">${w.analysis ? `【${Utils.getAnalysisMeta(w.analysis_type).short}】` + Utils.escapeHTML(w.analysis) : ''}</div>
                 ${note}
               </td>
               <td class="no-print"><span class="mistake-badge">${st.mistakes || 0} 次</span></td>
@@ -14772,9 +15588,10 @@ Gist ID: ${gistId}
           : ((typeof window !== 'undefined' && Array.isArray(window.WORDS_DATA)) ? window.WORDS_DATA : []);
         const totalWordCount = allWords.length || 3137;
 
+        const masterId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
         const stDict = (typeof App !== 'undefined' && App.getAggregatedStatsForTotal)
           ? App.getAggregatedStatsForTotal()
-          : (AppState.get('packStats')['all_2257'] || Services.Storage.getStats('all_2257') || {});
+          : (AppState.get('packStats')[masterId] || Services.Storage.getStats(masterId) || {});
 
         const activityData = Services.Storage.getActivity() || {};
 
@@ -15189,8 +16006,8 @@ Gist ID: ${curId}
           const front = `${w.word}<br><span style="color:#64748b; font-size:14px;">${w.phonetic || ''}</span>`;
           let back = `<div style="font-size:16px;"><b>${w.pos || ''} ${w.meaning}</b></div>`;
           if (w.analysis) {
-            const isExt = (w.analysis_type === '引申');
-            back += `<hr><div style="font-size:14px; color:#334155;"><b>[${isExt ? '引申' : '构词'}]</b> ${w.analysis}</div>`;
+            const meta = Utils.getAnalysisMeta(w.analysis_type);
+            back += `<hr><div style="font-size:14px; color:#334155;"><b>[${meta.short}]</b> ${w.analysis}</div>`;
           }
           if (w.collocation) {
             back += `<div style="font-size:13px; color:#0284c7; margin-top:4px;"><b>[搭配]</b> ${w.collocation}</div>`;
@@ -15207,7 +16024,10 @@ Gist ID: ${curId}
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `CET4_Anki_${currentPackId}_${new Date().toISOString().slice(0, 10)}.tsv`;
+        const trackPrefix = (typeof EXAM_TRACK_CONFIG !== 'undefined' && typeof getActiveTrack === 'function')
+          ? (EXAM_TRACK_CONFIG[getActiveTrack()]?.exportPrefix || 'CET4_Anki_')
+          : 'CET4_Anki_';
+        a.download = `${trackPrefix}${currentPackId}_${new Date().toISOString().slice(0, 10)}.tsv`;
         a.click();
         URL.revokeObjectURL(url);
         Services.Sync.showToast('🎉 成功导出 Anki 卡包文件！', 'success', 2500);
@@ -15769,7 +16589,8 @@ Gist ID: ${curId}
         }
 
         const currentPackId = AppState.get('currentPackId');
-        const allWords = AppState.get('allPacks')['all_2257']?.words || (AppState.get('allPacks')[currentPackId]?.words || []);
+        const masterId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const allWords = AppState.get('allPacks')[masterId]?.words || (AppState.get('allPacks')[currentPackId]?.words || []);
         const familyWords = allWords.filter(w => w.group === currentGroup);
 
         if (badge) badge.innerText = `${familyWords.length} 词`;
@@ -15850,7 +16671,11 @@ Gist ID: ${curId}
     'strong', 'suit', 'term', 'tie', 'time', 'top', 'touch', 'treat', 'trip', 'turn',
     'value', 'view', 'voice', 'wait', 'walk', 'war', 'watch', 'water', 'wave', 'way',
     'wear', 'weight', 'wild', 'will', 'win', 'wind', 'wish', 'wood', 'word', 'work',
-    'world', 'write', 'wrong', 'yard', 'year', 'yield'
+    'world', 'write', 'wrong', 'yard', 'year', 'yield',
+    'appreciate', 'accommodate', 'faculty', 'discipline', 'resume', 'deduction',
+    'conceive', 'compromise', 'exploit', 'harbor', 'observe', 'register', 'suspend',
+    'credit', 'digest', 'engage', 'deliver', 'assume', 'entertain', 'feature', 'pool',
+    'project', 'promise', 'raw', 'spare', 'stage', 'stamp', 'stem', 'strain', 'tender'
   ]);
 
   const DeviceTierEngine = (function() {
@@ -15916,7 +16741,271 @@ Gist ID: ${curId}
   
     function isTotalPack(packId) {
       if (!packId) return false;
-      return packId === 'all_2257' || packId === 'all_2800' || packId === 'all_3000' || (typeof packId === 'string' && packId.startsWith('all_'));
+      return packId === 'all_2257' || packId === 'all_2800' || packId === 'all_3000' || packId === 'cet6_all' || (typeof packId === 'string' && (packId.startsWith('all_') || packId.endsWith('_all')));
+    }
+
+    const TRACK_TOTAL_PACK = {
+      cet4: 'all_2257',
+      cet6: 'cet6_all'
+    };
+
+    const EXAM_TRACK_CONFIG = {
+      cet4: {
+        id: 'cet4',
+        shortLabel: 'CET-4',
+        defaultPackId: 'all_2257',
+        brandTitle: 'CET-4 科学词根全能终端 Pro',
+        docTitle: 'CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro',
+        exportPrefix: 'CET4_Anki_',
+        reinforcePrefix: 'CET4_强化报告_',
+        matchTitle: '🧩 四级核心固定搭配 · 8对8配对消消乐',
+        phrasesTitle: '📚 CET-4 核心词组专练系统',
+        mockTitle: '四级核心词汇限时模拟卷',
+        printTitle: '大学英语四级核心词汇 · 待强化生词与错题背诵单',
+        durationMin: 125,
+        listeningMin: 25,
+        listeningNote: '短篇新闻 7% + 长对话 8% + 听力篇章 20%'
+      },
+      cet6: {
+        id: 'cet6',
+        shortLabel: 'CET-6',
+        defaultPackId: 'cet6_all',
+        brandTitle: 'CET-6 科学词根全能终端 Pro',
+        docTitle: 'CET-6 科学词根与句法全能终端 (双考纲版) - MorphoSyntax Pro',
+        exportPrefix: 'CET6_Anki_',
+        reinforcePrefix: 'CET6_强化报告_',
+        matchTitle: '🧩 六级搭配 · 词根 · 双写前缀消消乐',
+        phrasesTitle: '📚 CET-6 核心词组专练系统',
+        mockTitle: '六级核心词汇限时模拟卷',
+        printTitle: '大学英语六级核心词汇 · 待强化生词与错题背诵单',
+        durationMin: 130,
+        listeningMin: 30,
+        listeningNote: '长对话 8% + 听力篇章 7% + 讲座/报道/讲话 20%'
+      }
+    };
+
+    const DEFAULT_CET6_RULES_DATA = {
+      rootMatchPairs: [
+        { left: 'ac- / ad- (双写)', right: '一再 / 强调动作' },
+        { left: 'brev / bri', right: '短（brief/abbreviate）' },
+        { left: 'celer', right: '快（accelerate）' },
+        { left: 'cept / cap / ceiv', right: '抓 / 拿 / 容纳' },
+        { left: 'curt', right: '短 / 截断（curtail）' },
+        { left: 'di- / dis-', right: '分开 / 否定' },
+        { left: 'her / hes', right: '黏附（adhere）' },
+        { left: 'mini / min', right: '小（diminish）' },
+        { left: 'mod', right: '尺度 / 合适（accommodate）' },
+        { left: 'opt', right: '选择（adopt/option）' },
+        { left: 'preci', right: '价值（appreciate）' },
+        { left: 'puls / pel', right: '推 / 驱使（compulsory）' },
+        { left: 'quir / quest', right: '寻求（acquire/inquire）' },
+        { left: 're-', right: '返回 / 一再' },
+        { left: 'strict / strain', right: '拉紧（restrict/restrain）' },
+        { left: 'ut / us', right: '使用（utilize/utility）' },
+        { left: 'vers / vert', right: '转（reversible）' },
+        { left: 'hum', right: '泥土 / 潮湿（humid）' }
+      ],
+      prefixMatchPairs: [
+        { left: 'abbreviate', right: 'ab- + brev（缩短）' },
+        { left: 'accommodate', right: 'ac- + com + mod（适应）' },
+        { left: 'accelerate', right: 'ac- + celer（加速）' },
+        { left: 'accomplish', right: 'ac- + compl（完成）' },
+        { left: 'accustom', right: 'ac- + custom（习惯）' },
+        { left: 'acquaint', right: 'ac- + quaint（熟悉）' },
+        { left: 'address', right: 'ad- + dress（致辞/解决）' },
+        { left: 'addict', right: 'ad- + dict（沉迷）' },
+        { left: 'adhere', right: 'ad- + her（不双写：黏附）' },
+        { left: 'adjust', right: 'ad- + just（不双写：调整）' },
+        { left: 'affect', right: 'af- + fect（影响）' },
+        { left: 'aggravate', right: 'ag- + grav（加重）' },
+        { left: 'appoint', right: 'ap- + point（任命）' },
+        { left: 'appreciate', right: 'ap- + preci（欣赏/升值）' },
+        { left: 'arrest', right: 'ar- + rest（逮捕/阻止）' }
+      ],
+      confusablePools: [
+        {
+          id: 'er_ee',
+          title: '-er / -ee 主动被动成对',
+          desc: '-er 表施动者（发出动作），-ee 表受动者（承受动作）。',
+          groups: [
+            { words: ['employer', 'employee'], tip: 'employer 雇主（雇人者） vs employee 雇员（被雇者）' },
+            { words: ['interviewer', 'interviewee'], tip: 'interviewer 面试官 vs interviewee 应聘者/受访者' },
+            { words: ['trainer', 'trainee'], tip: 'trainer 教练/培训师 vs trainee 受训者/实习生' },
+            { words: ['examiner', 'examinee'], tip: 'examiner 主考官 vs examinee 考生' }
+          ]
+        },
+        {
+          id: 'minimal',
+          title: '形近短词最小对',
+          desc: '仅差一个元音或辅音的高频陷阱词。',
+          groups: [
+            { words: ['adapt', 'adept', 'adopt', 'adjust'], tip: 'adapt 适应(to)/改编；adept 精通(at)；adopt 采纳/收养；adjust 调整' },
+            { words: ['abroad', 'aboard'], tip: 'abroad 在国外；aboard 在船/飞机/车上（on board a ship）' },
+            { words: ['affect', 'effect'], tip: 'affect v. 影响；effect n. 效果 / vt. 促成' },
+            { words: ['adverse', 'averse'], tip: 'adverse 不利的/有害的；averse 反对的/厌恶的(to)' }
+          ]
+        },
+        {
+          id: 'same_root',
+          title: '同根动词家族',
+          desc: '同一词根加不同前缀产生的语义分化。',
+          groups: [
+            { words: ['acquire', 'require', 'enquire', 'inquire'], tip: 'acquire 获得；require 需要/要求；inquire/enquire 询问/调查' },
+            { words: ['restrict', 'restrain', 'constrict', 'constrain'], tip: 'restrict 限制范围；restrain 克制情绪；constrict 收缩；constrain 强迫束缚' },
+            { words: ['adhere', 'cohere', 'inherent'], tip: 'adhere 遵守/黏附；cohere 连贯；inherent 固有的' },
+            { words: ['deduct', 'induct', 'conduct'], tip: 'deduct 扣除/推论；induct 引入/使就职；conduct 传导/执行' }
+          ]
+        },
+        {
+          id: 'paraphrase',
+          title: '同义改写 / 正式度升阶簇',
+          desc: '听力同义替换 & 写作/翻译从基础词升级到学术词。',
+          groups: [
+            { words: ['use', 'utilize', 'employ', 'apply'], tip: '基础 use → 学术 utilize / harness / employ' },
+            { words: ['reduce', 'diminish', 'curtail', 'decrease'], tip: '基础 reduce → 正式 diminish（减弱）/ curtail（削减）' },
+            { words: ['finish', 'accomplish', 'fulfill', 'attain'], tip: '基础 finish → 书面 accomplish / attain / fulfill' },
+            { words: ['solve', 'address', 'tackle', 'resolve'], tip: '基础 solve → 写作高分 address / tackle / resolve' }
+          ]
+        }
+      ]
+    };
+
+    function normalizeWordKey(word) {
+      return String(word || '').trim().toLowerCase();
+    }
+
+    function getTrackForPack(packId) {
+      if (!packId) return 'cet4';
+      const packs = (typeof AppState !== 'undefined' && AppState.get('allPacks')) || {};
+      if (packs[packId] && packs[packId].track) return packs[packId].track;
+      return String(packId).startsWith('cet6') ? 'cet6' : 'cet4';
+    }
+
+    function getActiveTrack() {
+      const saved = (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_active_track') : null);
+      if (saved === 'cet6' || saved === 'cet4') return saved;
+      const curPack = (typeof AppState !== 'undefined' ? AppState.get('currentPackId') : null);
+      return getTrackForPack(curPack);
+    }
+
+    function getTrackTotalPack(track = null) {
+      const t = (track === 'cet6' || track === 'cet4') ? track : getActiveTrack();
+      return TRACK_TOTAL_PACK[t] || 'all_2257';
+    }
+
+    function formatDualPhonetic(wordObj) {
+      if (!wordObj) return '';
+      const uk = wordObj.phoneticUk ? String(wordObj.phoneticUk).trim() : '';
+      const us = wordObj.phoneticUs ? String(wordObj.phoneticUs).trim() : '';
+      if (uk && us) {
+        const fmt = (p) => p.startsWith('/') ? p : `/${p}/`;
+        return `英 ${fmt(uk)} · 美 ${fmt(us)}`;
+      }
+      return wordObj.phonetic || '';
+    }
+
+    function getStressOutlineForWord(wordObj) {
+      if (!wordObj) return '';
+      if (wordObj.stressSyllables) return wordObj.stressSyllables;
+      const w = String(wordObj.word || '').toLowerCase();
+      if (w.length <= 4) return w;
+      const chunks = w.match(/[^aeiouy]*[aeiouy]+(?:[^aeiouy](?![aeiouy]))?/g);
+      if (!chunks || chunks.length <= 1) return w;
+      const idx = chunks.length >= 3 ? 1 : 0;
+      return chunks.map((c, i) => i === idx ? c.toUpperCase() : c).join('·');
+    }
+
+    function getRulesData() {
+      return (typeof window !== 'undefined' && window.CET6_RULES_DATA) ? window.CET6_RULES_DATA : DEFAULT_CET6_RULES_DATA;
+    }
+
+    function buildWritingUpgradeHtml(wordObj) {
+      if (!wordObj) return '';
+      const chips = [];
+      if (wordObj.writingUpgrade) chips.push(`<span class="writing-upgrade-chip">✍️ 写作升阶: ${Utils.escapeHTML(wordObj.writingUpgrade)}</span>`);
+      else if (wordObj.register === 'formal') chips.push(`<span class="writing-upgrade-chip">🎓 formal 学术词</span>`);
+      return chips.join('');
+    }
+
+    function buildMnemonicAltHtml(wordObj) {
+      if (!wordObj || !wordObj.mnemonicAlt) return '';
+      return `
+        <details class="mnemonic-alt-details">
+          <summary class="mnemonic-alt-summary">▸ 展开谐音/联想助记（默认收起，优先看构词词根）</summary>
+          <div class="mnemonic-alt-body">${Utils.escapeHTML(wordObj.mnemonicAlt)}</div>
+        </details>
+      `;
+    }
+
+    let _cet6LoadPromise = null;
+    function ensureCet6DataLoaded() {
+      if (typeof window === 'undefined') return Promise.resolve(false);
+      if (window.CET6_VOCABULARY_PACKS && Object.keys(window.CET6_VOCABULARY_PACKS).length > 0) {
+        return Promise.resolve(true);
+      }
+      if (_cet6LoadPromise) return _cet6LoadPromise;
+      _cet6LoadPromise = new Promise((resolve) => {
+        let done = false;
+        const finish = (ok) => {
+          if (done) return;
+          done = true;
+          resolve(ok);
+        };
+        const loadScript = (src, cb) => {
+          const s = document.createElement('script');
+          s.src = src + '?v=4.4';
+          s.async = true;
+          s.onload = () => cb(true);
+          s.onerror = () => cb(false);
+          document.head.appendChild(s);
+        };
+        loadScript('cet6_phrases_data.js', () => {
+          if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+            Views.PhrasesDrill.loadPhrasesFromGlobal();
+            Views.PhrasesDrill.applyFilters();
+            Views.PhrasesDrill.updateStats();
+          }
+        });
+        loadScript('cet6_words_data.js', (ok) => {
+          if (ok && window.CET6_VOCABULARY_PACKS) {
+            window.dispatchEvent(new CustomEvent('morphoCet6Loaded'));
+            finish(true);
+          } else {
+            finish(false);
+          }
+        });
+      });
+      return _cet6LoadPromise;
+    }
+
+    function applyTrackBranding(track) {
+      const cfg = EXAM_TRACK_CONFIG[track] || EXAM_TRACK_CONFIG.cet4;
+      if (typeof document === 'undefined') return;
+      document.title = cfg.docTitle;
+      const appTitle = document.getElementById('app-title');
+      if (appTitle) appTitle.innerText = cfg.brandTitle;
+      const matchTitle = document.getElementById('view-match-title');
+      if (matchTitle) matchTitle.innerText = cfg.matchTitle;
+      const phrasesTitle = document.getElementById('view-phrases-title');
+      if (phrasesTitle) phrasesTitle.innerText = cfg.phrasesTitle;
+      const mockTitle = document.getElementById('mock-start-title');
+      if (mockTitle) mockTitle.innerText = cfg.mockTitle;
+      const mistakesPrintTitle = document.getElementById('mistakes-print-title');
+      if (mistakesPrintTitle) mistakesPrintTitle.innerText = cfg.printTitle;
+      const printSheetTitle = document.getElementById('print-sheet-title');
+      if (printSheetTitle) printSheetTitle.innerText = cfg.printTitle;
+      const unexpLabel = document.getElementById('unexpected-only-label');
+      if (unexpLabel) unexpLabel.title = `仅刷考察第二/第三高阶生僻义的 ${cfg.shortLabel} 常考单词`;
+      const unexpBadge = document.getElementById('unexpected-badge');
+      if (unexpBadge) unexpBadge.title = `${cfg.shortLabel} 核心高频熟词生义考点`;
+      ['track-btn-cet4', 'sheet-track-btn-cet4'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('active', cfg.id === 'cet4');
+      });
+      ['track-btn-cet6', 'sheet-track-btn-cet6'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('active', cfg.id === 'cet6');
+      });
     }
 const App = (function() {
     const BUILTIN_WORDS = [
@@ -15948,12 +17037,30 @@ const App = (function() {
       return {
         word: word,
         phonetic: phonetic,
+        phoneticUk: item.phoneticUk || item.ukphone || '',
+        phoneticUs: item.phoneticUs || item.usphone || '',
         meaning: meaning,
         pos: item.pos || '',
+        senses: Array.isArray(item.senses) ? item.senses : [],
         group: item.group || (item.root ? `【${item.root}】母词族` : '核心考点'),
-        part: item.part || '四级高频考点',
+        part: item.part || '核心考点',
+        root: item.root || '',
         analysis: item.analysis || item.mnemonic || '',
-        analysis_type: item.analysis_type || '构词',
+        analysis_type: item.analysis_type || ((item.analysis || item.mnemonic) ? '构词' : '待补'),
+        mnemonic_type: item.mnemonic_type || item.analysis_type || ((item.analysis || item.mnemonic) ? '构词' : (item.mnemonicAlt ? '谐音' : '待补')),
+        mnemonicAlt: item.mnemonicAlt || '',
+        examLevel: item.examLevel || '',
+        freq: Number(item.freq) || 0,
+        isUnexpected: Boolean(item.isUnexpected),
+        isBasic: Boolean(item.isBasic),
+        stressSyllables: item.stressSyllables || '',
+        derivatives: Array.isArray(item.derivatives) ? item.derivatives : [],
+        confusables: Array.isArray(item.confusables) ? item.confusables : [],
+        paraphraseGroup: item.paraphraseGroup || '',
+        writingUpgrade: item.writingUpgrade || '',
+        register: item.register || '',
+        examRefs: Array.isArray(item.examRefs) ? item.examRefs : [],
+        variants: Array.isArray(item.variants) ? item.variants : [],
         collocation: item.collocation || '',
         sentenceEn: item.sentenceEn || item.example || '',
         sentenceCn: item.sentenceCn || '',
@@ -15974,7 +17081,7 @@ const App = (function() {
         const packs = AppState.get('allPacks') || {};
         const mapping = {};
         for (const [packId, pack] of Object.entries(packs)) {
-          if (packId === 'all_2257') continue;
+          if (isTotalPack(packId)) continue;
           if (!pack || !Array.isArray(pack.words)) continue;
           for (const item of pack.words) {
             if (!item || !item.word) continue;
@@ -16001,15 +17108,21 @@ const App = (function() {
         return this.wordPackMapping[key] || [];
       },
 
-      getAllVocabularyWords() {
+      getAllVocabularyWords(track = null) {
         const allPacks = AppState.get('allPacks') || {};
+        const t = (track === 'cet6' || track === 'cet4') ? track : getActiveTrack();
+        const masterId = getTrackTotalPack(t);
+        if (allPacks[masterId] && Array.isArray(allPacks[masterId].words) && allPacks[masterId].words.length > 0) {
+          return allPacks[masterId].words;
+        }
         for (const [pId, p] of Object.entries(allPacks)) {
-          if (isTotalPack(pId) && Array.isArray(p.words) && p.words.length > 0) {
+          if (isTotalPack(pId) && getTrackForPack(pId) === t && Array.isArray(p.words) && p.words.length > 0) {
             return p.words;
           }
         }
         const map = new Map();
-        for (const pack of Object.values(allPacks)) {
+        for (const [pId, pack] of Object.entries(allPacks)) {
+          if (getTrackForPack(pId) !== t) continue;
           if (Array.isArray(pack.words)) {
             for (const w of pack.words) {
               if (w && w.word && !map.has(w.word)) map.set(w.word, w);
@@ -16017,7 +17130,7 @@ const App = (function() {
           }
         }
         if (map.size > 0) return Array.from(map.values());
-        if (typeof window !== 'undefined' && Array.isArray(window.WORDS_DATA)) {
+        if (t === 'cet4' && typeof window !== 'undefined' && Array.isArray(window.WORDS_DATA)) {
           return window.WORDS_DATA;
         }
         return [];
@@ -16082,21 +17195,25 @@ const App = (function() {
         return true;
       },
 
-      getAggregatedStatsForTotal() {
+      getAggregatedStatsForTotal(track = null) {
         Services.Storage.flushStats();
 
         const allPStats = AppState.get('packStats') || {};
         const allPacks = AppState.get('allPacks') || {};
+        const t = (track === 'cet6' || track === 'cet4') ? track : getActiveTrack();
+        const masterId = getTrackTotalPack(t);
 
-        // 汇集当前总库已有统计（优先 all_2257 与 all_2800）
-        const existingTotal = allPStats['all_2257'] || allPStats['all_2800'] || Services.Storage.getStats('all_2257') || Services.Storage.getStats('all_2800') || {};
+        const existingTotal = t === 'cet6'
+          ? (allPStats['cet6_all'] || Services.Storage.getStats('cet6_all') || {})
+          : (allPStats['all_2257'] || allPStats['all_2800'] || Services.Storage.getStats('all_2257') || Services.Storage.getStats('all_2800') || {});
         const aggregated = {};
         for (const [w, st] of Object.entries(existingTotal)) {
           if (st) aggregated[w] = { ...st };
         }
 
         for (const [packId, pack] of Object.entries(allPacks)) {
-          if (isTotalPack(packId)) continue; // 核心：跳过总库自身，避免自我循环合并覆盖
+          if (isTotalPack(packId)) continue;
+          if (getTrackForPack(packId) !== t) continue; // 严禁跨考纲分母污染
           let pStat = allPStats[packId];
           if (!pStat || Object.keys(pStat).length === 0) {
             pStat = Services.Storage.getStats(packId);
@@ -16135,18 +17252,20 @@ const App = (function() {
           }
         }
 
-        // 全链路双向对齐：将聚合结果同步更新并存盘到所有总库母包 (all_2257, all_2800)
+        // 仅写入当前考纲对应的总库母包
         for (const pId of Object.keys(allPacks)) {
-          if (isTotalPack(pId)) {
+          if (isTotalPack(pId) && getTrackForPack(pId) === t) {
             allPStats[pId] = aggregated;
             Services.Storage.saveStats(pId, aggregated, true);
           }
         }
-        allPStats['all_2257'] = aggregated;
-        allPStats['all_2800'] = aggregated;
+        allPStats[masterId] = aggregated;
+        Services.Storage.saveStats(masterId, aggregated, true);
+        if (t === 'cet4') {
+          allPStats['all_2800'] = aggregated;
+          Services.Storage.saveStats('all_2800', aggregated, true);
+        }
         AppState.update('packStats', allPStats);
-        Services.Storage.saveStats('all_2257', aggregated, true);
-        Services.Storage.saveStats('all_2800', aggregated, true);
         return aggregated;
       },
 
@@ -16236,12 +17355,22 @@ const App = (function() {
       broadcastWordStatUpdate(originPackId, wordName, updaterFn) {
         if (!wordName || typeof updaterFn !== 'function') return;
         const pStats = AppState.get('packStats') || {};
-        const relatedPacks = this.getPacksForWord(wordName);
+        const wordKey = normalizeWordKey(wordName);
+        const relatedPacks = this.getPacksForWord(wordKey);
+        const allPacks = AppState.get('allPacks') || {};
 
         const targetPacks = new Set(relatedPacks);
         if (originPackId) targetPacks.add(originPackId);
-        targetPacks.add('all_2257');
-        targetPacks.add('all_2800');
+        // 跨考纲共享五盒进度：重叠词同步写回四六级母包
+        const hasCet4 = !originPackId || getTrackForPack(originPackId) === 'cet4' || relatedPacks.some(p => getTrackForPack(p) === 'cet4') || Boolean(allPacks['all_2257']?.words?.some(w => normalizeWordKey(w.word) === wordKey));
+        const hasCet6 = (originPackId && getTrackForPack(originPackId) === 'cet6') || relatedPacks.some(p => getTrackForPack(p) === 'cet6') || Boolean(allPacks['cet6_all']?.words?.some(w => normalizeWordKey(w.word) === wordKey));
+        if (hasCet4) {
+          targetPacks.add('all_2257');
+          targetPacks.add('all_2800');
+        }
+        if (hasCet6) {
+          targetPacks.add('cet6_all');
+        }
 
         targetPacks.forEach(pId => {
           if (!pStats[pId]) {
@@ -17235,67 +18364,94 @@ const App = (function() {
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
         a.href = url;
-        a.download = `Box_${data.boxId}_Reinforce_Report_${new Date().toISOString().slice(0, 10)}.txt`;
+        const rPrefix = (typeof EXAM_TRACK_CONFIG !== 'undefined' && typeof getActiveTrack === 'function')
+          ? (EXAM_TRACK_CONFIG[getActiveTrack()]?.reinforcePrefix || 'CET4_强化报告_')
+          : 'CET4_强化报告_';
+        a.download = `${rPrefix}Box_${data.boxId}_${new Date().toISOString().slice(0, 10)}.txt`;
         a.click();
         URL.revokeObjectURL(url);
         Services.Sync.showToast('📜 已成功导出强化报告详情', 'success', 2000);
       },
-      hydrateExternalPacks(rawPacks, sourceName = '外载词库') {
+      refreshPackDropdown(track = null) {
+        const packDropdown = typeof document !== 'undefined' ? document.getElementById('pack-dropdown') : null;
+        if (!packDropdown) return;
+        const allPacks = AppState.get('allPacks') || {};
+        const activeTrack = (track === 'cet6' || track === 'cet4') ? track : getActiveTrack();
+        packDropdown.innerHTML = '';
+        const categories = {};
+        for (const [key, pack] of Object.entries(allPacks)) {
+          if (!pack || getTrackForPack(key) !== activeTrack) continue;
+          const cat = pack.category || (activeTrack === 'cet6' ? '六级核心词库' : '其它词库');
+          if (!categories[cat]) categories[cat] = [];
+          categories[cat].push({ key, ...pack });
+        }
+        for (const [catName, packList] of Object.entries(categories)) {
+          const groupEl = document.createElement('optgroup');
+          groupEl.label = `─── ${catName} ───`;
+          packList.forEach(p => {
+            const opt = document.createElement('option');
+            opt.value = p.key;
+            opt.innerText = `${p.title} (${p.words.length} 词)`;
+            groupEl.appendChild(opt);
+          });
+          packDropdown.appendChild(groupEl);
+        }
+        const curPack = AppState.get('currentPackId');
+        if (curPack && allPacks[curPack] && getTrackForPack(curPack) === activeTrack) {
+          packDropdown.value = curPack;
+        }
+      },
+
+      hydrateExternalPacks(rawPacks, sourceName = '外载词库', options = {}) {
         if (!rawPacks || typeof rawPacks !== 'object') return false;
-        const normalizedPacks = {};
+        const mergeMode = Boolean(options && options.merge);
+        const defaultTrack = (options && options.track) ? options.track : 'cet4';
+        const existingPacks = mergeMode ? { ...(AppState.get('allPacks') || {}) } : {};
+        const normalizedPacks = { ...existingPacks };
+        let addedCount = 0;
 
         for (const [packId, pack] of Object.entries(rawPacks)) {
           if (!pack) continue;
           const wordsList = Array.isArray(pack.words) ? pack.words : (Array.isArray(pack) ? pack : []);
           if (wordsList.length === 0) continue;
 
+          const inferredTrack = pack.track || (String(packId).startsWith('cet6') ? 'cet6' : defaultTrack);
           normalizedPacks[packId] = {
             id: pack.id || packId,
-            category: pack.category || '核心全库',
-            title: pack.title || packId,
+            track: inferredTrack,
+            category: pack.category || (inferredTrack === 'cet6' ? '六级核心全库' : '核心全库'),
+            title: pack.title || pack.name || packId,
             description: pack.description || '',
             words: wordsList.map(w => normalizeWord(w)).filter(Boolean)
           };
+          addedCount++;
         }
 
-        if (Object.keys(normalizedPacks).length === 0) return false;
+        if (addedCount === 0) return false;
 
         AppState.batchUpdate({
           allPacks: normalizedPacks
         });
 
         this.buildWordPackMapping();
+        this.refreshPackDropdown(getActiveTrack());
 
-        const packDropdown = typeof document !== 'undefined' ? document.getElementById('pack-dropdown') : null;
-        if (packDropdown) {
-          packDropdown.innerHTML = '';
-          const categories = {};
-          for (const [key, pack] of Object.entries(normalizedPacks)) {
-            const cat = pack.category || '其它词库';
-            if (!categories[cat]) categories[cat] = [];
-            categories[cat].push({ key, ...pack });
-          }
-          for (const [catName, packList] of Object.entries(categories)) {
-            const groupEl = document.createElement('optgroup');
-            groupEl.label = `─── ${catName} ───`;
-            packList.forEach(p => {
-              const opt = document.createElement('option');
-              opt.value = p.key;
-              opt.innerText = `${p.title} (${p.words.length} 词)`;
-              groupEl.appendChild(opt);
-            });
-            packDropdown.appendChild(groupEl);
-          }
+        if (!options?.skipAutoSwitch) {
+          const curPack = AppState.get('currentPackId') || getTrackTotalPack();
+          const targetPack = (normalizedPacks[curPack] && getTrackForPack(curPack) === getActiveTrack())
+            ? curPack
+            : (normalizedPacks[getTrackTotalPack()] ? getTrackTotalPack() : Object.keys(normalizedPacks)[0]);
+          this.switchWordPack(targetPack, { skipHistoryPush: true });
         }
 
-        const curPack = AppState.get('currentPackId') || 'all_2257';
-        const targetPack = normalizedPacks[curPack] ? curPack : (normalizedPacks['all_2257'] ? 'all_2257' : Object.keys(normalizedPacks)[0]);
-        this.switchWordPack(targetPack, { skipHistoryPush: true });
-
         try {
-          const totalWordsCount = Object.values(normalizedPacks).reduce((sum, p) => sum + (p.words ? p.words.length : 0), 0);
+          const cet4Only = {};
+          for (const [k, p] of Object.entries(normalizedPacks)) {
+            if (getTrackForPack(k) === 'cet4') cet4Only[k] = p;
+          }
+          const totalWordsCount = Object.values(cet4Only).reduce((sum, p) => sum + (p.words ? p.words.length : 0), 0);
           if (totalWordsCount > 20 && typeof Services !== 'undefined' && Services.Storage && Services.Storage.cachePacksToDB) {
-            Services.Storage.cachePacksToDB(normalizedPacks);
+            Services.Storage.cachePacksToDB(cet4Only);
           }
         } catch (_) {}
 
@@ -17312,7 +18468,7 @@ const App = (function() {
           if (packs && typeof packs === 'object' && Object.keys(packs).length > 0) {
             const currentTotal = AppState.get('allPacks')?.['all_2257']?.words?.length || 0;
             if (currentTotal <= 20 || Object.keys(AppState.get('allPacks')).length <= 1) {
-              this.hydrateExternalPacks(packs, '外载词库');
+              this.hydrateExternalPacks(packs, '外载词库', { merge: true, track: 'cet4' });
               Services.Sync.showToast(`🎉 外载词库已成功挂载！收录 ${packs.all_2257?.words?.length || '全量'} 词。`, 'success', 2500);
               return true;
             }
@@ -17327,7 +18483,7 @@ const App = (function() {
                   words: rawWords.map(normalizeWord).filter(Boolean)
                 }
               };
-              this.hydrateExternalPacks(singlePack, '外载词库');
+              this.hydrateExternalPacks(singlePack, '外载词库', { merge: true, track: 'cet4' });
               Services.Sync.showToast(`🎉 外载词库已成功挂载！共 ${rawWords.length} 词。`, 'success', 2500);
               return true;
             }
@@ -17373,6 +18529,12 @@ const App = (function() {
 
         window.addEventListener('morphoWordsLoaded', () => {
           tryHydrateGlobal();
+        });
+        window.addEventListener('morphoCet6Loaded', () => {
+          if (window.CET6_VOCABULARY_PACKS) {
+            this.hydrateExternalPacks(window.CET6_VOCABULARY_PACKS, 'cet6_words_data.js', { merge: true, track: 'cet6', skipAutoSwitch: getActiveTrack() !== 'cet6' });
+            this.refreshPackDropdown(getActiveTrack());
+          }
         });
 
         // 词组库就绪自动装载
@@ -17439,7 +18601,7 @@ const App = (function() {
               words: rawWords.map(normalizeWord).filter(Boolean)
             }
           };
-          this.hydrateExternalPacks(singlePack, 'words_data.js');
+          this.hydrateExternalPacks(singlePack, 'words_data.js', { merge: true, track: 'cet4' });
           initialPacksLoaded = true;
         }
 
@@ -17462,6 +18624,26 @@ const App = (function() {
         this.restorePreferences();
         this.initDailyActivity();
         this.initCloudConfig();
+
+        const savedTrack = (typeof getActiveTrack === 'function') ? getActiveTrack() : 'cet4';
+        if (typeof applyTrackBranding === 'function') applyTrackBranding(savedTrack);
+        const targetSel = document.getElementById('daily-target-select');
+        const savedTarget = (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_daily_target') : null) || '50';
+        if (targetSel) targetSel.value = savedTarget;
+        const sheetTargetSel = document.getElementById('sheet-daily-target-select');
+        if (sheetTargetSel) sheetTargetSel.value = savedTarget;
+        const newLimitVal = String(AppState.get('dailyNewLimit') ?? 20);
+        const newLimitSel = document.getElementById('daily-new-limit-select');
+        if (newLimitSel) newLimitSel.value = newLimitVal;
+        const sheetNewLimitSel = document.getElementById('sheet-daily-new-limit-select');
+        if (sheetNewLimitSel) sheetNewLimitSel.value = newLimitVal;
+        const pfmChk = document.getElementById('pfm-mode-chk');
+        if (pfmChk) pfmChk.checked = Boolean(AppState.get('pfmModeEnabled'));
+        const hbChk = document.getElementById('hide-basic-chk');
+        if (hbChk) hbChk.checked = AppState.get('hideBasicWords') !== false;
+        if (savedTrack === 'cet6' && typeof switchExamTrack === 'function') {
+          switchExamTrack('cet6', { silentToast: true, skipHistoryPush: true });
+        }
 
         if (this.isStandaloneMode()) {
           const btn = typeof document !== 'undefined' ? document.getElementById('pwa-install-btn') : null;
@@ -17694,14 +18876,38 @@ const App = (function() {
         let savedStats;
 
         if (isTotalPack(packId)) {
-          savedStats = this.getAggregatedStatsForTotal();
+          savedStats = this.getAggregatedStatsForTotal(getTrackForPack(packId));
+          // 若是 CET-6 总库且存在与 CET-4 重叠词，自动按小写词形无损继承历史五盒进度
+          if (getTrackForPack(packId) === 'cet6') {
+            const cet4Master = AppState.get('packStats')['all_2257'] || Services.Storage.getStats('all_2257') || {};
+            const cet4LowerMap = {};
+            for (const [k, v] of Object.entries(cet4Master)) {
+              if (v) cet4LowerMap[normalizeWordKey(k)] = v;
+            }
+            pool.forEach(w => {
+              const lk = normalizeWordKey(w.word);
+              if (!savedStats[w.word] && cet4LowerMap[lk] && (cet4LowerMap[lk].lastReviewed || 0) > 0) {
+                savedStats[w.word] = { ...cet4LowerMap[lk] };
+              }
+            });
+          }
         } else {
           savedStats = Services.Storage.getStats(packId) || {};
-          // ★ 五盒跨词包无缝对齐：若子单元中单词尚无独立记录，无损继承全书总库中该单词的历史五盒进度
-          const totalMasterStats = AppState.get('packStats')['all_2257'] || AppState.get('packStats')['all_2800'] || Services.Storage.getStats('all_2257') || Services.Storage.getStats('all_2800') || {};
+          // ★ 五盒跨词包无缝对齐：若子单元中单词尚无独立记录，无损继承对应考纲母包（及跨考纲重叠词）的历史五盒进度
+          const packTrack = getTrackForPack(packId);
+          const totalMasterStats = packTrack === 'cet6'
+            ? (AppState.get('packStats')['cet6_all'] || Services.Storage.getStats('cet6_all') || {})
+            : (AppState.get('packStats')['all_2257'] || AppState.get('packStats')['all_2800'] || Services.Storage.getStats('all_2257') || Services.Storage.getStats('all_2800') || {});
+          const otherMaster = packTrack === 'cet6'
+            ? (AppState.get('packStats')['all_2257'] || Services.Storage.getStats('all_2257') || {})
+            : (AppState.get('packStats')['cet6_all'] || Services.Storage.getStats('cet6_all') || {});
           pool.forEach(w => {
-            if (!savedStats[w.word] && totalMasterStats[w.word]) {
-              savedStats[w.word] = { ...totalMasterStats[w.word] };
+            if (!savedStats[w.word]) {
+              const lk = normalizeWordKey(w.word);
+              const fromSame = totalMasterStats[w.word] || totalMasterStats[lk];
+              const fromOther = otherMaster[w.word] || otherMaster[lk];
+              if (fromSame) savedStats[w.word] = { ...fromSame };
+              else if (fromOther && (fromOther.lastReviewed || 0) > 0) savedStats[w.word] = { ...fromOther };
             }
           });
         }
@@ -17803,7 +19009,24 @@ const App = (function() {
 
         const unexpectedOnly = (typeof document !== 'undefined' ? document.getElementById('unexpected-only-chk')?.checked : false) || false;
         if (unexpectedOnly) {
-          pool = pool.filter(w => UNEXPECTED_WORDS_SET.has(w.word.toLowerCase()));
+          pool = pool.filter(w => Boolean(w.isUnexpected) || UNEXPECTED_WORDS_SET.has(String(w.word || '').toLowerCase()));
+        }
+
+        const hideBasic = (typeof document !== 'undefined' && document.getElementById('hide-basic-chk'))
+          ? document.getElementById('hide-basic-chk').checked
+          : (AppState.get('hideBasicWords') !== false);
+        if (hideBasic && !mistakeOnly && !unexpectedOnly) {
+          const filtered = pool.filter(w => !w || !w.isBasic);
+          if (filtered.length > 0) pool = filtered;
+        }
+
+        const dailyNewLimit = parseInt(AppState.get('dailyNewLimit') || 0, 10) || 0;
+        if (dailyNewLimit > 0 && !mistakeOnly && !unexpectedOnly && pool.length > dailyNewLimit) {
+          const learned = pool.filter(w => (stDict[w.word]?.tested || 0) > 0);
+          const unlearned = pool.filter(w => (stDict[w.word]?.tested || 0) === 0);
+          if (unlearned.length > dailyNewLimit) {
+            pool = [...learned, ...unlearned.slice(0, dailyNewLimit)];
+          }
         }
 
         if (pool.length === 0) pool = AppState.get('allPacks')[curPack]?.words || [];
@@ -19606,17 +20829,28 @@ const App = (function() {
         const termEl = document.getElementById('display-term');
         const subEl = document.getElementById('display-sub');
         if (termEl) termEl.innerText = word.word;
-        if (subEl) subEl.innerText = word.phonetic || '';
+        if (subEl) subEl.innerText = (typeof formatDualPhonetic === 'function') ? formatDualPhonetic(word) : (word.phonetic || '');
+        if (typeof revealPfmSpelling === 'function' && AppState.get('pfmModeEnabled')) revealPfmSpelling();
+        const wuRow = document.getElementById('writing-upgrade-row');
+        if (wuRow) {
+          const wuHtml = (typeof buildWritingUpgradeHtml === 'function') ? buildWritingUpgradeHtml(word) : '';
+          wuRow.innerHTML = wuHtml;
+          wuRow.style.display = wuHtml ? 'block' : 'none';
+        }
 
-        if (AppState.get('currentMode') !== 'flashcard' && word.analysis) {
+        if (AppState.get('currentMode') !== 'flashcard' && (word.analysis || word.mnemonicAlt)) {
           const tag = document.getElementById('analysis-tag');
-          const isExt = (word.analysis_type === '引申');
+          const meta = Utils.getAnalysisMeta(word.analysis_type);
           if (tag) {
-            tag.className = `analysis-tag ${isExt ? 'tag-yinshen' : 'tag-gouci'}`;
-            tag.innerText = isExt ? '语义引申逻辑' : '形态学构词精解';
+            tag.className = `analysis-tag ${meta.cls}`;
+            tag.innerText = meta.title;
           }
           const contentEl = document.getElementById('analysis-content');
-          if (contentEl) contentEl.innerText = word.analysis;
+          if (contentEl) {
+            const baseHtml = word.analysis ? `<div>${Utils.escapeHTML(word.analysis)}</div>` : '';
+            const altHtml = (typeof buildMnemonicAltHtml === 'function') ? buildMnemonicAltHtml(word) : '';
+            contentEl.innerHTML = baseHtml + altHtml;
+          }
           const cardEl = document.getElementById('analysis-card');
           if (cardEl) cardEl.style.display = 'block';
         }
@@ -19736,11 +20970,12 @@ const App = (function() {
         const pStats = AppState.get('packStats') || {};
 
         let baseStat = null;
-        const relatedPacks = this.getPacksForWord(wordName);
-        const candidatePacks = [currentPackId, 'all_2257', ...relatedPacks];
+        const wordKey = normalizeWordKey(wordName);
+        const relatedPacks = this.getPacksForWord(wordKey);
+        const candidatePacks = [currentPackId, getTrackTotalPack(), 'all_2257', 'cet6_all', ...relatedPacks];
 
         for (const pId of candidatePacks) {
-          const s = pStats[pId]?.[wordName];
+          const s = pStats[pId]?.[wordName] || pStats[pId]?.[wordKey];
           if (s) {
             if (!baseStat || (s.lastReviewed || 0) > (baseStat.lastReviewed || 0)) {
               baseStat = s;
@@ -20179,7 +21414,8 @@ const App = (function() {
           }
         });
 
-        const activeSt = pStats[currentPackId]?.[wordName] || pStats['all_2257']?.[wordName];
+        const masterId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const activeSt = pStats[currentPackId]?.[wordName] || pStats[masterId]?.[wordName] || pStats['all_2257']?.[wordName];
         if (AppState.get('currentWord')?.word === wordName && activeSt) {
           Views.Compass.triggerHopBadge(oldBox, newBox, isCorrect);
           Views.Compass.render(AppState.get('currentWord'));
@@ -20402,7 +21638,7 @@ const App = (function() {
       },
 
       switchMode(rawMode, options = {}) {
-        const mode = (rawMode === 'confusables') ? 'choice' : rawMode;
+        const mode = rawMode;
         if (this._isModeTransitioning && !options.forceUnlock) {
           console.warn('[FSM] Mode transition locked. Ignoring re-entrant request for:', mode);
           return false;
@@ -20468,7 +21704,7 @@ const App = (function() {
         if (analysisCard) analysisCard.style.display = 'none';
 
         const choiceContainer = document.getElementById('view-choice');
-        if (choiceContainer && mode !== 'choice' && mode !== 'confusables') {
+        if (choiceContainer && mode !== 'choice') {
           choiceContainer.innerHTML = '';
           choiceContainer.style.display = 'none';
         }
@@ -20503,7 +21739,7 @@ const App = (function() {
           typing: { name: '键盘极速盲打', icon: '⌨️' },
           spell: { name: '拼写填空', icon: '✍️' },
           flashcard: { name: '智能闪卡', icon: '🎴' },
-          confusables: { name: '四选一辨析', icon: '🎯' },
+          confusables: { name: '易混对决', icon: '⚔️' },
           match_game: { name: '短语消消乐', icon: '🧩' },
           phrases_drill: { name: '词组专练', icon: '📚' },
           root_dict: { name: '词根逆向字典', icon: '🔍' },
@@ -20545,7 +21781,7 @@ const App = (function() {
           });
 
           const allPanels = [
-            'stage-area', 'view-match', 'view-root-dict', 'view-phrases',
+            'stage-area', 'view-confusables', 'view-match', 'view-root-dict', 'view-phrases',
             'view-leitner', 'view-mock', 'view-mistakes', 'view-tree',
             'view-manage', 'view-typing', 'typing-history-panel'
           ];
@@ -20561,7 +21797,11 @@ const App = (function() {
             try { Views[mode].enter(prevMode); } catch (e) { console.warn('[Lifecycle] Enter error:', mode, e); }
           }
 
-          if (mode === 'match_game') {
+          if (mode === 'confusables') {
+            const el = document.getElementById('view-confusables');
+            if (el) el.style.display = 'block';
+            Views.Confusables.render();
+          } else if (mode === 'match_game') {
             const el = document.getElementById('view-match');
             if (el) el.style.display = 'block';
             Views.MatchGame.render();
@@ -20773,6 +22013,10 @@ const App = (function() {
           found = window.CET4_FULL_VOCAB.find(w => w && (w.word || '').toLowerCase() === target);
           if (found) return found;
         }
+        if (typeof window !== 'undefined' && window.CET6_VOCABULARY_PACKS && window.CET6_VOCABULARY_PACKS.cet6_all && Array.isArray(window.CET6_VOCABULARY_PACKS.cet6_all.words)) {
+          found = window.CET6_VOCABULARY_PACKS.cet6_all.words.find(w => w && (w.word || '').toLowerCase() === target);
+          if (found) return found;
+        }
         return null;
       },
 
@@ -20826,9 +22070,9 @@ const App = (function() {
         const displayPhonetic = (found && found.phonetic) ? found.phonetic : '';
         const displayMeaning = (found && found.meaning) ? `${found.pos ? found.pos + ' ' : ''}${found.meaning}` : (fallbackMeaning ? fallbackMeaning : '暂无详细释义');
         const displayGroup = (found && (found.group || found.part)) ? (found.group || found.part) : '';
-        const isExt = Boolean(found && found.analysis_type === '引申');
-        const tagClass = isExt ? 'tag-yinshen' : 'tag-gouci';
-        const tagTitle = isExt ? '语义引申逻辑' : '形态学构词精解';
+        const meta = Utils.getAnalysisMeta(found && found.analysis_type);
+        const tagClass = meta.cls;
+        const tagTitle = meta.title;
         const analysisText = (found && found.analysis) ? found.analysis : '';
         const collocationText = (found && found.collocation) ? found.collocation : '';
 
@@ -20999,7 +22243,8 @@ const App = (function() {
         if (!q) { resultsBox.innerHTML = ''; return; }
 
         const curPack = AppState.get('currentPackId');
-        const allWords = AppState.get('allPacks')['all_2257']?.words || AppState.get('activePool');
+        const masterId = (typeof getTrackTotalPack === 'function') ? getTrackTotalPack() : 'all_2257';
+        const allWords = AppState.get('allPacks')[masterId]?.words || AppState.get('activePool');
         const matched = allWords.filter(w => {
           const morph = (w.analysis || '').toLowerCase();
           const grp = (w.group || '').toLowerCase();
@@ -21019,7 +22264,7 @@ const App = (function() {
               <span style="font-size:0.8rem; color:var(--muted);">${Utils.escapeHTML(w.phonetic || '')}</span>
             </div>
             <div style="margin:4px 0;"><strong>${Utils.escapeHTML(w.pos || '')}</strong> ${Utils.escapeHTML(w.meaning)}</div>
-            <div style="font-size:0.82rem; color:#475569;">${w.analysis ? '【构词】' + Utils.escapeHTML(w.analysis) : ''}</div>
+            <div style="font-size:0.82rem; color:#475569;">${w.analysis ? `【${Utils.getAnalysisMeta(w.analysis_type).short}】` + Utils.escapeHTML(w.analysis) : ''}</div>
           </div>
         `).join('');
       }
@@ -21613,7 +22858,105 @@ const App = (function() {
       App.initDailyActivity();
     };
 
-    window.changeDailyNewLimit = () => {};
+    window.changeDailyNewLimit = (v) => {
+      const val = Math.max(0, parseInt(v, 10) || 0);
+      AppState.update('dailyNewLimit', val);
+      if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_daily_new_limit', String(val));
+      const d1 = document.getElementById('daily-new-limit-select');
+      const d2 = document.getElementById('sheet-daily-new-limit-select');
+      if (d1) d1.value = String(val);
+      if (d2) d2.value = String(val);
+      App.nextQuestion();
+    };
+
+    window.updatePfmHero = (wordObj, hideSpelling) => {
+      if (typeof document === 'undefined') return;
+      const pfmPanel = document.getElementById('pfm-panel');
+      const termEl = document.getElementById('display-term');
+      const subEl = document.getElementById('display-sub');
+      const outlineEl = document.getElementById('pfm-outline');
+      const offlineTip = document.getElementById('pfm-offline-tip');
+      if (!pfmPanel) return;
+      if (hideSpelling && wordObj) {
+        pfmPanel.classList.add('is-active');
+        if (outlineEl) outlineEl.innerText = getStressOutlineForWord(wordObj);
+        if (termEl) termEl.innerText = '••••••';
+        if (subEl) subEl.innerText = '先听音与重音轮廓';
+        if (offlineTip) offlineTip.style.display = (typeof navigator !== 'undefined' && navigator.onLine === false) ? 'block' : 'none';
+      } else {
+        pfmPanel.classList.remove('is-active');
+        if (wordObj) {
+          if (termEl) termEl.innerText = wordObj.word;
+          if (subEl) subEl.innerText = formatDualPhonetic(wordObj);
+        }
+      }
+    };
+
+    window.revealPfmSpelling = () => {
+      const word = AppState.get('currentWord');
+      if (!word) return;
+      window.updatePfmHero(word, false);
+      const wuRow = document.getElementById('writing-upgrade-row');
+      if (wuRow) {
+        const wuHtml = buildWritingUpgradeHtml(word);
+        wuRow.innerHTML = wuHtml;
+        wuRow.style.display = wuHtml ? 'block' : 'none';
+      }
+    };
+
+    window.togglePfmMode = (checked) => {
+      const enabled = Boolean(checked);
+      AppState.update('pfmModeEnabled', enabled);
+      if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_pfm_mode', enabled ? '1' : '0');
+      const word = AppState.get('currentWord');
+      if (word) window.updatePfmHero(word, enabled);
+      if (enabled && word && typeof Services !== 'undefined' && Services.Audio) {
+        Services.Audio.playWord(word.word);
+      }
+    };
+
+    window.switchExamTrack = async (track, options = {}) => {
+      const t = (track === 'cet6') ? 'cet6' : 'cet4';
+      AppState.update('activeTrack', t);
+      if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_active_track', t);
+      applyTrackBranding(t);
+
+      if (t === 'cet6') {
+        if (!window.CET6_VOCABULARY_PACKS) {
+          if (!options.silentToast && typeof Services !== 'undefined' && Services.Sync) {
+            Services.Sync.showToast('⏳ 正在按需加载 CET-6 六级核心词库...', 'info', 1800);
+          }
+          const ok = await ensureCet6DataLoaded();
+          if (!ok || !window.CET6_VOCABULARY_PACKS) {
+            if (typeof Services !== 'undefined' && Services.Sync) {
+              Services.Sync.showToast('⚠️ 未检测到 cet6_words_data.js，已保持当前考纲。', 'error', 2800);
+            }
+            AppState.update('activeTrack', 'cet4');
+            if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_active_track', 'cet4');
+            applyTrackBranding('cet4');
+            return false;
+          }
+        }
+        App.hydrateExternalPacks(window.CET6_VOCABULARY_PACKS, 'cet6_words_data.js', { merge: true, track: 'cet6', skipAutoSwitch: true });
+      }
+
+      App.refreshPackDropdown(t);
+      const desiredPack = options.targetPackId || getTrackTotalPack(t);
+      const allPacks = AppState.get('allPacks') || {};
+      const finalPack = allPacks[desiredPack] ? desiredPack : getTrackTotalPack(t);
+      if (allPacks[finalPack]) {
+        App.switchWordPack(finalPack, { skipHistoryPush: Boolean(options.skipHistoryPush) });
+      }
+      if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+        Views.PhrasesDrill.loadPhrasesFromGlobal();
+        Views.PhrasesDrill.applyFilters();
+        Views.PhrasesDrill.updateStats();
+      }
+      if (!options.silentToast && typeof Services !== 'undefined' && Services.Sync) {
+        Services.Sync.showToast(`✅ 已切换至 ${EXAM_TRACK_CONFIG[t].shortLabel} 考纲终端！重叠词已自动共享五盒进度。`, 'success', 2200);
+      }
+      return true;
+    };
 
     window.changeOrderMode = (m) => {
       AppState.update('orderMode', m);
@@ -21642,6 +22985,31 @@ const App = (function() {
       AppState.update('sequentialIndex', -1);
       AppState.update('questionHistory', []);
       AppState.update('historyCursor', -1);
+      App.nextQuestion();
+    };
+    window.toggleHideBasic = (checked) => {
+      const enabled = Boolean(checked);
+      AppState.update('hideBasicWords', enabled);
+      if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_hide_basic', enabled ? '1' : '0');
+      const chk = document.getElementById('hide-basic-chk');
+      if (chk) chk.checked = enabled;
+      const pool = App.getEffectivePool();
+      AppState.update('shuffleQueue', Algorithms.Shuffle.buildQueue(pool.length));
+      AppState.update('sequentialIndex', -1);
+      AppState.update('questionHistory', []);
+      AppState.update('historyCursor', -1);
+      if (typeof Services !== 'undefined' && Services.Sync && Services.Sync.showToast) {
+        const curPack = AppState.get('currentPackId');
+        const totalInPack = (AppState.get('allPacks')?.[curPack]?.words || []).length;
+        const hiddenCount = Math.max(0, totalInPack - (AppState.get('allPacks')?.[curPack]?.words || []).filter(w => !w || !w.isBasic).length);
+        Services.Sync.showToast(
+          enabled
+            ? `🛡️ 已屏蔽 ${hiddenCount} 个基础词（有效词池 ${pool.length} 词），熟词生义与核心骨干已保护`
+            : `👁️ 已恢复显示全部基础词（当前词池 ${pool.length} 词）`,
+          'info',
+          2200
+        );
+      }
       App.nextQuestion();
     };
     window.toggleSessionRetest = (checked) => {
@@ -22032,6 +23400,9 @@ const App = (function() {
     window.filterPhrasesByFrequency = (freq) => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.filterByFrequency(freq);
     };
+    window.filterPhrasesByTrack = (track) => {
+      if (Views.PhrasesDrill) Views.PhrasesDrill.filterByTrack(track);
+    };
     window.startPhrasesTest = (mode) => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.startTest(mode);
     };
@@ -22080,7 +23451,7 @@ const App = (function() {
             sandbox.window = sandbox; sandbox.global = sandbox; sandbox.self = sandbox;
             const fn = new Function('window', 'global', 'self', text);
             fn(sandbox, sandbox, sandbox);
-            data = sandbox.PHRASES_DATA || sandbox.CET4_PHRASES || sandbox.phrasesData || sandbox.PHRASES;
+            data = sandbox.PHRASES_DATA || sandbox.CET4_PHRASES || sandbox.CET6_PHRASES || sandbox.phrasesData || sandbox.PHRASES;
           }
           if (data && Array.isArray(data) && data.length > 0) {
             window.PHRASES_DATA = data;
@@ -22172,7 +23543,7 @@ const App = (function() {
       try {
         const json = JSON.parse(content);
         if (json && typeof json === 'object') {
-          if (json.all_2257 && json.all_2257.words) packs = json;
+          if ((json.all_2257 && json.all_2257.words) || (json.cet6_all && json.cet6_all.words)) packs = json;
           else if (Array.isArray(json)) words = json;
           else if (Array.isArray(json.words)) words = json.words;
           else {

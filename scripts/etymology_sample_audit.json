@@ -1,0 +1,222 @@
+{
+  "counts": {
+    "wiktionary_etym": 1761
+  },
+  "samples": {
+    "assigned_root": [],
+    "inflection": [],
+    "hyphen_compound": [],
+    "wiktionary_etym": [
+      {
+        "word": "abide",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：a-(在/向/加强) + bide(等待，停留) -> 遵守，容忍。"
+      },
+      {
+        "word": "abolish",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 abolēre，经中古英语 abolisshen 进入英语 -> 废止，革除。"
+      },
+      {
+        "word": "abort",
+        "group": "【ori 升起/开始】",
+        "root": "ori 升起/开始",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 abortus -> 流产，中途失败。"
+      },
+      {
+        "word": "abreast",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自中古英语 abrest -> 并排，并肩 adv。"
+      },
+      {
+        "word": "accustom",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自中古英语 accustomen -> 使习惯于。"
+      },
+      {
+        "word": "adolescent",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 adolescentem -> 青春期的，青少年的。"
+      },
+      {
+        "word": "afloat",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：a-（在/向/加强） + float（漂浮） -> 经济上周转得开的。"
+      },
+      {
+        "word": "afterward",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：after(在...之后) + -ward(向…方向) -> 然后，后来。"
+      },
+      {
+        "word": "aide",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自法语 aide-de-camp（原义: field assistant） -> 助理，助手。"
+      },
+      {
+        "word": "ail",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自古英语 eġlan，经中古英语 eilen 进入英语 -> 困扰，使苦恼。"
+      },
+      {
+        "word": "akin",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：a-(在/向/加强) + kin(亲属，同类) -> 相似的，类似的。"
+      },
+      {
+        "word": "alas",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 lassus（原义: weary），经古法语 a las 进入英语 -> 唉。"
+      },
+      {
+        "word": "album",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 albus（原义: white） -> 粘贴簿，唱片套。"
+      },
+      {
+        "word": "ale",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自古英语 ealu -> 麦芽啤酒，一杯麦芽啤酒。"
+      },
+      {
+        "word": "algebra",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自阿拉伯语 الْجَبْر（原义: reunion） -> 代数学。"
+      },
+      {
+        "word": "allot",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自中古英语 allotten -> 分配，分派。"
+      },
+      {
+        "word": "allure",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 ad，经中古英语 aluren 进入英语 -> 吸引力，魅力。"
+      },
+      {
+        "word": "almighty",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：al-(全/全部) + might(力量) -> 全能的。"
+      },
+      {
+        "word": "aloft",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：a-(在/向/加强) + loft(高处，阁楼) -> 在高处，在上。"
+      },
+      {
+        "word": "alphabet",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 alphabētum，经中古英语 alphabete 进入英语 -> 字母。"
+      },
+      {
+        "word": "aluminium",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：alūmen(明矾) + -ium(元素/场所) -> 铝，铝的。"
+      },
+      {
+        "word": "ambient",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 ambiēns（原义: going around） -> 周围的，周围环境。"
+      },
+      {
+        "word": "amiable",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自晚期拉丁语 amīcābilis（原义: friendly），经中古英语 amyable 进入英语 -> 和蔼可亲的，友好的。"
+      },
+      {
+        "word": "amid",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：a-(在/向/加强) + mid(中间的) -> 在其间，在其中。"
+      },
+      {
+        "word": "ammunition",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "借自法语 amunition -> 弹药，军火。"
+      },
+      {
+        "word": "ampere",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自法语 Ampère -> 安培。"
+      },
+      {
+        "word": "ample",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 amplus（原义: large） -> 大量的，充足的。"
+      },
+      {
+        "word": "amplitude",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 amplitūdō -> 广阔，充足。"
+      },
+      {
+        "word": "analogue",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "构词",
+        "analysis": "构词演变：ana-(向上/回/再) + -logue(言说/记录) -> 类似物，相似情况。"
+      },
+      {
+        "word": "analyst",
+        "group": "【未归族 · 核心大纲词】",
+        "root": "",
+        "analysis_type": "词源",
+        "analysis": "源自法语 analyste -> 分析者，精神分析学家。"
+      }
+    ]
+  }
+}

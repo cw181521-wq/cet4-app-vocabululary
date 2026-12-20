@@ -1,0 +1,314 @@
+{
+  "seed": 20261220,
+  "cet6_file_size_bytes": 3678117,
+  "cet6_file_size_mib": 3.508,
+  "cet6_delta_eff_before": {
+    "count": "3615",
+    "phonetic": "3615/3615 (100.0%)",
+    "pos": "3615/3615 (100.0%)",
+    "meaning": "3615/3615 (100.0%)",
+    "group_non_ungrouped": "1591/3615 (44.0%)",
+    "root": "1591/3615 (44.0%)",
+    "analysis": "3615/3615 (100.0%)",
+    "synonyms": "2403/3615 (66.5%)",
+    "antonyms": "486/3615 (13.4%)",
+    "collocation": "1734/3615 (48.0%)",
+    "confusables": "998/3615 (27.6%)",
+    "derivatives": "2005/3615 (55.5%)"
+  },
+  "cet6_delta_eff_after": {
+    "count": "3615",
+    "phonetic": "3615/3615 (100.0%)",
+    "pos": "3615/3615 (100.0%)",
+    "meaning": "3615/3615 (100.0%)",
+    "group_non_ungrouped": "1591/3615 (44.0%)",
+    "root": "1591/3615 (44.0%)",
+    "analysis": "3615/3615 (100.0%)",
+    "synonyms": "2403/3615 (66.5%)",
+    "antonyms": "486/3615 (13.4%)",
+    "collocation": "1734/3615 (48.0%)",
+    "confusables": "998/3615 (27.6%)",
+    "derivatives": "2005/3615 (55.5%)"
+  },
+  "cet6_all_eff_before": {
+    "count": "6085",
+    "phonetic": "6085/6085 (100.0%)",
+    "pos": "6085/6085 (100.0%)",
+    "meaning": "6085/6085 (100.0%)",
+    "group_non_ungrouped": "4060/6085 (66.7%)",
+    "root": "3098/6085 (50.9%)",
+    "analysis": "6085/6085 (100.0%)",
+    "synonyms": "4485/6085 (73.7%)",
+    "antonyms": "1370/6085 (22.5%)",
+    "collocation": "4204/6085 (69.1%)",
+    "confusables": "1843/6085 (30.3%)",
+    "derivatives": "3683/6085 (60.5%)"
+  },
+  "cet6_all_eff_after": {
+    "count": "6085",
+    "phonetic": "6085/6085 (100.0%)",
+    "pos": "6085/6085 (100.0%)",
+    "meaning": "6085/6085 (100.0%)",
+    "group_non_ungrouped": "4060/6085 (66.7%)",
+    "root": "3098/6085 (50.9%)",
+    "analysis": "6085/6085 (100.0%)",
+    "synonyms": "4485/6085 (73.7%)",
+    "antonyms": "1370/6085 (22.5%)",
+    "collocation": "4204/6085 (69.1%)",
+    "confusables": "1843/6085 (30.3%)",
+    "derivatives": "3683/6085 (60.5%)"
+  },
+  "pool_sizes": {
+    "derivatives": 0,
+    "confusables": 0,
+    "group_analysis": 1591,
+    "collocation": 0
+  },
+  "samples": {
+    "derivatives_30": [],
+    "confusables_30": [],
+    "group_analysis_30": [
+      {
+        "word": "residual",
+        "base_word": "",
+        "group": "【19. sed / sid / sess 坐/停留/安置/沉淀】",
+        "root": "sed / sid / sess 坐/停留/安置/沉淀",
+        "analysis_type": "派生",
+        "analysis": "reside(居住，定居) + -ual(形容词后缀) -> 剩余的。"
+      },
+      {
+        "word": "complementary",
+        "base_word": "",
+        "group": "【18. ple / plet / plen / pli 满/填补/完成】",
+        "root": "ple / plet / plen / pli 满/填补/完成",
+        "analysis_type": "派生",
+        "analysis": "complement(补充，补足补足物) + -ary(形容词/名词后缀) -> 相互补充的。"
+      },
+      {
+        "word": "profess",
+        "base_word": "",
+        "group": "【fab / fat / fess / phon 声音/说】",
+        "root": "fab / fat / fess / phon 声音/说",
+        "analysis_type": "构词",
+        "analysis": "pro-（向前/支持） + fess（声音/说） -> 声称，以...为业。"
+      },
+      {
+        "word": "comprehend",
+        "base_word": "",
+        "group": "【prehend / prehens 抓住/领会】",
+        "root": "prehend / prehens 抓住/领会",
+        "analysis_type": "构词",
+        "analysis": "com-(共同/加强) + prehend(抓住/理解) -> 理解，包括。"
+      },
+      {
+        "word": "governor",
+        "base_word": "",
+        "group": "【82. 前缀群：空间方位与位移】",
+        "root": "空间方位与位移",
+        "analysis_type": "派生",
+        "analysis": "govern(统治，治理) + -or(…者/器) -> 州长，总督。"
+      },
+      {
+        "word": "lighten",
+        "base_word": "",
+        "group": "【light / luc 光亮/轻】",
+        "root": "light / luc 光亮/轻",
+        "analysis_type": "派生",
+        "analysis": "light(光线，光芒) + -en(使…/由…制成) -> 照亮，使明亮。"
+      },
+      {
+        "word": "rapidity",
+        "base_word": "",
+        "group": "【01. cap / capt / cept / ceiv / cip 抓/拿/容纳/理解】",
+        "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
+        "analysis_type": "派生",
+        "analysis": "rapid(迅速飞快的) + -ity(名词后缀) -> 迅速，急速。"
+      },
+      {
+        "word": "graph",
+        "base_word": "",
+        "group": "【27. scrib / script / graph / gram 写/画/记录】",
+        "root": "scrib / script / graph / gram 写/画/记录",
+        "analysis_type": "词源",
+        "analysis": "源自古希腊语 graphē（书写/绘制），作词根表“图/写” -> 图表，曲线图。"
+      },
+      {
+        "word": "elite",
+        "base_word": "",
+        "group": "【leg / lect 读/说/收集】",
+        "root": "leg / lect",
+        "analysis_type": "词源",
+        "analysis": "借自法语 élite（源自拉丁语 ēligere “选拔/挑出”，与 leg/lect 同源） -> 精英，精锐。"
+      },
+      {
+        "word": "recognize",
+        "base_word": "",
+        "group": "【gn / gno 知道/认识】",
+        "root": "gn / gno 知道/认识",
+        "analysis_type": "词源",
+        "analysis": "借自中古法语 reconoistre -> 认出，认可。"
+      },
+      {
+        "word": "input",
+        "base_word": "",
+        "group": "【05. pon / pos / posit / pound 放置/摆设/立定】",
+        "root": "pon / pos / posit / pound 放置/摆设/立定",
+        "analysis_type": "复合",
+        "analysis": "合成词：in（向内）+ put（放置，古英语 pūtian；非拉丁 pon/pos） -> 输入，投入。"
+      },
+      {
+        "word": "researcher",
+        "base_word": "",
+        "group": "【83. 前缀群：时间与次序递进】",
+        "root": "re- 返回/再",
+        "analysis_type": "派生",
+        "analysis": "research(研究，调查) + -er(…者/工具) -> 研究人员。"
+      },
+      {
+        "word": "adjoin",
+        "base_word": "",
+        "group": "【lig 捆绑/连接】",
+        "root": "lig 捆绑/连接",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 adiungō（ad- 朝向 + jungere “连接”，与 join 同源） -> 邻接，毗连。"
+      },
+      {
+        "word": "repulsive",
+        "base_word": "",
+        "group": "【40. pel / puls / peal 推/驱使/搏动】",
+        "root": "pel / puls / peal 推/驱使/搏动",
+        "analysis_type": "派生",
+        "analysis": "repulse(打退，击退) + -ive(形容词后缀) -> 排斥的陆退的。"
+      },
+      {
+        "word": "depart",
+        "base_word": "",
+        "group": "【part / port 部分/分开】",
+        "root": "part / port 部分/分开",
+        "analysis_type": "构词",
+        "analysis": "de-（向下/离开/去除） + part（部分/分开） -> 离开，起程。"
+      },
+      {
+        "word": "prosecution",
+        "base_word": "",
+        "group": "【30. sequ / secut 跟随/伴随】",
+        "root": "sequ / secut 跟随/伴随",
+        "analysis_type": "派生",
+        "analysis": "prosecute(起诉，控告) + -ion(名词后缀) -> 起诉，诉讼。"
+      },
+      {
+        "word": "agenda",
+        "base_word": "",
+        "group": "【act / ag 做/行动】",
+        "root": "act / ag 做/行动",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 agendus（“应当去做之事”，与 act/ag “做”同源） -> 议事日程，记事簿。"
+      },
+      {
+        "word": "trainer",
+        "base_word": "",
+        "group": "【06. tract / treat 拉/拖/抽取/牵引】",
+        "root": "tract / treat 拉/拖/抽取/牵引",
+        "analysis_type": "构词",
+        "analysis": "train + -er（施动者）→ 教练，培训师。"
+      },
+      {
+        "word": "hypotheses",
+        "base_word": "",
+        "group": "【hypo / hyper 过低/过高】",
+        "root": "hypo-(在下面) + thes(放置)/假设",
+        "analysis_type": "构词",
+        "analysis": "hypo-(在下面) + thes(放置)/假设 -> 假说，前提。"
+      },
+      {
+        "word": "endeavor",
+        "base_word": "",
+        "group": "【82. 前缀群：空间方位与位移】",
+        "root": "e- 向外",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 dēbēre，经古法语 devoir进入英语 -> 努力，尽力。"
+      },
+      {
+        "word": "determination",
+        "base_word": "",
+        "group": "【26. fin / termin 界限/限制/结束/精细】",
+        "root": "fin / termin 界限/限制/结束/精细",
+        "analysis_type": "派生",
+        "analysis": "determine(决定，查明) + -ation(名词后缀) -> 訣心，决定。"
+      },
+      {
+        "word": "understanding",
+        "base_word": "",
+        "group": "【03. sta / stat / stit / sist 站立/确立/安置/固定】",
+        "root": "sta / stat / stit / sist 站立/确立/安置/固定",
+        "analysis_type": "构词",
+        "analysis": "under-（在…下）+ stand（站立）+ -ing（能力/状态） -> 理解，理解力，谅解。"
+      },
+      {
+        "word": "overstate",
+        "base_word": "",
+        "group": "【82. 前缀群：空间方位与位移】",
+        "root": "over- 过度/在上",
+        "analysis_type": "派生",
+        "analysis": "over-(过度/在…上) + state(过陈说明) -> 夸大，对言过其实。"
+      },
+      {
+        "word": "proximity",
+        "base_word": "",
+        "group": "【proxim 接近/邻近】",
+        "root": "proxim 接近/邻近",
+        "analysis_type": "派生",
+        "analysis": "proxim（接近/邻近） + -ity（性质/状态） -> 精神病学，精神病治疗学。"
+      },
+      {
+        "word": "exclamation",
+        "base_word": "",
+        "group": "【34. claim / clam 呼喊/声称】",
+        "root": "claim / clam 呼喊/声称",
+        "analysis_type": "构词",
+        "analysis": "ex-(向外/出) + clam(呼喊/宣称) + -ation(名词后缀) -> 惊呼，激烈言词。"
+      },
+      {
+        "word": "embarrass",
+        "base_word": "",
+        "group": "【82. 前缀群：空间方位与位移】",
+        "root": "e- 向外",
+        "analysis_type": "词源",
+        "analysis": "源自西班牙语 embarazar，经法语 embarrasser进入英语 -> 使困窘，使局促不安。"
+      },
+      {
+        "word": "deregulate",
+        "base_word": "",
+        "group": "【reg / rig / rect 规则/统治/正直】",
+        "root": "reg / rig / rect 规则/统治/正直",
+        "analysis_type": "派生",
+        "analysis": "de-(向下/去除/否定) + regulate(管理，监管控制) -> 解除控制。"
+      },
+      {
+        "word": "patriotism",
+        "base_word": "",
+        "group": "【patr / patri 父亲/祖国】",
+        "root": "patr / patri 父亲/祖国",
+        "analysis_type": "派生",
+        "analysis": "patriot(爱国者) + -ism(主义/现象) -> 爱国主义。"
+      },
+      {
+        "word": "chief",
+        "base_word": "",
+        "group": "【01.2 cap / capit 头/首要】",
+        "root": "cap / capit 头/首要",
+        "analysis_type": "词源",
+        "analysis": "源自拉丁语 caput，经中古英语 chef进入英语（同根 capit：头/首要） -> 主要的，首要的 n 首领。"
+      },
+      {
+        "word": "evasion",
+        "base_word": "",
+        "group": "【82. 前缀群：空间方位与位移】",
+        "root": "e- 向外",
+        "analysis_type": "派生",
+        "analysis": "evade(规避，逃避) + -sion(名词后缀) -> 逃脱，躲避。"
+      }
+    ],
+    "collocation_30": []
+  }
+}
