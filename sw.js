@@ -1,4 +1,4 @@
-const CACHE_NAME = 'morpho-pwa-v4.46';
+const CACHE_NAME = 'morpho-pwa-v4.47';
 const ASSETS = [
   './manifest.json',
   './icon-192.png'
