@@ -16,6 +16,8 @@
   <script src="words_data.js?v=4.4_etym" onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.4_etym'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.4_etym'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
   <!-- 词组库增强引入：若 phrases_data.js 未找到则自动降级尝试 phrases_data_1200_universal.js -->
   <script src="phrases_data.js" onload="window.dispatchEvent(new CustomEvent('phrasesLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='phrases_data_1200_universal.js'; s.onload=function(){window.dispatchEvent(new CustomEvent('phrasesLoaded'))}; s.onerror=function(){/* 可选词组库未就绪时静默忽略 */}; document.head.appendChild(s);"></script>
+  <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
+  <script src="syn_ant_gloss_map.js?v=4.42" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -5685,7 +5687,8 @@
         addList(window.WORDS_DATA);
         addList(c6List);
       }
-      return _synAntGlossMap.get(String(wordName).trim().toLowerCase()) || '';
+      const key = String(wordName).trim().toLowerCase();
+      return _synAntGlossMap.get(key) || ((window.SYN_ANT_EXTRA_GLOSS && window.SYN_ANT_EXTRA_GLOSS[key]) || '');
     }
 
     function buildSynAntRowsHtml(groups, { originWord, isAntonym }) {
