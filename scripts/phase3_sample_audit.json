@@ -1,7 +1,7 @@
 {
   "seed": 20261220,
-  "cet6_file_size_bytes": 3678117,
-  "cet6_file_size_mib": 3.508,
+  "cet6_file_size_bytes": 3703042,
+  "cet6_file_size_mib": 3.531,
   "cet6_delta_eff_before": {
     "count": "3615",
     "phonetic": "3615/3615 (100.0%)",
@@ -10,8 +10,8 @@
     "group_non_ungrouped": "1591/3615 (44.0%)",
     "root": "1591/3615 (44.0%)",
     "analysis": "3615/3615 (100.0%)",
-    "synonyms": "2403/3615 (66.5%)",
-    "antonyms": "486/3615 (13.4%)",
+    "synonyms": "2860/3615 (79.1%)",
+    "antonyms": "531/3615 (14.7%)",
     "collocation": "1734/3615 (48.0%)",
     "confusables": "998/3615 (27.6%)",
     "derivatives": "2005/3615 (55.5%)"
@@ -24,8 +24,8 @@
     "group_non_ungrouped": "1591/3615 (44.0%)",
     "root": "1591/3615 (44.0%)",
     "analysis": "3615/3615 (100.0%)",
-    "synonyms": "2403/3615 (66.5%)",
-    "antonyms": "486/3615 (13.4%)",
+    "synonyms": "2860/3615 (79.1%)",
+    "antonyms": "531/3615 (14.7%)",
     "collocation": "1734/3615 (48.0%)",
     "confusables": "998/3615 (27.6%)",
     "derivatives": "2005/3615 (55.5%)"
@@ -38,8 +38,8 @@
     "group_non_ungrouped": "4060/6085 (66.7%)",
     "root": "3098/6085 (50.9%)",
     "analysis": "6085/6085 (100.0%)",
-    "synonyms": "4485/6085 (73.7%)",
-    "antonyms": "1370/6085 (22.5%)",
+    "synonyms": "5085/6085 (83.6%)",
+    "antonyms": "1442/6085 (23.7%)",
     "collocation": "4204/6085 (69.1%)",
     "confusables": "1843/6085 (30.3%)",
     "derivatives": "3683/6085 (60.5%)"
@@ -52,8 +52,8 @@
     "group_non_ungrouped": "4060/6085 (66.7%)",
     "root": "3098/6085 (50.9%)",
     "analysis": "6085/6085 (100.0%)",
-    "synonyms": "4485/6085 (73.7%)",
-    "antonyms": "1370/6085 (22.5%)",
+    "synonyms": "5085/6085 (83.6%)",
+    "antonyms": "1442/6085 (23.7%)",
     "collocation": "4204/6085 (69.1%)",
     "confusables": "1843/6085 (30.3%)",
     "derivatives": "3683/6085 (60.5%)"

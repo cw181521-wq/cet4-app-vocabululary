@@ -1837,6 +1837,26 @@ def main() -> int:
             _deboil_applied["cet6_fluff_stripped"] += 1
     print(f"[deboil] CET-6 applied: {dict(_deboil_applied)}")
 
+    # Backfill empty synonyms/antonyms in CET-6 & CET-4 from OEWN2024 same+similar+antonym + curated CET-6
+    _wn_extra_path = WORKSPACE / "scripts" / "wn_extra_synant.json"
+    _wn_extra_rels: dict[str, dict[str, list[str]]] = {}
+    if _wn_extra_path.exists():
+        _wn_extra_rels = (json.loads(_wn_extra_path.read_text(encoding="utf-8"))).get("relations") or {}
+    _c6_extra_syn = 0
+    _c6_extra_ant = 0
+    for _hw, _entry in by_word.items():
+        _ex = _wn_extra_rels.get(_hw)
+        if not _ex:
+            continue
+        if not _entry.get("synonyms") and _ex.get("synonyms"):
+            _entry["synonyms"] = list(_ex["synonyms"])[:4]
+            _c6_extra_syn += 1
+        if not _entry.get("antonyms") and _ex.get("antonyms"):
+            _entry["antonyms"] = list(_ex["antonyms"])[:2]
+            _c6_extra_ant += 1
+    if _c6_extra_syn or _c6_extra_ant:
+        print(f"[wn-extra] CET-6 empty-only backfill: syn=+{_c6_extra_syn}, ant=+{_c6_extra_ant}")
+
     # Ensure curated CET-6 words also populate synonyms/antonyms in standardized array form compatible with UI wings
     # (note: existing UI renderSideWings supports both string[] and [{sense, items}]!)
     cet6_all = sorted(by_word.values(), key=lambda x: str(x["word"]).lower())
@@ -1942,6 +1962,17 @@ def main() -> int:
                 if merged_c != before_c:
                     w["confusables"] = merged_c
                     c4_conf_synced += 1
+        # Additively backfill empty synonyms/antonyms ONLY (never overwrite curated CET-4 fields!)
+        if not w.get("synonyms"):
+            _syn_cand = (_wn_extra_rels.get(hw) or {}).get("synonyms") or wn_e.get("synonyms") or []
+            _syn_clean = _clean_rel_words(_syn_cand, hw, 4)
+            if _syn_clean:
+                w["synonyms"] = _syn_clean
+        if not w.get("antonyms"):
+            _ant_cand = (_wn_extra_rels.get(hw) or {}).get("antonyms") or wn_e.get("antonyms") or []
+            _ant_clean = _clean_rel_words(_ant_cand, hw, 2)
+            if _ant_clean:
+                w["antonyms"] = _ant_clean
 
     # Write words_data.js
     WORDS_JS.write_text(c4_prefix + json.dumps(cet4_words, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")

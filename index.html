@@ -576,7 +576,7 @@
     /* === 电脑端大屏工作台与辅助栏展开/收起闭环修复 === */
     .workspace-layout { display: flex; flex-direction: column; gap: 16px; width: 100%; }
     @media (min-width: 1180px) {
-      .container { max-width: 1380px !important; padding: 26px 30px !important; }
+      .container { max-width: 1520px !important; padding: 24px 28px !important; }
       .workspace-layout {
         display: grid !important;
         grid-template-columns: minmax(0, 1fr) 320px !important;
@@ -2180,52 +2180,83 @@
   
     .card-meta-header {
       display: flex !important;
-      justify-content: space-between !important;
-      align-items: center !important;
+      flex-direction: column !important;
+      align-items: stretch !important;
       width: 100% !important;
       gap: 8px !important;
-      margin-bottom: 10px !important;
-      min-height: 26px !important;
+      margin-bottom: 12px !important;
+      padding-bottom: 10px !important;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.28) !important;
+      min-height: 28px !important;
       box-sizing: border-box !important;
       position: relative !important;
       z-index: 6 !important;
+    }
+    .card-meta-top-row {
+      display: flex !important;
+      justify-content: space-between !important;
+      align-items: center !important;
+      gap: 8px !important;
+      width: 100% !important;
+      min-width: 0 !important;
     }
     .card-meta-slot-left {
       display: flex !important;
       align-items: center !important;
       flex-wrap: wrap !important;
-      row-gap: 4px !important;
-      gap: 6px !important;
+      row-gap: 5px !important;
+      column-gap: 6px !important;
       flex: 1 1 auto !important;
       min-width: 0 !important;
       overflow: visible !important;
     }
     .card-meta-slot-left .mastery-pill,
     .card-meta-slot-left .risk-pill,
-    .card-meta-slot-left .tested-history-pill {
+    .card-meta-slot-left .tested-history-pill,
+    .card-meta-slot-left .unexpected-badge,
+    .card-meta-slot-left #overlearning-retest-pill {
       flex-shrink: 0 !important;
       white-space: nowrap !important;
+      line-height: 1.35 !important;
+    }
+    .card-meta-risk-row {
+      display: inline-flex !important;
+      align-items: center !important;
+      flex-wrap: wrap !important;
+      gap: 6px !important;
     }
     .card-meta-slot-right {
       display: flex !important;
       align-items: center !important;
+      justify-content: flex-start !important;
       gap: 8px !important;
+      width: 100% !important;
+      min-width: 0 !important;
+      margin-left: 0 !important;
+      white-space: normal !important;
+    }
+    .card-meta-star-row {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 6px !important;
       flex-shrink: 0 !important;
       margin-left: auto !important;
       white-space: nowrap !important;
     }
     .order-progress {
-      font-size: 0.8rem !important;
+      font-size: 0.78rem !important;
       color: var(--muted) !important;
       font-weight: 700 !important;
-      white-space: nowrap !important;
+      white-space: normal !important;
+      line-height: 1.4 !important;
       background: var(--bg) !important;
-      padding: 3px 9px !important;
-      border-radius: 6px !important;
+      padding: 4px 10px !important;
+      border-radius: 8px !important;
       border: 1px solid var(--border) !important;
       cursor: help !important;
       display: inline-flex !important;
       align-items: center !important;
+      max-width: 100% !important;
     }
 
     .stage-card {
@@ -2474,11 +2505,14 @@
 
       .card-meta-header {
         display: flex !important;
-        align-items: flex-start !important;
-        justify-content: space-between !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
         width: 100% !important;
-        gap: 8px !important;
-        margin-bottom: 6px !important;
+        gap: 6px !important;
+        margin-bottom: 8px !important;
+      }
+      .card-meta-top-row {
+        align-items: flex-start !important;
       }
       .card-meta-slot-left {
         display: flex !important;
@@ -2487,19 +2521,21 @@
         align-items: center !important;
         justify-content: flex-start !important;
         gap: 4px !important;
-        flex-shrink: 0 !important;
-        max-width: calc(100% - 95px) !important;
+        flex: 1 1 auto !important;
+        max-width: none !important;
         min-width: 0 !important;
         overflow: visible !important;
       }
       .card-meta-slot-left .mastery-pill,
       .card-meta-slot-left .risk-pill,
-      .card-meta-slot-left .tested-history-pill {
+      .card-meta-slot-left .tested-history-pill,
+      .card-meta-slot-left .unexpected-badge,
+      .card-meta-slot-left #overlearning-retest-pill {
         font-size: 0.67rem !important;
-        padding: 1px 5px !important;
+        padding: 2px 6px !important;
         white-space: nowrap !important;
         flex-shrink: 0 !important;
-        border-radius: 4px !important;
+        border-radius: 5px !important;
         display: inline-flex !important;
         align-items: center !important;
         line-height: 1.35 !important;
@@ -2507,15 +2543,17 @@
       }
       .card-meta-slot-right {
         display: flex !important;
-        flex-direction: column !important;
-        align-items: flex-end !important;
+        flex-direction: row !important;
+        align-items: center !important;
         justify-content: flex-start !important;
         gap: 4px !important;
-        flex-shrink: 0 !important;
+        width: 100% !important;
       }
       .order-progress {
         font-size: 0.72rem !important;
-        white-space: nowrap !important;
+        white-space: normal !important;
+        max-width: 100% !important;
+        padding: 3px 8px !important;
       }
     }
 
@@ -3267,18 +3305,20 @@
     }
 
     .flashcard-side-wing {
-      background: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.84);
       backdrop-filter: blur(16px) saturate(160%);
       -webkit-backdrop-filter: blur(16px) saturate(160%);
       border: 1.5px solid var(--border);
-      border-radius: 18px;
-      padding: 14px;
-      box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.1);
+      border-radius: 20px;
+      padding: 18px 20px;
+      box-shadow: 0 14px 34px -12px rgba(15, 23, 42, 0.12);
       text-align: left;
       box-sizing: border-box;
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 14px;
+      width: 100%;
+      min-width: 0;
     }
     .flashcard-side-wing.wing-left {
       border-color: rgba(2, 132, 199, 0.28);
@@ -3314,17 +3354,21 @@
     }
     .flashcard-wing-head .syn-ant-col-header {
       margin-bottom: 0;
+      font-size: 0.9rem;
+      padding: 5px 12px;
+      border-radius: 9px;
+      gap: 7px;
     }
     .wing-count-badge {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-width: 18px;
-      height: 18px;
-      padding: 0 5px;
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
       border-radius: 999px;
       background: rgba(15, 23, 42, 0.08);
-      font-size: 0.7rem;
+      font-size: 0.78rem;
       font-weight: 800;
       line-height: 1;
     }
@@ -3334,11 +3378,64 @@
     .flashcard-wing-body {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 14px;
       overflow-y: auto;
       overscroll-behavior: contain;
       scrollbar-width: thin;
-      padding-right: 2px;
+      padding-right: 4px;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+    .flashcard-side-wing .syn-ant-row {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+    }
+    .flashcard-side-wing .syn-sense-badge,
+    .flashcard-side-wing .ant-sense-badge {
+      font-size: 0.8rem;
+      padding: 3px 10px;
+      border-radius: 7px;
+      width: fit-content;
+      margin-top: 0;
+    }
+    .flashcard-side-wing .syn-ant-pills-wrap {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      width: 100%;
+    }
+    .flashcard-side-wing .syn-ant-pill-btn {
+      width: 100%;
+      justify-content: flex-start;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 3px 7px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+      line-height: 1.45;
+      text-align: left;
+      box-sizing: border-box;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+    .flashcard-side-wing .syn-ant-pill-btn strong {
+      font-size: 1.02rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .flashcard-side-wing .syn-ant-pill-mean {
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--text);
+      opacity: 0.78;
+    }
+    .flashcard-side-wing .syn-ant-pill-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px -4px rgba(2, 132, 199, 0.18);
+    }
+    .flashcard-side-wing .syn-ant-pill-btn.ant-pill:hover {
+      box-shadow: 0 6px 14px -4px rgba(239, 68, 68, 0.18);
     }
     .flashcard-wing-close-btn {
       display: none;
@@ -3421,43 +3518,45 @@
       body.flashcard-mode-active #flashcard-stage-shell,
       body[data-active-mode="flashcard"] #flashcard-stage-shell {
         display: grid;
-        grid-template-columns: minmax(175px, 255px) minmax(400px, 560px) minmax(175px, 255px);
-        gap: 16px;
-        align-items: start;
-        justify-content: center;
+        grid-template-columns: minmax(220px, 1fr) minmax(420px, 580px) minmax(220px, 1fr);
+        gap: 20px;
+        align-items: stretch;
+        justify-content: stretch;
         width: 100%;
       }
       body.flashcard-mode-active:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell,
       body[data-active-mode="flashcard"]:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell {
-        grid-template-columns: minmax(150px, 220px) minmax(360px, 1fr) minmax(150px, 220px);
-        gap: 12px;
+        grid-template-columns: minmax(190px, 1fr) minmax(380px, 500px) minmax(190px, 1fr);
+        gap: 14px;
       }
       @media (min-width: 1360px) {
         body.flashcard-mode-active:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell,
         body[data-active-mode="flashcard"]:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell {
-          grid-template-columns: minmax(175px, 240px) minmax(400px, 540px) minmax(175px, 240px);
-          gap: 14px;
+          grid-template-columns: minmax(220px, 1fr) minmax(420px, 560px) minmax(220px, 1fr);
+          gap: 18px;
         }
       }
       body.focus-mode-active.flashcard-mode-active #stage-area,
       body.focus-mode.flashcard-mode-active #stage-area {
-        max-width: min(1220px, 96vw) !important;
+        max-width: min(1440px, 96vw) !important;
       }
       body.focus-mode-active.flashcard-mode-active #flashcard-stage-shell,
       body.focus-mode.flashcard-mode-active #flashcard-stage-shell {
-        grid-template-columns: minmax(190px, 270px) minmax(430px, 580px) minmax(190px, 270px);
-        gap: 18px;
+        grid-template-columns: minmax(240px, 1fr) minmax(460px, 600px) minmax(240px, 1fr);
+        gap: 22px;
       }
       body.flashcard-mode-active #flashcard-stage-shell > #main-card,
       body[data-active-mode="flashcard"] #flashcard-stage-shell > #main-card {
         grid-column: 2;
         width: 100%;
         min-width: 0;
+        align-self: stretch;
       }
       body.flashcard-mode-active #flashcard-syn-wing,
       body[data-active-mode="flashcard"] #flashcard-syn-wing {
         grid-column: 1;
-        max-height: clamp(320px, 60vh, 520px);
+        align-self: stretch;
+        max-height: clamp(380px, 72vh, 660px);
         opacity: 0;
         visibility: hidden;
         pointer-events: none;
@@ -3469,7 +3568,8 @@
       body.flashcard-mode-active #flashcard-ant-wing,
       body[data-active-mode="flashcard"] #flashcard-ant-wing {
         grid-column: 3;
-        max-height: clamp(320px, 60vh, 520px);
+        align-self: stretch;
+        max-height: clamp(380px, 72vh, 660px);
         opacity: 0;
         visibility: hidden;
         pointer-events: none;
@@ -4332,28 +4432,30 @@
           <aside class="flashcard-side-wing wing-left" id="flashcard-syn-wing" data-has-items="false" aria-label="近义词拓展"></aside>
           <div class="stage-card" id="main-card">
           <div class="card-meta-header">
-            <div class="card-meta-slot-left" id="card-meta-slot-left">
-              <div class="leitner-micro-stepper" id="leitner-micro-stepper" onclick="App.switchMode('leitner_box')" title="艾宾浩斯五盒当前掌握盒位 (点击打开五盒看板)">
-                <span class="micro-dot active" data-box="1" title="Box 1 每日巩固"></span>
-                <span class="micro-dot" data-box="2" title="Box 2 隔日复习"></span>
-                <span class="micro-dot" data-box="3" title="Box 3 中期强化"></span>
-                <span class="micro-dot" data-box="4" title="Box 4 周度稳固"></span>
-                <span class="micro-dot" data-box="5" title="Box 5 永久毕业"></span>
+            <div class="card-meta-top-row">
+              <div class="card-meta-slot-left" id="card-meta-slot-left">
+                <div class="leitner-micro-stepper" id="leitner-micro-stepper" onclick="App.switchMode('leitner_box')" title="艾宾浩斯五盒当前掌握盒位 (点击打开五盒看板)">
+                  <span class="micro-dot active" data-box="1" title="Box 1 每日巩固"></span>
+                  <span class="micro-dot" data-box="2" title="Box 2 隔日复习"></span>
+                  <span class="micro-dot" data-box="3" title="Box 3 中期强化"></span>
+                  <span class="micro-dot" data-box="4" title="Box 4 周度稳固"></span>
+                  <span class="micro-dot" data-box="5" title="Box 5 永久毕业"></span>
+                </div>
+                <span class="mastery-pill" id="mastery-pill" onclick="showCurrentWordProfile()" title="点击查看单词专属学习档案">掌握度: 35%</span>
+                <span class="tested-history-pill is-new" id="tested-history-pill" onclick="showCurrentWordProfile()" title="点击查看单词专属学习档案"><span class="pill-desktop">🌱 首学新词</span><span class="pill-mobile">🌱 新词</span></span>
+                <div class="card-meta-risk-row">
+                  <span class="risk-pill" id="risk-pill" onclick="showCurrentWordProfile()" title="点击查看单词专属学习档案">遗忘风险: 20%</span>
+                  <span class="unexpected-badge" id="unexpected-badge" style="display:none;" title="四级核心真题高频熟词生义考点">⚠️ 熟词生义</span>
+                  <span class="badge-mini" id="overlearning-retest-pill" style="display:none; background:#f59e0b; color:#fff; font-weight:800; font-size:0.72rem; padding:2px 8px; border-radius:10px; white-space:nowrap; animation:pulseDue 2s infinite;">🔄 当堂复测</span>
+                </div>
               </div>
-              <span class="mastery-pill" id="mastery-pill" onclick="showCurrentWordProfile()" title="点击查看单词专属学习档案">掌握度: 35%</span>
-              <span class="tested-history-pill is-new" id="tested-history-pill" onclick="showCurrentWordProfile()" title="点击查看单词专属学习档案"><span class="pill-desktop">🌱 首学新词</span><span class="pill-mobile">🌱 新词</span></span>
-              <div class="card-meta-risk-row" style="display:inline-flex; align-items:center; gap:4px;">
-                <span class="risk-pill" id="risk-pill" onclick="showCurrentWordProfile()" title="点击查看单词专属学习档案">遗忘风险: 20%</span>
-                <span class="unexpected-badge" id="unexpected-badge" style="display:none;" title="四级核心真题高频熟词生义考点">⚠️ 熟词生义</span>
-                <span class="badge-mini" id="overlearning-retest-pill" style="display:none; background:#f59e0b; color:#fff; font-weight:800; font-size:0.72rem; padding:2px 8px; border-radius:10px; animation:pulseDue 2s infinite;">🔄 当堂复测</span>
+              <div class="card-meta-star-row">
+                <span class="star-level" id="star-level">★★☆☆☆</span>
+                <button class="card-focus-quick-btn" id="card-focus-quick-btn" onclick="toggleFocusMode()" title="一键开启/退出专注沉浸模式">🎯</button>
               </div>
             </div>
             <div class="card-meta-slot-right" id="card-meta-slot-right">
               <span class="order-progress" id="order-progress">进度: 1 / 531</span>
-              <div class="card-meta-star-row" style="display:inline-flex; align-items:center; gap:5px;">
-                <span class="star-level" id="star-level">★★☆☆☆</span>
-                <button class="card-focus-quick-btn" id="card-focus-quick-btn" onclick="toggleFocusMode()" title="一键开启/退出专注沉浸模式">🎯</button>
-              </div>
             </div>
           </div>
 

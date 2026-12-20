@@ -182,7 +182,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "decent",
+      "satisfactory",
+      "standard",
+      "fit"
+    ],
     "collocation": "acceptable level (可接受的程度)；acceptable quality (合格质量 / 可接受的质量)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -358,7 +363,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 caput（头） -> 陆地伸向海洋的头部凸起 -> 海角。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mantle",
+      "ness"
+    ],
     "collocation": "Cape of Good Hope (好望角)；wear a cape (披着斗篷)",
     "root": "cap / capit 头/首要",
     "examLevel": "cet4+cet6",
@@ -441,7 +449,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "capit-（头） + -ain（人） -> 领头人 -> 队长。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "master",
+      "skipper",
+      "chieftain"
+    ],
     "collocation": "team captain (队长)；ship's captain (船长)",
     "root": "cap / capit 头/首要",
     "examLevel": "cet4+cet6",
@@ -594,7 +606,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【01. cap / capt / cept / ceiv / cip 抓/拿/容纳/理解】",
     "analysis_type": "构词",
     "analysis": "con-（共同） + cept（抓取） + -ion（名词后缀） -> 在脑中形成的概念 -> 构想，设想。",
-    "antonyms": [],
+    "antonyms": [
+      "misconception"
+    ],
     "synonyms": [
       {
         "sense": "概念/观念",
@@ -749,7 +763,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内） + take（拿取/日耳曼原生词） -> 吸入、拿进体内 -> 摄入量，吸入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "consumption",
+      "inspiration",
+      "aspiration",
+      "inlet"
+    ],
     "collocation": "daily intake (每日摄入量)；intake of air (进气 / 吸气)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -979,7 +998,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（回） + ceipt（拿取） -> 收据，发票。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "acknowledge",
+      "reception"
+    ],
     "collocation": "on receipt of (在收到…后)；official receipt (正式收据)",
     "examLevel": "cet4+cet6",
     "freq": 6517,
@@ -998,7 +1020,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（回） + cept（拿取） + -ion（名词后缀） -> 接纳、接待的举动 -> 接待处，服务台。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "response",
+      "receipt"
+    ],
     "collocation": "reception desk (接待处)；reception area (接待处 / 接待室)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -1085,7 +1110,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（接） + cip（拿取） + -ient（名词后缀） -> 接收物品的人 -> 接受者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "receiver"
+    ],
     "collocation": "recipient of (…的获得者 / 领受人)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -1225,7 +1252,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "af-（朝向） + fect（打动） + -ion（名词后缀） -> 内心被打动的情感 -> 喜爱，感情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "heart",
+      "tenderness",
+      "fondness"
+    ],
     "collocation": "show affection for (表达对…的喜爱)；deep affection (深厚的感情)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -1275,7 +1306,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "contrived",
+      "unreal",
+      "false",
+      "fake"
+    ],
     "collocation": "artificial intelligence (人工智能)；artificial leather (人造革)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -1663,7 +1699,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【02. fac / fact / fect / fic / ficient 做/制作/产生】",
     "analysis_type": "构词",
     "analysis": "effect（效果） + -ive（形容词后缀） -> 产生实际效果的 -> 有效的，起作用的。",
-    "antonyms": [],
+    "antonyms": [
+      "ineffective"
+    ],
     "synonyms": [
       {
         "sense": "可行/有效",
@@ -1700,7 +1738,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【02. fac / fact / fect / fic / ficient 做/制作/产生】",
     "analysis_type": "构词",
     "analysis": "ef-（出） + fic（做） + -iency（名词后缀） -> 做成产出的能力 -> 效率，功效。",
-    "antonyms": [],
+    "antonyms": [
+      "inefficiency"
+    ],
     "synonyms": [
       {
         "sense": "效率/效能",
@@ -1864,7 +1904,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fact（制作） + -ory（场所） -> 制造物品的场所 -> 工厂，制造厂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mill"
+    ],
     "collocation": "factory building (厂房)；factory director (厂长 / 副厂长)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -1995,7 +2037,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【02. fac / fact / fect / fic / ficient 做/制作/产生】",
     "analysis_type": "构词",
     "analysis": "in-（向内） + fect（做） -> 把病菌做进体内 -> 传染，感染。",
-    "antonyms": [],
+    "antonyms": [
+      "disinfect"
+    ],
     "synonyms": [
       {
         "sense": "污染/感染",
@@ -2039,7 +2083,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（进入） + fect-（做） + -ion（名词后缀） -> 感染，传染病。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "transmission",
+      "contagion"
+    ],
     "collocation": "bacterial infection (细菌感染)；prevent infection (预防感染)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4",
@@ -2062,7 +2109,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "infect（感染） + -ious（形容词后缀） -> 传染性的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "contagious",
+      "infected",
+      "septic",
+      "communicable"
+    ],
     "collocation": "infectious disease (传染病)；infectious laugh (有感染力的笑声)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -2143,7 +2195,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【02. fac / fact / fect / fic / ficient 做/制作/产生】",
     "analysis_type": "构词",
     "analysis": "per-（彻底） + fect（做） -> 彻底做完、无懈可击 -> 完美的。",
-    "antonyms": [],
+    "antonyms": [
+      "imperfect"
+    ],
     "synonyms": [
       {
         "sense": "理想/完美",
@@ -2190,8 +2244,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【02. fac / fact / fect / fic / ficient 做/制作/产生】",
     "analysis_type": "构词",
     "analysis": "perfect（完美） + -ion（名词后缀） -> 完美的状态 -> 完美，完善。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "imperfection"
+    ],
+    "synonyms": [
+      "idol",
+      "paragon"
+    ],
     "collocation": "strive for perfection (追求完美)；to perfection (十全十美地)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -2262,7 +2321,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sacri-（神圣） + fic（做） + -e -> 向神明做献祭奉献 -> 牺牲。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "forfeit",
+      "forfeiture",
+      "pay",
+      "commit"
+    ],
     "collocation": "human sacrifice (人祭 / 活人献祭)；at the sacrifice of (以牺牲…为代价)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -2640,7 +2704,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "constitute（构成） + -ion（名词后缀） -> 宪法。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "organization",
+      "establishment",
+      "composition",
+      "formation"
+    ],
     "collocation": "chemical constitution (化学结构 / 化学组成)；physical constitution (体格)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4+cet6",
@@ -2669,7 +2738,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "remote",
+      "aloof",
+      "upstage",
+      "far"
+    ],
     "collocation": "distant view (远景)；distant place (远方)",
     "examLevel": "cet4+cet6",
     "freq": 2630,
@@ -2783,7 +2857,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + sist（站立） + -ence（名词后缀） -> 存在，实在。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "universe",
+      "cosmos",
+      "world",
+      "being"
+    ],
     "collocation": "existence theorem (存在性定理)；in existence (现有的 / 现存的)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4+cet6",
@@ -3646,7 +3725,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下面） + stance（站立） -> 立在表象之下的本质底子 -> 物质，实质。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "centre",
+      "heart",
+      "center",
+      "message"
+    ],
     "collocation": "substance abuse (物质滥用 / 滥用药物)；substance p (P物质 / 肽物质)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4+cet6",
@@ -3850,7 +3934,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + miss-（送入） + -ion（名词后缀） -> 准许进入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "access",
+      "entree",
+      "accession",
+      "admittance"
+    ],
     "collocation": "admission of sth (承认)；admission of liability (承认负有责任)",
     "examLevel": "cet4+cet6",
     "freq": 3031,
@@ -3999,7 +4088,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + miss-（托付） + -ion，受托办理事务 -> 委员会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "charge",
+      "direction",
+      "mission",
+      "committee"
+    ],
     "collocation": "arbitration commission (仲裁委员会)；on commission (抽取佣金 / 受托代销)",
     "root": "mit / miss / mis / mess 送/放/派/发",
     "examLevel": "cet4+cet6",
@@ -4092,7 +4186,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + mit（托付） + -ee（集体人员） -> 委员会，全体委员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "commission"
+    ],
     "collocation": "committee member (委员)；party committee (党委)",
     "root": "mit / miss / mis / mess 送/放/派/发",
     "examLevel": "cet4+cet6",
@@ -4255,7 +4351,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "e-（向外） + mit（送出） -> 发出，发射。",
-    "antonyms": [],
+    "antonyms": [
+      "absorb"
+    ],
     "synonyms": [
       {
         "sense": "释放/排出",
@@ -4303,7 +4401,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "miss（发射） + -ile（能…的物体） -> 可远距离发射击打的武器 -> 导弹，发射物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "projectile"
+    ],
     "collocation": "missile launcher (导弹发射器 / 火箭发射装置)；missile base (导弹基地)",
     "root": "mit / miss / mis / mess 送/放/派/发",
     "examLevel": "cet4+cet6",
@@ -4745,7 +4845,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "compose（组合创作） + -ition（名词后缀） -> 组织创作出的产物 -> 作文。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "report",
+      "writing",
+      "theme",
+      "makeup"
+    ],
     "collocation": "composition of a picture (画面结构)；chemical composition (化学成分 / 化学组成)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -4763,8 +4868,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【05. pon / pos / posit / pound 放置/摆设/立定】",
     "analysis_type": "构词",
     "analysis": "com-（共同） + pound（放置） -> 放在一起混合的复合体 -> 使加重，使恶化。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "simple"
+    ],
+    "synonyms": [
+      "combine",
+      "colonial",
+      "intensify",
+      "deepen"
+    ],
     "collocation": "compound fertilizer (复合肥料)；compound die (复式压模)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -4790,7 +4902,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "stick",
+      "fix",
+      "wedge",
+      "situate"
+    ],
     "collocation": "deposit insurance (存款保险)；deposit account (存款帐户 / 储蓄存款)",
     "examLevel": "cet4+cet6",
     "freq": 4692,
@@ -4809,7 +4926,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dispose（处置） + -al（名词后缀） -> 处理丢弃的行为 -> 处置，处理。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "administration",
+      "disposition"
+    ],
     "collocation": "waste disposal (废物处理)；at one's disposal (任某人支配)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -5239,7 +5359,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【05. pon / pos / posit / pound 放置/摆设/立定】",
     "analysis_type": "构词",
     "analysis": "oppose（反对） + -ite（形容词后缀） -> 面对面正对着的 -> 相反的。",
-    "antonyms": [],
+    "antonyms": [
+      "alternate"
+    ],
     "synonyms": [
       {
         "sense": "相反/对立",
@@ -5266,7 +5388,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pos-（放置） -> 将困难或威胁直接摆在眼前 -> 造成，引起（威胁/风险）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sit",
+      "position",
+      "lay",
+      "present"
+    ],
     "collocation": "pose a threat to (对…构成威胁)；pose a question (提出问题)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -5436,7 +5563,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "post（邮局） + -age（费用） -> 邮递投送的资费 -> 邮费，邮资。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stamp"
+    ],
     "collocation": "postage stamp (邮票)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -5472,7 +5601,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "post（邮政） + man（人） -> 投送邮件的人 -> 邮递员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mailman"
+    ],
     "collocation": "local postman (当地邮递员)；wait for the postman (等邮递员)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -5540,7 +5671,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pos-（放置） + -ture（名词后缀） -> 身体放置摆出的姿态 -> 姿势，姿态。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sit",
+      "position",
+      "attitude",
+      "strength"
+    ],
     "collocation": "good posture (良好坐姿/体态)；adopt a posture (采取某种姿态)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -5559,7 +5695,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "propose（提议） + -al（名词后缀） -> 摆在台面上的建议 -> 提议，建议。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "proposition"
+    ],
     "collocation": "put forward a proposal (提出建议)；accept a proposal (接受提议)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -5766,8 +5904,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "attract（吸引） + -ive（形容词后缀） -> 有吸引力的，诱人的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "repulsive",
+      "unattractive"
+    ],
+    "synonyms": [
+      "fascinating",
+      "magnetic",
+      "appealing",
+      "cunning"
+    ],
     "collocation": "attractive appearance (造型美观)；attractive force (引力 / 吸引力)",
     "examLevel": "cet4+cet6",
     "freq": 2811,
@@ -6250,7 +6396,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自 tractare（反复拉锯商讨） -> 谈判达成并签署的契约文件 -> 条约，协定。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "accord",
+      "pact"
+    ],
     "collocation": "treaty port (通商口岸 / 根据条约开放的口岸)；peace treaty (和平条约)",
     "root": "tract / treat 拉/拖/抽取/牵引",
     "examLevel": "cet4+cet6",
@@ -6265,7 +6414,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "at-（ad- 朝向） + tend（伸展） -> 出席，参加。",
-    "antonyms": [],
+    "antonyms": [
+      "miss"
+    ],
     "synonyms": [
       {
         "sense": "参加/参与",
@@ -6325,7 +6476,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "care",
+      "aid"
+    ],
     "collocation": "attention span (注意广度 / 注意力的持续时间)；attention deficit hyperactivity disorder (过动症 / 注意力不足过动症)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -6452,8 +6606,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【07. tend / tens / tent 伸展/拉紧/倾向】",
     "analysis_type": "构词",
     "analysis": "extend（延伸） + -ion（名词后缀） -> 延长，扩大。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "flexion"
+    ],
+    "synonyms": [
+      "wing",
+      "reference",
+      "annex",
+      "propagation"
+    ],
     "collocation": "extension of time (延期 / 延长时间)；extension service (推广服务)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -6570,7 +6731,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【07. tend / tens / tent 伸展/拉紧/倾向】",
     "analysis_type": "构词",
     "analysis": "in-（加强） + tens（绷紧） -> 拉扯到极紧的状态 -> 强烈的，剧烈的。",
-    "antonyms": [],
+    "antonyms": [
+      "mild"
+    ],
     "synonyms": [
       {
         "sense": "剧烈/严重",
@@ -6608,8 +6771,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【07. tend / tens / tent 伸展/拉紧/倾向】",
     "analysis_type": "构词",
     "analysis": "intense（紧绷） + -ive（形容词后缀） -> 精力高度集中的 -> 集中的，强化的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "extensive"
+    ],
+    "synonyms": [
+      "intense"
+    ],
     "collocation": "intensive care (重病特别护理)；intensive management (集约化经营 / 集约管理)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -6761,7 +6928,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 tend-（心之所向） -> 朝特定方向延展偏向 -> 往往会，趋向于（to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lean",
+      "incline",
+      "run"
+    ],
     "collocation": "tend to be (倾向于 / 趋向于)；tend to do (倾向于做某事)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -6786,7 +6957,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tend（倾向） + -ency（名词后缀） -> 发展延伸的大体走向 -> 倾向，趋势。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trend",
+      "disposition",
+      "inclination",
+      "propensity"
+    ],
     "collocation": "tendency to sth (趋向 / 趋于)；development tendency (发展趋势)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -6804,8 +6980,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【07. tend / tens / tent 伸展/拉紧/倾向】",
     "analysis_type": "构词",
     "analysis": "tend-（伸出/递出），另意源自 tenuis（纤细柔软） -> 伸出手臂向官方正式递呈投标书或辞呈，另指肉质细嫩或为人温柔体贴 -> 投标，正式提交；偿付；温柔的；娇嫩脆弱的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "tough"
+    ],
+    "synonyms": [
+      "offer",
+      "sensitive",
+      "raw",
+      "bid"
+    ],
     "collocation": "tender for (投标)；tender offer (投标报价 / 招标)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "isUnexpected": true,
@@ -6825,7 +7008,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【07. tend / tens / tent 伸展/拉紧/倾向】",
     "analysis_type": "构词",
     "analysis": "词根 tens-（绷紧） -> 拉紧的状态 -> 紧张的。",
-    "antonyms": [],
+    "antonyms": [
+      "relax",
+      "relaxed"
+    ],
     "synonyms": [
       {
         "sense": "紧张/紧绷",
@@ -6915,7 +7101,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tend（伸展/倾向）同源 -> 朝特定方向延展倾斜的发展路线 -> 趋势，倾向。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "course",
+      "movement",
+      "style",
+      "tendency"
+    ],
     "collocation": "trend analysis (趋势分析)；trend towards (趋向)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -6938,7 +7129,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（ad- 朝向） + spect（看） -> 方面。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "look",
+      "view",
+      "scene",
+      "expression"
+    ],
     "collocation": "aspect ratio (纵横比 / 屏幕高宽比)；aspect angle (视界角 / 视线角)",
     "examLevel": "cet4+cet6",
     "freq": 1357
@@ -7089,7 +7285,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inspect（检查） + -ion（名词后缀） -> 内视细看的严谨程序 -> 检查，视察。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "review"
+    ],
     "collocation": "inspection system (检查体系)；inspection certificate (检验证明书 / 检查证明)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7199,8 +7397,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【08. spec / spect / spic 看/查验/审视】",
     "analysis_type": "构词",
     "analysis": "prospect（前景） + -ive（形容词后缀） -> 往前看有指望的、未来的 -> 未来的，预期的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "retrospective"
+    ],
+    "synonyms": [
+      "likely",
+      "potential",
+      "future"
+    ],
     "collocation": "prospective students (未来的学生/潜在生源)；prospective buyer (潜在买家)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7219,7 +7423,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【08. spec / spect / spic 看/查验/审视】",
     "analysis_type": "构词",
     "analysis": "re-（回） + spect（看） -> 方面，着眼点。",
-    "antonyms": [],
+    "antonyms": [
+      "disrespect"
+    ],
     "synonyms": [
       {
         "sense": "尊敬/敬佩",
@@ -7250,7 +7456,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（各自分开） + spect（看） + -ive -> 各自按自身角度对应的 -> 各自的，分别的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "various",
+      "several",
+      "individual",
+      "single"
+    ],
     "collocation": "respective roles (各自的角色)；go to one's respective home (各自回家)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7344,7 +7555,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "special（专门） + -ity（名词后缀） -> 专门生产的特长或产品 -> 特产。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strength",
+      "specialty",
+      "peculiarity",
+      "specialization"
+    ],
     "collocation": "local speciality (地方特产)；medical speciality (医学专科)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7441,7 +7657,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "specific（具体的） + -ation（名词后缀） -> 详细明确列出的各项指标 -> 规格，规范。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spec",
+      "stipulation"
+    ],
     "collocation": "technical specification (技术规格)；meet specifications (符合规格要求)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7475,7 +7694,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spectac-（壮观景致） + -ular（形容词后缀） -> 极其引人注目的宏大景观 -> 壮观的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dramatic",
+      "prominent",
+      "outstanding",
+      "striking"
+    ],
     "collocation": "spectacular view (壮观的景色)；spectacular success (惊人的成功)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7757,7 +7981,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tele-（远距离） + scope（看） -> 可远距离看清星空的仪器 -> 望远镜。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scope"
+    ],
     "collocation": "space telescope (太空望远镜)；Hubble Space Telescope (哈勃太空望远镜)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -7776,7 +8002,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（分开） + vid-（设想/分割） -> 经巧妙构思设计出的机械器具 -> 装置，器械；策略。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "twist",
+      "gimmick"
+    ],
     "collocation": "electronic device (电子设备)；safety device (安全装置)",
     "examLevel": "cet4+cet6",
     "freq": 1507,
@@ -8092,7 +8321,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "private",
+      "soul",
+      "mortal",
+      "person"
+    ],
     "collocation": "individual character (个性 / 单字)；individual income tax (个人所得税)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4+cet6",
@@ -8221,7 +8455,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + vis（看） -> 修订，修改。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "revision",
+      "retool"
+    ],
     "collocation": "revise for (复习功课)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4+cet6",
@@ -8243,7 +8480,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "revise（重看修正） + -ion（名词后缀） -> 修正纠错的稿件与过程 -> 修订，修改。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "revise",
+      "alteration",
+      "rewrite"
+    ],
     "collocation": "under revision (在修订中)；exam revision (考前复习)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4+cet6",
@@ -8510,7 +8751,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vis（看） + -it（走动词根） -> 走过去亲自探视看望 -> 参观，拜访。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "impose",
+      "jaw",
+      "inspect",
+      "inflict"
+    ],
     "collocation": "pay a visit to (拜访/参观…)；on a visit (在访问期间)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4+cet6",
@@ -8552,7 +8798,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vis（看） + -ual（形容词后缀） -> 属于视力感官视觉范畴的 -> 视觉的，视力的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "optical",
+      "optic",
+      "ocular",
+      "visible"
+    ],
     "collocation": "visual angle (视界 / 视角)；visual effect (视觉效果 / 视觉特效)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4+cet6",
@@ -8568,7 +8819,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + dict（判定） -> 整个人完全沉湎进去 -> 上瘾者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "nut",
+      "hook",
+      "freak",
+      "junkie"
+    ],
     "collocation": "drug addict (吸毒成瘾者)；be addicted to (沉迷于…)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -8750,7 +9006,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dict（说） + -ion + -ary（场所） -> 词典，字典。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lexicon"
+    ],
     "collocation": "English-Chinese dictionary (英汉词典)；look up in a dictionary (查词典)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -8806,7 +9064,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "indicate（指示） + -ion（名词后缀） -> 流露出来的指征暗示 -> 指示，迹象。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reading",
+      "denotation"
+    ],
     "collocation": "give clear indication of (注明)；visual indication (目测 / 可见指示)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -8872,7 +9133,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "predict（预言） + -ion（名词后缀） -> 提前说出的判断 -> 预言，预报。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "anticipation"
+    ],
     "collocation": "make a prediction (做出预测)；accurate prediction (准确预测)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -8959,8 +9222,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【11. duc / duct 引导/带领/带来】",
     "analysis_type": "构词",
     "analysis": "conduct（指挥/传导） + -or（人/物） -> 在列车或乐队中负责带领引导众人的核心人员，或传导电流的物质 -> 列车乘务员，售票员；指挥；导体。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "insulator"
+    ],
+    "synonyms": [
+      "director"
+    ],
     "collocation": "conductor material (导体材料 / 导线材料)；conductor rail (导电轨)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9099,7 +9366,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "intro-（向内） + duc（引导） -> 引进门内让彼此相识 -> 介绍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "enter",
+      "present",
+      "insert",
+      "premise"
+    ],
     "collocation": "introduce into (引进)；introduce oneself (自我介绍)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9119,7 +9391,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "introduce（介绍） + -ion（名词后缀） -> 引言介绍的过程与序文 -> 介绍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "institution",
+      "foundation",
+      "entry",
+      "presentation"
+    ],
     "collocation": "introduction of (引进 / 引入)；introduction of foreign technology (引进外国技术)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9230,7 +9507,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "manufacturer"
+    ],
     "collocation": "film producer (电影制片人)；major producer (主要生产商)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9249,7 +9528,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（向前） + duct（带出） -> 被带到人前的劳动成果 -> 产品，产物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "production",
+      "intersection",
+      "merchandise",
+      "ware"
+    ],
     "collocation": "product quality (产品质量)；product development (产品开发 / 产品发展)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9268,7 +9552,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "product（生产） + -ion（名词后缀） -> 制作加工的过程与总产量 -> 生产，制作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "product",
+      "yield",
+      "output"
+    ],
     "collocation": "production process (生产流程)；production line (生产线)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9505,7 +9793,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reduce（减少） + -tion（名词后缀） -> 缩减压低的过程与幅度 -> 减少，缩减。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "decrease",
+      "simplification",
+      "diminution"
+    ],
     "collocation": "reduction method (还原法 / 设置限制方法)；reduction process (还原过程 / 减除作业)",
     "root": "duc / duct 引导/带领/带来",
     "examLevel": "cet4+cet6",
@@ -9577,7 +9869,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "curr- / curs-（奔跑/流动） + -ent -> ① 像江河流水般正奔腾在眼前这一段水域 -> 水流，气流，电流；② 在思想文化界奔涌向前的大潮流 -> 潮流，思潮；③ 事情正处于当下向前运转的时间流中 -> 当前的，现行的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flow",
+      "stream",
+      "actual",
+      "contemporary"
+    ],
     "collocation": "current situation (现状 / 目前形势)；current status (当前状态 / 目前状况)",
     "root": "cur / curr / curs / cours 跑/流动/进程",
     "isUnexpected": true,
@@ -9600,7 +9897,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "curr-（奔跑） + -iculum（场所） -> 赛马场奔驰的整圈跑道 -> 学校全部课程，课程体系。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "program",
+      "syllabus",
+      "programme"
+    ],
     "collocation": "school curriculum (学校课程)；core curriculum (核心课程)",
     "examLevel": "cet4+cet6",
     "freq": 2077,
@@ -9618,7 +9919,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + curs（跑） + -ion（名词后缀） -> 跑到城市外面散心短跑 -> 远足，短途旅行。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expedition",
+      "outing",
+      "jaunt",
+      "digression"
+    ],
     "collocation": "temperature excursion (温度剧增 / 超温)",
     "root": "cur / curr / curs / cours 跑/流动/进程",
     "examLevel": "cet4+cet6",
@@ -9686,7 +9992,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "occur（发生） + -ence（名词后缀） -> 突然冒出来的具体偶发事件 -> 发生，出现。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "happening"
+    ],
     "collocation": "probability of occurrence (发生概率 / 事件概率)",
     "root": "cur / curr / curs / cours 跑/流动/进程",
     "examLevel": "cet4+cet6",
@@ -9702,7 +10010,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + cur（跑） -> 同样的事情再次跑回来重现 -> 再发生，重现。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "repeat",
+      "resort"
+    ],
     "collocation": "recur frequently (频繁重现)；problem recurs (问题再次出现)",
     "root": "cur / curr / curs / cours 跑/流动/进程",
     "examLevel": "cet4+cet6",
@@ -9725,7 +10036,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gend- / gen-（出生类别） -> 天生生理划分的男女分类 -> 性别。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sex",
+      "sexuality"
+    ],
     "collocation": "gender equality (性别平等)；gender gap (性别差异)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -9751,7 +10065,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "universal",
+      "cosmopolitan",
+      "worldwide",
+      "ecumenical"
+    ],
     "collocation": "general manager (总经理)；general situation (概况 / 一般状况)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -9769,8 +10088,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【13. gen / gener / gent 出生/产生/种类/高贵】",
     "analysis_type": "构词",
     "analysis": "general（普遍的） + -ly（副词后缀） -> 就整体而言 -> 一般地，通常。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "specifically"
+    ],
+    "synonyms": [
+      "mostly",
+      "loosely",
+      "broadly"
+    ],
     "collocation": "generally speaking (一般而言)；generally accepted accounting principles (公认会计原则)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -9868,7 +10193,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "generate（产生） + -ion（名词后缀） -> 同期生育出生的一代人 -> 一代，一代人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "propagation",
+      "multiplication",
+      "genesis"
+    ],
     "collocation": "generation mechanism (产生机制)；generation gap (代沟)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -9888,7 +10217,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "generate（产生） + -or（设备） -> 发电机。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "source",
+      "author"
+    ],
     "collocation": "generator set (发电机组)；generator excitation (发电机励磁)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -9950,7 +10282,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gen-（出生） + -etic（形容词后缀） -> 关于生命起源与遗传因子的 -> 遗传学的，基因的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "familial",
+      "transmitted",
+      "inherited",
+      "hereditary"
+    ],
     "collocation": "genetic engineering (基因工程)；genetic factors (遗传因素)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -9969,7 +10306,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gen-（天生） + -ius -> 受上天恩赐生来就具备的神级天赋 -> 天才，天赋。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wonder",
+      "champion",
+      "sensation",
+      "adept"
+    ],
     "collocation": "genius loci (一个地方的风气或特色)；universal genius (宇宙级天才 / 全能之才)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -10044,7 +10386,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + vent（来临） -> 来临，到来。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "coming"
+    ],
     "collocation": "with the advent of (随着…的到来)；advent of the internet (互联网的兴起)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10060,7 +10404,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（ad- 朝向） + ven-（来） + -ue（名词后缀） -> 供人车前来进出、两侧植树的宽阔通道 -> 大街，林荫大道；途径。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "boulevard"
+    ],
     "collocation": "avenue of stars (星光大道)；avenue to success (成功之道)",
     "examLevel": "cet4+cet6",
     "freq": 5320,
@@ -10155,7 +10501,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + vent-（来） + -ion（名词后缀） -> 大会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rule",
+      "pattern",
+      "normal",
+      "formula"
+    ],
     "collocation": "convention center (会议中心 / 会展中心)；international convention (国际惯例 / 国际公约)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10308,7 +10659,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（向外） + ven- / venire（前来/发生） -> 历史长河中突然从暗处显露破局而出的重大历史事变，体育借指比赛项目 -> 事件，重大事件；比赛项目；结果结局。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "case",
+      "issue",
+      "result",
+      "effect"
+    ],
     "collocation": "event handler (事件句柄 / 事件处理程序)；event log (事件日志 / 事件记录)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10379,7 +10735,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "eventual（最终的） + -ly（副词后缀） -> 最终，终于。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "finally"
+    ],
     "collocation": "eventually succeed (最终成功)；eventually realize (最终意识到)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10448,7 +10806,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "invent（发明） + -ion（名词后缀） -> 发明，创造。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "design",
+      "innovation",
+      "conception"
+    ],
     "collocation": "scientific invention (科学发明)；make an invention (进行发明创造)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10470,7 +10832,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "invent（发明） + -or（人） -> 发明家，创造者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "discoverer"
+    ],
     "collocation": "great inventor (伟大的发明家)；original inventor (原始发明人)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10570,7 +10934,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "prevent（预防） + -ion（名词后缀） -> 预防，防止。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bar"
+    ],
     "collocation": "disease prevention (疾病预防)；crime prevention (预防犯罪)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -10859,7 +11225,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + vert-（转动） + -ise（使动后缀） -> 做广告，宣传。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "push",
+      "promote",
+      "publicize",
+      "publicise"
+    ],
     "collocation": "advertise a product (为产品做广告)；advertise for staff (登广告招聘员工)",
     "examLevel": "cet4+cet6",
     "freq": 5124,
@@ -10879,7 +11250,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "convert（转变） + -ion（名词后缀） -> 转变，转换。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "transition",
+      "rebirth",
+      "changeover"
+    ],
     "collocation": "conversion rate (汇率 / 折合率)；conversion efficiency (换能效率)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -11030,7 +11405,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "diverse（多样的） + -ity（名词后缀） -> 多样性，差异。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "variety"
+    ],
     "collocation": "cultural diversity (文化多样性)；embrace diversity (拥抱多元化)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4",
@@ -11280,7 +11657,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vers-（转动） + -ion（名词后缀） -> 版本。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reading",
+      "interpretation",
+      "variation",
+      "edition"
+    ],
     "collocation": "version control (版本控制)；version number (版本号)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -11669,7 +12051,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "infra-（在下方） + structure（结构） -> 基础设施，公共设施。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "base"
+    ],
     "collocation": "public infrastructure (公共基础设施)；build infrastructure (建设基础设施)",
     "examLevel": "cet4+cet6",
     "freq": 3613
@@ -11881,7 +12265,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "struct-（建造） + -ure（名词后缀） -> 结构。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "construction"
+    ],
     "collocation": "social structure (社会结构)；sentence structure (句子结构)",
     "root": "stru / struct 建造/构筑/堆叠",
     "examLevel": "cet4+cet6",
@@ -11951,7 +12337,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "coincide（同时发生） + -ence（名词后缀） -> 巧合，一致。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "conjunction",
+      "concurrence",
+      "happenstance"
+    ],
     "collocation": "by coincidence (巧合地)；pure coincidence (纯属巧合)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -12055,7 +12445,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【17. cid / cis 切/割/杀/断】",
     "analysis_type": "构词",
     "analysis": "decide（决定） + -ion（名词后缀） -> 决定，决心。",
-    "antonyms": [],
+    "antonyms": [
+      "indecision"
+    ],
     "synonyms": [
       {
         "sense": "判决/裁决",
@@ -12137,7 +12529,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（在内） + cid-（掉落） + -ent（名词） -> 事件，事变。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "secondary",
+      "peripheral"
+    ],
     "collocation": "incident angle (入射角)；incident light (入射光)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -12158,7 +12553,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【17. cid / cis 切/割/杀/断】",
     "analysis_type": "构词",
     "analysis": "pre-（预先） + cis-（切割） -> 精确的，准确的。",
-    "antonyms": [],
+    "antonyms": [
+      "imprecise"
+    ],
     "synonyms": [
       {
         "sense": "精确/严密",
@@ -12422,7 +12819,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "complete（完全的） + -ly（副词后缀） -> 完全地，十分地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "whole",
+      "altogether",
+      "wholly",
+      "right"
+    ],
     "collocation": "completely agree (完全同意)；completely different (截然不同)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -12438,7 +12840,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "complete（完成） + -ion（名词后缀） -> 完成，结束。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "culmination",
+      "closing"
+    ],
     "collocation": "upon completion (完成后)；successful completion (圆满完成)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -12513,8 +12918,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "ple- / plen-（充满）同源 -> 注入实体直至内部饱满无空隙 -> 装满，盛满；满足。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "empty"
+    ],
+    "synonyms": [
+      "occupy",
+      "satisfy",
+      "fulfill",
+      "fulfil"
+    ],
     "collocation": "fill in (填写 / 填充)；fill out (填写 / 变丰满)",
     "examLevel": "cet4+cet6",
     "freq": 686,
@@ -12623,7 +13035,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "entire",
+      "wide",
+      "total",
+      "broad"
+    ],
     "collocation": "full of oneself (骄傲 / 臭美)；full of (装满 / 全神贯注于…的)",
     "examLevel": "cet4+cet6",
     "freq": 503,
@@ -12719,7 +13136,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "implement（贯彻落实） + -ation（名词后缀） -> 贯彻，执行。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "execution"
+    ],
     "collocation": "effective implementation (有效执行)；policy implementation (政策落实)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4",
@@ -12782,7 +13201,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "plen-（充满） + -ty（名词后缀） -> 告别匮乏的充盈状态 -> 充足，大量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deal",
+      "sight",
+      "mass",
+      "pot"
+    ],
     "collocation": "plenty of (大量 / 很多)；plenty of time (大量时间)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -12820,7 +13244,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "accessory",
+      "affix",
+      "append",
+      "supplementation"
+    ],
     "collocation": "dietary supplement (食品强化剂 / 食物的补充)；nutritional supplement (营养补充品 / 营养增补剂)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -12924,7 +13353,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "assess（评估） + -ment（名词后缀） -> 评估，评定。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "appraisal",
+      "judgement",
+      "judgment"
+    ],
     "collocation": "risk assessment (风险评估)；objective assessment (客观评价)",
     "examLevel": "cet4+cet6",
     "freq": 1552,
@@ -12942,7 +13375,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pot-（有力量/主人） + sess（坐镇） -> 以主人的身份牢牢坐镇掌控某物 -> 拥有，占有。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "own",
+      "feature"
+    ],
     "collocation": "possess someone of something (使某人拥有某物)；possess of (拥有 / 占有)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -12963,7 +13399,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "possess（拥有） + -ion（名词后缀） -> 拥有。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ownership",
+      "willpower"
+    ],
     "collocation": "in possession of something (拥有某物)；in possession (占有 / 持有)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -12982,7 +13421,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在前） + sid-（坐） + -ent（人） -> 总统。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "chair",
+      "chairperson"
+    ],
     "collocation": "president office (校长办公室)；senior vice president (高级副总裁)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -13006,7 +13448,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + sid-（坐下） -> 居住，定居。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rest",
+      "occupy",
+      "repose",
+      "shack"
+    ],
     "collocation": "reside in (居住在…)；reside abroad (居住在国外)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -13030,7 +13477,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reside（定居） + -ence（名词后缀） -> 居住。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hall",
+      "mansion",
+      "residency",
+      "abode"
+    ],
     "collocation": "residence time (停留时间 / 逗留时间)；residence permit (居留证)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -13051,7 +13503,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reside（定居） + -ent（人） -> 居民；定居的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "occupant",
+      "occupier"
+    ],
     "collocation": "local resident (当地居民)；permanent resident (永久居民)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -13091,7 +13546,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sess-（坐下） + -ion（名词后缀） -> 会议。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sitting"
+    ],
     "collocation": "session key (会话密钥 / 对话关键码)；session manager (会话管理器 / 对话管理员)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -13188,7 +13645,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "settle（定居） + -ment（名词后缀） -> 解决，协议。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "resolution",
+      "colony",
+      "village",
+      "closure"
+    ],
     "collocation": "settlement observation (沉降观测)；settlement account (结算账户 / 往来账户)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -13469,7 +13931,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "prompt",
+      "motivate",
+      "impel",
+      "move"
+    ],
     "collocation": "propel forward (向前推进)；jet-propelled (喷气推进的)",
     "examLevel": "cet4+cet6",
     "freq": 6618,
@@ -13492,7 +13959,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pell- / puls-（推挤/跳动驱动） -> 心脏有规律收缩向血管壁强劲泵血所激起的节律性搏动 -> 脉搏，节拍；脉冲；搏动，跳动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "beat",
+      "impulse",
+      "heartbeat",
+      "throb"
+    ],
     "collocation": "pulse width (脉冲宽度 / 脉冲持续时间)；pulse generator (脉冲发生器)",
     "examLevel": "cet4+cet6",
     "freq": 4331,
@@ -13539,7 +14011,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "drive",
+      "disgust",
+      "revolt",
+      "repulse"
+    ],
     "collocation": "repel an attack (击退进攻)；repel insects (驱虫)",
     "root": "pel / puls / peal 推/驱使/搏动",
     "examLevel": "cet4+cet6",
@@ -13601,7 +14078,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（向外） + vok-（呼唤） -> 唤起，引起（回忆）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "raise",
+      "fire",
+      "stir",
+      "provoke"
+    ],
     "collocation": "evoke memories (唤起回忆)；evoke sympathy (引起同情)",
     "root": "voc / vok / voice 声音/呼唤/主张",
     "examLevel": "cet4+cet6",
@@ -13690,7 +14172,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（收回） + vok-（呼唤） -> 吊销执照或废除特权 -> 撤销，废除。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lift",
+      "reverse",
+      "repeal",
+      "overturn"
+    ],
     "collocation": "revoke a license (吊销执照)；revoke a decision (撤销决定)",
     "root": "voc / vok / voice 声音/呼唤/主张",
     "examLevel": "cet4",
@@ -13706,7 +14193,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vocabul-（词/名称，源自拉丁语 vocabulum） + -ary（总集） -> 一个人或一门语言所掌握的所有词语集合 -> 词汇，词汇量；词表。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lexicon"
+    ],
     "collocation": "expand one's vocabulary (扩大词汇量)；core vocabulary (核心词汇)",
     "examLevel": "cet4+cet6",
     "freq": 5564
@@ -13720,8 +14209,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【21. voc / vok / voice 声音/呼唤/主张】",
     "analysis_type": "构词",
     "analysis": "voc-（声音） + -al（形容词后缀） -> 敢于公开大声发声抗议的 -> 直言不讳的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "instrumental"
+    ],
+    "synonyms": [
+      "song",
+      "outspoken",
+      "loud",
+      "communicative"
+    ],
     "collocation": "vocal music (声乐)；be vocal about (直言不讳地表达…)",
     "root": "voc / vok / voice 声音/呼唤/主张",
     "examLevel": "cet4+cet6",
@@ -13737,7 +14233,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "voc-（呼唤） + -ation（名词后缀） -> 天职，使命感。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "career",
+      "calling"
+    ],
     "collocation": "find one's true vocation (找到真正的天职)；sense of vocation (使命感)",
     "root": "voc / vok / voice 声音/呼唤/主张",
     "examLevel": "cet4+cet6",
@@ -13756,7 +14255,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + spir-（呼吸） -> 渴望，有志于（to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "aim"
+    ],
     "collocation": "aspire to be (渴望成为…)；aspire to greatness (立志追求卓越)",
     "root": "spir / spirit 呼吸/精神/渴望",
     "examLevel": "cet4+cet6",
@@ -13776,7 +14277,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + spir-（呼出） -> 证件合同期限届满 -> 期满，失效。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exit",
+      "choke",
+      "perish",
+      "die"
+    ],
     "collocation": "expire soon (即将到期)；passport expires (护照过期)",
     "root": "spir / spirit 呼吸/精神/渴望",
     "examLevel": "cet4+cet6",
@@ -13798,7 +14304,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内） + spir-（呼吸） + -ation（名词后缀） -> 灵感，鼓舞。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "aspiration",
+      "intake",
+      "stirring",
+      "inhalation"
+    ],
     "collocation": "draw inspiration from (从…中汲取灵感)；source of inspiration (灵感源泉)",
     "root": "spir / spirit 呼吸/精神/渴望",
     "examLevel": "cet4+cet6",
@@ -13907,7 +14418,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spir-（呼吸/生命气息） -> 支撑肉身存续不可或缺的呼吸元气，引申指神采奕奕的内心精神、勇气或烈酒 -> 精神，心灵；勇气，魄力；烈酒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "look",
+      "heart",
+      "tone",
+      "intent"
+    ],
     "collocation": "team spirit (团队精神)；in high spirits (情绪高涨)",
     "root": "spir / spirit 呼吸/精神/渴望",
     "examLevel": "cet4+cet6",
@@ -13926,7 +14442,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spirit（精神） + -ual（形容词后缀） -> 精神的，心灵的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "religious",
+      "ghostly",
+      "spectral",
+      "unearthly"
+    ],
     "collocation": "spiritual life (精神生活)；spiritual support (精神支柱)",
     "root": "spir / spirit 呼吸/精神/渴望",
     "examLevel": "cet4+cet6",
@@ -14040,8 +14561,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【23. fer / phor 运载/带来/承受】",
     "analysis_type": "构词",
     "analysis": "differ（相异） + -ence（名词后缀） -> 差别，差异。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "sameness"
+    ],
+    "synonyms": [
+      "conflict",
+      "dispute",
+      "departure",
+      "deviation"
+    ],
     "collocation": "difference in (在…方面的差别)；difference from (与…不同)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14168,7 +14696,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "neutral",
+      "deaf",
+      "inert",
+      "unbiased"
+    ],
     "collocation": "be indifferent to (对…漠不关心)；indifferent attitude (冷漠的态度)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14288,7 +14821,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "prefer（偏好） + -ence（名词后缀） -> 偏爱，优先选择。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "taste",
+      "orientation",
+      "penchant",
+      "predilection"
+    ],
     "collocation": "preference for (偏爱…)；preference to sth (优先)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14308,7 +14846,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + fer（带来） -> 谈及，涉及。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "concern",
+      "relate",
+      "touch",
+      "cite"
+    ],
     "collocation": "refer to as (把…称作…)；refer a friend (介绍朋友 / 引见朋友)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14335,7 +14878,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "refer（提交仲裁） + -ee（受托人） -> 裁判员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reader",
+      "reviewer",
+      "umpire",
+      "ref"
+    ],
     "collocation": "football referee (足球裁判)；act as a referee (担任裁判)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14354,7 +14902,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "refer（参考） + -ence（名词后缀） -> 参考，查阅。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "source",
+      "character",
+      "address",
+      "credit"
+    ],
     "collocation": "reference value (参考值 / 标准值)；reference service (咨询服务 / 查阅服务)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14374,7 +14927,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【23. fer / phor 运载/带来/承受】",
     "analysis_type": "构词",
     "analysis": "sub-（从下方） + fer（承载） -> 受苦，遭受。",
-    "antonyms": [],
+    "antonyms": [
+      "enjoy"
+    ],
     "synonyms": [
       {
         "sense": "承受/忍受",
@@ -14421,7 +14976,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越） + fer（运送） -> 转移，调动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "change",
+      "remove",
+      "shift",
+      "transportation"
+    ],
     "collocation": "transfer from (从…调动)；transfer coefficient (传送系数 / 转移系数)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -14604,7 +15164,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（彻底） + serv-（服务） -> 应受，值得。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "merit"
+    ],
     "collocation": "deserve praise (值得表扬)；deserve attention (值得关注)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4+cet6",
@@ -14626,7 +15188,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "observe（观察） + -ation（名词后缀） -> 观察，观测。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "notice",
+      "reflection",
+      "reflexion",
+      "observance"
+    ],
     "collocation": "observation system (观测系统)；observation method (观察法)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4+cet6",
@@ -14877,7 +15444,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reserve（保留） + -ation（名词后缀） -> 预订。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reserve",
+      "qualification",
+      "booking"
+    ],
     "collocation": "make a reservation (预订房间/座位)；without reservation (毫无保留地)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4+cet6",
@@ -14899,7 +15470,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + serv-（保存） -> 留存于身后以备关键时刻启用 -> 保留，预订。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "allow",
+      "appropriate",
+      "reservation"
+    ],
     "collocation": "reserve for (为…而保留)；reserve currency (储备货币)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4+cet6",
@@ -14925,7 +15501,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + serv-（保存守护） + -oir（场所） -> 水库，蓄水池。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "source"
+    ],
     "collocation": "water reservoir (水库)；reservoir of knowledge (知识宝库)",
     "examLevel": "cet4+cet6",
     "freq": 5907
@@ -14940,7 +15518,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁动词 servire（充当奴仆） -> 服务，伺候。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "service",
+      "process",
+      "answer",
+      "attend"
+    ],
     "collocation": "serve the public (服务公众)；serve as (充当/担任…)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4+cet6",
@@ -14960,8 +15543,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【24. serv / serf 保留/服务/守候】",
     "analysis_type": "构词",
     "analysis": "serve（服务） + -ice（名词后缀） -> 服务。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disservice"
+    ],
+    "synonyms": [
+      "serve",
+      "overhaul",
+      "avail",
+      "help"
+    ],
     "collocation": "customer service (客户服务)；public service (公共服务)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4+cet6",
@@ -15118,7 +15708,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 formatus（塑造成型的） -> 版式，格式。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "arrange"
+    ],
     "collocation": "file format (文件格式)；standard format (标准格式)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -15137,7 +15729,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "form（形成） + -ation（名词后缀） -> 形成，构成。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "organization",
+      "establishment",
+      "constitution",
+      "organisation"
+    ],
     "collocation": "formation of image (成像 / 地层成象)；formation damage (地层损害 / 油层损害)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -15156,7 +15753,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "form-（形式） + -ula（指小后缀） -> 公式，方程式。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rule",
+      "pattern",
+      "normal",
+      "expression"
+    ],
     "collocation": "formula one (一级方程式赛车)；empirical formula (经验式 / 实验式)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -15269,7 +15871,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "perform（表现） + -ance（名词后缀） -> 表现，性能。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "operation",
+      "execution",
+      "functioning"
+    ],
     "collocation": "performance evaluation (性能评估 / 性能赋值)；performance management (绩效管理)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -15288,7 +15894,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（重新） + form（塑造形式） -> 改革，革新。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reclaim",
+      "rectify",
+      "regenerate"
+    ],
     "collocation": "reform and opening-up (改革开放)；reform measures (改革措施)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -15394,7 +16004,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "transform（蜕变） + -ation（名词后缀） -> 彻底改变，转变。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shift",
+      "translation"
+    ],
     "collocation": "transformation process (转换过程 / 转换程序)；transformation matrix (变换矩阵 / 转换矩阵)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -15463,8 +16076,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【26. fin / termin 界限/限制/结束/精细】",
     "analysis_type": "构词",
     "analysis": "con-（加强） + fin-（边界） -> 严格围圈在边界范围内 -> 限制。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "free"
+    ],
+    "synonyms": [
+      "hold",
+      "limit",
+      "restrict",
+      "restrain"
+    ],
     "collocation": "confine to (限制在…)；be confined to bed (卧床不起)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4+cet6",
@@ -15596,7 +16216,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "definite（明确的） + -ly（副词后缀） -> 明确地，必定地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "decidedly",
+      "emphatically",
+      "unquestionably"
+    ],
     "collocation": "definitely worth it (绝对值得一试)；definitely not (绝对不是)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4+cet6",
@@ -15689,7 +16313,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "final（最终的） + -ly（副词后缀） -> 最终，终于。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "last",
+      "eventually",
+      "ultimately",
+      "lastly"
+    ],
     "collocation": "finally arrive (最终到达)；finally succeed (终于成功)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4+cet6",
@@ -15746,7 +16375,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "finance（金融） + -ial（形容词后缀） -> 财政的，金融的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fiscal"
+    ],
     "collocation": "financial crisis (金融危机 / 财政危机)；financial management (财务管理 / 金融管理)",
     "examLevel": "cet4+cet6",
     "freq": 827,
@@ -15807,8 +16438,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【26. fin / termin 界限/限制/结束/精细】",
     "analysis_type": "构词",
     "analysis": "in-（无） + fin-（界限） + -ite（形容词后缀） -> 无限的，无穷的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "finite"
+    ],
+    "synonyms": [
+      "space",
+      "innumerable",
+      "countless",
+      "myriad"
+    ],
     "collocation": "infinite loop (无限循环)；infinite space (无限空间)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4+cet6",
@@ -15876,7 +16514,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（向下） + scribe（书写） -> 描述，形容。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "report",
+      "draw",
+      "identify"
+    ],
     "collocation": "describe with (用…描述)；describe as (描述为)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -15919,7 +16562,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内） + scribe（刻写） -> 雕刻，题写。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "raise",
+      "enter",
+      "code",
+      "recruit"
+    ],
     "collocation": "inscribe a name (刻上名字)；inscribe on stone (刻在石头上)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -16010,7 +16658,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 scriptum（由 scribere 书写出来的文字底稿） -> 演员或主持照着念诵执行的文字底本 -> 剧本，脚本；手迹。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "handwriting",
+      "hand",
+      "book"
+    ],
     "collocation": "movie script (电影剧本)；handwritten script (手写字体)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -16029,7 +16681,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方） + scribe（签字书写） -> 订阅，订购（to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "support",
+      "sign",
+      "pledge"
+    ],
     "collocation": "subscribe to a magazine (订阅杂志)；subscribe to a view (赞同某种观点)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -16225,7 +16881,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "non-（无） + sense（意义） -> 胡说，废话。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bunk",
+      "frill",
+      "nonsensical",
+      "meaningless"
+    ],
     "collocation": "talk nonsense (胡说八道)；complete nonsense (一派胡言)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -16240,8 +16901,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【28.2 es / ess / sent 存在/本质】",
     "analysis_type": "构词",
     "analysis": "pre-（在面前） + sent-（存在） -> 站在众人面前捧出呈现 -> 出席的，在场的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "absent",
+      "future"
+    ],
+    "synonyms": [
+      "represent",
+      "stage",
+      "introduce",
+      "deliver"
+    ],
     "collocation": "at present (目前/现在)；be present at (出席/在场)",
     "root": "es / ess / sent 存在/本质",
     "isUnexpected": true,
@@ -16267,7 +16936,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + present（呈现在前） -> 代为表达 -> 代表。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "present",
+      "stage",
+      "act",
+      "defend"
+    ],
     "collocation": "represent something to oneself (想像出某事物)；represent for (代表 / 象征)",
     "root": "es / ess / sent 存在/本质",
     "examLevel": "cet4+cet6",
@@ -16287,7 +16961,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "represent（代表） + -ative（人） -> 代表；典型的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "voice",
+      "instance",
+      "illustration",
+      "interpreter"
+    ],
     "collocation": "representative of (表示 / 代表…的)；representative office (代表机构 / 办事处)",
     "root": "es / ess / sent 存在/本质",
     "examLevel": "cet4+cet6",
@@ -16316,7 +16995,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "begrudge"
+    ],
     "collocation": "deeply resent (深感愤恨)；resent being treated unfairly (对受到不公对待感到愤慨)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -16341,7 +17022,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "resent（怨恨） + -ment（名词后缀） -> 愤恨，怨气。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bitterness",
+      "gall",
+      "rancor",
+      "rancour"
+    ],
     "collocation": "harbor resentment (心怀怨恨)；public resentment (公众怨气)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -16360,7 +17046,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁动词 sentire（感知） -> 气味，香味。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "odor",
+      "odour",
+      "perfume",
+      "fragrance"
+    ],
     "collocation": "sweet scent (芬芳气味)；follow the scent (追踪线索)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -16539,7 +17230,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sent-（情感） + -i- + -ment（名词后缀） -> 情感，情绪。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "view",
+      "thought",
+      "opinion",
+      "persuasion"
+    ],
     "collocation": "public sentiment (公众情绪/民意)；express sentiment (表达情感)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -16558,7 +17254,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blue（蓝色） + print（晒印印刷） -> 宏伟规划蓝图 -> 蓝图，设计图。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "design",
+      "pattern",
+      "draft"
+    ],
     "collocation": "draw a blueprint (绘制蓝图)；economic blueprint (经济蓝图)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4",
@@ -16574,7 +17274,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + press（按压） -> 从四周向内施力聚拢 -> 压紧，压缩。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "press",
+      "contract",
+      "squeeze",
+      "compact"
+    ],
     "collocation": "hot compress (热敷法)；cold compress (冷敷法 / 冷敷布)",
     "examLevel": "cet4+cet6",
     "freq": 9510,
@@ -16682,7 +17387,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【29. press / print 压/按/挤压/印刷】",
     "analysis_type": "构词",
     "analysis": "ex-（向外） + press-（挤压/压榨） -> ① 像挤压葡萄汁液一样，把内心隐秘的情感、思想压榨外化为言语符号 -> 表达，表示；② 压模印制、一清二楚无模糊余地的指令 -> 明确清晰的；③ 特意压榨时间、直达不作停留的超快交通专线 -> 特快列车，快递；特快的。",
-    "antonyms": [],
+    "antonyms": [
+      "local"
+    ],
     "synonyms": [
       {
         "sense": "表达/抒发",
@@ -16724,7 +17431,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "express（表达） + -ion（名词后缀） -> 表达，表情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "look",
+      "aspect",
+      "construction",
+      "reflection"
+    ],
     "collocation": "expression vector (表达载体)；gene expression (基因表达 / 基因表现)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -16759,7 +17471,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "im-（进入） + press（压印） -> 给…深刻印象。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "affect",
+      "strike",
+      "print",
+      "move"
+    ],
     "collocation": "impress on (给…留下印象)；impress upon (使牢记 / 给…留下印象)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -16785,7 +17502,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "impress（留下印记） + -ion（名词后缀） -> 印象，感想。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "effect",
+      "opinion",
+      "belief",
+      "notion"
+    ],
     "collocation": "impression of (有…样的印象 / 对…的印象)；impression on (对…的印象)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -16804,8 +17526,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【29. press / print 压/按/挤压/印刷】",
     "analysis_type": "构词",
     "analysis": "impress（留下印象） + -ive（形容词后缀） -> 令人钦佩的，深刻的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unimpressive"
+    ],
+    "synonyms": [
+      "telling",
+      "effective",
+      "proud",
+      "signal"
+    ],
     "collocation": "impressive achievement (令人印象深刻的成就)；visually impressive (视觉效果震撼的)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -16883,7 +17612,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁动词 premere（挤压） -> 压，按。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "campaign",
+      "fight",
+      "push",
+      "pressure"
+    ],
     "collocation": "press down (压)；press in (压入)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -16963,7 +17697,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "press（按压）的派生词 -> 涂墨模版用力下压留下印记 -> 打印，印刷；印迹。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "publish",
+      "mark",
+      "impress"
+    ],
     "collocation": "print out (印出)；print media (平面媒体 / 印刷媒体)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4",
@@ -16989,7 +17727,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + press（挤压） -> 抑制，压抑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reduce",
+      "suppress",
+      "stifle",
+      "strangle"
+    ],
     "collocation": "repress emotions (压抑情绪)；repress a rebellion (镇压叛乱)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -17115,7 +17858,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "apology（道歉） + -ize（动词后缀） -> 道歉，认错。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "excuse",
+      "rationalize",
+      "rationalise"
+    ],
     "collocation": "apologize for (道歉)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -17134,7 +17881,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "apo-（离开） + log-（说话） -> 道歉，认错。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "excuse"
+    ],
     "collocation": "make an apology (道歉)；owe sb. an apology (向某人道歉)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -17156,7 +17905,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bio-（生命） + -logy（学科） -> 生物学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "biota"
+    ],
     "collocation": "molecular biology (分子生物学)；cell biology (细胞学 / 细胞生物学)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4",
@@ -17176,7 +17927,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cata-（向下） + log-（挑选） -> 目录；编入目录。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catalog"
+    ],
     "collocation": "library catalogue (图书馆目录)；product catalogue (产品目录)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -17192,7 +17945,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dia-（在两者之间） + log-（说话） -> 对话，交流。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "negotiation"
+    ],
     "collocation": "open dialogue (坦诚对话)；engage in dialogue (开展对话)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -17238,7 +17993,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "consistent",
+      "legitimate",
+      "coherent",
+      "lucid"
+    ],
     "collocation": "logical analysis (逻辑分析)；logical thinking (逻辑思维 / 逻辑思考)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -17354,7 +18114,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "swamp",
+      "overflow",
+      "torrent",
+      "inundate"
+    ],
     "collocation": "flood in (涌入 / 大量地涌到)；flood control (防洪 / 洪水控制)",
     "examLevel": "cet4+cet6",
     "freq": 3582,
@@ -17456,7 +18221,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "flu-（流动） + -ency（名词后缀） -> 流利，流畅。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "eloquence",
+      "smoothness"
+    ],
     "collocation": "achieve fluency (达到流利程度)；language fluency (语言流畅度)",
     "root": "flu / flux / fluid 流/流动/溢出",
     "examLevel": "cet4",
@@ -17547,7 +18315,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拟声/古动词 -> 水流猛烈奔涌冲刷马桶污秽 -> 脸红。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "even",
+      "level",
+      "charge",
+      "flower"
+    ],
     "collocation": "flush with (由于…而脸红 / 因…而兴奋)；flush out (冲掉 / 排出)",
     "root": "flu / flux / fluid 流/流动/溢出",
     "examLevel": "cet4+cet6",
@@ -17600,7 +18373,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "influence（影响力） + -tial（形容词后缀） -> 有很大影响力的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "important",
+      "powerful",
+      "potent",
+      "prestigious"
+    ],
     "collocation": "influential figure (有影响力的人物)；highly influential (极具影响力的)",
     "root": "flu / flux / fluid 流/流动/溢出",
     "examLevel": "cet4+cet6",
@@ -17619,7 +18397,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自意大利语 influenza（流注） -> 流感。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flu"
+    ],
     "collocation": "catch influenza (感染流感)；influenza vaccine (流感疫苗)",
     "root": "flu / flux / fluid 流/流动/溢出",
     "examLevel": "cet4",
@@ -17635,7 +18415,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *sreu-（流动） -> 奔流不息的自然水体 -> 小溪，川流；流出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "current",
+      "pour",
+      "flow",
+      "swarm"
+    ],
     "collocation": "mountain stream (山间小溪)；steady stream of (源源不断的…)",
     "root": "flu / flux / fluid 流/流动/溢出",
     "examLevel": "cet4+cet6",
@@ -17676,7 +18461,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "last",
+      "finish",
+      "shut",
+      "conclusion"
+    ],
     "collocation": "close at hand (就在眼前 / 在附近)；close to home (触到痛处 / 说得太露骨)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -17701,7 +18491,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "close（关闭） + -et（指小后缀） -> 壁橱，储藏室。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "press",
+      "wardrobe",
+      "cupboard",
+      "loo"
+    ],
     "collocation": "walk-in closet (步入式衣帽间)；clean out the closet (清理壁橱)",
     "root": "clud / clus / clos 关闭/封锁",
     "examLevel": "cet4+cet6",
@@ -17780,7 +18575,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "conclude（结项断定） + -ion（名词后缀） -> 结论，推论。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "last",
+      "decision",
+      "close",
+      "finish"
+    ],
     "collocation": "in conclusion (总之 / 最后)；draw a conclusion (得出结论 / 作结论)",
     "root": "clud / clus / clos 关闭/封锁",
     "examLevel": "cet4+cet6",
@@ -18132,7 +18932,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "depend（依赖） + -ant（人） -> 受赡养者，受抚养家属。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dependent",
+      "qualified",
+      "hooked",
+      "conditional"
+    ],
     "collocation": "financial dependant (受赡养的亲属)；claim a dependant (申报受抚养人)",
     "root": "pend / pens 悬挂/称重/付出/依赖",
     "examLevel": "cet4+cet6",
@@ -18166,7 +18971,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "subject",
+      "subordinate",
+      "dependant",
+      "qualified"
+    ],
     "collocation": "dependent on (依赖于 / 依靠)；dependent variable (因变量 / 他变数)",
     "root": "pend / pens 悬挂/称重/付出/依赖",
     "examLevel": "cet4+cet6",
@@ -18311,7 +19121,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "expend（耗费） + -sive（形容词后缀） -> 昂贵的，花钱多的。",
-    "antonyms": [],
+    "antonyms": [
+      "cheap"
+    ],
     "synonyms": [
       {
         "sense": "昂贵/高价",
@@ -18408,7 +19220,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "main",
+      "autonomous",
+      "sovereign",
+      "freelance"
+    ],
     "collocation": "independent of (不依赖…的 / 不受…支配的)；independent director (独立董事)",
     "root": "pend / pens 悬挂/称重/付出/依赖",
     "examLevel": "cet4+cet6",
@@ -18502,7 +19319,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "suspend（悬吊） + -ion（名词后缀） -> 暂停，中止。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "pause",
+      "interruption",
+      "hanging"
+    ],
     "collocation": "suspension bridge (悬索桥)；temporary suspension (暂时中止)",
     "root": "pend / pens 悬挂/称重/付出/依赖",
     "examLevel": "cet4+cet6",
@@ -18564,7 +19386,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【34. claim / clam 呼喊/声称】",
     "analysis_type": "构词",
     "analysis": "clam-（大声呼喊） -> 当众大声主张自身权益 -> 声称，主张。",
-    "antonyms": [],
+    "antonyms": [
+      "forfeit"
+    ],
     "synonyms": [
       {
         "sense": "要求/请求",
@@ -18677,7 +19501,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + claim（呼喊） -> 呼喊，惊叫。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "proclaim",
+      "outcry",
+      "cry",
+      "shout"
+    ],
     "collocation": "exclaim in surprise (惊讶地喊出声)；exclaim loudly (大声呼喊)",
     "root": "claim / clam 呼喊/声称",
     "examLevel": "cet4+cet6",
@@ -18756,7 +19585,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "reform",
+      "recover",
+      "tame",
+      "rectify"
+    ],
     "collocation": "reclaim land (开垦土地)；reclaim one's rights (收回权利)",
     "root": "claim / clam 呼喊/声称",
     "examLevel": "cet4+cet6",
@@ -18859,7 +19693,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（解开） + sign（签字盖印） -> 不得不听任命运安排 -> 辞职。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "release",
+      "quit",
+      "submit",
+      "reconcile"
+    ],
     "collocation": "resign from (辞职)",
     "root": "sign / signi 标记/信号/迹象",
     "examLevel": "cet4+cet6",
@@ -18882,7 +19721,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sec- / signum（切割刻下的识别记号） -> 刻在木石表面传达特定军令或权属的标志符号，引申指病情前兆或签署契约 -> 迹象，征兆；标记标牌；手势；签名签署。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "contract",
+      "mark",
+      "bless",
+      "mansion"
+    ],
     "collocation": "sign up (签约雇用 / 签约参加)；sign on (开始广播 / 签约雇用)",
     "root": "sign / signi 标记/信号/迹象",
     "isUnexpected": true,
@@ -18911,7 +19755,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sign-（记号） + -al（名词） -> 信号，暗号。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "point",
+      "indicate",
+      "signalling",
+      "bespeak"
+    ],
     "collocation": "signal to noise ratio (信噪比 / 信号噪声比)；signal processing (信号处理)",
     "root": "sign / signi 标记/信号/迹象",
     "examLevel": "cet4+cet6",
@@ -18927,7 +19776,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sign（签名） + -ature（名词后缀） -> 签名，署名。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "touch"
+    ],
     "collocation": "signature tune (信号曲 / 音调)；signature line (签名档 / 帖码线)",
     "root": "sign / signi 标记/信号/迹象",
     "examLevel": "cet4+cet6",
@@ -18945,7 +19796,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【35. sign / signi 标记/信号/迹象】",
     "analysis_type": "构词",
     "analysis": "signific-（带有深刻含义） + -ance（名词后缀） -> 重要性，重大意义。",
-    "antonyms": [],
+    "antonyms": [
+      "insignificance"
+    ],
     "synonyms": [
       {
         "sense": "重要性/意义",
@@ -19090,7 +19943,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "moment",
+      "consequence",
+      "implication",
+      "significance"
+    ],
     "collocation": "import goods (进口商品)；import and export (进出口)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4+cet6",
@@ -19149,7 +20007,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pass（通行） + port（港口） -> 护照。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "recommendation",
+      "pass"
+    ],
     "collocation": "passport number (护照号 / 护照号码)；passport control (护照检查处 / 入境检验)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4+cet6",
@@ -19166,7 +20027,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "port-（搬运/船只靠岸停泊门户） -> 位于江海交汇处供大型商船装卸货物旅客停靠的深水港湾要塞 -> 港口，港市；舱门，端口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "interface",
+      "porthole",
+      "left"
+    ],
     "collocation": "port of destination (目的港)；port of loading (装货港口)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4+cet6",
@@ -19189,7 +20054,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "port（搬运） + -able（能…的） -> 便携式的，轻便的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "movable",
+      "outboard"
+    ],
     "collocation": "portable computer (便携式计算机)；portable equipment (便携设备 / 手提设备)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4+cet6",
@@ -19211,7 +20079,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "port-（搬运） + -er（人），另意源自 porta（城门卫兵） -> 在火车站码头协助旅客扛运沉重行囊箱包的专业力夫，另指守护大门的门卫 -> 搬运工；门卫，门房。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gatekeeper"
+    ],
     "collocation": "luggage porter (行李搬运工)；hotel porter (酒店门童)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4+cet6",
@@ -19300,7 +20170,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越） + port（运载） -> 运输，运送。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "carry",
+      "transfer",
+      "transportation",
+      "channel"
+    ],
     "collocation": "transport system (运输系统 / 传输系统)；transport network (运输网)",
     "examLevel": "cet4+cet6",
     "freq": 4640,
@@ -19325,7 +20200,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "transport（运输） + -ation（名词后缀） -> 运输系统，运输工具。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "transfer",
+      "dot",
+      "transport",
+      "fare"
+    ],
     "collocation": "transportation system (运输系统 / 交通物流系统)；transportation equipment (运输设备)",
     "examLevel": "cet4+cet6",
     "freq": 2374,
@@ -19460,7 +20340,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reflect（反射） + -ion（名词后缀） -> 反射。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expression",
+      "observation",
+      "manifestation",
+      "contemplation"
+    ],
     "collocation": "reflection of light (光的反射)；reflection coefficient (反射系数)",
     "root": "flect / flex 弯曲/折回/折射",
     "examLevel": "cet4+cet6",
@@ -19605,7 +20490,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【38. solv / solut 解开/松弛/溶解】",
     "analysis_type": "构词",
     "analysis": "re-（彻底） + solut-（解开） + -ion（名词后缀） -> 大会表决通过的决议 -> 决议。",
-    "antonyms": [],
+    "antonyms": [
+      "preparation"
+    ],
     "synonyms": [
       {
         "sense": "决议/决心",
@@ -19715,7 +20602,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "solut-（解开） + -ion（名词后缀） -> 解决办法。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "result",
+      "answer",
+      "root",
+      "resolution"
+    ],
     "collocation": "solution polymerization (溶液聚合)；solution provider (方案供应商 / 解决方案提供者)",
     "root": "solv / solut 解开/松弛/溶解",
     "examLevel": "cet4+cet6",
@@ -19778,7 +20670,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bank（长凳） + rupt（破裂） -> 破产的；破产者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "ruin",
+      "smash",
+      "insolvent"
+    ],
     "collocation": "go bankrupt (破产)；morally bankrupt (道德沦丧的)",
     "examLevel": "cet4+cet6",
     "freq": 8878,
@@ -19796,7 +20693,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bankrupt（破产） + -cy（名词后缀） -> 破产，破产状态。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "failure"
+    ],
     "collocation": "file for bankruptcy (申请破产)；face bankruptcy (面临破产)",
     "examLevel": "cet4+cet6",
     "freq": 4171,
@@ -19854,7 +20753,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "corrupt（腐败） + -ion（名词后缀） -> 腐败，贪污。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "subversion",
+      "depravity"
+    ],
     "collocation": "fight corruption (打击腐败)；political corruption (政治腐败)",
     "root": "rupt 破/裂/断/打破",
     "examLevel": "cet4",
@@ -19903,7 +20805,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "disrupt（扰乱） + -ion（名词后缀） -> 混乱，中断。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "gap",
+      "disturbance",
+      "flutter"
+    ],
     "collocation": "cause disruption (造成中断/混乱)；service disruption (服务中断)",
     "root": "rupt 破/裂/断/打破",
     "examLevel": "cet4",
@@ -19922,7 +20829,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（向外） + rupt（破裂） -> 或情绪骤然爆发 -> 爆发，喷发。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "burst",
+      "ignite",
+      "flare"
+    ],
     "collocation": "volcano erupts (火山喷发)；anger erupts (怒火爆发)",
     "root": "rupt 破/裂/断/打破",
     "examLevel": "cet4+cet6",
@@ -20206,7 +21118,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "attach（附着） + -ment（名词后缀） -> 附件。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bond",
+      "adherence",
+      "affixation",
+      "adhesion"
+    ],
     "collocation": "email attachment (电子邮件附件)；emotional attachment (情感依恋)",
     "examLevel": "cet4+cet6",
     "freq": 5689,
@@ -20224,7 +21141,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + tact（触摸） -> 彼此双手或视线相互接触 -> 接触。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reach",
+      "touch",
+      "link",
+      "striking"
+    ],
     "collocation": "contact with (与…联系)；contact us (联系我们 / 联络我们)",
     "examLevel": "cet4+cet6",
     "freq": 1480,
@@ -20334,7 +21256,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "temp-（适度调节/按比例混合） -> 铁匠淬火锤炼钢材使软硬韧性达到最佳平衡，引申指情绪脾气或缓和冲突 -> 脾气，情绪；韧度；调和，使缓和缓解。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mood",
+      "humour",
+      "moderate",
+      "harden"
+    ],
     "collocation": "lose one's temper (发脾气)；bad temper (坏脾气)",
     "root": "temp / tempor 时间/时代/适度",
     "examLevel": "cet4+cet6",
@@ -20435,7 +21362,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + tribut-（给予/交纳） -> 共同拿出财物力量交给集体 -> 贡献，捐赠；促成。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bring",
+      "lead",
+      "add",
+      "lend"
+    ],
     "collocation": "contribute to (促成/有助于…)；make contributions (做出贡献)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -20459,7 +21391,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "contribute（贡献） + -ion（名词后缀） -> 贡献，促成因素。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "share",
+      "donation",
+      "part"
+    ],
     "collocation": "major contribution (重大贡献)；make a contribution to (为…做贡献)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -20551,7 +21487,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【55. don / dot / dow 赠送/给予】",
     "analysis_type": "构词",
     "analysis": "distribute（分发） + -ion（名词后缀） -> 分发，分配。",
-    "antonyms": [],
+    "antonyms": [
+      "concentration"
+    ],
     "synonyms": [
       {
         "sense": "分配/拨付",
@@ -20584,8 +21522,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【44. cur / cura 照料/关心/医治】",
     "analysis_type": "构词",
     "analysis": "accurat-（精确） + -cy（名词后缀） -> 准确性，精确度。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inaccuracy"
+    ],
+    "synonyms": [
+      "truth"
+    ],
     "collocation": "accuracy of measurement (测量精度)；accuracy of measuring (计量准确度)",
     "root": "cur / cura 照料/关心/医治",
     "examLevel": "cet4+cet6",
@@ -20600,7 +21542,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【44. cur / cura 照料/关心/医治】",
     "analysis_type": "构词",
     "analysis": "ac-（ad- 去） + cur-（用心照料） + -ate（形容词后缀） -> 一丝不苟、经过反复核校打磨而毫无差错的 -> 准确的，精确的。",
-    "antonyms": [],
+    "antonyms": [
+      "inaccurate"
+    ],
     "synonyms": [
       {
         "sense": "精确/严密",
@@ -20678,7 +21622,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "wonder",
+      "peculiarity",
+      "rarity",
+      "oddity"
+    ],
     "collocation": "out of curiosity (出于好奇心)；intellectual curiosity (求知欲)",
     "examLevel": "cet4+cet6",
     "freq": 4518,
@@ -20706,7 +21655,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "odd",
+      "peculiar",
+      "singular",
+      "queer"
+    ],
     "collocation": "curious about (好奇 / 想知道)",
     "examLevel": "cet4+cet6",
     "freq": 3112,
@@ -20928,7 +21882,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + gress（走到一起） -> （代表）大会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "meeting"
+    ],
     "collocation": "congress party (国大党)；national people's congress (全国人民代表大会)",
     "root": "grad / gress 走/步伐/阶段",
     "examLevel": "cet4+cet6",
@@ -20944,7 +21900,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 gradus（步伐） -> 向上迈进的阶梯层次 -> 成绩。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "level",
+      "course",
+      "rate",
+      "form"
+    ],
     "collocation": "grade school (小学)；grade level (年级水平 / 地坪)",
     "examLevel": "cet4+cet6",
     "freq": 1426,
@@ -20971,7 +21932,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【42. grad / gress 走/步伐/阶段】",
     "analysis_type": "构词",
     "analysis": "grad-（一步一步走） + -ual（形容词后缀） -> 一步一个脚印循序渐进的 -> 逐渐的，渐进的。",
-    "antonyms": [],
+    "antonyms": [
+      "sudden",
+      "steep"
+    ],
     "synonyms": [
       {
         "sense": "缓慢/渐进",
@@ -21015,7 +21979,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "postgraduate",
+      "grad",
+      "calibrate",
+      "alum"
+    ],
     "collocation": "graduate from (从…毕业)；graduate in (毕业于...学科)",
     "examLevel": "cet4+cet6",
     "freq": 2115,
@@ -21033,7 +22002,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "graduate（毕业） + -ion（名词后缀） -> 毕业，毕业典礼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "commencement",
+      "gradation"
+    ],
     "collocation": "graduation ceremony (毕业典礼)；upon graduation (毕业后)",
     "examLevel": "cet4+cet6",
     "freq": 4759,
@@ -21172,7 +22144,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "undergrad"
+    ],
     "collocation": "undergraduate course (本科课程)；undergraduate education (大学本科教育)",
     "examLevel": "cet4+cet6",
     "freq": 4751
@@ -21186,7 +22160,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【42. grad / gress 走/步伐/阶段】",
     "analysis_type": "构词",
     "analysis": "up-（向上） + grade（等级） -> 把原有阶梯档次向上提升 -> 升级，提升。",
-    "antonyms": [],
+    "antonyms": [
+      "downgrade"
+    ],
     "synonyms": [
       {
         "sense": "改善/提升",
@@ -21231,7 +22207,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "depreciate",
+      "undervalue"
+    ],
     "collocation": "devalue the currency (使货币贬值)；devalue skills (贬低技能)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -21293,7 +22272,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在最前面） + vail（强大有力） -> 流行，盛行。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "rule",
+      "obtain",
+      "dominate"
+    ],
     "collocation": "prevail on (说服 / 劝说)；prevail upon (说服 / 诱使)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -21313,7 +22297,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "prevail（盛行） + -ent（形容词后缀） -> 流行的，普遍的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dominant",
+      "prevailing",
+      "predominant",
+      "rife"
+    ],
     "collocation": "widely prevalent (普遍流行的)；become prevalent (变得盛行)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -21453,7 +22442,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "valid（有效） + -ity（名词后缀） -> 有效性，正确性。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rigour",
+      "rigor"
+    ],
     "collocation": "check the validity (核查有效性)；scientific validity (科学有效性)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -21471,8 +22463,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【43. val / vail / fort 强壮/力量/价值】",
     "analysis_type": "构词",
     "analysis": "value（价值） + -able（具…的） -> 具有极高贵重身价价值的 -> 贵重的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "worthless"
+    ],
+    "synonyms": [
+      "worth",
+      "precious",
+      "worthy",
+      "invaluable"
+    ],
     "collocation": "valuable experience (宝贵经验)；valuable time (宝贵时间)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -21501,7 +22500,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "rate",
+      "measure",
+      "respect",
+      "appreciate"
+    ],
     "collocation": "value on (签发 / 向某人开出汇票)；value chain (价值链)",
     "root": "val / vail / fort 强壮/力量/价值",
     "isUnexpected": true,
@@ -21546,7 +22550,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "stranger",
+      "unknown",
+      "exotic",
+      "foreigner"
+    ],
     "collocation": "alien species (外来物种)；feel alien to (对…感到陌生)",
     "root": "alter / ali 其他/变更/改变",
     "examLevel": "cet4+cet6",
@@ -21674,7 +22683,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "anim-（生命之气） + -al（物） -> 动物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "creature",
+      "beast",
+      "brute",
+      "sensual"
+    ],
     "collocation": "animal husbandry (畜牧业 / 畜牧学)；animal feed (动物饲料)",
     "root": "anim 生命/心智/气息",
     "examLevel": "cet4",
@@ -21690,8 +22704,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【46. anim 生命/心智/气息】",
     "analysis_type": "构词",
     "analysis": "anim（生命） + -ate（使成形） -> 为死物注入生机与活动灵魂 -> 赋予生命。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inanimate"
+    ],
+    "synonyms": [
+      "inspire",
+      "repair",
+      "revive",
+      "renovate"
+    ],
     "collocation": "animate a character (制作动画角色)；animate object (有生命的物体)",
     "root": "anim 生命/心智/气息",
     "examLevel": "cet4+cet6",
@@ -21710,7 +22731,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "animate（赋予生机） + -ion（名词后缀） -> 动画制作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "living",
+      "vitality",
+      "life"
+    ],
     "collocation": "3D animation (三维动画)；computer animation (电脑动画)",
     "root": "anim 生命/心智/气息",
     "examLevel": "cet4+cet6",
@@ -21784,7 +22809,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "audi（声音） + -o -> 关于声音录制传播与播放的信号 -> 声音的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sound"
+    ],
     "collocation": "audio file (音频文件)；audio equipment (音响设备)",
     "root": "audi / audit 听/声音",
     "examLevel": "cet4+cet6",
@@ -21803,7 +22830,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "aud- / audit-（倾听/口头汇报账目） -> 古代罗马官吏当堂倾听财务账目口头背诵审查，大学借指仅到场旁听课程 -> 审计，查账；旁听（课程）；稽核。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inspect",
+      "scrutinize",
+      "scrutinise"
+    ],
     "collocation": "financial audit (财务审计)；audit a course (旁听课程)",
     "examLevel": "cet4+cet6",
     "freq": 5503,
@@ -21839,7 +22870,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "batter-（连续击打） + -y -> 一排连续轰击的火炮阵列，引申为并联击打放电的电池组 -> 电池。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "barrage",
+      "bombardment",
+      "shelling"
+    ],
     "collocation": "battery of (一组 / 一套)；battery charger (电池充电器)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4+cet6",
@@ -21855,7 +22890,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期词根 battualia（击打） -> 战役，战斗。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fight",
+      "conflict",
+      "struggle",
+      "combat"
+    ],
     "collocation": "battle with (与…战斗)；battle for (为…斗争)",
     "examLevel": "cet4+cet6",
     "freq": 1199,
@@ -21875,7 +22915,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "击打搏击同源词 -> 反复重击打败对手 -> 打败。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "measure",
+      "stick",
+      "pound",
+      "metre"
+    ],
     "collocation": "beat someone to something (在某件事上占某人之先)；beat down (打倒 / 杀价)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4",
@@ -21895,7 +22940,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同/一起） + bat- / beat（打击） -> 双方兵刃相加肉搏交手 -> 与…斗争，抗击；战斗，格斗。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fight",
+      "battle",
+      "scrap",
+      "fighting"
+    ],
     "collocation": "combat poverty (对抗贫困)；hand-to-hand combat (肉搏战)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4+cet6",
@@ -21991,7 +23041,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 pungere（刺/戳，同 point/puncture） -> 握拳像尖锥般定点猛击 -> 猛击；打孔；打孔机。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "poke",
+      "plug",
+      "lick",
+      "clout"
+    ],
     "collocation": "punch in (上班打卡)；punch out (下班打卡)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4+cet6",
@@ -22044,7 +23099,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rebel（造反） + -ion（名词后缀） -> 叛乱，反抗。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "uprising",
+      "revolt",
+      "rising",
+      "insurrection"
+    ],
     "collocation": "armed rebellion (武装叛乱)；youth rebellion (青春期叛逆)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4+cet6",
@@ -22064,7 +23124,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 cand-（纯白发亮） -> 坦率的，坦诚的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "blunt",
+      "frank",
+      "open",
+      "outspoken"
+    ],
     "collocation": "candid interview (坦诚的访谈)；be candid with (对…坦诚相待)",
     "root": "cand / cens 白/发光/燃烧",
     "examLevel": "cet4",
@@ -22080,7 +23145,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "candid-（发白光） + -ate（人） -> 候选人，求职者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prospect",
+      "nominee",
+      "campaigner"
+    ],
     "collocation": "candidate for (候选人 / 人选)；qualified candidate (合格的候选人 / 合资格人员)",
     "root": "cand / cens 白/发光/燃烧",
     "examLevel": "cet4+cet6",
@@ -22096,7 +23165,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cand-（发白光照耀） + -le（小物体） -> 蜡烛。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "taper"
+    ],
     "collocation": "candle holder (烛台)；candle light (烛光)",
     "root": "cand / cens 白/发光/燃烧",
     "examLevel": "cet4+cet6",
@@ -22180,7 +23251,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "certain（确定的） + -ly（副词后缀） -> 一定，必定。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "surely",
+      "sure"
+    ],
     "collocation": "most certainly (当然/毫无疑问)；certainly true (确实如此)",
     "root": "cert / cern 确信/弄清/分辨",
     "examLevel": "cet4+cet6",
@@ -22199,7 +23273,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cert-（确信） + -i- + fic-（做） + -ate（名词后缀） -> 证书，文凭。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "security",
+      "certification",
+      "credential",
+      "credentials"
+    ],
     "collocation": "certificate of origin (原产地证书)；certificate of quality (品质证明书 / 质量证明书)",
     "examLevel": "cet4+cet6",
     "freq": 5237,
@@ -22369,7 +23448,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "accord（一致） + -ance（名词后缀） -> 一致，和谐。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "accord",
+      "conformity"
+    ],
     "collocation": "in accordance (按照 / 与…一致)；in accordance with (依照 / 与…一致)",
     "root": "cord / card 心/核心",
     "examLevel": "cet4+cet6",
@@ -22482,7 +23564,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "bravery"
+    ],
     "collocation": "moral courage (道德勇气 / 道义勇气)；take courage (鼓起勇气)",
     "root": "cord / card 心/核心",
     "examLevel": "cet4+cet6",
@@ -22650,7 +23734,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【51. cord / card 心/核心】",
     "analysis_type": "构词",
     "analysis": "re-（再次） + cord-（心脏/心智） -> 造纸术发明前把重大誓约与功勋反复“铭刻在心头”牢记不忘 -> ① 借由文字写在纸帛上的客观记录 -> 记录，档案；② 刻录振动槽以供重现的声音媒介 -> 唱片，录音；③ 个人生平历史的积累轨迹 -> 履历，履历档案。",
-    "antonyms": [],
+    "antonyms": [
+      "erase"
+    ],
     "synonyms": [
       {
         "sense": "记录/记载",
@@ -22690,7 +23776,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "agri-（田地） + cult-（耕作） + -ure（名词后缀） -> 在田野土地上进行耕耘种植的生产活动 -> 农业，农学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "farming",
+      "agribusiness",
+      "husbandry"
+    ],
     "collocation": "ministry of agriculture (农业部)；modern agriculture (现代农业)",
     "examLevel": "cet4+cet6",
     "freq": 4165
@@ -22738,7 +23828,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "culture（文化） + -al（形容词后缀） -> 文化的，教养的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ethnic",
+      "social"
+    ],
     "collocation": "cultural exchange (文化交流)；cultural heritage (文化遗产)",
     "root": "cult / col 耕作/培养/崇拜",
     "examLevel": "cet4",
@@ -22757,7 +23850,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cult（耕耘培植） + -ure（名词后缀） -> 对人类精神世界的深耕滋养 -> 文化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "finish",
+      "civilization",
+      "polish",
+      "cultivation"
+    ],
     "collocation": "culture medium (培养基)；culture industry (文化产业 / 文化工业)",
     "root": "cult / col 耕作/培养/崇拜",
     "examLevel": "cet4+cet6",
@@ -23031,7 +24129,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "document（文献记录） + -ary（的） -> 文件的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "real"
+    ],
     "collocation": "nature documentary (自然纪录片)；documentary evidence (书面证据)",
     "root": "doc / doct 教导/文件/凭证",
     "examLevel": "cet4+cet6",
@@ -23069,7 +24169,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "donate（捐赠） + -ion（名词后缀） -> 无偿奉献给社会的善款物资 -> 捐款，捐赠物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "contribution"
+    ],
     "collocation": "generous donation (慷慨捐赠)；make a donation (进行捐赠)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4",
@@ -23088,7 +24190,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 dos（给予） -> 单次给予的用药分量 -> 剂量，一剂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drug",
+      "acid",
+      "dot",
+      "pane"
+    ],
     "collocation": "dose rate (量率 / 放射剂量率)；dose equivalent (剂量当量)",
     "examLevel": "cet4+cet6",
     "freq": 3523,
@@ -23196,7 +24303,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dur（持续存在） + -ation（名词后缀） -> 持续，持续期间。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "length",
+      "continuance"
+    ],
     "collocation": "duration of work (工作期间 / 工作延续时间)；duration of time (持续时间)",
     "root": "dur 持久/坚硬/耐受",
     "examLevel": "cet4+cet6",
@@ -23345,7 +24455,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "touch",
+      "peer",
+      "adequate",
+      "rival"
+    ],
     "collocation": "equal opportunity (机会均等)；equal footing (平等地位)",
     "examLevel": "cet4+cet6",
     "freq": 1830,
@@ -23410,7 +24525,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "equ-（平等相同） + -ate（使成形） -> 使等同，把…等同于。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "compare",
+      "equal",
+      "correspond",
+      "match"
+    ],
     "collocation": "equate wealth with happiness (把财富等同于幸福)；be equated to (等同于…)",
     "root": "equ / equi 平等/相同/公允",
     "examLevel": "cet4+cet6",
@@ -23431,7 +24551,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "equat-（使平衡相等） + -ion（名词后缀） -> 方程式，等式。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "equality",
+      "par",
+      "equivalence"
+    ],
     "collocation": "equation of state (状态方程式)；equation of motion (运动方程)",
     "examLevel": "cet4+cet6",
     "freq": 3982,
@@ -23666,7 +24790,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "defending",
+      "apologetic",
+      "antiaircraft"
+    ],
     "collocation": "defensive attitude (戒备心态)；on the defensive (处于守势)",
     "root": "fend / fens 防卫/击退",
     "examLevel": "cet4",
@@ -23685,7 +24813,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fend- / defence（防御/保卫工事）演变 -> 环绕农庄四周插设木桩搭建用以抵御野兽家畜越界的栅栏篱笆 -> 栅栏，篱笆；围住，隔开；击剑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "argue",
+      "debate",
+      "surround",
+      "contend"
+    ],
     "collocation": "fence in (用栅栅围起来)；fence with (搪塞 / 回避)",
     "root": "fend / fens 防卫/击退",
     "examLevel": "cet4+cet6",
@@ -23989,8 +25122,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【59. fide / feder / cred 信任/信仰/信念/联盟】",
     "analysis_type": "构词",
     "analysis": "faith（忠诚信仰） + -ful（充满…的） -> 内外充盈着“忠诚信仰”色彩或力量的 -> 忠诚的，守信的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unfaithful"
+    ],
+    "synonyms": [
+      "close",
+      "fold",
+      "congregation",
+      "firm"
+    ],
     "collocation": "old faithful (追随者 / 忠实的支持者)",
     "root": "fide / feder / cred 信任/信仰/信念/联盟",
     "examLevel": "cet4+cet6",
@@ -24008,8 +25148,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【59. fide / feder / cred 信任/信仰/信念/联盟】",
     "analysis_type": "构词",
     "analysis": "feder-（同盟） + -al（的） -> 联邦的，中央政权的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unitary"
+    ],
+    "synonyms": [
+      "union",
+      "fed",
+      "national",
+      "northern"
+    ],
     "collocation": "federal bureau of investigation (联邦调查局)；federal republic of germany (德意志联邦共和国)",
     "root": "fide / feder / cred 信任/信仰/信念/联盟",
     "examLevel": "cet4+cet6",
@@ -24025,7 +25172,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺尔斯语 blomi（花朵绽放） -> 开花。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flower",
+      "prime",
+      "peak",
+      "flush"
+    ],
     "collocation": "bloom of youth (风华正茂)；in bloom (盛开 / 开着花)",
     "examLevel": "cet4+cet6",
     "freq": 6582,
@@ -24127,7 +25279,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "flor- / flos（花朵绽放盛开） -> 植物繁殖阶段绽放散发芬芳招引昆虫授粉的艳丽花朵，引申指事业走向鼎盛成熟 -> 花，开花植物；开花；发育成熟走向鼎盛。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prime",
+      "peak",
+      "flush",
+      "blossom"
+    ],
     "collocation": "flower bud (花芽 / 花蕾)；flower shop (花店)",
     "root": "flor / flour 花/开花/繁荣",
     "examLevel": "cet4",
@@ -24206,7 +25363,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "confuse（混淆） + -ion（名词后缀） -> 困惑，混淆。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "disarray"
+    ],
     "collocation": "in confusion (乱七八糟 / 处于混乱状态)；chaos and confusion (混乱与浑沌)",
     "root": "fuse / fund 浇灌/倾倒/熔化",
     "examLevel": "cet4+cet6",
@@ -24364,7 +25523,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "exacerbate",
+      "worsen",
+      "exasperate"
+    ],
     "collocation": "aggravate the situation (使局势恶化)；aggravate an injury (加重伤情)",
     "root": "grav / griev 沉重/庄重/痛苦",
     "examLevel": "cet4+cet6",
@@ -24435,7 +25598,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "grav（沉重） + -ity（名词后缀） -> 重力，万有引力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sobriety",
+      "solemnity"
+    ],
     "collocation": "gravity dam (重力坝)；gravity field (重力场 / 引力场)",
     "root": "grav / griev 沉重/庄重/痛苦",
     "examLevel": "cet4+cet6",
@@ -24646,7 +25812,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hab-（拥有/保持/穿着打扮） -> 长期反复践行从而在机体神经深处牢牢固定下来的行事方式，亦指修道士僧袍装束 -> 习惯，习性；怪癖；习惯性动作；修道士道袍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wont"
+    ],
     "collocation": "habit of (习惯)；habit of mind (习性 / 心情)",
     "root": "habit / hibit 居住/持有/拥有",
     "examLevel": "cet4+cet6",
@@ -24692,7 +25860,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（在其中） + habit（居住） -> 安坐居住在某片土地上繁衍 -> 居住于，栖息于。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dwell",
+      "live",
+      "populate"
+    ],
     "collocation": "inhabit an island (居住在岛上)；densely inhabited (人口稠密的)",
     "root": "habit / hibit 居住/持有/拥有",
     "examLevel": "cet4+cet6",
@@ -24714,7 +25886,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inhabit（居住） + -ant（人） -> 居民，住户。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dweller",
+      "denizen"
+    ],
     "collocation": "local inhabitants (当地居民)；original inhabitants (原住民)",
     "root": "habit / hibit 居住/持有/拥有",
     "examLevel": "cet4+cet6",
@@ -24832,7 +26007,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（否定） + jur-（公正） + -y（名词后缀） -> 遭受非正义侵害后留下的创伤或损失 -> 损害，伤害。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hurt",
+      "wound",
+      "harm",
+      "trauma"
+    ],
     "collocation": "sustain an injury (受伤)；personal injury (人身伤害)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -24852,7 +26032,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "jud-（法律） + dic（宣布说出） -> 法官。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "guess",
+      "justice",
+      "estimate",
+      "evaluate"
+    ],
     "collocation": "judge of (判断 / 评价)；judge by (根据…作出判断)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -24875,7 +26060,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "judge（审判） + -ment（名词后缀） -> 审判，判决。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "opinion",
+      "assessment",
+      "mind",
+      "judgment"
+    ],
     "collocation": "judgement day (审判日 / 末日)；value judgement (价值判断)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -24891,7 +26081,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "jur-（发誓立誓） + -y -> 由十二名公民发下庄严誓词依据良心决断的陪审团 -> 陪审团。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "panel"
+    ],
     "collocation": "jury trial (陪审团审案)；jury duty (在陪审团作陪审员时间)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -25097,7 +26289,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lab-（沉重负荷/费力劳作） -> 消耗大量体力汗水克服自然阻力进行的重体力搬运劳作，引申指劳工阶层 -> 劳动，劳力；劳工阶层；分娩阵痛；艰苦劳作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drive",
+      "project",
+      "push",
+      "task"
+    ],
     "collocation": "manual labor (体力劳动)；labor market (劳动力市场)",
     "root": "labor 劳动/劳作/艰辛",
     "examLevel": "cet4",
@@ -25120,7 +26317,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "labor-（劳动） + -atory（场所后缀） -> 实验室，研究室。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lab"
+    ],
     "collocation": "laboratory test (实验试验)；laboratory equipment (实验室设备 / 实验室仪器)",
     "root": "labor 劳动/劳作/艰辛",
     "examLevel": "cet4+cet6",
@@ -25136,7 +26335,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "英式拼写形式 -> 与 labor 同源 -> 劳动，劳力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drive",
+      "project",
+      "push",
+      "task"
+    ],
     "collocation": "labour for (努力争取)；labour force (劳动力)",
     "root": "labor 劳动/劳作/艰辛",
     "examLevel": "cet4+cet6",
@@ -25244,7 +26448,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "collect（收集） + -ion（名词后缀） -> 收集，采集。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "appeal",
+      "accumulation",
+      "assemblage",
+      "solicitation"
+    ],
     "collocation": "collection of data (数据收集 / 资料收集)；collection system (收集系统 / 拖收系统)",
     "examLevel": "cet4+cet6",
     "freq": 1045,
@@ -25265,7 +26474,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dia-（在两者之间） + lect（说话） -> 方言，土语。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "idiom",
+      "accent"
+    ],
     "collocation": "Chinese dialect (汉语方言)；local dialect (地方方言)",
     "examLevel": "cet4+cet6",
     "freq": 10722
@@ -25345,7 +26557,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "intel-（在…之间） + lect（挑选） -> 智力，理解力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "understanding",
+      "intellectual",
+      "reason",
+      "mind"
+    ],
     "collocation": "human intellect (人类智力)；sharp intellect (敏锐的才智)",
     "examLevel": "cet4+cet6",
     "freq": 8849,
@@ -25363,7 +26580,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "intellect（智力） + -ual（形容词） -> 智力的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rational",
+      "intellect",
+      "cerebral",
+      "serious"
+    ],
     "collocation": "intellectual property (知识产权 / 著作权)；intellectual property right (知识产权 / 智慧财产权)",
     "examLevel": "cet4+cet6",
     "freq": 2857,
@@ -25384,7 +26606,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "intel-（在…之间） + lig（挑选） + -ence（名词后缀） -> 智力，聪明。",
-    "antonyms": [],
+    "antonyms": [
+      "stupidity"
+    ],
     "synonyms": [
       {
         "sense": "才智/智慧",
@@ -25472,7 +26696,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lect-（朗读） + -ure（名词） -> 演讲，授课。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "speech",
+      "jaw",
+      "rag",
+      "scold"
+    ],
     "collocation": "lecture on (有关…的演讲 / 训斥)；lecture note (讲义 / 上课笔记)",
     "examLevel": "cet4+cet6",
     "freq": 3526,
@@ -25500,7 +26729,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "sound",
+      "legitimate",
+      "judicial",
+      "eligible"
+    ],
     "collocation": "legal system (法律制度)；legal status (法律地位)",
     "examLevel": "cet4+cet6",
     "freq": 883,
@@ -25697,7 +26931,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "select（挑选） + -ion（名词后缀） -> 选择，挑选。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "choice",
+      "option",
+      "survival",
+      "extract"
+    ],
     "collocation": "wide selection (丰富选择)；natural selection (自然选择)",
     "examLevel": "cet4+cet6",
     "freq": 2133,
@@ -25811,7 +27050,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "elevate（抬升） + -or（机器） -> 电梯，升降机。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lift"
+    ],
     "collocation": "elevator lobby (电梯门厅 / 电梯前廊)；elevator shaft (升降机井 / 电梯井)",
     "examLevel": "cet4+cet6",
     "freq": 3871,
@@ -26185,8 +27426,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【68. loc 地点/放置/位置】",
     "analysis_type": "构词",
     "analysis": "loc-（地点/位置） + -al -> 局限在特定城市集镇小区域地理边界之内的，引申指居住于该地的本地土著 -> 当地的，地方性的；局部的；当地人，本地居民。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "national",
+      "general"
+    ],
+    "synonyms": [
+      "topical",
+      "localized"
+    ],
     "collocation": "local government (地方政府 / 地方政府官员)；local area network (局域网)",
     "root": "loc 地点/放置/位置",
     "examLevel": "cet4+cet6",
@@ -26208,7 +27455,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "loc（地点） + -ate（动词后缀） -> 探明，找出…的位置。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "site",
+      "settle",
+      "situate",
+      "place"
+    ],
     "collocation": "locate in (在某一点设置 / 在…定居)",
     "root": "loc 地点/放置/位置",
     "examLevel": "cet4+cet6",
@@ -26227,8 +27479,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【68. loc 地点/放置/位置】",
     "analysis_type": "构词",
     "analysis": "locate（定位） + -ion（名词后缀） -> 建筑物坐落安歇的地理处所 -> 位置，场所。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "studio"
+    ],
+    "synonyms": [
+      "position",
+      "fix",
+      "placement",
+      "positioning"
+    ],
     "collocation": "location information (存储单元信息)；location problem (定位问题 / 布局问题)",
     "root": "loc 地点/放置/位置",
     "examLevel": "cet4+cet6",
@@ -26614,7 +27873,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "demand（要求） + -ing（形容词后缀） -> 要求高的，费力的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tight",
+      "strict",
+      "rigorous",
+      "stern"
+    ],
     "collocation": "demanding job (要求高的工作)；physically demanding (耗费体力的)",
     "root": "mand / mend 命令/委托/托付",
     "examLevel": "cet4",
@@ -26671,7 +27935,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "recommend（推荐） + -ation（名词后缀） -> 正式书写的引荐担保文书 -> 推荐，介绍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "passport",
+      "testimonial"
+    ],
     "collocation": "recommendation letter (推荐信)；letter of recommendation (保荐信 / 介绍信)",
     "root": "mand / mend 命令/委托/托付",
     "examLevel": "cet4+cet6",
@@ -26689,7 +27956,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【71. med / medi 中间/居中】",
     "analysis_type": "构词",
     "analysis": "im-（无） + med-（中间间隔） + -iate（形容词后缀） -> 中间没有任何隔阂或时间延迟、紧贴眼前的 -> 立即的，即刻的；直接的。",
-    "antonyms": [],
+    "antonyms": [
+      "mediate"
+    ],
     "synonyms": [
       {
         "sense": "即刻/瞬间",
@@ -26737,7 +28006,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "immediate（立即的） + -ly（副词后缀） -> 分秒不差一刹那间达成 -> 立即。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "directly",
+      "instantly",
+      "now",
+      "straightaway"
+    ],
     "collocation": "immediately after (立即 / 接在…之后)；immediately following (紧跟着)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -26752,8 +28026,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【71. med / medi 中间/居中】",
     "analysis_type": "构词",
     "analysis": "inter-（在两者之间） + medi（中间） + -ate -> adj. 中间的 -> 中间的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "terminal"
+    ],
+    "synonyms": [
+      "average",
+      "medium",
+      "mediate",
+      "arbitrate"
+    ],
     "collocation": "intermediate frequency (中频)；intermediate level (中间能级 / 中间水平)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -26827,7 +28108,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mean（居中媒介） + -s -> 用来达成最终目标的居中工具途径或钱财家底 -> 手段，方法。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "agency",
+      "substance",
+      "way",
+      "instrumentation"
+    ],
     "collocation": "means of production (生产资料 / 生产手段)；means of transport (运输工具)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -26843,7 +28129,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mean（居中） + while（时光） -> 与此同时。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "meantime",
+      "interim",
+      "lag"
+    ],
     "collocation": "in the meanwhile (同时 / 在此期间)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -26877,8 +28167,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【71. med / medi 中间/居中】",
     "analysis_type": "构词",
     "analysis": "medi-（居中） + -ate（动词后缀） -> 调停，调解。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "immediate"
+    ],
+    "synonyms": [
+      "middle",
+      "intermediate",
+      "arbitrate",
+      "intercede"
+    ],
     "collocation": "mediate a dispute (调解纠纷)；mediate between (在…之间斡旋)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -26901,7 +28198,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "medi-（中间） + -um（媒介） -> 媒介，媒体。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "average",
+      "sensitive",
+      "intermediate",
+      "moderate"
+    ],
     "collocation": "medium sized (中等大小的)；medium size (中号 / 中码)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -26923,7 +28225,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 memorandum（备忘录） -> 的缩写 -> 备忘录。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "memorandum"
+    ],
     "collocation": "internal memo (内部备忘录)；write a memo (写备忘录)",
     "root": "memor / member 记忆/纪念",
     "examLevel": "cet4",
@@ -26939,7 +28243,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "memor-（记忆怀念） + -ial（的） -> 纪念的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "monument",
+      "commemoration",
+      "remembrance"
+    ],
     "collocation": "memorial hall (纪念馆 / 纪念堂)；memorial service (追悼会 / 追思礼拜)",
     "root": "memor / member 记忆/纪念",
     "examLevel": "cet4+cet6",
@@ -27009,7 +28317,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "memor（记忆） + -y（能力） -> 记忆，记忆力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "store",
+      "storage",
+      "retention"
+    ],
     "collocation": "memory card (记忆卡 / 存储插件)；memory management (内存管理)",
     "root": "memor / member 记忆/纪念",
     "examLevel": "cet4+cet6",
@@ -27029,7 +28341,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "monu-（提醒警戒） + -ment（建筑） -> 纪念碑，纪念馆。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "memorial",
+      "repository"
+    ],
     "collocation": "washington monument (华盛顿纪念碑)；national monument (国立纪念物 / 国家历史文物)",
     "root": "memor / member 记忆/纪念",
     "examLevel": "cet4+cet6",
@@ -27138,7 +28453,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【73. migr 迁移/移居/流动】",
     "analysis_type": "构词",
     "analysis": "e-（向外） + migr（迁徙） + -ate（动词后缀） -> 移居国外，迁居。",
-    "antonyms": [],
+    "antonyms": [
+      "immigrate"
+    ],
     "synonyms": [
       {
         "sense": "迁移/流动",
@@ -27176,7 +28493,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【73. migr 迁移/移居/流动】",
     "analysis_type": "构词",
     "analysis": "im-（向内） + migr（迁徙） + -ate（动词后缀） -> （从外国）移入 -> （从外国）移入，移民。",
-    "antonyms": [],
+    "antonyms": [
+      "emigrate"
+    ],
     "synonyms": [
       {
         "sense": "迁移/流动",
@@ -27271,8 +28590,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【74. min / mini 微小/变小】",
     "analysis_type": "构词",
     "analysis": "minim-（最小） + -ize（使…化） -> 使减少到最低限度。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "maximize"
+    ],
+    "synonyms": [
+      "downplay",
+      "understate",
+      "denigrate",
+      "belittle"
+    ],
     "collocation": "minimize the risk (把风险降到最低)；minimize damage (减少损失)",
     "root": "min / mini 微小/变小",
     "examLevel": "cet4+cet6",
@@ -27305,7 +28631,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "minimal",
+      "marginal",
+      "token",
+      "nominal"
+    ],
     "collocation": "minimum wage (最低工资)；minimum cost (最低成本)",
     "root": "min / mini 微小/变小",
     "examLevel": "cet4+cet6",
@@ -27797,7 +29128,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "not-（知道） + -able（值得…的） -> 显著的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "famous",
+      "remarkable",
+      "renowned",
+      "noteworthy"
+    ],
     "collocation": "notable achievement (显著成就)；notable exception (显著例外)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -27850,7 +29186,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【77. not 知道/注意/标明】",
     "analysis_type": "构词",
     "analysis": "not-（知道） + -ice（名词） -> 注意到。",
-    "antonyms": [],
+    "antonyms": [
+      "ignore"
+    ],
     "synonyms": [
       {
         "sense": "感知/察觉",
@@ -27994,7 +29332,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（进入） + nov（新颖） + -ate（动词后缀） -> 创新，革新。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "introduce"
+    ],
     "collocation": "constantly innovate (不断创新)；innovate and adapt (创新与适应)",
     "root": "nov / neo 新/新颖",
     "examLevel": "cet4",
@@ -28015,7 +29355,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "innovate（创新） + -ion（名词后缀） -> 创新，革新。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "design",
+      "institution",
+      "foundation",
+      "introduction"
+    ],
     "collocation": "technological innovation (技术创新)；drive innovation (推动创新)",
     "root": "nov / neo 新/新颖",
     "examLevel": "cet4+cet6",
@@ -28161,7 +29506,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "novel（新奇） + -ty（名词后缀） -> 新奇，新颖。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "freshness",
+      "trinket",
+      "bangle",
+      "bauble"
+    ],
     "collocation": "wear off the novelty (新鲜感消失)；novelty item (新奇小玩意)",
     "root": "nov / neo 新/新颖",
     "examLevel": "cet4+cet6",
@@ -28177,7 +29527,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（重新） + nov（翻新） + -ate（动词后缀） -> 翻新，修整。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "repair",
+      "revive",
+      "quicken",
+      "animate"
+    ],
     "collocation": "renovate an old house (翻新老房子)；newly renovated (新装修的)",
     "root": "nov / neo 新/新颖",
     "examLevel": "cet4",
@@ -28196,7 +29551,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "renovate（翻新） + -ion（名词后缀） -> 翻新，整修。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "overhaul",
+      "restoration",
+      "redevelopment"
+    ],
     "collocation": "under renovation (在翻修中)；home renovation (房屋装修)",
     "root": "nov / neo 新/新颖",
     "examLevel": "cet4+cet6",
@@ -28565,7 +29924,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mis-（错误） + take（拿取） -> 错拿了不该拿的东西 -> 错误。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slip",
+      "error",
+      "fault",
+      "misunderstanding"
+    ],
     "collocation": "mistake for (把…错认为)；make a mistake (犯错误)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -28582,7 +29946,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mis-（错误） + understand（理解） -> 把对方的原意彻底理解错位 -> 误解，误会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "misinterpret",
+      "misconstrue"
+    ],
     "collocation": "easily misunderstood (容易被误解)；misunderstand one's intention (误解某人的意图)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -28611,7 +29978,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "ineffective",
+      "ineffectual",
+      "incapable",
+      "impotent"
+    ],
     "collocation": "be unable to do (无法做某事)；unable to attend (无法出席)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -28658,7 +30030,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "unsure",
+      "unsettled",
+      "changeable",
+      "variable"
+    ],
     "collocation": "uncertain future (不确定的未来)；be uncertain about (对…不确定)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -28684,7 +30061,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "tough",
+      "warm",
+      "painful",
+      "awkward"
+    ],
     "collocation": "feel uncomfortable (感到不舒服)；uncomfortable silence (尴尬的沉默)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -28699,8 +30081,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【81. 前缀群：否定与相反】",
     "analysis_type": "构词",
     "analysis": "un-（未） + expected（预期的） -> 想不到的，意外的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "expected"
+    ],
+    "synonyms": [
+      "upset",
+      "unseen",
+      "unforeseen",
+      "unannounced"
+    ],
     "collocation": "unexpected news (意外的消息 / 出乎意料的新闻)；unexpected accident (不能预料的事故)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -28775,7 +30164,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "anti-（在…之前） + -que -> n. 古董 -> 古董。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "outmoded",
+      "passe",
+      "unfashionable"
+    ],
     "collocation": "antique shop (古董店)；antique furniture (古董家具)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -28794,7 +30187,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "before（在…之前） + hand（手头） -> 预先，事先。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ahead",
+      "advance",
+      "early"
+    ],
     "collocation": "prepare beforehand (提前准备)；let me know beforehand (事先告诉我)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -28810,7 +30207,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "circ-（圆圈/环状回旋） + -le -> 平面上到定点距离完全相等的闭合几何圆环，引申指人员社交聚拢的圈子圈层 -> 圆，圆圈；圈子，社交界；环绕，盘旋围绕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "band",
+      "round",
+      "rope",
+      "lap"
+    ],
     "collocation": "circle of friends (朋友圈 / 友谊圈的建立)；circle of life (生生不息)",
     "examLevel": "cet4+cet6",
     "freq": 1506,
@@ -28829,7 +30231,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "circu-（环绕） + it（走动） -> 电路，线路。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tour",
+      "circle",
+      "lap",
+      "circumference"
+    ],
     "collocation": "circuit design (电路设计)；circuit board (电路板 / 线路板)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -28883,7 +30290,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "circum-（环绕在四周） + stance（站立的事物） -> 情况，环境。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "condition",
+      "context",
+      "setting",
+      "consideration"
+    ],
     "collocation": "under the circumstance (在这种情况下)；under no circumstance (在任何情况下都不)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -28902,7 +30314,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（彻底） + liver-（释放/自由，同liberate） -> ① 解脱拘禁帮助分娩 -> 接生，分娩；② 把手中的物品移交托付 -> 递送，交付；③ 表达思想兑现承诺 -> 发表；实现。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "save",
+      "present",
+      "birth",
+      "bear"
+    ],
     "collocation": "deliver up (交出 / 放弃)；deliver from (从…处释放出来)",
     "root": "空间方位与位移",
     "isUnexpected": true,
@@ -28939,7 +30356,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "em-（在内部） + par-（发号施令） -> 帝国，大企业集团。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "conglomerate"
+    ],
     "collocation": "Roman Empire (罗马帝国)；British Empire (大英帝国)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -28994,7 +30413,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + change（改变变换） -> 交换，交流。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "change",
+      "central",
+      "replace",
+      "switch"
+    ],
     "collocation": "exchange for (交换 / 兑换)；exchange with (与…交换)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29159,8 +30583,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "与 before 同源 -> 位于最前方 -> 在前部的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "aft"
+    ],
+    "synonyms": [
+      "forward",
+      "stem",
+      "bow",
+      "prow"
+    ],
     "collocation": "come to the fore (脱颖而出/显现出来)；fore and aft (前后)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29262,7 +30693,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fore-（前面）的副词形式 -> 朝着正前方往外走 -> 向前，往外；以后。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "forward",
+      "onward",
+      "off",
+      "away"
+    ],
     "collocation": "set forth (陈述 / 提出)；put forth (提出 / 发表)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29335,7 +30771,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 gap（张开大口） -> 缺口，裂口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "spread",
+      "opening",
+      "crack"
+    ],
     "collocation": "gap year (空档年 / 间隔年)；gap width (分类间距 / 间隙宽度)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29663,7 +31104,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（在…之间） + val（罗马城墙栅栏） -> 时间空间的空当 -> 间隔，间歇。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "separation"
+    ],
     "collocation": "interval analysis (区间分析)；interval estimation (区间估计 / 区间推定)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29682,7 +31125,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（在两者之间） + vene（走来） -> 干预，干涉。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "interfere"
+    ],
     "collocation": "intervene in a crisis (介入危机)；government intervention (政府干预)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -29701,7 +31146,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（彼此之间） + view（对看审视） -> 接见，会见。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "audience",
+      "consultation",
+      "question"
+    ],
     "collocation": "interview method (访谈法)；interview skills (面试技巧)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29804,8 +31253,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "out（向外） + doors（门扇） -> 在户外。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "indoors"
+    ],
+    "synonyms": [
+      "open",
+      "outside"
+    ],
     "collocation": "spend time outdoors (在户外度过时光)；work outdoors (在室外工作)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -29821,7 +31275,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "out-（向外） + let（放行释放） -> 出口，出路。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "issue",
+      "release",
+      "exit",
+      "vent"
+    ],
     "collocation": "outlet temperature (出口温度)；outlet pressure (出口压力)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30020,7 +31479,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over-（越过隔墙） + hear（听到） -> 无意中听到，偷听到。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch"
+    ],
     "collocation": "overhear a conversation (无意中听到谈话)；overhear sb. saying (无意中听到某人说)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30104,7 +31565,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over-（度过） + night（黑夜） -> 一夜之间。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "long"
+    ],
     "collocation": "overnight success (一夜成名)；stay overnight (留宿过夜)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30123,7 +31586,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over-（跨过） + seas（汪洋大洋） -> 在海外。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "abroad",
+      "marine",
+      "foreign"
+    ],
     "collocation": "overseas Chinese (海外华人)；overseas students (留学生)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30230,7 +31697,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over-（盖顶） + whelm（巨浪翻滚倾扣） -> 淹没，压倒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "overcome",
+      "drown",
+      "overtake",
+      "submerge"
+    ],
     "collocation": "feel overwhelmed (感到不知所措)；overwhelm the enemy (压倒敌人)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30594,7 +32066,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "prior（优先的） + -ity（特质） -> 优先（权），头等重要的事情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "precedence"
+    ],
     "collocation": "top priority (头等大事)；give priority to (优先考虑…)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30634,7 +32108,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rout-（熟悉的日常道） + -ine（性质） -> 常规的，例行的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "act",
+      "procedure",
+      "function",
+      "turn"
+    ],
     "collocation": "routine maintenance (日常维修 / 例行维护)；routine work (日常工作 / 常规作业)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30717,7 +32196,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方） + marine（海洋的） -> 潜艇。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hero",
+      "wedge",
+      "torpedo",
+      "bomber"
+    ],
     "collocation": "submarine pipeline (海底管道 / 水下管道)；submarine cable (海底电缆)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30749,7 +32233,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方） + way（道路） -> 地铁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tube",
+      "underground",
+      "metro"
+    ],
     "collocation": "subway station (地铁车站)；subway system (地铁网)",
     "examLevel": "cet4+cet6",
     "freq": 5383,
@@ -30870,8 +32358,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "superior（优越的） + -ity（名词后缀） -> 优越（性） -> 优越（性），优势。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inferiority"
+    ],
+    "synonyms": [
+      "transcendence"
+    ],
     "collocation": "sense of superiority (优越感)；technological superiority (技术优势)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30890,7 +32382,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "super-（上方） + -eme（最高级） -> 最高的，至上的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sovereign",
+      "sublime",
+      "ultimate",
+      "dominant"
+    ],
     "collocation": "supreme court (最高法院)；supreme commander (最高指挥官 / 最高统帅)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30939,7 +32436,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "PIE拟声词根 *(s)ten-（轰鸣震响） -> 乌云翻滚的雷电震响 -> 雷，雷声；轰鸣。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "boom",
+      "roar",
+      "smack",
+      "roaring"
+    ],
     "collocation": "thunder and lightning (雷电 / 指责)；thunder storm (雷雨)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -30998,7 +32500,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（穿过） + it（走） -> 运输，公交。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "passage",
+      "transportation"
+    ],
     "collocation": "public transit (公共交通)；in transit (在运输途中)",
     "examLevel": "cet4+cet6",
     "freq": 4859,
@@ -31019,7 +32524,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越两界） + lat-（运载带来） + -e -> 翻译。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "understand",
+      "read",
+      "transform",
+      "interpret"
+    ],
     "collocation": "translate into Chinese (翻译成中文)；translate ideas into action (把想法化为行动)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -31110,7 +32620,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越/转移） + plant（种植/安置） -> 把植物或活体器官从一处移栽安置到另一处 -> 移植（器官/植物）；移植手术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "transfer",
+      "graft",
+      "transplantation",
+      "transpose"
+    ],
     "collocation": "organ transplant (器官移植)；transplant a tree (移植树木)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -31190,7 +32705,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "underlie（构成基础） + -ing（形容词后缀） -> 潜在的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fundamental",
+      "inherent",
+      "rudimentary",
+      "basic"
+    ],
     "collocation": "underlying principle (基本原则)；underlying cause (潜在原因)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -31261,7 +32781,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "under-（在下方承受） + take（抓起挑在肩头） -> 承担，从事。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "attempt",
+      "contract",
+      "guarantee",
+      "tackle"
+    ],
     "collocation": "undertake a task (承担任务)；undertake research (开展研究)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -31279,8 +32804,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "weak（虚弱） + -en（使动后缀） -> 削弱，变弱。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "strengthen"
+    ],
+    "synonyms": [
+      "break",
+      "undermine",
+      "soften",
+      "damp"
+    ],
     "collocation": "weaken the economy (削弱经济)；gradually weaken (逐渐减弱)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -31302,7 +32834,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "work（用力） + out（向外透出汗水） -> 锻炼，训练。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exercise"
+    ],
     "collocation": "daily workout (日常锻炼)；morning workout (晨练)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -31318,7 +32852,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "post-（在…之后） + graduate（大学本科毕业） -> 研究生；毕业后的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "graduate"
+    ],
     "collocation": "postgraduate student (研究生)；postgraduate degree (研究生学位)",
     "examLevel": "cet4+cet6",
     "freq": 17033
@@ -31333,7 +32869,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（提前） + caution（警觉小心） -> 预防，防备。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "care",
+      "guard",
+      "caution",
+      "safeguard"
+    ],
     "collocation": "precaution against (提防 / 防范)；safety precaution (安全预防措施)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -31472,7 +33013,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【83. 前缀群：时间与次序递进】",
     "analysis_type": "构词",
     "analysis": "pro-（向前） + mot（移动搬动） -> 促进，增进。",
-    "antonyms": [],
+    "antonyms": [
+      "demote"
+    ],
     "synonyms": [
       {
         "sense": "促进/激发",
@@ -31536,7 +33079,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（反向/回馈） + act-（行动做工） -> 遭受外界物理刺激或言语挑衅后神经系统瞬间作出的反射性反击回应 -> 做出反应；起化学反应；反抗抵制（to/against）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "respond",
+      "oppose"
+    ],
     "collocation": "react on (起作用于 / 对…有影响)；react against (反抗 / 反对)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -31560,7 +33106,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "react（反应） + -ion（名词后缀） -> 反应。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "response"
+    ],
     "collocation": "reaction time (反应时间)；reaction temperature (反应温度 / 适应温度)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -31580,7 +33128,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（回） + pay（支付） -> 偿还，还钱。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reward",
+      "refund",
+      "retort",
+      "return"
+    ],
     "collocation": "repay a loan (偿还贷款)；repay kindness (报答恩情)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -31739,7 +33292,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "com-（共同） + mun-（分享） + -icate，公开交流思想 -> 沟通。",
-    "antonyms": [],
+    "antonyms": [
+      "excommunicate"
+    ],
     "synonyms": [
       {
         "sense": "传播/传达",
@@ -31870,7 +33425,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "connect（连接） + -ion（名词后缀） -> 连接，联系。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "link",
+      "association",
+      "connective",
+      "connector"
+    ],
     "collocation": "connection with (与…的关系)；in connection with (与…有关 / 与…相连)",
     "root": "共同与强调强化",
     "examLevel": "cet4+cet6",
@@ -31939,7 +33499,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【84. 前缀群：共同与强调强化】",
     "analysis_type": "构词",
     "analysis": "cooperate（合作） + -ion（名词后缀） -> 合作，协作。",
-    "antonyms": [],
+    "antonyms": [
+      "competition"
+    ],
     "synonyms": [],
     "collocation": "international cooperation (国际合作)；in cooperation with (与…合作)",
     "root": "共同与强调强化",
@@ -31989,7 +33551,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mut-（交换往来） + -ual（的） -> 相互的，彼此的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "common",
+      "reciprocal",
+      "interactive",
+      "bilateral"
+    ],
     "collocation": "mutual benefit (互惠互利)；mutual understanding (互相谅解 / 相互理解)",
     "root": "共同与强调强化",
     "examLevel": "cet4+cet6",
@@ -32008,7 +33575,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "neighbour（邻居：nea） + -hood（状态） -> 四邻，街坊。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vicinity",
+      "locality"
+    ],
     "collocation": "in the neighbourhood of (大约 / 在...附近)",
     "root": "共同与强调强化",
     "examLevel": "cet4+cet6",
@@ -32027,7 +33597,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ag-（做） + -ent（人） -> 代理人，经纪人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "factor",
+      "broker"
+    ],
     "collocation": "coupling agent (偶联剂)；curing agent (固化剂 / 硬化剂)",
     "examLevel": "cet4+cet6",
     "freq": 1020,
@@ -32115,7 +33688,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "unpaid",
+      "recreational",
+      "unskilled",
+      "unprofessional"
+    ],
     "collocation": "amateur photographer (业余摄影师)；amateur sports (业余体育)",
     "examLevel": "cet4+cet6",
     "freq": 5795
@@ -32543,7 +34121,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中世纪拉丁语 bulla（盖有官方铅印的公文/诏书） -> ① 议会带有官方印章正式呈递审议的法律草案 -> 议案，法案；② 列有明细项目并经盖印确认的付款凭据 -> 账单；③ 官方印鉴背书可流通的信用纸币 -> 钞票，纸币；④ 贴在墙上的盖印布告 -> 海报，招贴。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "note",
+      "card",
+      "charge",
+      "measure"
+    ],
     "collocation": "bill of lading (提货单)；bill for (送交账单 / 送交罚单)",
     "isUnexpected": true,
     "examLevel": "cet4",
@@ -32559,7 +34142,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自爱尔兰语 buaidhrim（打扰） -> 打扰，烦扰。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pain",
+      "devil",
+      "gravel",
+      "rag"
+    ],
     "collocation": "bother about (烦恼)；bother with (为…而费心 / 为…操心)",
     "examLevel": "cet4",
     "freq": 2189,
@@ -32577,7 +34165,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "burn（燃烧）同源 -> 用烧红烙铁在牲畜或商品上烙下所有权印记 -> 品牌，商标；烙印。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mark",
+      "post",
+      "steel",
+      "blade"
+    ],
     "collocation": "brand new (全新的 / 崭新的)；brand image (品牌形象)",
     "examLevel": "cet4+cet6",
     "freq": 2570,
@@ -32595,7 +34188,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古法语指施舍给乞丐的面包屑 -> 塞好处收买人心 -> 贿赂；行贿。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "corrupt",
+      "payoff",
+      "buy"
+    ],
     "collocation": "take a bribe (受贿)；bribe an official (向官员行贿)",
     "examLevel": "cet4+cet6",
     "freq": 10665,
@@ -32711,7 +34308,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "cap- / capsa（箱匣）同源 -> 原指装硬币的金库小钱箱，转指随时可支取的货币 -> 现金；兑现。",
-    "antonyms": [],
+    "antonyms": [
+      "credit"
+    ],
     "synonyms": [],
     "collocation": "cash in (兑现 / 收到…货款)；cash in on (乘机利用 / 靠…赚钱)",
     "examLevel": "cet4",
@@ -32818,7 +34417,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "check（核对/将死）同源变体 -> 开具凭证以便兑付时核对防伪 -> 支票。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "check"
+    ],
     "collocation": "cheque book (支票簿)；crossed cheque (划线支票)",
     "examLevel": "cet4+cet6",
     "freq": 31750,
@@ -32836,7 +34437,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "class-（等级阶层） + -ic，古罗马最高纳税阶层专享的顶级艺术水准 -> 经典的，第一流的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "traditional",
+      "typical",
+      "superior",
+      "neoclassical"
+    ],
     "collocation": "classic novel (经典小说)；classic example (典型例子)",
     "examLevel": "cet4+cet6",
     "freq": 2616,
@@ -32854,7 +34460,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + merc-（商品） + -e -> 商业，贸易。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "doc",
+      "commercialism"
+    ],
     "collocation": "commerce ministry (商务部)；commerce minister (商业部长)",
     "examLevel": "cet4+cet6",
     "freq": 4647,
@@ -32874,8 +34483,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "commerce（商业） + -ial（形容词） -> 商业的，营利的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "noncommercial"
+    ],
+    "synonyms": [
+      "mercenary",
+      "mercantile",
+      "technical",
+      "inferior"
+    ],
     "collocation": "commercial bank (商业银行)；commercial production (工业性生产)",
     "examLevel": "cet4+cet6",
     "freq": 1027,
@@ -32893,7 +34509,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + mod-（方便） + -ity，方便交易的物品 -> 商品。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "good"
+    ],
     "collocation": "daily commodities (日用商品)；commodity market (商品市场)",
     "examLevel": "cet4+cet6",
     "freq": 4581
@@ -33178,7 +34796,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "coun-（com- 共） + sel-（召集呼唤） -> 忠告，劝告。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "direction",
+      "advise",
+      "advocate",
+      "counseling"
+    ],
     "collocation": "legal counsel (法律顾问)；offer wise counsel (提供明智忠告)",
     "examLevel": "cet4+cet6",
     "freq": 3418,
@@ -33202,7 +34825,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁动词 computare（计算） -> 数数，计算。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "look",
+      "consider",
+      "depend",
+      "rely"
+    ],
     "collocation": "count on (指望 / 依靠)；count for (有价值 / 有重要性)",
     "examLevel": "cet4+cet6",
     "freq": 1331,
@@ -33226,7 +34854,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "源自拉丁语 consuetudo（共同形成的积习/惯例） -> ① 整个社会长期约定俗成反复践行的行为模式 -> 风俗，社会传统；② 个人长期形成的习惯；③ 商船进出口口岸依据历史惯例缴纳的关税 -> 海关，关税（customs）；④ 按照顾客个人独特要求量身定制的 -> 定制的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tradition",
+      "usage",
+      "tailored"
+    ],
     "collocation": "custom duty (关税)；custom made (定做的 / 非现成的)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -33248,7 +34880,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "custom（经常光顾的习） + -er（人） -> 顾客，主顾。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "client"
+    ],
     "collocation": "customer service (客户服务 / 售后服务)；customer satisfaction (客户满意度)",
     "examLevel": "cet4+cet6",
     "freq": 1098
@@ -33347,7 +34981,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 diploma -> 毕业文凭，学位证书。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sheepskin"
+    ],
     "collocation": "high school diploma (高中毕业文凭)；earn a diploma (获得文凭)",
     "examLevel": "cet4+cet6",
     "freq": 8453,
@@ -33509,7 +35145,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "economy（经济） + -ic（形容词后缀） -> 经济的，经济学的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "efficient",
+      "secular",
+      "profitable",
+      "temporal"
+    ],
     "collocation": "economic development (经济发展 / 经济开发)；economic growth (经济增长 / 经济成长)",
     "examLevel": "cet4+cet6",
     "freq": 453,
@@ -33530,7 +35171,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "economic（精打细算） + -al（的） -> 节约的，经济实惠的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scotch",
+      "frugal",
+      "efficient",
+      "thrifty"
+    ],
     "collocation": "economical of (节俭 / 节约)；economical efficiency (经济效率 / 经济效果)",
     "examLevel": "cet4+cet6",
     "freq": 11250,
@@ -33588,7 +35234,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "eco-（家园） + nom-（管理） -> 经济，经济制度。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "saving"
+    ],
     "collocation": "economy class (经济舱位)；national economy (国民经济)",
     "examLevel": "cet4+cet6",
     "freq": 645,
@@ -33688,7 +35336,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e- + stat-（立足确立稳固） -> 房地产，地产。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "land"
+    ],
     "collocation": "real estate (房地产)；housing estate (住宅区)",
     "examLevel": "cet4+cet6",
     "freq": 1778
@@ -33752,7 +35402,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "execute（执行） + -ive（人） -> 执行官，高管。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "administrator"
+    ],
     "collocation": "executive director (执行理事 / 常务董事)；executive committee (执行委员会)",
     "examLevel": "cet4+cet6",
     "freq": 863,
@@ -33770,7 +35422,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "古英语 faran（去/行走/旅行） -> 乘车乘船长途出行所需支付的交通费用 -> 车费，船费；进展。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "transportation",
+      "come",
+      "menu"
+    ],
     "collocation": "bus fare (公共汽车票钱 / 公车票)；air fare (飞机票价 / 航空费用)",
     "examLevel": "cet4+cet6",
     "freq": 4776,
@@ -33789,7 +35445,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fare（走得顺） + well（平安顺利） -> 再会，别了。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "leave",
+      "parting"
+    ],
     "collocation": "farewell party (欢送会 / 惜别会)；farewell dinner (送别宴)",
     "examLevel": "cet4+cet6",
     "freq": 8121
@@ -33804,7 +35463,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fact- / faction（制作成形） -> 当季名家剪裁制作并在等 -> 流行式样，风尚。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "style",
+      "manner",
+      "mode",
+      "forge"
+    ],
     "collocation": "fashion from (由…做成)；fashion design (服装设计 / 时尚设计)",
     "examLevel": "cet4+cet6",
     "freq": 1922
@@ -33819,7 +35483,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "pecus（家畜牛羊财富）同源演变 -> 上古时代以牲口牛羊给付劳务换取酬劳，引申指现代各项专业服务规费与入场学费 -> 费，酬金；学费，入场费。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tip"
+    ],
     "collocation": "fee paid (已付费用)；service fee (酬金 / 劳务费)",
     "examLevel": "cet4",
     "freq": 1826
@@ -33859,7 +35525,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "sponsor",
+      "haunt",
+      "patronize",
+      "shop"
+    ],
     "collocation": "frequent flyer (飞行常客)；frequent visitor (常客 / 熟客)",
     "examLevel": "cet4+cet6",
     "freq": 3272,
@@ -33986,7 +35657,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "PIE词根 *ker-（聚集/看护） -> 由牧人看护聚拢在一起行进的牛羊群 -> 兽群，牧群；放牧，聚集。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "crowd"
+    ],
     "collocation": "herd behavior (羊群行为 / 羊群效应)；herd instinct (群居本能 / 群体心理)",
     "examLevel": "cet4+cet6",
     "freq": 5174,
@@ -34004,7 +35677,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "herit-（继承继承人） + -age（性质物） -> 遗产，继承物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inheritance"
+    ],
     "collocation": "cultural heritage (文化遗产)；world heritage site (世界遗产地)",
     "examLevel": "cet4+cet6",
     "freq": 3175
@@ -34078,7 +35753,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（使成为） + sure（确信） + -ance（名词后缀） -> 保险。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "policy",
+      "indemnity"
+    ],
     "collocation": "insurance company (保险公司)；insurance industry (保险业)",
     "examLevel": "cet4+cet6",
     "freq": 1197,
@@ -34095,7 +35773,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "in-（穿上） + vest（衣服） -> 投资，投入。",
-    "antonyms": [],
+    "antonyms": [
+      "divest"
+    ],
     "synonyms": [
       {
         "sense": "投资/入股",
@@ -34181,7 +35861,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "invest（投资） + -ment（名词后缀） -> 投资，投资额。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "investing"
+    ],
     "collocation": "investment in (对…的投资 / 在…方面投资)；investment environment (投资环境)",
     "examLevel": "cet4+cet6",
     "freq": 1040,
@@ -34199,7 +35881,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "item（拉丁语副词：同样地/并且记上一笔） -> 法律文书清单或账簿中逐项列明并另起一行记录的单独条款或商品 -> 条，条款；项目；一件商品物品；一条新闻。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "point",
+      "particular",
+      "detail",
+      "token"
+    ],
     "collocation": "item on the agenda (议程项目)；item by item (逐项 / 逐条)",
     "examLevel": "cet4",
     "freq": 1031,
@@ -34313,7 +36000,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "merchant（商人） + -ise（集合名词后缀） -> 商品，货物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "product",
+      "trade",
+      "ware"
+    ],
     "collocation": "retail merchandise (零售商品)；display merchandise (陈列商品)",
     "examLevel": "cet4+cet6",
     "freq": 7045
@@ -34462,7 +36153,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "源自希腊语 neuron（肌腱/琴弦/神经） -> 人体绷紧发力的筋弦，引申为面对危机的坚毅胆魄 -> 神经；勇气，胆魄。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "heart",
+      "steel",
+      "cheek",
+      "face"
+    ],
     "collocation": "nerve oneself (鼓起勇气 / 振作)；nerve cell (神经细胞)",
     "examLevel": "cet4+cet6",
     "freq": 3083,
@@ -34480,7 +36176,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "nutri-（滋养） + -tion（名词后缀） -> 营养，营养学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "nourishment",
+      "sustenance"
+    ],
     "collocation": "balanced nutrition (均衡营养)；good nutrition (良好营养)",
     "examLevel": "cet4+cet6",
     "freq": 5563,
@@ -34546,7 +36245,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "out-（向外） + put（投放） -> 产量，产出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "production",
+      "yield",
+      "turnout"
+    ],
     "collocation": "output power (输出功率)；output voltage (输出电压)",
     "examLevel": "cet4+cet6",
     "freq": 4085
@@ -34561,7 +36264,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "owner（拥有者） + -ship（法定状态） -> 所有权，所有权地位。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "possession"
+    ],
     "collocation": "ownership system (所有制)；ownership interest (所有者权益 / 所有权权益)",
     "examLevel": "cet4+cet6",
     "freq": 3585,
@@ -34579,7 +36284,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pat- / patere（敞开门户/公开发布） -> 国王颁发带有皇家蜡封向全天下公开宣布授予某项技术独家垄断保护的特许公文 -> 专利权，专利证书；获得专利；显著显然的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "apparent",
+      "evident",
+      "plain",
+      "manifest"
+    ],
     "collocation": "apply for a patent (申请专利)；patent protection (专利保护)",
     "examLevel": "cet4+cet6",
     "freq": 4405,
@@ -34598,8 +36308,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "pati-（承受忍耐痛楚） + -ence，漫长市场寒冬与波折中耐住寂寞静待花开的心性 -> 耐心，忍耐力。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "impatience"
+    ],
+    "synonyms": [
+      "solitaire",
+      "forbearance"
+    ],
     "collocation": "patience with (忍耐 / 反对者)；have patience (忍耐一下)",
     "examLevel": "cet4+cet6",
     "freq": 4177,
@@ -34705,7 +36420,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "prec-（价格价值） + -ious（充满的） -> 珍贵的，宝贵的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cute",
+      "wanted",
+      "cherished",
+      "valued"
+    ],
     "collocation": "precious metal (贵金属 / 贵重金属)；precious stone (宝石)",
     "examLevel": "cet4+cet6",
     "freq": 3989,
@@ -34929,8 +36649,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "quali-（品质特质） + -fy（使具备） -> （使）具有资格，（使）合格。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disqualify"
+    ],
+    "synonyms": [
+      "condition",
+      "characterize",
+      "modify",
+      "specify"
+    ],
     "collocation": "qualify for (合格 / 有…的资格)；qualify as (取得…资格 / 作为…合适)",
     "examLevel": "cet4+cet6",
     "freq": 3049,
@@ -34951,7 +36678,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + source（源泉喷涌） -> 资源，财力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "imagination",
+      "resourcefulness"
+    ],
     "collocation": "natural resources (自然资源)；human resources (人力资源)",
     "examLevel": "cet4+cet6",
     "freq": 769
@@ -34998,7 +36728,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sal-（食盐） + -ary（津贴） -> 薪水，薪金。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pay",
+      "wage",
+      "earnings",
+      "remuneration"
+    ],
     "collocation": "monthly salary (月薪)；competitive salary (有竞争力的薪水)",
     "examLevel": "cet4+cet6",
     "freq": 2455
@@ -35013,7 +36748,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自 example -> 样品，标本。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "taste",
+      "sampling"
+    ],
     "collocation": "sample preparation (样品制备 / 样品处理)；sample data (样本数据 / 抽样资料)",
     "examLevel": "cet4+cet6",
     "freq": 1311,
@@ -35181,7 +36919,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stick（木桩/树干）同源 -> 原指稳固树桩底座，后引申为固定累积的实物资产及股本凭证 -> 股票；库存，储备。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "carry",
+      "blood",
+      "store"
+    ],
     "collocation": "stock exchange (证券交易所)；stock raising (畜牧业)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -35254,7 +36997,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trade（商业） + mark（记号） -> 商标，特征。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "brand",
+      "hallmark",
+      "earmark"
+    ],
     "collocation": "registered trademark (注册商标)；trademark infringement (商标侵权)",
     "examLevel": "cet4+cet6",
     "freq": 6787
@@ -35269,7 +37016,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 thesaur-（金库） -> 视若珍宝 -> 财宝，财富。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "value",
+      "appreciate",
+      "prize",
+      "cherish"
+    ],
     "collocation": "treasure up (铭记 / 珍藏)；treasure house (宝库 / 宝藏室)",
     "examLevel": "cet4+cet6",
     "freq": 4074,
@@ -35586,7 +37338,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "well（好） + fare（过日子） -> 福利，安康。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "benefit",
+      "upbeat",
+      "wellbeing"
+    ],
     "collocation": "welfare system (福利体系)；welfare state (福利国家)",
     "examLevel": "cet4+cet6",
     "freq": 1933
@@ -35611,7 +37367,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "sweeping",
+      "indiscriminate"
+    ],
     "collocation": "wholesale market (批发市场)；buy wholesale (批发购买)",
     "examLevel": "cet4+cet6",
     "freq": 7240,
@@ -35629,7 +37388,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "与 value 同源 -> 具备对等价值 -> 值…钱的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deserving",
+      "valuable"
+    ],
     "collocation": "worth doing (值得做 / 物有所值)；worth while (值得)",
     "examLevel": "cet4+cet6",
     "freq": 1353,
@@ -35651,7 +37413,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "复合",
     "analysis": "worth（值得） + while（耗费时光） -> 值得花时间（或精力）的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "worthy"
+    ],
     "collocation": "worthwhile effort (值得付出的努力)；make it worthwhile (使之物有所值)",
     "examLevel": "cet4+cet6",
     "freq": 6958,
@@ -35869,7 +37633,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "academy（学园） + -ic（形容词） -> 学术的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "academician",
+      "theoretical",
+      "scholarly"
+    ],
     "collocation": "academic research (学术研究)；academic circles (学术界)",
     "examLevel": "cet4+cet6",
     "freq": 1465,
@@ -35907,7 +37675,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 ars（技巧） -> 经人巧妙构筑的美学表现 -> 艺术，美术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "graphics",
+      "artwork",
+      "prowess",
+      "artistry"
+    ],
     "collocation": "art design (艺术设计 / 美术设计)；art education (艺术教育 / 美术教育)",
     "examLevel": "cet4",
     "freq": 346,
@@ -35926,7 +37699,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "articulus（关节） + -ate -> 表达清晰的；清楚表达。",
-    "antonyms": [],
+    "antonyms": [
+      "inarticulate"
+    ],
     "synonyms": [
       {
         "sense": "表达/抒发",
@@ -36023,7 +37798,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "at-（ad- 去） + tempt（尝试） -> 尝试，企图。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "effort",
+      "seek",
+      "attack",
+      "essay"
+    ],
     "collocation": "attempt at (企图 / 努力)；attempt to do something (努力... / 试图...)",
     "examLevel": "cet4+cet6",
     "freq": 1227
@@ -36038,7 +37818,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中世纪词根 baccalarius -> 学士。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bach"
+    ],
     "collocation": "bachelor's degree (学士学位)；eligible bachelor (黄金单身汉)",
     "examLevel": "cet4+cet6",
     "freq": 6130
@@ -36053,7 +37835,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bio-（生命） + techno-（工艺） + -logy（学科） -> 生物技术，生物工程。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "biotech",
+      "ergonomics"
+    ],
     "collocation": "modern biotechnology (现代生物技术)；biotechnology industry (生物技术产业)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4",
@@ -36216,7 +38001,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（加强语义） + sider（星宿） + -ation（名词后缀） -> 仰观深思 -> 仔细考虑，斟酌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "condition",
+      "circumstance",
+      "retainer",
+      "thoughtfulness"
+    ],
     "collocation": "consideration of (考虑)；in consideration (考虑到… / 鉴于…)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -36235,7 +38025,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + text（编织） -> 语境，上下文。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "setting",
+      "circumstance"
+    ],
     "collocation": "in the context of (在…的背景下)；social context (社会语境)",
     "examLevel": "cet4+cet6",
     "freq": 1427,
@@ -36257,7 +38050,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "creat-（创造） + -ure（名词后缀） -> 生物，动物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "animal",
+      "tool",
+      "beast",
+      "puppet"
+    ],
     "collocation": "creature comfort (物质享受)；living creature (生物 / 生命单位)",
     "examLevel": "cet4+cet6",
     "freq": 2353,
@@ -36290,7 +38088,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（向下/由上至下） + gradus（台阶/步级） -> 顺着梯级一级一级攀登或量化下行 -> ① 温度计、量角器上划分的刻度步级 -> 度数；② 事态发展严重性所达到的层级深浅 -> 程度；③ 大学里通过修读课程逐级达标所颁发的学术阶梯证书 -> 学位。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "point",
+      "level",
+      "stage",
+      "grade"
+    ],
     "collocation": "to a certain degree (在某种程度上)；college degree (大学学位)",
     "examLevel": "cet4+cet6",
     "freq": 789,
@@ -36308,7 +38111,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "di-（分开） + gest-（运送/携带） -> 将食物分解摄取运送至体内，引申为研读领会书本知识 -> 消化；领会；文摘。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stand",
+      "support",
+      "suffer",
+      "bear"
+    ],
     "collocation": "digest food (消化食物)；digest information (领会信息)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -36403,7 +38211,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（出） + dit-（给予） -> 将书稿公诸于世交付印刷 -> 编辑，校订。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cut",
+      "delete",
+      "reduce",
+      "contract"
+    ],
     "collocation": "edit a video (剪辑视频)；edit an article (编辑文章)",
     "examLevel": "cet4+cet6",
     "freq": 4253,
@@ -36422,7 +38235,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "electr-（琥珀） + -icity（名词后缀） -> 电，电能。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "power"
+    ],
     "collocation": "electricity supply (供电 / 电力供应)；electricity generation (发电)",
     "examLevel": "cet4+cet6",
     "freq": 2719,
@@ -36496,7 +38311,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + ag- / exagium（称量/试炼） -> 对个人思想观点进行初步尝试与权衡探讨的文章 -> 短文，小论文；散文。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "test",
+      "seek",
+      "prove",
+      "examine"
+    ],
     "collocation": "essay test (申论方式测验)",
     "examLevel": "cet4+cet6",
     "freq": 2536,
@@ -36514,7 +38334,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（向外） + ped-（脚） + -ition（名词后缀） -> “挣脱羁绊将双脚迈出” -> 远征，探险。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dispatch",
+      "excursion",
+      "despatch",
+      "outing"
+    ],
     "collocation": "scientific expedition (科学考察)；mountaineering expedition (登山探险)",
     "examLevel": "cet4+cet6",
     "freq": 4654,
@@ -36531,8 +38356,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "词源",
     "analysis": "由 fantasy（幻想，源自希腊语 phantasia“显现、想象”）经中古英语缩略演变而来，早期指想象力与奇思妙想，后引申出“喜爱、别致精巧、昂贵华丽”等义 -> 想象力；喜好；昂贵的，别致的；想要。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "plain"
+    ],
+    "synonyms": [
+      "project",
+      "figure",
+      "image",
+      "fantasy"
+    ],
     "collocation": "fancy for sth (喜欢某物)；fancy yarn (花式纱)",
     "examLevel": "cet4+cet6",
     "freq": 5118
@@ -36547,7 +38379,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 phantasia（使显现） -> 幻想，幻想作品。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "illusion",
+      "fancy",
+      "fantasize",
+      "fantasise"
+    ],
     "collocation": "fantasy novel (奇幻小说)；live in a fantasy (活在幻想中)",
     "examLevel": "cet4",
     "freq": 2964,
@@ -36621,7 +38458,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fict-（塑造） + -ion，头脑编造出的情节 -> 小说。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fabrication",
+      "fable"
+    ],
     "collocation": "legal fiction (法律虚拟)；science fiction film (科幻片)",
     "examLevel": "cet4+cet6",
     "freq": 2762,
@@ -36644,7 +38484,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "filum（细绳/穿起文件的线索） -> 古时用长细绳将账册公文按顺序穿孔串连保存，现代指分类归档的电子或纸质档案卷宗 -> 档案，卷宗文件；锉刀；归档；正式提出（诉讼/申请）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "charge",
+      "register",
+      "lodge"
+    ],
     "collocation": "file in (陆续编入 / 编入档内)；file into (鱼贯而入 / 排队进去)",
     "examLevel": "cet4",
     "freq": 1745,
@@ -36667,7 +38511,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "foris（在户外/门口） -> 古罗马集市公开露天广场，引申为公众讨论集思广益的平台 -> 论坛，讨论会；公开展厅。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "assembly"
+    ],
     "collocation": "online forum (在线论坛)；international forum (国际论坛)",
     "examLevel": "cet4+cet6",
     "freq": 4705
@@ -36682,7 +38528,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fresh（新鲜的） + man（人） -> 大学一年级新生。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "starter",
+      "newcomer",
+      "fledgling",
+      "entrant"
+    ],
     "collocation": "college freshman (大一新生)；freshman year (大一学年)",
     "examLevel": "cet4",
     "freq": 3699
@@ -36697,7 +38548,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fund-（底） + -ament（基础构筑） + -al（形容词后缀） -> 根本的，基本的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "central",
+      "profound",
+      "underlying",
+      "cardinal"
+    ],
     "collocation": "fundamental principle (基本原则)；fundamental change (根本变化)",
     "examLevel": "cet4+cet6",
     "freq": 2328
@@ -36712,7 +38568,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期拉丁语 galeria（有顶连廊） -> 挂满绘画雕塑作品的艺术展示长廊 -> 美术馆，画廊；走廊。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drift",
+      "heading",
+      "veranda"
+    ],
     "collocation": "art gallery (美术馆 / 画廊)；photo gallery (图片库)",
     "examLevel": "cet4+cet6",
     "freq": 3354
@@ -36814,7 +38674,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "fantasy",
+      "trick",
+      "magic",
+      "fancy"
+    ],
     "collocation": "optical illusion (视觉错觉)；shatter an illusion (打破幻想)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4+cet6",
@@ -36893,7 +38758,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（在内） + dic-（指示） -> 伸出食指指向目标方向 -> 指数，指标。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "power",
+      "exponent",
+      "indicator",
+      "forefinger"
+    ],
     "collocation": "index system (索引系统)；index finger (食指)",
     "examLevel": "cet4+cet6",
     "freq": 2621,
@@ -36911,7 +38781,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "journ-（日） + -al，记录每日动态的刊物 -> 定期刊物，杂志。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "diary"
+    ],
     "collocation": "journal bearing (径向轴承)；journal article (期刊论文 / 期刊文章)",
     "examLevel": "cet4+cet6",
     "freq": 2780,
@@ -36939,7 +38811,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "younger",
+      "jnr",
+      "minor",
+      "secondary"
+    ],
     "collocation": "junior high (初中)；junior high school (初中)",
     "examLevel": "cet4+cet6",
     "freq": 2451
@@ -36954,7 +38831,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "like（相同的） + -wise（方式） -> 同样地，照样地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "similarly",
+      "besides",
+      "alike",
+      "also"
+    ],
     "collocation": "do likewise (照样做)；likewise important (同样重要)",
     "examLevel": "cet4+cet6",
     "freq": 4530
@@ -36968,7 +38850,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "liter-（文字） + -acy（名词后缀） -> 识字，有文化。",
-    "antonyms": [],
+    "antonyms": [
+      "illiteracy"
+    ],
     "synonyms": [],
     "collocation": "digital literacy (数字素养)；adult literacy rate (成人识字率)",
     "examLevel": "cet4+cet6",
@@ -36987,8 +38871,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "liter-（字母） + -al（形容词后缀） -> 字面的，逐字的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "figurative"
+    ],
+    "synonyms": [
+      "real",
+      "actual",
+      "genuine",
+      "exact"
+    ],
     "collocation": "literal meaning (字面意思)；literal translation (直译)",
     "examLevel": "cet4+cet6",
     "freq": 7706,
@@ -37025,7 +38916,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 magike（古波斯祭司 ） -> 魔法，魔力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trick",
+      "illusion",
+      "charming",
+      "deception"
+    ],
     "collocation": "magic art (魔术 / 妖术)；magic wand (魔杖 / 魔术棒)",
     "examLevel": "cet4+cet6",
     "freq": 3411,
@@ -37044,7 +38940,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "magn- / magister（大/主导者） -> 某一技艺领域造诣最高者或居主导地位者 -> 大师；硕士；主人；精通。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "control",
+      "main",
+      "professional",
+      "original"
+    ],
     "collocation": "master of (控制 / 精通…的能手)；master of science (理学硕士 / 理科硕士)",
     "examLevel": "cet4+cet6",
     "freq": 1883,
@@ -37077,7 +38978,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mechan-（机械） + -ic（人） -> 机修工，技工。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "machinist"
+    ],
     "collocation": "mechanic design (机械设计)；car mechanic (汽车修理师)",
     "examLevel": "cet4+cet6",
     "freq": 4260
@@ -37092,7 +38995,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mechan-（机械） + -ism（名词后缀） -> 机械装置；机制，运行机理。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mechanics"
+    ],
     "collocation": "defense mechanism (防御机制)；market mechanism (市场机制)",
     "examLevel": "cet4+cet6",
     "freq": 2677,
@@ -37110,8 +39015,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "ment-（心智） + -al（形容词后缀） -> 精神的，心理的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "physical"
+    ],
+    "synonyms": [
+      "genial",
+      "moral",
+      "psychological",
+      "intellectual"
+    ],
     "collocation": "mental health (心理健康)；mental state (精神状态)",
     "examLevel": "cet4+cet6",
     "freq": 1584,
@@ -37163,7 +39075,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "oper-（工作/劳作） + -ate -> 持续维持系统有效运转劳作 -> 运转，运行。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work",
+      "control",
+      "engage",
+      "function"
+    ],
     "collocation": "operate on (对…动手术 / 对…起作用)；operate mode (操作方式 / 运算方式)",
     "examLevel": "cet4+cet6",
     "freq": 1309,
@@ -37183,7 +39100,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "organ（器官） + -ism（名词后缀） -> 生物体，有机体。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "being"
+    ],
     "collocation": "living organism (生物体 / 活体)；marine organism (海洋生物)",
     "examLevel": "cet4+cet6",
     "freq": 4375,
@@ -37201,7 +39120,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "out（向外） + break（破裂） -> （疾病，战争等的）爆发。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "eruption"
+    ],
     "collocation": "outbreak of flu (流感爆发)；since the outbreak (自爆发以来)",
     "examLevel": "cet4+cet6",
     "freq": 5343
@@ -37216,7 +39137,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pass（通行） + word（字词） -> 密码，口令。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "parole",
+      "word"
+    ],
     "collocation": "enter a password (输入密码)；reset password (重置密码)",
     "examLevel": "cet4",
     "freq": 10041
@@ -37298,7 +39222,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在…前面） + face（说话） -> 在正文内容开始前先说的话 -> 前言，序言。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "introduce",
+      "premise",
+      "precede",
+      "foreword"
+    ],
     "collocation": "preface to a book (书的前言)；preface a speech (为演讲作开场白)",
     "examLevel": "cet4+cet6",
     "freq": 13278
@@ -37313,7 +39242,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 quotare -> 引用，引述。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cite",
+      "citation",
+      "quotation"
+    ],
     "collocation": "quote from (引用自)；stock quote (股票报价)",
     "examLevel": "cet4+cet6",
     "freq": 2255,
@@ -37491,7 +39424,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（紧紧） + lig-（捆绑） + -ion -> 宗教，信仰。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "faith"
+    ],
     "collocation": "freedom of religion (宗教自由)；christian religion (基督教)",
     "examLevel": "cet4+cet6",
     "freq": 1383,
@@ -37508,7 +39443,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "源自拉丁语 sacrare（奉献给神明） -> 专属于神圣信仰、容不得半点亵渎的 -> 神圣的，庄严的。",
-    "antonyms": [],
+    "antonyms": [
+      "profane"
+    ],
     "synonyms": [
       {
         "sense": "神圣/庄严",
@@ -37537,7 +39474,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "schol-（闲暇） + -ar（人） -> 学者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "student",
+      "learner"
+    ],
     "collocation": "visiting scholar (访问学者)；research scholar (研究学者 / 研究员)",
     "examLevel": "cet4+cet6",
     "freq": 2101,
@@ -37556,7 +39496,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "scholar（学者） + -ship（状态） -> 奖学金。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "learning",
+      "erudition"
+    ],
     "collocation": "win a scholarship (获得奖学金)；apply for a scholarship (申请奖学金)",
     "examLevel": "cet4+cet6",
     "freq": 3044,
@@ -37614,7 +39557,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "elderly",
+      "elder",
+      "aged",
+      "last"
+    ],
     "collocation": "senior high (高中)；senior high school (高中)",
     "examLevel": "cet4+cet6",
     "freq": 1090,
@@ -37635,7 +39583,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "skel- / skein（剖开/区分明辨）同源 -> 经过长期严苛试错训练掌握的洞察微细分寸、精准操控工具的熟练手工技艺 -> 技能，技艺；熟练技巧；本领才干。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "science",
+      "acquisition",
+      "accomplishment",
+      "attainment"
+    ],
     "collocation": "communication skills (沟通技巧)；develop skills (培养技能)",
     "examLevel": "cet4+cet6",
     "freq": 821,
@@ -37656,7 +39609,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sopho-（智慧） + more（愚蠢无知） -> 大学二年级学生。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "intermediate"
+    ],
     "collocation": "college sophomore (大二学生)；sophomore year (大二学年)",
     "examLevel": "cet4",
     "freq": 5932
@@ -37764,7 +39719,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "surgeon（外科医生手艺） + -ery（行业） -> 外科手术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "operation"
+    ],
     "collocation": "plastic surgery (整形外科)；heart surgery (心脏手术)",
     "examLevel": "cet4+cet6",
     "freq": 1793,
@@ -37781,8 +39738,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "sur-（超越） + viv-（生命） -> 幸免于难，生存。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "succumb"
+    ],
+    "synonyms": [
+      "last",
+      "exist",
+      "endure",
+      "live"
+    ],
     "collocation": "survive on (靠…活下来 / 靠…生存)",
     "examLevel": "cet4+cet6",
     "freq": 1342,
@@ -37824,7 +39788,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 tekhnikos（手艺的） -> 技巧，技术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "proficiency"
+    ],
     "collocation": "modern technique (现代技术)；teaching technique (教学技巧)",
     "examLevel": "cet4+cet6",
     "freq": 1335,
@@ -37843,7 +39809,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "techno-（科技） + -logist（专门学者） -> 技术专家，工艺学家。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "engineer"
+    ],
     "collocation": "medical technologist (医学技术专家)；food technologist (食品工艺师)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4",
@@ -37862,7 +39830,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "techno-（技艺） + -logy（学科体系） -> 科学技术，工业技术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "engineering"
+    ],
     "collocation": "information technology (信息技术)；high technology (高科技)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -37882,7 +39852,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "term-（界限/定界） -> 明确界定学科概念范围的词语 -> 术语，专门词汇。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "condition",
+      "terminus"
+    ],
     "collocation": "in the long term (从长远来看)；in terms of (就…而言)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -37916,7 +39889,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tuit-（守护） + -ion（名词后缀） -> 学费。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tutelage"
+    ],
     "collocation": "tuition fees (学费)；pay tuition (交学费)",
     "examLevel": "cet4+cet6",
     "freq": 5817
@@ -38092,7 +40067,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "web（互联网） + site（地点） -> 网站，互联网站点。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "site"
+    ],
     "collocation": "official website (官方网站)；visit a website (访问网站)",
     "examLevel": "cet4",
     "freq": 4950,
@@ -38108,7 +40085,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 wyrd（命运/造化女神） -> 带有命运超自然预言色彩的、不可思议的 -> 怪异的，超自然的；古怪的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "uncanny",
+      "unearthly",
+      "unusual",
+      "strange"
+    ],
     "collocation": "weird noise (奇怪的声音)；feel weird (感觉怪怪的)",
     "examLevel": "cet4",
     "freq": 3632,
@@ -38260,7 +40242,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "ab-（从外往内） + sorb-（吸吮吸入吞咽） -> 海绵孔隙将流动的清水彻底吸入内部饱胀封存，引申指精神极度专注深陷其中 -> 吸收（水分/知识）；同化；全神贯注于（be absorbed in）。",
-    "antonyms": [],
+    "antonyms": [
+      "emit"
+    ],
     "synonyms": [
       {
         "sense": "吸收/同化",
@@ -38293,8 +40277,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【55. don / dot / dow 赠送/给予】",
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + dit（给予） + -ion（名词后缀） -> 增加，添加物。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "subtraction"
+    ],
+    "synonyms": [
+      "increase",
+      "gain",
+      "accession",
+      "summation"
+    ],
     "collocation": "addition to sth (增加)；addition reaction (加成 / 加成反应)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -38403,7 +40394,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（使处于…状态） + shame（羞耻） + -ed（形容词后缀） -> 惭愧的，羞愧的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "guilty",
+      "embarrassed",
+      "disgraced",
+      "sheepish"
+    ],
     "collocation": "ashamed of (难为情 / 害臊)；feel ashamed (感到羞愧)",
     "examLevel": "cet4",
     "freq": 5651
@@ -38418,7 +40414,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "astro-（星星） + naut（水手） -> 在繁星苍穹间远航的水手 -> 宇航员，航天员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cosmonaut"
+    ],
     "collocation": "send astronauts into space (将宇航员送入太空)；train as an astronaut (受训成为宇航员)",
     "examLevel": "cet4+cet6",
     "freq": 5656
@@ -38433,7 +40431,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "atmo-（蒸汽） + sphere（球体） -> 大气，大气层。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "air",
+      "aura",
+      "atm",
+      "ambience"
+    ],
     "collocation": "atmosphere pressure (大气压力 / 大气压强)；earth's atmosphere (地球大气)",
     "examLevel": "cet4+cet6",
     "freq": 2217,
@@ -38450,8 +40453,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "bi-（两个） + lanx（盘子） -> 平衡，均衡。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "imbalance"
+    ],
+    "synonyms": [
+      "rest",
+      "proportion",
+      "correspondence",
+      "poise"
+    ],
     "collocation": "balance of (平衡)；balance of power (均势 / 力量对比)",
     "examLevel": "cet4",
     "freq": 1631
@@ -38466,7 +40476,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "basis（踏实踩稳的坚实底座/基石步阶） -> 承受建筑物全部自重荷载并深植大地的最底层底座，引申指设立军事基地或立论根基 -> 基础，底部；基地；基于，以…为根据（on/upon）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mean",
+      "stand",
+      "establish",
+      "basis"
+    ],
     "collocation": "base on (基于 / 以…为根据)；base in (基于)",
     "examLevel": "cet4",
     "freq": 536,
@@ -38490,7 +40505,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期词根 baccinum -> 盆地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lavatory",
+      "watershed"
+    ],
     "collocation": "basin area (硫面积)；river basin (流域)",
     "examLevel": "cet4+cet6",
     "freq": 6174,
@@ -38510,7 +40528,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 bestia -> 野兽，凶残动物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "animal",
+      "creature",
+      "wolf",
+      "savage"
+    ],
     "collocation": "beast of burden (驮兽)；beast of prey (食肉兽 / 猛兽)",
     "examLevel": "cet4",
     "freq": 4428,
@@ -38531,7 +40554,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "日耳曼原生词，原指一片扁平厚木板 -> ① 码头跳板，引申为踏上跳板 -> 登机，上船；② 摆在房中的长平木桌 -> 膳宿；委员会，董事会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "card",
+      "panel",
+      "room",
+      "table"
+    ],
     "collocation": "board of supervisors (监事会 / 中西部及东部各州的县议会)；board chairman (董事长)",
     "examLevel": "cet4+cet6",
     "freq": 667,
@@ -38562,7 +40590,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "snap",
+      "picnic",
+      "air",
+      "cinch"
+    ],
     "collocation": "breeze in (轻而易举地取胜 / 象一阵风似地来到)；spring breeze (春风 / 望春风)",
     "examLevel": "cet4+cet6",
     "freq": 4284,
@@ -38583,7 +40616,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟水下气体溢出水面破裂之声 -> 虚浮无支撑的金融泡沫 -> 气泡，水泡；资产泡沫；冒泡。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ripple",
+      "babble",
+      "belch",
+      "gurgle"
+    ],
     "collocation": "bubble up (往上冒泡 / 沸腾)；bubble economy (泡沫经济)",
     "examLevel": "cet4",
     "freq": 4104,
@@ -38604,7 +40642,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古法语 buquet（洗盆/桶） -> 带有弯曲提梁装运水液的容器 -> 提桶，水桶；一桶之量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pail"
+    ],
     "collocation": "bucket elevator (斗式提升机 / 斗式运输机)；bucket wheel (杓轮 / 戽式链轮)",
     "examLevel": "cet4+cet6",
     "freq": 4812
@@ -38619,7 +40659,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "本义“虫子”词源尚无定论（可能关联中古英语 bugge“怪物、妖怪”）；19 世纪起工程界用其指代机器或电路的故障隐患（早于 1947 年继电器飞蛾轶事），后在计算机领域专指程序漏洞 -> 虫子；程序隐患漏洞；窃听器；打扰。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tap",
+      "tease",
+      "intercept",
+      "germ"
+    ],
     "collocation": "software bug (软件漏洞)；catch a stomach bug (染上肠胃病毒)",
     "examLevel": "cet4+cet6",
     "freq": 4159,
@@ -38658,7 +40703,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 box（灌木盒）同源 -> 从靠近地表处丛生分叉的低矮木本植物群落 -> 灌木，灌木丛；荒野。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shrub",
+      "scrub",
+      "inferior"
+    ],
     "collocation": "bush bearing (衬套轴承 / 滑动轴承)；around the bush (拐弯抹角 / 说话绕圈子)",
     "examLevel": "cet4",
     "freq": 34013,
@@ -38707,7 +40756,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 calumnia（当面指控） -> 艰巨挑战，考验。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dispute"
+    ],
     "collocation": "challenge cup (挑战杯 / 优胜杯)；meet the challenge (迎接挑战 / 满足要求)",
     "examLevel": "cet4+cet6",
     "freq": 984,
@@ -38725,7 +40776,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "canal / canna（空心芦苇/运河引水道） -> 夹在两片陆地之间供航运通航的深水水道海峡，引申指广播电视发射频段或商贸流通渠道 -> 海峡，水道；流通渠道；电视频道；引导调配。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "carry",
+      "conduct",
+      "transfer"
+    ],
     "collocation": "channel management (渠道管理 / 通道管理)；channel capacity (通道容量 / 通路的频带宽度)",
     "examLevel": "cet4+cet6",
     "freq": 2518
@@ -38740,7 +40796,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 chartes（纸莎草纸） -> 将信息绘于图幅上 -> 图表。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "graph"
+    ],
     "collocation": "bar chart (柱状图)；weather chart (气象图)",
     "examLevel": "cet4+cet6",
     "freq": 2743,
@@ -38759,7 +40817,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cool / cold 同源派生 -> 温度骤降使人打寒战的刺骨凉意 -> 寒意，寒冷；使冰冷；寒冷的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cool",
+      "thrill",
+      "shiver",
+      "quiver"
+    ],
     "collocation": "chill out (冷静 / 冷静下来)；wind chill (风寒)",
     "examLevel": "cet4+cet6",
     "freq": 4618,
@@ -38849,7 +40912,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cleave / cling（粘附）同源 -> 具有可塑性且遇水极易黏连在一起的土壤矿物 -> 黏土，陶土。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mud",
+      "stiff",
+      "remains",
+      "corpse"
+    ],
     "collocation": "clay mineral (粘土矿物 / 硅酸盐)；clay content (粘粒含量 / 粘土含量)",
     "examLevel": "cet4+cet6",
     "freq": 4771
@@ -38864,7 +40932,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "klimat-（地球向太阳倾斜的角度带） -> 依据纬度受光热量不同划分的长期稳定大气物理状态，引申指特定时期的社会思潮风气 -> 气候；社会风气，大环境舆论氛围。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mood",
+      "clime"
+    ],
     "collocation": "climate change (气候变化 / 气候变迁)；climate control (气候控制)",
     "examLevel": "cet4",
     "freq": 2103,
@@ -38884,7 +40955,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "counter-（对应） + part（部分） -> 对应的人或物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "twin"
+    ],
     "collocation": "foreign counterpart (国外对应人员/同行)；digital counterpart (数字对应物)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -38900,7 +40973,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 krystallos -> 水晶。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "quartz"
+    ],
     "collocation": "crystal structure (晶体结构 / 结晶组织)；crystal growth (晶体生长)",
     "examLevel": "cet4+cet6",
     "freq": 3574,
@@ -38918,7 +40993,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古低地德语 damp（水气） -> 潮湿的；湿气。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "weaken",
+      "soften",
+      "dull"
+    ],
     "collocation": "damp down (封火)；damp proof (防潮 / 防湿性)",
     "examLevel": "cet4+cet6",
     "freq": 5562,
@@ -38940,7 +41020,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自中古英语动词 dasshen，模拟物体猛然撞击、拍打时的急促声响（具拟声与音义象征色彩），后引申为猛冲、猛击以及一笔划过的标点符号 -> 猛冲，飞奔；猛击；破折号。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shoot",
+      "style",
+      "crash",
+      "flash"
+    ],
     "collocation": "dash in (急写)；dash off (匆忙完成)",
     "examLevel": "cet4+cet6",
     "freq": 6336
@@ -38955,7 +41040,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "day（白天）同源派生 -> 天色渐亮、黑夜初退迎来晨光时刻，引申为真理破晓被领悟 -> 黎明，拂晓；破晓，逐渐被领悟。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "penetrate",
+      "sunrise",
+      "morning",
+      "click"
+    ],
     "collocation": "dawn on (开始被理解 / 渐渐明白)；at dawn (拂晓 / 天一亮)",
     "examLevel": "cet4+cet6",
     "freq": 4004
@@ -39257,7 +41347,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（彻底失去） + sper-（希望） + -ate + -ly -> 拼命地，绝望地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "urgently"
+    ],
     "collocation": "desperately need (迫切需要)；try desperately (拼命尝试)",
     "examLevel": "cet4+cet6",
     "freq": 4450
@@ -39407,7 +41499,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（分开） + strict-（拉紧） -> 区，行政区。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "zone",
+      "territory",
+      "dominion"
+    ],
     "collocation": "district government (地区政府)；district court (州地方法院)",
     "examLevel": "cet4+cet6",
     "freq": 1266,
@@ -39478,7 +41574,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "earth（大地） + quake（震颤） -> 地震。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "quake"
+    ],
     "collocation": "earthquake disaster (地震灾害)；earthquake prediction (地震预报)",
     "examLevel": "cet4+cet6",
     "freq": 4261
@@ -39695,8 +41793,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "ex-（向外） + stinct-（熄灭） -> 灭绝的，绝种的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "active",
+      "extant"
+    ],
+    "synonyms": [
+      "out",
+      "dead"
+    ],
     "collocation": "become extinct (灭绝)；extinct volcano (死火山)",
     "examLevel": "cet4+cet6",
     "freq": 9357
@@ -39711,7 +41815,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 fabrica（工匠手艺） -> 织物，布料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "material",
+      "framework",
+      "textile",
+      "cloth"
+    ],
     "collocation": "fabric structure (织物结构)；cotton fabric (棉布 / 棉纤物)",
     "examLevel": "cet4+cet6",
     "freq": 3059
@@ -39725,8 +41834,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "fair（公平的） + -ly（副词后缀） -> 相当地，颇。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unfairly"
+    ],
+    "synonyms": [
+      "pretty",
+      "somewhat",
+      "moderately",
+      "jolly"
+    ],
     "collocation": "fairly easy (相当容易)；treat fairly (公正对待)",
     "examLevel": "cet4+cet6",
     "freq": 2157,
@@ -39743,8 +41859,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 fa- / fari（言说） -> 人人交口传颂、美名远扬 -> 声誉，名望。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "infamy"
+    ],
+    "synonyms": [
+      "celebrity",
+      "renown"
+    ],
     "collocation": "fame and fortune (名声与财富)；hall of fame (名人纪念馆)",
     "examLevel": "cet4+cet6",
     "freq": 4593,
@@ -39768,7 +41889,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "flat（平坦）同源 -> 视野开阔平展的原野田地，引申为特定学术研究深耕的专业领地 -> 田野，牧场；专业领域，学科。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "area",
+      "study",
+      "subject",
+      "theatre"
+    ],
     "collocation": "field investigation (现场调查 / 现场试验)；field test (现场试验 / 实地操作试验)",
     "examLevel": "cet4",
     "freq": 439,
@@ -39862,7 +41988,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 fragr- -> 香气扑鼻的，芳香的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sweet",
+      "aromatic",
+      "scented",
+      "redolent"
+    ],
     "collocation": "fragrant flowers (芳香的花朵)；fragrant tea (清香的茶)",
     "examLevel": "cet4+cet6",
     "freq": 9055,
@@ -39894,7 +42025,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "block",
+      "suspend",
+      "halt",
+      "frost"
+    ],
     "collocation": "freeze in (用冰冻上 / 冰封)；freeze up (冻结 / 怯场)",
     "examLevel": "cet4+cet6",
     "freq": 2807,
@@ -39913,7 +42049,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 focus（火） -> 提供维持燃烧的物质 -> 燃料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fire"
+    ],
     "collocation": "fuel cell (燃料电池)；fuel consumption (耗油量)",
     "examLevel": "cet4",
     "freq": 1558
@@ -39928,7 +42066,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 glass（玻璃）、glow（发光）同源 -> 闪烁，闪耀。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shine",
+      "gleam",
+      "sparkle",
+      "glisten"
+    ],
     "collocation": "glittering lights (闪烁的灯光)；glitter in the sun (在阳光下闪耀)",
     "examLevel": "cet4+cet6",
     "freq": 11840,
@@ -39983,7 +42126,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gold / yellow（金黄光芒散发）同源 -> 炭火在没有明火烈焰的情况下持续向四周辐射散发红润温和的光与热 -> 发光，发热；容光焕发面色红润；红光，暖意。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "burn",
+      "shine",
+      "beam",
+      "radiate"
+    ],
     "collocation": "glow discharge (辉光放电)；glow plug (预热塞 / 电热塞)",
     "examLevel": "cet4+cet6",
     "freq": 5092,
@@ -40001,7 +42149,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期词根 gluten（粘稠胶状物质） -> 利用粘性使两者无缝结合 -> 胶水，粘结剂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gum",
+      "paste"
+    ],
     "collocation": "glue gun (喷胶枪)；glue stick (固体胶水 / 胶棒)",
     "examLevel": "cet4+cet6",
     "freq": 7268
@@ -40016,7 +42167,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 granum（种子） -> 或微小坚硬的粒子 -> 谷物，粮食。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "texture",
+      "cereal",
+      "granulate",
+      "ingrain"
+    ],
     "collocation": "grain size (晶粒大小 / 晶粒尺寸)；grain production (粮谷生产 / 谷物生产)",
     "examLevel": "cet4+cet6",
     "freq": 3222,
@@ -40040,8 +42196,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "heave（抬高/举升）同源 -> 高高耸立仰望之上的辽阔苍穹，引申为至福安详的天国圣地 -> 天堂，天国；苍穹，天空。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "hell"
+    ],
+    "synonyms": [
+      "paradise",
+      "eden",
+      "nirvana"
+    ],
     "collocation": "heaven on earth (人间天堂 / 天上人间)；heaven and earth (天地 / 宇宙万物)",
     "examLevel": "cet4+cet6",
     "freq": 2626,
@@ -40058,8 +42220,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "cell / hide（隐藏/地窖）同源 -> 深埋在地下黑暗幽闭深处受折磨之地 -> 地狱；苦难深渊。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "heaven"
+    ],
+    "synonyms": [
+      "pit",
+      "blaze",
+      "underworld",
+      "inferno"
+    ],
     "collocation": "hell on wheels (挑剔苛刻 / 找茬)；hell to pay (严厉惩罚 / 严重的后果)",
     "examLevel": "cet4+cet6",
     "freq": 1456
@@ -40172,8 +42341,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 ignis（火） + -ite（动词后缀） -> 引火上身点燃火苗 -> 点燃，使燃烧。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "extinguish"
+    ],
+    "synonyms": [
+      "light",
+      "fire",
+      "heat",
+      "erupt"
+    ],
     "collocation": "ignite a fire (点燃火)；ignite a debate (引发激烈争论)",
     "examLevel": "cet4+cet6",
     "freq": 7393,
@@ -40241,7 +42417,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（切入） + sect-（切割割开） -> 昆虫，虫子。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "worm",
+      "louse"
+    ],
     "collocation": "insect pest (害虫)；insect resistance (昆虫抗药性 / 防蛀性)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -40263,7 +42442,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（不） + vary（改变） + -able（能…的） + -ly -> 不变地，始终如一地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "always",
+      "constantly"
+    ],
     "collocation": "invariably fail (总是失败)；almost invariably (几乎无一例外地)",
     "examLevel": "cet4+cet6",
     "freq": 7099,
@@ -40299,7 +42481,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 catillus（古代带柄的深底金属小锅） -> 专门放在火上烧水泡茶的带嘴金属壶 -> 水壶，烧水壶。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "boiler"
+    ],
     "collocation": "kettle of fish (混乱 / 困境)；electric kettle (电热水壶)",
     "examLevel": "cet4+cet6",
     "freq": 10726,
@@ -40317,7 +42501,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古法语 lambel（布条/带子） -> 缝制附着在物品外用以标识信息的小布条纸片 -> 标签，标牌；贴标签于；分类归类。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "judge",
+      "mark",
+      "tag",
+      "pronounce"
+    ],
     "collocation": "label paper (标签纸 / 商标纸)；label control (标签控件)",
     "examLevel": "cet4+cet6",
     "freq": 2619
@@ -40362,7 +42551,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "leader（领路人） + -ship（状态） -> 领导能力，领导地位。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "leading"
+    ],
     "collocation": "leadership style (领导风格 / 领袖风格)；leadership skill (领导技巧 / 领导技能)",
     "examLevel": "cet4+cet6",
     "freq": 1304,
@@ -40390,7 +42581,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "clear",
+      "fire",
+      "weak",
+      "loose"
+    ],
     "collocation": "light on (偶然遇见 / 停落于)；light up (照亮 / 点亮)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -40469,7 +42665,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 mark（边界印记）同源 -> 行进，齐步前进。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "process",
+      "edge",
+      "border",
+      "demonstrate"
+    ],
     "collocation": "march forward (向前进军)；Long March (长征)",
     "examLevel": "cet4",
     "freq": 3483,
@@ -40492,7 +42693,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mar-（海洋） + -ine（形容词后缀） -> 海洋的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "maritime",
+      "nautical",
+      "overseas",
+      "oceanic"
+    ],
     "collocation": "marine environment (海洋环境)；marine engineering (轮机工程 / 船舶工程)",
     "examLevel": "cet4+cet6",
     "freq": 4916
@@ -40583,7 +42789,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *me-（测量）同源（古人用月相朔望周期计量月份） -> 夜空绕地球运行的卫星天体 -> 月亮，月球；卫星。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "moonlight",
+      "daydream"
+    ],
     "collocation": "moon cake (月饼)；moon festival (中秋节)",
     "examLevel": "cet4",
     "freq": 2450,
@@ -40599,7 +42808,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *meu-（湿滑/弄脏） -> 水土混合浸润形成黏稠湿软的稀烂地质 -> 泥，泥浆，淤泥。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clay",
+      "mire",
+      "muck"
+    ],
     "collocation": "mud logging (泥浆录井 / 气测井)；mud pump (泥浆泵 / 抽泥泵)",
     "examLevel": "cet4+cet6",
     "freq": 3610,
@@ -40627,7 +42840,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "primitive",
+      "uninitiated",
+      "simple",
+      "innocent"
+    ],
     "collocation": "politically naive (政治上幼稚的)；naive belief (天真的想法)",
     "examLevel": "cet4+cet6",
     "freq": 6114,
@@ -40645,7 +42863,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over-（超过极限） + draw（提取） -> 透支（账户）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exaggerate",
+      "magnify",
+      "amplify",
+      "overstate"
+    ],
     "collocation": "overdraw an account (透支账户)；overdraw one's budget (超支预算)",
     "examLevel": "cet4",
     "freq": 41095
@@ -40660,7 +42883,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 paste -> 面团。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spread",
+      "glue"
+    ],
     "collocation": "paste in (粘上 / 粘住)；paste on (粘上 / 粘住)",
     "examLevel": "cet4+cet6",
     "freq": 7619,
@@ -40679,7 +42905,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "per-（完全） + fume（烟雾） -> 香水。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "essence",
+      "scent",
+      "fragrance",
+      "aroma"
+    ],
     "collocation": "wear perfume (喷香水)；sweet perfume (甜美芳香)",
     "examLevel": "cet4+cet6",
     "freq": 6592
@@ -40709,7 +42940,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 peirates -> 海盗。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hijack",
+      "commandeer"
+    ],
     "collocation": "pirate ship (海盗船)；pirated software (盗版软件)",
     "examLevel": "cet4+cet6",
     "freq": 7206,
@@ -40727,7 +42961,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自西北日耳曼语 -> 铁质入土翻转板结硬土的农耕翻土农具 -> 犁；耕地，犁田；艰难费力地前进。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wagon",
+      "turn",
+      "plow",
+      "dipper"
+    ],
     "collocation": "disc plough (圆盘犁)",
     "examLevel": "cet4+cet6",
     "freq": 28832
@@ -40780,7 +43019,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pol-（pro- 向） + lut-（污泥） + -ion -> 污染。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "contamination"
+    ],
     "collocation": "pollution of the environment (环境污染)；pollution control (污染控制)",
     "examLevel": "cet4+cet6",
     "freq": 2913,
@@ -40798,7 +43039,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 praeda（战利品/捕获之物） -> 在食物链中被猛兽盯上猎杀捕食的目标 -> 猎物；捕食；捕食（on）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "target",
+      "feed",
+      "quarry",
+      "predate"
+    ],
     "collocation": "fall prey to (成为…的受害者)；bird of prey (猛禽)",
     "examLevel": "cet4+cet6",
     "freq": 5502,
@@ -40817,7 +43063,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "random（随机的） + -ly（副词后缀） -> 随机地，随意地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "indiscriminately",
+      "arbitrarily",
+      "haphazardly"
+    ],
     "collocation": "randomly selected (随机挑选的)；randomly arranged (随意排列的)",
     "examLevel": "cet4",
     "freq": 6507
@@ -40832,7 +43082,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rank（并列成行/阵列）同源变体 -> 军队并排成行展开拉出的战线长度跨度，引申指群山山脉连绵起伏或数值波动上限下限 -> 范围，幅度；山脉；射程；（在范围内）变化波动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reach",
+      "rate",
+      "image",
+      "roll"
+    ],
     "collocation": "range of application (使用范围 / 适用范围)；wide range (宽波段的 / 宽量程的)",
     "examLevel": "cet4+cet6",
     "freq": 972,
@@ -40890,7 +43145,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reg-（统治） + -ion（名词后缀） -> 地区，区域。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "area",
+      "realm",
+      "part",
+      "neighborhood"
+    ],
     "collocation": "autonomous region (自治区)；administrative region (行政区域 / 行政分区)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -40906,7 +43166,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再） + sort-（外出求援） -> 别无他法只能转身寻求该手段帮助 -> 诉诸，求助于（to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "repair",
+      "refuge",
+      "haunt",
+      "recur"
+    ],
     "collocation": "resort hotel (度假酒店 / 度假村)；last resort (最后手段)",
     "examLevel": "cet4+cet6",
     "freq": 2684,
@@ -40979,7 +43244,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rot-（车轮） + -ate（动词后缀） -> 旋转，转动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "revolve",
+      "splay"
+    ],
     "collocation": "rotate around the sun (绕太阳旋转)；rotate shifts (轮班)",
     "examLevel": "cet4+cet6",
     "freq": 5483,
@@ -41153,7 +43421,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 satelles -> 人造卫星。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "planet",
+      "orbiter",
+      "outer"
+    ],
     "collocation": "satellite communication (卫星通信)；satellite television (卫星电视)",
     "examLevel": "cet4+cet6",
     "freq": 2632
@@ -41167,8 +43439,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "signum（记号/印记）同源 -> 压印蜡封以确立公文信件有效保密，另指外形似流线型皮袋的海生兽 -> 印章，封条；封存，盖印；海豹。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unseal"
+    ],
+    "synonyms": [
+      "stamp",
+      "varnish",
+      "cachet"
+    ],
     "collocation": "seal of (证明 / 保证)；seal in (封入)",
     "examLevel": "cet4+cet6",
     "freq": 4021,
@@ -41186,7 +43464,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "set（放置） + -ing（动名词后缀） -> 环境，背景。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scene",
+      "context",
+      "circumstance",
+      "mount"
+    ],
     "collocation": "setting up (设立 / 装置)；setting out (展示 / 启程)",
     "examLevel": "cet4+cet6",
     "freq": 1742,
@@ -41204,7 +43487,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "shadow（影子）同源 -> 遮挡强光直射后所投射出的幽凉阴暗空间 -> 阴凉处，遮阳处；色调深浅；遮蔽。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shadow",
+      "tone",
+      "refinement",
+      "subtlety"
+    ],
     "collocation": "shade in (逐渐变成)；shade into (渐渐变为 / 逐渐变为)",
     "examLevel": "cet4+cet6",
     "freq": 2984,
@@ -41358,7 +43646,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sky（天空） + line（线条） -> 天际线，城市建筑轮廓线。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "horizon"
+    ],
     "collocation": "city skyline (城市天际线)；dramatic skyline (壮观的城市轮廓)",
     "examLevel": "cet4",
     "freq": 9513
@@ -41388,7 +43678,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spark（火星） + -le（反复动作小后） -> 闪耀，闪烁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "light",
+      "foam",
+      "glitter",
+      "twinkle"
+    ],
     "collocation": "eyes sparkle (双眸闪亮)；sparkling water (气泡水)",
     "examLevel": "cet4+cet6",
     "freq": 10602,
@@ -41410,7 +43705,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spit（滴下/溅出）同源 -> 溅落液体在物体表面留下的独立圆点污痕，引申为特定经纬地理位置 -> 斑点，污点；地点，场所；发现，看出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "point",
+      "recognize",
+      "touch",
+      "distinguish"
+    ],
     "collocation": "on the spot (当场/立即)；scenic spot (风景名胜)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -41458,7 +43758,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "strew（散落/铺洒）同源 -> 脱粒收割后散落铺洒在田间用作饲料或垫料的干燥麦秆草茎 -> 麦秆，稻草；吸管。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wheat",
+      "stalk",
+      "strew",
+      "stubble"
+    ],
     "collocation": "straw pulp (草纸浆)；straw hat (草帽 / 夏季剧院)",
     "examLevel": "cet4+cet6",
     "freq": 4730,
@@ -41477,7 +43782,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sun（太阳） + light（光辉） -> 日光，阳光。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sunshine",
+      "sun"
+    ],
     "collocation": "bright sunlight (明亮的阳光)；direct sunlight (阳光直射)",
     "examLevel": "cet4+cet6",
     "freq": 3895
@@ -41491,8 +43799,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "sun（太阳） + set（下沉） -> 日落，傍晚。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "sunrise"
+    ],
+    "synonyms": [
+      "sundown",
+      "last"
+    ],
     "collocation": "watch the sunset (看日落)；at sunset (在日落时分)",
     "examLevel": "cet4+cet6",
     "freq": 5739
@@ -41570,7 +43883,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "swing（摆动）同源 -> 受外力推搡或风力吹拂前后左右晃动倾斜，引申为操控他人意志 -> 摇摆，摇晃；左右，影响。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "carry",
+      "rock",
+      "shake",
+      "swing"
+    ],
     "collocation": "under the sway of (在…支配之下 / 在…影响下)；hold sway (支配 / 统治)",
     "examLevel": "cet4+cet6",
     "freq": 5924,
@@ -41652,7 +43970,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tack（钉住/系附）同源 -> 系挂附着在商品或行李上用于标识信息特征的小挂签标签 -> 标签，标牌；给…贴标签；追踪标记。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "track",
+      "ticket",
+      "trail",
+      "mark"
+    ],
     "collocation": "tag along (紧跟 / 尾随)；tag line (时髦用语 / 收尾语)",
     "examLevel": "cet4+cet6",
     "freq": 4442
@@ -41667,7 +43990,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 talanton -> 天赋，天资。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "endowment",
+      "gift"
+    ],
     "collocation": "talent for (天才 / 有…的天赋)；talent development (人才开发 / 才能发展)",
     "examLevel": "cet4+cet6",
     "freq": 2030
@@ -41682,7 +44008,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "同形两源：① 作“轻叩、轻拍”时为拟声词，模拟指节轻击硬面的短促声响；② 作“水龙头、塞子”时源自古英语 tæppa（木桶塞子），开启塞口取液引申出“开发、利用（资源）” -> 轻叩，轻拍；水龙头；开发，利用。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strike",
+      "tip",
+      "knock",
+      "pink"
+    ],
     "collocation": "tap into (挖掘 / 接进)；tap in (托球入篮 / 将很短的推击击球入洞)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -41701,7 +44032,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "terr-（土地） + -itory（场所） -> 领土，版图。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "district",
+      "soil",
+      "dominion"
+    ],
     "collocation": "territory development department (拓展署)；northern territory (北领地 / 北部领地)",
     "examLevel": "cet4+cet6",
     "freq": 2179,
@@ -41771,8 +44106,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "time（时间）同源（古指按固定时间周期发生的自然律动） -> 海水受日月引力影响按时涨落的水流潮水 -> 潮汐，潮水；潮流；安然度过（through）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "ebb"
+    ],
+    "synonyms": [
+      "surge"
+    ],
     "collocation": "tide over (克服 / 度过)；tide level (潮位 / 潮面)",
     "examLevel": "cet4+cet6",
     "freq": 4010,
@@ -41796,7 +44135,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tex- / tisse-（编织） -> 由细微纤维经纬交织而成的薄型织物，解剖学生物学借指细胞聚集结构 -> （动植物细胞）组织；纸巾，面巾纸；薄织物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "weave"
+    ],
     "collocation": "tissue engineering (组织工程学)；tissue culture (组织培养 / 体素培养)",
     "examLevel": "cet4+cet6",
     "freq": 2688
@@ -41811,7 +44152,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tour（周游） + -ist（人） -> 旅游者，观光客。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "holidaymaker"
+    ],
     "collocation": "tourist resources (旅游资源)；tourist industry (旅游业 / 旅游产业)",
     "examLevel": "cet4",
     "freq": 2394,
@@ -41831,7 +44174,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tear / thresh（打碎/折断）同源 -> 原指残枝落叶碎渣废料，引申为无价值的生活废物烂货 -> 垃圾，废弃物；毫无价值的平庸劣作；彻底捣毁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "glass",
+      "pan",
+      "junk",
+      "scrap"
+    ],
     "collocation": "take out the trash (倒垃圾)；trash can (垃圾桶)",
     "examLevel": "cet4",
     "freq": 4408,
@@ -41855,7 +44203,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tun（大酒桶）同源 -> 原指形状如连排酒桶内膛般深邃圆拱形的贯穿地下通道 -> 隧道，地道；开挖地道。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "burrow"
+    ],
     "collocation": "tunnel construction (隧道建设 / 隧道建筑)；tunnel kiln (隧道窑)",
     "examLevel": "cet4+cet6",
     "freq": 3355
@@ -41870,7 +44220,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "twink（眨眼）的反复小动作形式 -> 像眼睫毛轻快眨动一般闪烁微芒微光 -> 闪烁，闪耀；眨眼；闪亮眼神。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "light",
+      "flash",
+      "blink",
+      "spark"
+    ],
     "collocation": "twinkle in the sky (在夜空中闪烁)；twinkle in one's eyes (眼中的闪光)",
     "examLevel": "cet4+cet6",
     "freq": 12769
@@ -41885,7 +44240,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自意大利语 vulcano，溯源至拉丁语 Vulcanus（古罗马火神与锻造之神沃尔坎），古人认为埃特纳山等喷火之地是火神的地下锻造炉，故以此得名 -> 火山。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vent"
+    ],
     "collocation": "active volcano (活火山)；dormant volcano (休眠火山 / 睡火山)",
     "examLevel": "cet4+cet6",
     "freq": 6321,
@@ -41903,7 +44260,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "via（道路/航道） + -age（名词后缀） -> 沿漫长水道航线远渡重洋的探索征程 -> 航行，航海；远足出行。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sail",
+      "navigate"
+    ],
     "collocation": "voyage charter (程租船 / 计程包船)；maiden voyage (初航 / 首航)",
     "examLevel": "cet4+cet6",
     "freq": 6619,
@@ -41921,7 +44281,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *wegh-（起伏波动） -> 水面在风力推动下上下起伏跌宕推进的浪涛水峰 -> 波浪，波涛；挥手致意；波动起伏；挥动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roll",
+      "curl",
+      "flourish",
+      "flap"
+    ],
     "collocation": "wave equation (波动方程)；wave propagation (波传播)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -41947,7 +44312,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *wedh-（野草灌木） -> 在农田花园中肆意滋生、争夺庄稼养分的杂乱野生草本 -> 杂草，野草；清除杂草；除草，剔除淘汰。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pot",
+      "grass",
+      "smoke",
+      "dope"
+    ],
     "collocation": "weed out (清除 / 淘汰)；weed control (除草 / 杂草防除)",
     "examLevel": "cet4+cet6",
     "freq": 4545,
@@ -41965,7 +44335,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "white（洁白发光麦粒）同源派生 -> 成熟后穗头金黄、脱粒磨出的麦粉雪白如霜的大宗禾本科粮食作物 -> 小麦，小麦粒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "straw"
+    ],
     "collocation": "wheat flour (小麦粉)；wheat straw (麦秸)",
     "examLevel": "cet4+cet6",
     "freq": 4479,
@@ -41983,8 +44355,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "witch（女巫）同源派生 -> 心怀巫术般歹毒恶意、背离道义良知的 -> 邪恶的，恶毒的；极坏的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "virtuous"
+    ],
+    "synonyms": [
+      "terrible",
+      "severe",
+      "arch",
+      "foul"
+    ],
     "collocation": "wicked behavior (恶劣行为)；wicked plan (邪恶计划)",
     "examLevel": "cet4+cet6",
     "freq": 7732,
@@ -42061,7 +44440,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wood（木材） + -en（材质形容词后） -> 木质的，木头的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "awkward",
+      "woody"
+    ],
     "collocation": "wooden furniture (木制家具 / 木家具)；wooden box (木箱 / 木盒子)",
     "examLevel": "cet4+cet6",
     "freq": 2512
@@ -42076,7 +44458,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wer- / vert-（旋转扭转/弯曲蠕动） -> 缺乏刚性骨骼支撑、在泥土腐殖质中依靠体壁肌肉环形收缩蠕动滑行的无脊椎软体小虫 -> 蠕虫，小虫；蠕动前行；暗中探听探查。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "insect",
+      "twist",
+      "wrestle",
+      "squirm"
+    ],
     "collocation": "worm oneself into (狡猾地混入 / 慢慢地爬入)；worm gear (蜗轮 / 螺旋齿)",
     "examLevel": "cet4+cet6",
     "freq": 4993
@@ -42091,7 +44478,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（在…之上） + board（甲板） -> 在（船、飞机、列车）上。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "alongside"
+    ],
     "collocation": "go aboard (上船 / 上飞机)；all aboard (请上船或者登机)",
     "examLevel": "cet4+cet6",
     "freq": 4984,
@@ -42111,7 +44500,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（处于…状态） + broad（广阔天地的） -> 到国外，在海外。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "overseas",
+      "afield",
+      "foreign"
+    ],
     "collocation": "home and abroad (国内外 / 海内外)；at home and abroad (国内外)",
     "examLevel": "cet4+cet6",
     "freq": 3363,
@@ -42129,7 +44522,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ac-（ad- 朝向） + company（同伴） -> 与好友并肩同行陪伴在侧 -> 陪伴，陪同。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "follow",
+      "companion",
+      "company"
+    ],
     "collocation": "accompany with (伴随着 / 兼带着)；accompany by (随行 / 伴奏)",
     "examLevel": "cet4+cet6",
     "freq": 2438,
@@ -42147,7 +44544,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "account（会计账目） + -ant（人） -> 会计师，出纳。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "controller",
+      "comptroller"
+    ],
     "collocation": "certified accountant (注册会计师)；work as an accountant (担任会计)",
     "examLevel": "cet4+cet6",
     "freq": 5949,
@@ -42299,7 +44699,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "air（空中） + line（航线） -> 航空公司。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "airway"
+    ],
     "collocation": "airline ticket (飞机票)；airline industry (航空公司 / 航线)",
     "examLevel": "cet4",
     "freq": 2128,
@@ -42348,7 +44750,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（ad- 朝向） + part（分隔/部分） + -ment（场所） -> 从整栋大楼中分隔出来的一套独立居住单元 -> 公寓套房，单元住宅。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flat"
+    ],
     "collocation": "apartment for rent (房屋出租 / 公寓招租)；apartment building (公寓大楼)",
     "examLevel": "cet4+cet6",
     "freq": 1273
@@ -42363,7 +44767,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "aug- / auctor（使生长/开创增殖者） -> 凭借独创性智慧构思并亲笔撰写出一部全新文学哲学鸿篇巨制的开创著作人 -> 作者，作家；发起者；著作，撰写。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "source",
+      "writer",
+      "generator"
+    ],
     "collocation": "main author (主要作者)；corresponding author (通讯作者 / 联系人)",
     "examLevel": "cet4+cet6",
     "freq": 685,
@@ -42382,7 +44790,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "auto-（自己） + mobile（可移动的） -> 汽车，机动车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "car",
+      "machine",
+      "auto"
+    ],
     "collocation": "automobile industry (汽车产业 / 汽车业)；automobile engine (汽车发动机引擎)",
     "examLevel": "cet4+cet6",
     "freq": 4005
@@ -42397,7 +44809,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "avi-（飞鸟） + -ation（名词后缀） -> 航空，航空学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "air"
+    ],
     "collocation": "aviation industry (航空工业 / 飞机制造业)；aviation safety (航空安全 / 飞行安全)",
     "examLevel": "cet4+cet6",
     "freq": 7923
@@ -42412,7 +44826,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bag（包袋包裹） + -age（总称名词后缀） -> 出行远游时所携带的箱包囊袋财物总称 -> 行李（总称）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "luggage"
+    ],
     "collocation": "baggage claim (行李认领 / 领取行李)；baggage allowance (行李重量限额 / 免费携带行李)",
     "examLevel": "cet4",
     "freq": 7286
@@ -42482,7 +44898,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bind（捆绑系紧）的派生名词 -> 用织物金属环绕包裹紧固物体的扁平带子，引申指志同道合围绕共同理想结合在一起的人群或乐队 -> 乐队；带子，箍；一群人；联合聚合起来。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "circle",
+      "stripe",
+      "lot",
+      "ring"
+    ],
     "collocation": "band gap (带隙)；band structure (带结构 / 能带结构)",
     "examLevel": "cet4+cet6",
     "freq": 1277,
@@ -42502,7 +44923,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "band（布条） + -age（名词） -> 绷带；用绷带包扎。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bind",
+      "patch"
+    ],
     "collocation": "wrap a bandage around (用绷带包扎…)；remove the bandage (拆下绷带)",
     "examLevel": "cet4+cet6",
     "freq": 9428
@@ -42594,7 +45018,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cabin（小木屋） + -et（小后缀） -> 内阁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "console",
+      "locker"
+    ],
     "collocation": "cabinet meeting (内阁会议 / 大臣会议)；cabinet minister (大臣 / 阁僚)",
     "examLevel": "cet4+cet6",
     "freq": 2693
@@ -42609,7 +45036,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 campus -> 营地，野外营地帐篷营。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pack",
+      "tent",
+      "clique",
+      "encampment"
+    ],
     "collocation": "camp on (得等待 / 预占)；camp out (野营)",
     "examLevel": "cet4+cet6",
     "freq": 1188,
@@ -42634,7 +45066,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "camp-（开阔原野/营地） -> 部队在原野营地集结展开有组织有目标的连续性军事战役或社会运动 -> 战役；竞选运动，大型宣传活动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "effort",
+      "drive",
+      "cause",
+      "fight"
+    ],
     "collocation": "campaign for (为…助选 / 为…而进行活动)；campaign against (开展反对…的活动)",
     "examLevel": "cet4+cet6",
     "freq": 640,
@@ -42716,7 +45153,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "carg-（装载） + -o（名词后缀） -> 船货，货物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "load",
+      "shipment",
+      "freight",
+      "loading"
+    ],
     "collocation": "cargo transport (货运 / 运货船/机)；cargo ship (货船)",
     "examLevel": "cet4+cet6",
     "freq": 4905
@@ -42749,7 +45191,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "carp-（梳理打理粗羊毛） -> 用厚实粗毛线细密织造铺设在冰冷石板地面上用于保暖缓冲降噪的纯毛铺地织物 -> 地毯；厚厚覆盖的一层；铺上地毯；训斥。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rug",
+      "carpeting"
+    ],
     "collocation": "carpet backing (地毯底布)；on the carpet (在考虑中 / 在审议中)",
     "examLevel": "cet4+cet6",
     "freq": 4112,
@@ -42767,7 +45212,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "carr-（两轮战车） + -i- + -age（名词后缀） -> （火车）客车厢。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "coach",
+      "posture",
+      "bearing",
+      "rig"
+    ],
     "collocation": "carriage return (回车)；carriage way (车行道)",
     "examLevel": "cet4+cet6",
     "freq": 6534,
@@ -42789,7 +45239,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺尔斯语 kartr -> 手推车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drag",
+      "haul",
+      "hale"
+    ],
     "collocation": "shopping cart (购物手推车)；golf cart (高尔夫球车 / 球具手推车)",
     "examLevel": "cet4+cet6",
     "freq": 4053
@@ -42819,7 +45273,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 cerr（日常来回轮转的小事） -> 每天家里反反复复必须打理的琐碎杂活 -> 家庭杂务，日常琐事。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "task",
+      "job"
+    ],
     "collocation": "household chores (家务杂事)；daily chores (日常琐事)",
     "examLevel": "cet4",
     "freq": 6028,
@@ -42866,7 +45323,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "civ-（公民） + -il（形容词后缀） -> 国民的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "civic",
+      "polite",
+      "civilian",
+      "civilized"
+    ],
     "collocation": "civil law (民法)；civil aviation (民用航空)",
     "examLevel": "cet4+cet6",
     "freq": 1050,
@@ -42887,7 +45349,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "civilize（使开化教化） + -ation（名词后缀） -> 文明，文化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "culture",
+      "refinement"
+    ],
     "collocation": "spiritual civilization (精神文明)；modern civilization (现代文明)",
     "examLevel": "cet4+cet6",
     "freq": 3459,
@@ -42905,7 +45370,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "co-（共同） + hes-（粘附） + -ion（名词后缀） -> 凝聚力，结合。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "coherence",
+      "cohesiveness"
+    ],
     "collocation": "social cohesion (社会凝聚力)；team cohesion (团队凝聚力)",
     "examLevel": "cet4+cet6",
     "freq": 10791
@@ -42970,7 +45438,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 columna -> 圆柱，立柱。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tower",
+      "editorial",
+      "pillar"
+    ],
     "collocation": "column chromatography (柱层析法 / 柱色谱法)；column base (柱基)",
     "examLevel": "cet4+cet6",
     "freq": 2074,
@@ -43059,7 +45531,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "common（普遍的） + place（论题） -> 司空见惯的，平淡无奇的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stock",
+      "tired",
+      "cliche",
+      "banal"
+    ],
     "collocation": "become commonplace (变得司空见惯)；commonplace occurrence (常见现象)",
     "examLevel": "cet4+cet6",
     "freq": 8669
@@ -43126,7 +45603,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cot（小屋） + -age（名词后缀） -> 乡间小屋，农舍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bungalow"
+    ],
     "collocation": "cottage cheese (白软干酪 / 松软干酪)；cottage industry (家庭手工业)",
     "examLevel": "cet4+cet6",
     "freq": 4765,
@@ -43163,7 +45642,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期拉丁语 terra contrata -> 国家。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "state",
+      "area",
+      "nation",
+      "commonwealth"
+    ],
     "collocation": "country of origin (原产地 / 原产国)；country road (农村道路)",
     "examLevel": "cet4",
     "freq": 166,
@@ -43201,7 +45685,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 cors（围拢的庭院） -> ① 众人围坐由君王审理仲裁的大堂 -> 法庭，法院；② 宫廷聚会之所 -> 王宫，朝廷；③ 在宫廷奉承贵族 -> 奉承，讨好。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "romance",
+      "solicit",
+      "courtroom",
+      "courtyard"
+    ],
     "collocation": "court of law (法院)；court of justice (法院)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -43223,7 +45712,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "crab（螃蟹）同源 -> 身体贴紧地面像节肢动物般多足缓慢蠕行 -> 爬行，匍匐前进；缓慢费力地移动；自由泳爬泳。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "creep",
+      "cringe",
+      "cower",
+      "creeping"
+    ],
     "collocation": "crawl space (慢行通过的空间)",
     "examLevel": "cet4+cet6",
     "freq": 3836,
@@ -43242,7 +45736,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cresc- / recruit（生长/集结补充）同源 -> 船舶机动战车上齐心协力操纵设备的整套专业团队 -> 全体机组人员，全体船员；团队队伍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "crowd",
+      "gang",
+      "bunch"
+    ],
     "collocation": "crew member (乘务员)；a crew of (一组工作人员)",
     "examLevel": "cet4+cet6",
     "freq": 1706
@@ -43390,8 +45888,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "demo-（人民） + krat-（统治） + -ic（形容词后缀） -> 民主的，民主政体的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "undemocratic"
+    ],
+    "synonyms": [
+      "popular",
+      "republican",
+      "common",
+      "representative"
+    ],
     "collocation": "democratic republic of congo (刚果民主共和国)；democratic party of japan (日本民主党)",
     "examLevel": "cet4+cet6",
     "freq": 853,
@@ -43499,7 +46004,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "domesticated",
+      "national",
+      "native",
+      "internal"
+    ],
     "collocation": "domestic demand (国内需求 / 本地内部需求)；domestic product (国内产品 / 本地生产)",
     "examLevel": "cet4+cet6",
     "freq": 1547,
@@ -43571,7 +46081,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "down（沿着地势向低） + town（城镇） -> 往/在商业中心区 -> 往，在商业中心区。",
-    "antonyms": [],
+    "antonyms": [
+      "uptown"
+    ],
     "synonyms": [],
     "collocation": "go downtown (去市中心)；downtown area (商业中心区)",
     "examLevel": "cet4",
@@ -43587,7 +46099,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *dhwel-（迷糊滞留/定居） -> 停下脚步长期滞留安顿某处生活，引申指思维反复纠缠于某事 -> 居住，栖身；老是琢磨沉湎于（on）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "consist",
+      "inhabit",
+      "harp",
+      "brood"
+    ],
     "collocation": "dwell on the past (沉湎于过去)；dwell in the mountains (居住在山区)",
     "examLevel": "cet4+cet6",
     "freq": 7180,
@@ -43605,7 +46122,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "en-（使动） + force（力量） -> 实施，执行。",
-    "antonyms": [],
+    "antonyms": [
+      "exempt"
+    ],
     "synonyms": [
       {
         "sense": "强加/迫使",
@@ -43842,7 +46361,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "express（特快的） + way（道路） -> 高速公路。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "freeway",
+      "motorway",
+      "pike",
+      "superhighway"
+    ],
     "collocation": "urban expressway (城市快速路)；toll expressway (收费高速公路)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4",
@@ -43913,7 +46437,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "feh（财产） + lag（放置） -> 同伴，同类。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "associate",
+      "familiar",
+      "colleague",
+      "companion"
+    ],
     "collocation": "fellow countrymen (同胞)；fellow student (同学 / 领取奖学金的研究生)",
     "examLevel": "cet4+cet6",
     "freq": 2421,
@@ -43933,8 +46462,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "词根 femella -> 女性的，雌性的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "male",
+      "androgynous"
+    ],
+    "synonyms": [
+      "feminine"
+    ],
     "collocation": "female flower (雌花)；female parent (母本)",
     "examLevel": "cet4+cet6",
     "freq": 1396
@@ -44047,7 +46581,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "float / flow（在波涛水面平稳浮动前行） -> 在海军统帅统一号令下在大洋协同作战受阅的整支战舰编队，引申为运输车队 -> 舰队，船队；车队；飞速疾驰的；飞逝掠过。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fade",
+      "swift",
+      "dart",
+      "flutter"
+    ],
     "collocation": "fleet management (车队管理 / 船队管理)；a fleet of (机群 / 一队…)",
     "examLevel": "cet4+cet6",
     "freq": 4446,
@@ -44066,7 +46605,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fly（飞） + -t（名词后缀） -> 飞行，航班航程。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "escape",
+      "flying",
+      "trajectory"
+    ],
     "collocation": "flight of stairs (阶梯步级)；flight control (飞行控制 / 飞行指挥)",
     "examLevel": "cet4",
     "freq": 1295,
@@ -44088,7 +46631,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "folk（群体）同源 -> 鸟类飞禽或羊群集结成大帮共同迁徙觅食，引申指信众蜂拥前往 -> （鸟兽或信徒）群；成群结队蜂拥前去。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deal",
+      "troop",
+      "sight",
+      "mass"
+    ],
     "collocation": "a flock of (一群)；a flock of sheep (一群羊)",
     "examLevel": "cet4+cet6",
     "freq": 6596,
@@ -44164,7 +46712,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "free（自由） + way（道路） -> 高速公路。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expressway",
+      "motorway",
+      "pike",
+      "superhighway"
+    ],
     "collocation": "exit the freeway (驶出高速公路)；multi-lane freeway (多车道高速公路)",
     "examLevel": "cet4",
     "freq": 6142
@@ -44225,7 +46778,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 gangr -> 帮派，团伙。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "crowd",
+      "crew",
+      "pack",
+      "bunch"
+    ],
     "collocation": "gang of four (四人帮)；gang up (聚集 / 联合起来)",
     "examLevel": "cet4+cet6",
     "freq": 2614,
@@ -44260,7 +46818,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "古英语 gylt（罪过/欠债） -> 违背法律良知欠下应偿债务，内心受谴责的心理重压 -> 内疚，负罪感；犯罪行为，有罪判决。",
-    "antonyms": [],
+    "antonyms": [
+      "innocence"
+    ],
     "synonyms": [],
     "collocation": "feel a sense of guilt (感到内疚)；admit one's guilt (认罪)",
     "examLevel": "cet4+cet6",
@@ -44279,7 +46839,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "here（军队） + beorg（避难所） -> 港口，海港。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "bear",
+      "nurse",
+      "entertain"
+    ],
     "collocation": "harbour city (海港城)；harbour engineering (港湾工程 / 港口工程)",
     "examLevel": "cet4+cet6",
     "freq": 36866
@@ -44294,7 +46859,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "helico-（螺旋） + pter-（翅膀） -> 直升机，旋翼垂直起降直升飞行器。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "chopper"
+    ],
     "collocation": "rescue helicopter (救援直升机)；helicopter ride (乘直升机飞行)",
     "examLevel": "cet4+cet6",
     "freq": 3100
@@ -44392,7 +46959,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "house（房屋） + hold（把握维系） -> 家庭，一家人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "family",
+      "home",
+      "house"
+    ],
     "collocation": "household goods (家庭用品 / 日用商品)；household appliance (家用电器)",
     "examLevel": "cet4+cet6",
     "freq": 1967
@@ -44407,7 +46978,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "house（房屋） + wife（女主人） -> 家庭主妇。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "homemaker"
+    ],
     "collocation": "full-time housewife (全职家庭主妇)；busy housewife (忙碌的家庭主妇)",
     "examLevel": "cet4+cet6",
     "freq": 8592
@@ -44490,7 +47063,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 jacere / jactare（投掷） -> 喷气式飞机。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fountain",
+      "green",
+      "gush",
+      "spurt"
+    ],
     "collocation": "jet flow (射流)；jet pump (喷射泵 / 射流泵)",
     "examLevel": "cet4+cet6",
     "freq": 3144
@@ -44505,7 +47083,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "diurnum / jour（一天的工作行程） -> 中世纪旅人从黎明出发到日落投宿一天之内跨越跋涉的路途，引申指长途探索或人生心路历程 -> 旅行，旅程；人生成长心路历程；去旅行远行。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "travel"
+    ],
     "collocation": "journey to the west (西游记)；journey time (行车时间 / 运行时间)",
     "examLevel": "cet4+cet6",
     "freq": 2409,
@@ -44523,7 +47103,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "kilo-（千） + meter（公尺） -> 千米，公里。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "kilometre"
+    ],
     "collocation": "square kilometer (平方公里)；kilometers per hour (公里/小时)",
     "examLevel": "cet4",
     "freq": 44199
@@ -44538,7 +47120,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lay（水平平放铺垫） + -er（物） -> 平行铺展在另一物质表面之上、具有特定厚度密度分界线的单独薄层构造 -> 层，层次；阶层；分层堆放放置。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "level",
+      "bed",
+      "stratum"
+    ],
     "collocation": "layer thickness (层厚度)；layer structure (层型结构)",
     "examLevel": "cet4+cet6",
     "freq": 2168,
@@ -44560,7 +47146,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "lay（俗人的） + man（人） -> 门外汉，非专业人员。",
-    "antonyms": [],
+    "antonyms": [
+      "clergyman"
+    ],
     "synonyms": [],
     "collocation": "in layman's terms (用通俗的话来说)；complete layman (彻头彻尾的门外汉)",
     "examLevel": "cet4+cet6",
@@ -44575,8 +47163,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "lex / leg-（法律）同源 -> 恪守誓约法律规范、不背弃君主挚友的品格 -> 忠诚的，忠贞不渝的；坚定义气的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disloyal"
+    ],
+    "synonyms": [
+      "firm",
+      "fast",
+      "patriotic",
+      "faithful"
+    ],
     "collocation": "loyal customer (忠实客户)；remain loyal to (对…保持忠诚)",
     "examLevel": "cet4+cet6",
     "freq": 4770,
@@ -44593,8 +47188,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "magnet-（天然磁石，溯至希腊语 Magnētis lithos“小亚细亚玛格尼西亚所产之石”）+ -ic（形容词后缀） -> 磁性的，有磁力的；有强烈吸引力的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "geographic"
+    ],
+    "synonyms": [
+      "charismatic",
+      "attractive"
+    ],
     "collocation": "magnetic field (磁场)；magnetic resonance (磁共振 / 磁谐振)",
     "examLevel": "cet4+cet6",
     "freq": 4830,
@@ -44611,7 +47211,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【02. fac / fact / fect / fic / ficient 做/制作/产生】",
     "analysis_type": "构词",
     "analysis": "源自意大利语 maneggiare（手握缰绳在马术场驯马） -> 从驾驭烈马引申为统筹掌控人手与事务 -> 管理，经营；设法做成。",
-    "antonyms": [],
+    "antonyms": [
+      "fail"
+    ],
     "synonyms": [
       {
         "sense": "监督/管理",
@@ -44723,7 +47325,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mot-（动） + -or（施动者） -> 电动机，马达。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drive",
+      "motive",
+      "centrifugal"
+    ],
     "collocation": "motor vehicle (汽车 / 机动车辆)；motor control (电动机控制 / 马达控制)",
     "root": "pel / puls / peal 推/驱使/搏动",
     "examLevel": "cet4+cet6",
@@ -44742,7 +47348,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "motor（机动车辆） + way（道路通路） -> （英式英语专用）高速公路 -> 高速公路，全封闭多车道立体互通式机动车快速干线大通道。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "freeway",
+      "expressway",
+      "pike",
+      "superhighway"
+    ],
     "collocation": "motorway exit (高速公路出口)；drive on the motorway (在高速公路上驾驶)",
     "examLevel": "cet4+cet6",
     "freq": 30553
@@ -44757,7 +47368,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "nav-（船舶） + ag-（驱使） -> 航行，航海。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pilot",
+      "sail",
+      "voyage"
+    ],
     "collocation": "navigate a ship (驾驶船只航行)；navigate difficulties (应对困难)",
     "examLevel": "cet4+cet6",
     "freq": 6416,
@@ -44777,7 +47392,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 nobilis -> 高尚的，崇高的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "imposing",
+      "stately",
+      "nobleman",
+      "grand"
+    ],
     "collocation": "noble metal (贵金属)；noble gas (惰性气体)",
     "examLevel": "cet4+cet6",
     "freq": 5553,
@@ -44795,7 +47415,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自古法语 palais，溯源至拉丁语 Palatium，原指古罗马七丘之一的帕拉蒂尼山（Mons Palatinus），奥古斯都等罗马皇帝在此修建皇宫，后泛指王宫及宏伟殿堂 -> 王宫，皇宫；富丽堂皇的宏伟殿堂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "castle"
+    ],
     "collocation": "palace museum (故宫博物院)；palace hotel (皇宫酒店)",
     "examLevel": "cet4",
     "freq": 4678,
@@ -44813,7 +47435,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 parare -> 游行，盛大检阅。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "troop",
+      "exhibit",
+      "march",
+      "promenade"
+    ],
     "collocation": "parade ground (练兵场 / 阅兵场)；on parade (受检阅 / 在游行)",
     "examLevel": "cet4+cet6",
     "freq": 3907
@@ -44827,7 +47454,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "para-（平行并列） + allel-（彼此相对） -> 平行的。",
-    "antonyms": [],
+    "antonyms": [
+      "perpendicular",
+      "oblique"
+    ],
     "synonyms": [
       {
         "sense": "同时/并行",
@@ -44871,7 +47501,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pass（通过） + -age（场所） -> 通道，走廊。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "transition",
+      "transit",
+      "enactment",
+      "passing"
+    ],
     "collocation": "passage of time (时光流逝)；passage way (通道 / 通路)",
     "examLevel": "cet4",
     "freq": 2210,
@@ -44892,7 +47527,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pass-（通行） + -en- + -ger（人） -> 乘客，旅客。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rider"
+    ],
     "collocation": "passenger transport (客运)；passenger car (客车 / 轿车)",
     "examLevel": "cet4+cet6",
     "freq": 2080
@@ -44907,7 +47544,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "petr-（岩石） + -ol（油） -> 汽油（英式英语美式为）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gasoline",
+      "gas"
+    ],
     "collocation": "petrol engine (汽油发动机 / 汽油机)；petrol station (加油站)",
     "examLevel": "cet4+cet6",
     "freq": 22027,
@@ -44925,7 +47565,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 pedotes（掌控船舵者） -> 飞行员，领航员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "original",
+      "navigate",
+      "buffer",
+      "fly"
+    ],
     "collocation": "pilot test (小规模试验 / 初步试验)；pilot project (试点项目 / 试点工程)",
     "examLevel": "cet4+cet6",
     "freq": 1772,
@@ -45019,7 +47664,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "world",
+      "populace",
+      "national",
+      "common"
+    ],
     "collocation": "public health (公共卫生 / 公共卫生设施)；public security (公共安全)",
     "examLevel": "cet4+cet6",
     "freq": 333,
@@ -45081,7 +47731,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "race（人种） + -al（形容词后缀） -> 种族的，人种的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "racist",
+      "interracial",
+      "multiracial",
+      "biracial"
+    ],
     "collocation": "racial discrimination (种族歧视)；racial prejudice (种族偏见)",
     "examLevel": "cet4+cet6",
     "freq": 2243,
@@ -45112,7 +47767,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "uncommon",
+      "rarefied",
+      "thin",
+      "extraordinary"
+    ],
     "collocation": "rare earth (稀土元素的氧化物)；rare opportunity (稀有机会 / 难得机会)",
     "examLevel": "cet4+cet6",
     "freq": 1872,
@@ -45130,7 +47790,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reg- / rex（统治/王者） -> 君王统治法令所及的广阔疆域国度，引申为学术活动研究领域 -> 王国，国度；学术或活动领域，范围。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "region",
+      "kingdom",
+      "land"
+    ],
     "collocation": "in the realm of (在…领域里)",
     "examLevel": "cet4+cet6",
     "freq": 3911
@@ -45216,7 +47880,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 Romanice -> 浪漫，浪漫爱情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "court",
+      "solicit",
+      "flirt",
+      "latin"
+    ],
     "collocation": "office romance (办公室恋情)；romance novel (言情小说)",
     "examLevel": "cet4+cet6",
     "freq": 4016,
@@ -45234,7 +47903,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 regalis（王者的） -> 王室的，皇家的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "purple",
+      "imperial",
+      "majestic",
+      "regal"
+    ],
     "collocation": "royal bank of scotland (苏格兰皇家银行)；royal family (王室 / 皇族)",
     "examLevel": "cet4+cet6",
     "freq": 4306,
@@ -45262,7 +47936,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "agricultural",
+      "farming",
+      "pastoral",
+      "rustic"
+    ],
     "collocation": "rural economics (农村经济)；rural area (农村地区 / 乡郊地区)",
     "examLevel": "cet4+cet6",
     "freq": 2006
@@ -45277,7 +47956,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sed- / sit（坐）同源 -> 安放在马背上供骑手平稳安坐的皮革垫具，引申为强加沉重包袱 -> 马鞍，鞍状物；车座；给…装上马鞍；使承担重负。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "charge",
+      "burden"
+    ],
     "collocation": "saddle up (备马 / 给马装上鞍)；saddle point (鞍点)",
     "examLevel": "cet4+cet6",
     "freq": 6217,
@@ -45295,7 +47977,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 eskhara（烧伤焦痂） -> 伤疤，疤痕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mark",
+      "pit",
+      "scratch",
+      "scrape"
+    ],
     "collocation": "emotional scar (心灵创伤)；leave a scar (留下疤痕)",
     "examLevel": "cet4+cet6",
     "freq": 5026
@@ -45367,7 +48054,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 skirra（躲闪） -> 惊吓，使恐慌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "panic",
+      "frighten",
+      "dash",
+      "fright"
+    ],
     "collocation": "scare away (吓跑)；give sb. a scare (吓某人一跳)",
     "examLevel": "cet4+cet6",
     "freq": 3807,
@@ -45529,7 +48221,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "side（路侧） + walk（人行步道） -> 人行道。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pavement"
+    ],
     "collocation": "walk on the sidewalk (在人行道上走)；crowded sidewalk (拥挤的人行道)",
     "examLevel": "cet4",
     "freq": 3770
@@ -45544,7 +48238,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 situs -> 位置，场所。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "situation",
+      "locate",
+      "website",
+      "place"
+    ],
     "collocation": "site selection (厂址选择 / 基地选择)；site management (工地管理 / 场地管理)",
     "examLevel": "cet4+cet6",
     "freq": 532,
@@ -45565,7 +48264,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "site（位置） + -uate（动词后缀） -> 使位于，使坐落于。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "locate",
+      "fix",
+      "deposit",
+      "posit"
+    ],
     "collocation": "be situated in (坐落于…)；ideally situated (地理位置理想的)",
     "examLevel": "cet4",
     "freq": 6400,
@@ -45583,7 +48287,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "soci-（同伴） + -able（易于…的） -> 好交际的，友善合群的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "social",
+      "mixer",
+      "forthcoming",
+      "outgoing"
+    ],
     "collocation": "sociable person (善于交际的人)；warm and sociable (热情好客的)",
     "examLevel": "cet4",
     "freq": 20210,
@@ -45660,7 +48369,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sum- / summus（最高点/顶峰极点） -> 经过艰苦绝伦攀登最终双脚踏立其上的阿尔卑斯雪山最高绝顶，引申指多国元首最高层外交会晤 -> 最高峰，山顶；最高点顶峰；国家元首首脑会议，国际峰会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "top",
+      "breast",
+      "tip",
+      "height"
+    ],
     "collocation": "reach the summit (到达山顶)；climate summit (气候峰会)",
     "examLevel": "cet4+cet6",
     "freq": 3235,
@@ -45678,7 +48392,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tall- / taliare（剪开/分割） -> 挥剪开料精准量体裁衣的专业手艺人 -> 裁缝，缝纫师；量身定制，量体剪裁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sew",
+      "orient",
+      "cut"
+    ],
     "collocation": "tailor-made (量身定制的)；tailor to one's needs (迎合某人的需求)",
     "examLevel": "cet4+cet6",
     "freq": 7806
@@ -45707,7 +48425,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 templum -> 庙宇，寺院。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "synagogue",
+      "tabernacle"
+    ],
     "collocation": "temple of heaven (天坛)；temple fair (庙会)",
     "examLevel": "cet4+cet6",
     "freq": 3616,
@@ -45725,7 +48446,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自意大利语 trafficare（往来贸易） -> 交通，通行量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dealings"
+    ],
     "collocation": "traffic accident (交通事故)；traffic flow (交通流量)",
     "examLevel": "cet4+cet6",
     "freq": 1712,
@@ -45743,7 +48466,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "try（检验） + -al（名词后缀） -> 审判，审讯。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "test",
+      "run",
+      "visitation",
+      "tryout"
+    ],
     "collocation": "trial production (产品试制)；trial and error (反复试验 / 尝试错误法)",
     "examLevel": "cet4+cet6",
     "freq": 898,
@@ -45766,7 +48494,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "troll（圆滚滚动/推拉前行） -> 底部安装万向滑轮便于旅客推拉承载大件沉重行李的手推车，另指依靠车顶电极滑轮触网取电的有轨电车 -> 手推车，行李推车；有轨电车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tram",
+      "streetcar"
+    ],
     "collocation": "shopping trolley (购物手推车)；luggage trolley (行李推车)",
     "examLevel": "cet4+cet6",
     "freq": 12139
@@ -45851,7 +48582,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "urbanized"
+    ],
     "collocation": "urban planning (城市规划)；urban residents (城市居民)",
     "examLevel": "cet4+cet6",
     "freq": 1583
@@ -46058,7 +48791,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自荷兰语 wagen -> 四轮重型运货马车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "waggon",
+      "plough",
+      "dipper"
+    ],
     "collocation": "covered wagon (篷车)；station wagon (旅行车)",
     "examLevel": "cet4",
     "freq": 4194,
@@ -46076,7 +48813,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "way（道路） + side（侧边） -> 路旁，路边。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roadside"
+    ],
     "collocation": "fall by the wayside (半途而废)；wayside flower (路边野花)",
     "examLevel": "cet4",
     "freq": 17420
@@ -46091,7 +48830,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "work（工作） + shop（工坊） -> 研讨会，讲习班。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shop"
+    ],
     "collocation": "workshop section (工段)；workshop building (厂房)",
     "examLevel": "cet4+cet6",
     "freq": 3130
@@ -46106,7 +48847,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "worth（价值） + -ship（状态后缀） -> 崇拜，敬奉神明。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "revere",
+      "adoration",
+      "idolize"
+    ],
     "collocation": "ancestor worship (祖先崇拜)；hero worship (英雄崇拜)",
     "examLevel": "cet4+cet6",
     "freq": 5808,
@@ -46192,8 +48937,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "ad-（去） + or-（言说） -> 满怀崇敬深情挚爱 -> 深爱，极其崇拜。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "detest",
+      "loathe"
+    ],
+    "synonyms": [
+      "cherish",
+      "worship",
+      "admire"
+    ],
     "collocation": "adore children (非常喜爱孩子)；widely adored (备受爱戴的)",
     "examLevel": "cet4+cet6",
     "freq": 7705,
@@ -46211,7 +48963,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自法语 a faire（手头要去办理的事） -> 需要处理或关注的事情、事务或暧昧事件 -> 事情，事务，事件。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "function",
+      "occasion",
+      "thing",
+      "matter"
+    ],
     "collocation": "love affair (风流韵事 / 强烈爱好)；have an affair (有外遇 / 通奸)",
     "examLevel": "cet4+cet6",
     "freq": 1364
@@ -46276,7 +49033,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（使处于…状态） + maze（迷宫） -> 使大为惊奇，使惊愕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "beat",
+      "stick",
+      "pose",
+      "puzzle"
+    ],
     "collocation": "be amazed at (对…感到惊奇)；amaze the audience (令观众惊叹)",
     "examLevel": "cet4+cet6",
     "freq": 8607,
@@ -46456,7 +49218,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "anx-（窒息焦虑） + -ious（形容词后缀） -> 焦急的，忧虑的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "nervous",
+      "dying",
+      "uneasy",
+      "queasy"
+    ],
     "collocation": "anxious about (为…担心 / 对…着急)；anxious for (为…而焦虑)",
     "examLevel": "cet4+cet6",
     "freq": 3827
@@ -46471,7 +49238,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 agi -> 敬畏，惊叹。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fear",
+      "reverence",
+      "veneration"
+    ],
     "collocation": "in awe of (对…心怀敬畏)；fill with awe (令人敬畏)",
     "examLevel": "cet4",
     "freq": 7103
@@ -46486,7 +49257,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 bacter（小手杖） -> 显微镜下呈杆状的微生物 -> 细菌（的复数）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bacterium"
+    ],
     "collocation": "lactic acid bacteria (乳酸菌)；pathogenic bacteria (致病菌 / 病原菌)",
     "examLevel": "cet4+cet6",
     "freq": 3611,
@@ -46522,7 +49295,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bite（咬）同源派生 -> 尝起来像被狠狠咬了一口般辛辣难咽，引申指惨烈痛苦或怨恨宿怨 -> 苦味的；极其痛苦惨烈的；充满敌意怨恨的；严寒刺骨的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "acid",
+      "bitterness",
+      "biting",
+      "virulent"
+    ],
     "collocation": "bitter cold (严寒)；bitter experience (痛苦的经历)",
     "examLevel": "cet4",
     "freq": 3580,
@@ -46543,7 +49321,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blood（血液）的动词形式 -> 血管破损鲜血顺创口外流涌出，引申为勒索压榨干资金 -> 流血，出血；榨取，勒索钱财。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "run",
+      "hemorrhage",
+      "leech",
+      "melt"
+    ],
     "collocation": "bleed for (为…感到悲伤 / 为…流血)；bleed off (逸出 / 排出)",
     "examLevel": "cet4+cet6",
     "freq": 5218,
@@ -46567,7 +49350,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blink / blaze（闪耀/火光）同源 -> 脸颊毛细血管充血瞬间泛起红晕，引申为惭愧害羞 -> 脸红，羞愧发红；害羞，惭愧；红晕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "paint",
+      "flush",
+      "bloom",
+      "crimson"
+    ],
     "collocation": "blush with shame (羞愧得脸红)；make sb. blush (让某人脸红)",
     "examLevel": "cet4+cet6",
     "freq": 9003,
@@ -46624,7 +49412,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "break（打碎/折断）同源 -> 表皮受钝物猛烈撞击但未破裂、皮下毛细血管破裂形成的青紫瘀斑 -> 青肿，瘀伤；擦伤碰伤；击伤，使皮肉瘀青。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hurt",
+      "wound",
+      "injure",
+      "spite"
+    ],
     "collocation": "suffer a bruise (受伤淤青)；badly bruised (严重青肿的)",
     "examLevel": "cet4+cet6",
     "freq": 7621,
@@ -46642,7 +49435,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "carry（搬运） + -er（人） -> 运输工具。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bearer"
+    ],
     "collocation": "carrier frequency (载波频率)；carrier phase (载波相位)",
     "examLevel": "cet4+cet6",
     "freq": 3271,
@@ -46665,7 +49460,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 cav- / cavere（警惕防范） -> 谨慎，小心警惕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "care",
+      "precaution",
+      "caveat",
+      "admonish"
+    ],
     "collocation": "exercise caution (保持谨慎)；with caution (谨慎地)",
     "examLevel": "cet4+cet6",
     "freq": 5286,
@@ -46687,7 +49487,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *g'enu-（下巴/脸腮） -> 位于面部鼻子两侧丰满鼓起的部分，引申为厚颜无耻 -> 面颊，脸蛋；厚颜无耻，放肆无礼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "nerve",
+      "face",
+      "brass",
+      "buttock"
+    ],
     "collocation": "cheek by jowl (紧密地)；cheek bone (颧骨)",
     "examLevel": "cet4+cet6",
     "freq": 2674,
@@ -46786,7 +49591,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "komos（狂欢狂饮游行） + oide（歌谣） -> 喜剧。",
-    "antonyms": [],
+    "antonyms": [
+      "tragedy"
+    ],
     "synonyms": [],
     "collocation": "romantic comedy (浪漫喜剧)；stand-up comedy (单口喜剧)",
     "examLevel": "cet4+cet6",
@@ -46937,7 +49744,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "consider（仔细考虑） + -ate（形容词后缀） -> 体贴的，体谅的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "thoughtful"
+    ],
     "collocation": "considerate towards (体谅 / 体贴)；be considerate of (体谅)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4+cet6",
@@ -46956,7 +49765,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "daze（发懵） + -le（反复小后缀） -> 被惊世才华或美貌深深折服 -> 使目眩，耀眼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "daze"
+    ],
     "collocation": "dazzle the crowd (使众人惊叹)；dazzling sunlight (刺眼的阳光)",
     "examLevel": "cet4+cet6",
     "freq": 12418
@@ -46970,8 +49781,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "词根 decens（合宜的） -> 体面的，得体的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "indecent"
+    ],
+    "synonyms": [
+      "properly",
+      "acceptable",
+      "satisfactory",
+      "fitting"
+    ],
     "collocation": "decent job (体面的工作)；decent living (体面的生活)",
     "examLevel": "cet4+cet6",
     "freq": 3878,
@@ -47109,7 +49927,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（完全） + sire（星辰） -> 渴望，热切期望。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trust",
+      "hope"
+    ],
     "collocation": "desire for (渴望)；desire under the elms (榆树下的欲望)",
     "examLevel": "cet4+cet6",
     "freq": 1551
@@ -47164,8 +49985,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【30. sequ / secut 跟随/伴随】",
     "analysis_type": "构词",
     "analysis": "di-（分开） + lig（挑选） + -ent -> 勤奋用功的，孜孜不倦的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "negligent"
+    ],
+    "synonyms": [
+      "patient",
+      "industrious",
+      "tireless",
+      "hardworking"
+    ],
     "collocation": "diligent in (勤勉于… / 勤奋好学)",
     "root": "sequ / secut 跟随/伴随",
     "examLevel": "cet4+cet6",
@@ -47213,7 +50041,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "revolt",
+      "repel",
+      "sicken",
+      "nauseate"
+    ],
     "collocation": "in disgust (厌恶的 / 讨厌)",
     "examLevel": "cet4+cet6",
     "freq": 7464
@@ -47306,7 +50139,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dread（极度恐惧害怕） + -ful（充满…的） -> 内外充盈着“极度恐惧害怕”色彩或力量的 -> 极其糟糕可怕的，令人惊恐骇人的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "terrible",
+      "painful",
+      "awful",
+      "fearful"
+    ],
     "collocation": "dreadful weather (糟糕透顶的天气)；dreadful mistake (可怕的错误)",
     "examLevel": "cet4+cet6",
     "freq": 9280
@@ -47390,7 +50228,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *er-（热切/认真） -> 态度郑重端肃、绝无戏谑怠慢轻浮之心的 -> 极其认真的，诚恳真挚的；严肃诚意；郑重认真。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sincere",
+      "solemn",
+      "dear",
+      "devout"
+    ],
     "collocation": "in earnest (认真的 / 诚挚地)；in real earnest (认真地)",
     "examLevel": "cet4+cet6",
     "freq": 7000,
@@ -47532,7 +50375,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（出） + merg-（浸没） + -ency -> 紧急情况，突发事件。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pinch",
+      "exigency"
+    ],
     "collocation": "emergency response (应急响应)；emergency treatment (急诊 / 急症治疗)",
     "examLevel": "cet4+cet6",
     "freq": 1725,
@@ -47570,8 +50416,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "emotion（情感） + -al（形容词后缀） -> 情绪的，情感的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "cerebral"
+    ],
+    "synonyms": [
+      "excited",
+      "little",
+      "sentimental",
+      "affective"
+    ],
     "collocation": "emotional intelligence (情绪智力 / 情商)；emotional experience (情感体验 / 情绪体验)",
     "examLevel": "cet4+cet6",
     "freq": 1617,
@@ -47589,7 +50442,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fat-（说话/张嘴喘息） + ag-（驱使） -> 连续超负荷运转劳累至张口喘气体力耗尽 -> 疲劳，劳累；使疲乏。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tire",
+      "weary",
+      "weariness",
+      "wear"
+    ],
     "collocation": "fatigue life (疲劳寿命)；fatigue strength (疲劳强度)",
     "examLevel": "cet4+cet6",
     "freq": 4806
@@ -47701,7 +50559,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *pleik-（剥皮/肉块） -> 覆盖在动物骨骼之外丰满红润的肌肉软组织，引申为凡俗肉身 -> 肉，肌肉，皮肉；肉体；果肉；充实丰满。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "form",
+      "figure",
+      "shape",
+      "frame"
+    ],
     "collocation": "flesh out (充实 / 具体化)；flesh and blood (血肉之躯 / 人类)",
     "examLevel": "cet4",
     "freq": 3209,
@@ -47724,7 +50587,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fright（突然受惊引发） + -en（动词后缀） -> 使惊恐，吓唬。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scare"
+    ],
     "collocation": "frighten away (吓跑)；be frightened of (害怕…)",
     "examLevel": "cet4+cet6",
     "freq": 5537,
@@ -47745,7 +50610,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 germen -> 微生物，致病细菌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "source",
+      "seed",
+      "bug",
+      "microbe"
+    ],
     "collocation": "germ cell (生殖细胞 / 胚细胞)；germ plasm (种质 / 胚质)",
     "examLevel": "cet4+cet6",
     "freq": 9241,
@@ -47766,7 +50636,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gest-（承载） + -ure（名词后缀） -> 手势，身体姿态。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "motion"
+    ],
     "collocation": "gesture recognition (手势识别)；make a gesture (做手势 / 表示)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4+cet6",
@@ -47818,8 +50690,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "grate-（令人欢喜的） + -ful，内心充满知恩图报的温情 -> 感激的，感谢的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "ungrateful"
+    ],
+    "synonyms": [
+      "thankful",
+      "glad",
+      "pleasant",
+      "appreciative"
+    ],
     "collocation": "grateful for (为…而感谢)",
     "examLevel": "cet4+cet6",
     "freq": 3672,
@@ -47882,7 +50761,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古希腊语 gymnasion -> 健身房，体育馆（的口语缩略形式）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gymnasium"
+    ],
     "collocation": "go to the gym (去健身房)；gym membership (健身房会员)",
     "examLevel": "cet4",
     "freq": 3876,
@@ -47898,7 +50779,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "head（头颅） + ache（持续隐痛） -> 头痛。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "concern",
+      "worry"
+    ],
     "collocation": "have a headache (头痛 / 头疼)；migraine headache (偏头痛 / 周期性偏头痛)",
     "examLevel": "cet4+cet6",
     "freq": 4745,
@@ -47954,7 +50838,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 haerere（粘住）之反复动词形式 haesitare -> 犹豫，迟疑不决。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pause",
+      "waver",
+      "waffle"
+    ],
     "collocation": "hesitate in (吞吞吐吐)；don't hesitate (别再犹豫了)",
     "examLevel": "cet4+cet6",
     "freq": 3924,
@@ -47973,7 +50861,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "whole / hale（完好无缺/神圣纯洁）同源 -> 纯洁无瑕受到神圣敬仰保佑的超凡事物 -> 神圣的，圣洁的；受到极度虔诚敬奉的。",
-    "antonyms": [],
+    "antonyms": [
+      "unholy"
+    ],
     "synonyms": [
       {
         "sense": "神圣/庄严",
@@ -48058,7 +50948,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ident-（相同的） + -ity（状态/性质） -> 证明“我就是我”且与他人相区分的独有特征 -> 身份，个体特性；认同感。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "individuality"
+    ],
     "collocation": "national identity (民族认同)；identity theft (身份盗窃)",
     "examLevel": "cet4",
     "freq": 1322,
@@ -48077,7 +50969,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（朝向…扑去） + sult（跳跃） -> 公然侮辱，辱骂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "abuse",
+      "affront"
+    ],
     "collocation": "add insult to injury (雪上加霜 / 伤害之外又加侮辱)",
     "root": "pel / puls / peal 推/驱使/搏动",
     "examLevel": "cet4+cet6",
@@ -48093,7 +50988,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 zelos（狂热的热情） -> 嫉妒的，心胸狭隘吃醋的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "envious",
+      "wishful",
+      "distrustful"
+    ],
     "collocation": "jealous of (妒忌)",
     "examLevel": "cet4+cet6",
     "freq": 6322
@@ -48151,7 +51050,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lav-（洗涤） + -atory（专门场所后缀） -> （飞机、列车上的）洗手间 -> （飞机，列车上的）洗手间。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "toilet",
+      "basin",
+      "can",
+      "bathroom"
+    ],
     "collocation": "public lavatory (公共洗手间)；aircraft lavatory (飞机卫生间)",
     "examLevel": "cet4+cet6",
     "freq": 19680
@@ -48166,7 +51070,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE拟声词根 *leigh-（用舌尖卷食） -> 伸出湿润舌头在物体表面轻轻卷拂品尝涂抹 -> 舔，舔吃；轻轻卷过擦过；一舔之量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work",
+      "solve",
+      "cream",
+      "lap"
+    ],
     "collocation": "lick up (舔光 / 吞噬)",
     "examLevel": "cet4+cet6",
     "freq": 5936,
@@ -48184,7 +51093,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自中古英语 lumpe（可能借自斯堪的纳维亚语或低地德语同源词，本义“粗糙不规则的厚块”），后引申出肿块、归并在一起及勉强忍受 -> 小块，硬块；肿块；归并；勉强忍受。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "chunk",
+      "ball",
+      "clump",
+      "swelling"
+    ],
     "collocation": "lump sum (总额 / 汇总)；lump coal (块煤)",
     "examLevel": "cet4+cet6",
     "freq": 6139,
@@ -48205,8 +51119,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "词根 masculus -> 男性的，雄性的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "female",
+      "androgynous"
+    ],
+    "synonyms": [
+      "manly",
+      "virile",
+      "masculine",
+      "phallic"
+    ],
     "collocation": "male and female (雌雄 / 凹凸面)；male sterility (雄性不育 / 男性不育)",
     "examLevel": "cet4",
     "freq": 1530,
@@ -48230,7 +51152,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自阿拉伯语 massa -> 推拿，按摩。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "knead"
+    ],
     "collocation": "neck massage (颈部按摩)；relaxing massage (舒缓按摩)",
     "examLevel": "cet4",
     "freq": 7050,
@@ -48291,7 +51215,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "merces（报酬/赎罪释放之代价） -> 战胜者或审判长面对战俘罪人放下屠刀、以慈悲宽宏之心免除其死罪极刑的垂怜恩赐 -> 仁慈，宽恕，怜悯；侥幸幸运之事；任由…宰割（at the mercy of）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clemency"
+    ],
     "collocation": "mercy killing (安乐死 / 无痛死亡)；at the mercy of (受…支配)",
     "examLevel": "cet4+cet6",
     "freq": 5244,
@@ -48375,7 +51301,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 missus -> 凌乱，脏乱不堪。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deal",
+      "hole",
+      "sight",
+      "fix"
+    ],
     "collocation": "mess up (陷入困境 / 搞糟)；mess with (同…一起用膳 / 胡乱摆弄)",
     "examLevel": "cet4+cet6",
     "freq": 3381,
@@ -48606,7 +51537,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "nour-（哺乳） + -ish（动词后缀） -> 滋养，提供养分。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sustain",
+      "nurture"
+    ],
     "collocation": "nourish the body (滋养身体)；nourish hope (怀抱希望)",
     "examLevel": "cet4+cet6",
     "freq": 10239,
@@ -48625,7 +51559,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "noc- / noxi-（伤害/妨害） -> 虽然不致命但反复扰乱生活秩序、令人厌烦至极的人事物 -> 令人讨厌的人或事物；麻烦事；公害。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pain",
+      "bother",
+      "infliction",
+      "annoyance"
+    ],
     "collocation": "public nuisance (妨害公众安宁)；noise nuisance (噪声危害)",
     "examLevel": "cet4+cet6",
     "freq": 8738
@@ -48640,7 +51579,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 pallidus（失血发白） -> 苍白的，灰白的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sick",
+      "wan",
+      "picket",
+      "blanch"
+    ],
     "collocation": "turn pale (脸色苍白)；pale in comparison (相形见绌)",
     "examLevel": "cet4+cet6",
     "freq": 2935,
@@ -48664,7 +51608,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "palma（张开五指扁平铺展的手掌） -> 弯曲五指时手掌内侧皮肤细腻内凹有掌纹受力抓握的部位，植物学借指树叶如手掌张开的棕榈树 -> 手掌，手心；棕榈树，棕榈叶；将…藏于手心。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "handle",
+      "medal",
+      "ribbon",
+      "decoration"
+    ],
     "collocation": "palm oil (棕榈油)；palm tree (棕榈树)",
     "examLevel": "cet4+cet6",
     "freq": 2991
@@ -48729,7 +51678,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pila（紧密搓成的圆形实心小毛球） -> 药剂师将研磨成微粉的草药混合蜂蜜赋形剂在药板上搓制而成的圆形固体口服药丸小片剂 -> 药丸，药片；苦口良药（a bitter pill）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tablet",
+      "tab",
+      "lozenge"
+    ],
     "collocation": "sleeping pill (安眠药)；bitter pill (困恼 / 苦涩的药丸)",
     "examLevel": "cet4+cet6",
     "freq": 3425,
@@ -48747,7 +51700,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "punct-（刺戳）同源变体 -> 用拇指和食指紧紧夹住肉体拧掐施压，引申为物资短缺紧缺拮据 -> 捏，掐，捏住；勒痛；一小撮；紧缺拮据。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "top",
+      "touch",
+      "lift"
+    ],
     "collocation": "pinch roll (夹送辊 / 导正滚轮)；pinch pennies (精打细算)",
     "examLevel": "cet4+cet6",
     "freq": 7741,
@@ -48767,7 +51725,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根pulvis / pulveris（尘土） -> 粉末，细粉。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gunpowder",
+      "pulverize"
+    ],
     "collocation": "powder metallurgy (粉末冶金)；powder coating (粉末涂料 / 粉末涂敷)",
     "examLevel": "cet4+cet6",
     "freq": 3260,
@@ -48865,7 +51826,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 precari（恳求） -> 祈祷，祈求神明庇佑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "implore",
+      "beg"
+    ],
     "collocation": "pray for (恳求 / 请求)",
     "examLevel": "cet4+cet6",
     "freq": 2399,
@@ -48886,7 +51850,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在…之前） + gn-（出生） + -ant（形容词后缀） -> 怀孕的，妊娠的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "significant",
+      "meaning",
+      "fraught",
+      "heavy"
+    ],
     "collocation": "become pregnant (怀孕)；pregnant pause (意味深长的停顿)",
     "examLevel": "cet4+cet6",
     "freq": 2629,
@@ -49047,7 +52016,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE拟声词根 *ag-（身体深处沉重钝痛） -> 持续不断沉闷发作的肌肉神经痛感 -> 疼痛；隐痛；渴望怀恋（for）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "suffer",
+      "hurt",
+      "smart",
+      "pine"
+    ],
     "collocation": "ache for (想念 / 渴望)；ache all over (全身疼痛)",
     "examLevel": "cet4",
     "freq": 7717,
@@ -49065,8 +52039,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "blend（混合浑浊）同源 -> 眼前光线混沌受阻、视觉神经彻底失灵丧失分辨力 -> 失明的，双目失明的；盲目的；使失明；百叶窗。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "sighted"
+    ],
+    "synonyms": [
+      "screen",
+      "dim",
+      "subterfuge",
+      "irrational"
+    ],
     "collocation": "blind in (封堵)；blind date (从未见面的男女经第三者安排所作的约会)",
     "examLevel": "cet4+cet6",
     "freq": 2716,
@@ -49090,8 +52071,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "PIE词根 *dheubh-（浑浊迷蒙/感知迟钝） -> 听觉器官受损使外界声音隔绝如入雾中，引申指置若罔闻不愿倾听 -> 聋的，听不见的；充耳不闻拒绝理睬的（deaf to）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "hearing"
+    ],
+    "synonyms": [
+      "indifferent",
+      "heedless"
+    ],
     "collocation": "deaf ears (耳朵)；deaf and dumb (聋哑的 / 又聋又哑)",
     "examLevel": "cet4",
     "freq": 6755,
@@ -49109,7 +52095,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dheubh-（失去知觉/感知麻木） -> 因先天神经缺陷或舌头损伤无法发出清晰语音表达意图的失语状态，引申为目瞪口呆说不出话 -> 哑的，不能说话的；目瞪口呆哑口无言的；愚蠢的（口语）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slow",
+      "silent",
+      "dense",
+      "dull"
+    ],
     "collocation": "dumb waiter (小型送货升降机 / 送菜升降机)；deaf and dumb (聋哑的 / 又聋又哑)",
     "examLevel": "cet4+cet6",
     "freq": 4659
@@ -49124,7 +52115,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词（模拟声门突然冲开、气流猛烈喷出的声响） -> 呼吸道受刺激时猛烈排气的生理动作 -> 咳嗽。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "coughing"
+    ],
     "collocation": "cough up (咳出 / 勉强说出)；cough syrup (止咳糖浆 / 咳嗽糖浆)",
     "examLevel": "cet4",
     "freq": 6157,
@@ -49164,8 +52157,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "ill（恶劣的） + -ness（名词抽象后缀） -> 疾病，生病。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "wellness"
+    ],
+    "synonyms": [
+      "sickness",
+      "malady"
+    ],
     "collocation": "mental illness (精神病)；serious illness (重大疾病)",
     "examLevel": "cet4",
     "freq": 2303,
@@ -49183,7 +52181,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 vomere -> 呕吐，吐出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cast",
+      "sick",
+      "cat",
+      "chuck"
+    ],
     "collocation": "feel like vomiting (想吐)；vomit blood (吐血)",
     "examLevel": "cet4",
     "freq": 8753
@@ -49198,7 +52201,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sair（肉体剧痛受创发炎）同源 -> 皮肤黏膜擦破后暴露在空气中遭受盐汗浸渍的灼痛感，引申指内心触痛气恼 -> 疼痛发炎的，酸痛的；痛处，疮伤；气恼恼火的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sensitive",
+      "mad",
+      "raw",
+      "painful"
+    ],
     "collocation": "sore throat (咽喉痛)；sore eyes (眼痛)",
     "examLevel": "cet4+cet6",
     "freq": 6349,
@@ -49240,7 +52248,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "poison（毒药） + -ous（充满…的形容） -> 有毒的，含有剧毒致死毒素的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vicious",
+      "venomous",
+      "toxic",
+      "malicious"
+    ],
     "collocation": "poisonous gas (毒气 / 有毒气体)；poisonous substance (有毒物 / 毒性物质)",
     "root": "fuse / fund 浇灌/倾倒/熔化",
     "examLevel": "cet4+cet6",
@@ -49297,7 +52310,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "life / live（生命/活着）同源（古代人视肝脏为气血造血与生命维系的最核心脏器） -> 人体最大内脏消化代谢器官 -> 肝脏；生活者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "colorful",
+      "colored",
+      "coloured"
+    ],
     "collocation": "liver cancer (肝癌)；liver transplantation (肝脏移植)",
     "examLevel": "cet4+cet6",
     "freq": 4667,
@@ -49336,7 +52353,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 stomakhos -> 胃，腹部。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stand",
+      "support",
+      "suffer",
+      "bear"
+    ],
     "collocation": "upset stomach (肠胃不适)；empty stomach (空腹)",
     "examLevel": "cet4+cet6",
     "freq": 2503,
@@ -49370,7 +52392,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *bhei-（打击挺立） -> 支撑人体软组织框架并保护内脏的钙化坚硬骨架结构 -> 骨头，骨骼；骨质；核心本质（争论焦点）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drum",
+      "ivory",
+      "cram",
+      "pearl"
+    ],
     "collocation": "bone of contention (争论的焦点 / 争端的原因)；bone marrow (骨髓)",
     "examLevel": "cet4",
     "freq": 1443,
@@ -49392,7 +52419,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mus（小老鼠） + -culus（小缩微后缀） -> 肌肉收缩隆起并在皮下快速窜动滑行时形貌宛如一只敏捷窜动的小灰鼠 -> 肌肉；力量，肌肉力量实力；强行推挤挤入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sinew"
+    ],
     "collocation": "muscle strength (肌肉强度)；muscle cell (肌细胞)",
     "examLevel": "cet4+cet6",
     "freq": 1713,
@@ -49429,7 +52458,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dingua / lingua（口腔内辨味与发音器官） -> 位于口腔底部灵活运动感受酸甜苦辣并协助精确发声的气管器官，引申为语言母语 -> 舌头；母语，语言；说话语调；鞋舌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spit",
+      "knife"
+    ],
     "collocation": "mother tongue (母语)；slip of the tongue (口误)",
     "examLevel": "cet4+cet6",
     "freq": 2871,
@@ -49445,7 +52477,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "burst / sprout（向前隆起膨胀）同源 -> 人体锁骨下方肋骨拱卫心肺的胸膛正面，亦指女性哺育乳房 -> 胸脯，胸膛；乳房；胸怀内心深处；挺胸面对。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "chest",
+      "summit",
+      "bosom",
+      "front"
+    ],
     "collocation": "breast cancer (乳腺癌)；breast milk (母乳 / 母奶)",
     "examLevel": "cet4+cet6",
     "freq": 1652,
@@ -49484,7 +52521,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fore-（在最前方） + head（头部） -> 额头，前额。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "brow"
+    ],
     "collocation": "wipe one's forehead (擦额头)；high forehead (宽阔的前额)",
     "examLevel": "cet4+cet6",
     "freq": 3788
@@ -49538,7 +52577,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tum-（肿大粗壮隆起）同源 -> 手掌五指中最粗壮、具有强劲对指抓握能力的独立第一指 -> 大拇指；竖起大拇指赞许；翘起拇指搭便车（thumb a lift）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "finger",
+      "leaf",
+      "flip",
+      "flick"
+    ],
     "collocation": "give a thumbs-up (竖起大拇指点赞)；rule of thumb (经验法则)",
     "examLevel": "cet4+cet6",
     "freq": 3748
@@ -49553,7 +52597,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *keng-（弯曲拐弯处） -> 人体足部后方圆弧形承托全身重心的后踵骨骼部位 -> 脚后跟，踵部；鞋后跟；紧跟在后（at/on）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "list",
+      "hound",
+      "dog",
+      "lean"
+    ],
     "collocation": "achilles heel (致命要害 / 薄弱环节)；high heel (高跟鞋)",
     "examLevel": "cet4+cet6",
     "freq": 3056,
@@ -49639,7 +52688,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 rabies -> 狂怒，盛怒暴怒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "storm",
+      "passion",
+      "cult",
+      "fury"
+    ],
     "collocation": "fly into a rage (勃然大怒)；all the rage (风靡一时)",
     "examLevel": "cet4+cet6",
     "freq": 3984,
@@ -49657,7 +52711,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自拉丁语 furia（狂怒、疯狂，动词 furere“发狂”），古罗马神话中复数 Furiae 指追罚罪人的复仇三女神 -> 暴怒，狂怒；狂暴。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "violence",
+      "rage",
+      "hysteria",
+      "madness"
+    ],
     "collocation": "in a fit of fury (在暴怒之下)；unleash fury (发泄怒火)",
     "examLevel": "cet4+cet6",
     "freq": 6574,
@@ -49676,7 +52735,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cheek / jaw（面颊喉头塞紧）同源 -> 异物卡塞咽喉气管造成呼吸断绝窒息，引申为紧张发挥失常 -> 窒息，使噎住；扼杀阻塞；紧张失常。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exit",
+      "expire",
+      "foul",
+      "stifle"
+    ],
     "collocation": "choke off (使闷死 / 劝阻)；choke up (闷住 / 噎住)",
     "examLevel": "cet4+cet6",
     "freq": 5223,
@@ -49782,7 +52846,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（反复） + gret（源自古诺斯语） -> 后悔，懊悔。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sorrow",
+      "repent",
+      "rue"
+    ],
     "collocation": "regret doing (对做过的事表示遗憾、后悔)；to express regret (表示遗憾)",
     "examLevel": "cet4+cet6",
     "freq": 4595
@@ -49796,8 +52864,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "glint / gleam（光亮光滑发光）同源 -> 卸下千斤重担内心如沐春风喜形于色毫无阴霾，引申指乐意效劳 -> 高兴的，欣慰的；乐意效劳的；令人愉悦的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "sad"
+    ],
+    "synonyms": [
+      "happy",
+      "beaming",
+      "willing",
+      "grateful"
+    ],
     "collocation": "glad to meet you (见到你很高兴)；glad to see you (见到你很高兴)",
     "examLevel": "cet4+cet6",
     "freq": 2269,
@@ -49866,8 +52941,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【20. ten / tain / tin 握/持/容纳/保持】",
     "analysis_type": "构词",
     "analysis": "con-（彻底全部） + tent（容纳握住） -> 满意的，知足常乐的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "discontent"
+    ],
+    "synonyms": [
+      "subject",
+      "message",
+      "capacity",
+      "substance"
+    ],
     "collocation": "content with (满足于… / 对…感到满意)；content analysis (内容分析)",
     "root": "ten / tain / tin 握/持/容纳/保持",
     "isUnexpected": true,
@@ -49983,7 +53065,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "daze / dull（愚钝发懵昏乱）同源 -> 大脑供血供氧不足眼前景物如同风车飞转站立不稳的眩晕失衡状态 -> 头晕目眩的，眩晕的；飞旋混乱的；使发昏发晕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "silly",
+      "giddy",
+      "woozy",
+      "sick"
+    ],
     "collocation": "feel dizzy (感到头晕)；dizzy heights (令人眩晕的高度)",
     "examLevel": "cet4+cet6",
     "freq": 8740,
@@ -50109,7 +53196,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pass-（承受） + -ion -> 激情，极度强烈的热情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "heat",
+      "rage",
+      "warmth",
+      "love"
+    ],
     "collocation": "passion for (对…的强烈爱好)；passion fruit (百香果 / 西番莲果)",
     "examLevel": "cet4+cet6",
     "freq": 2283
@@ -50223,7 +53315,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "still",
+      "steady",
+      "composure",
+      "tranquil"
+    ],
     "collocation": "calm down (平静下来 / 镇定下来)；calm sea (风平浪静 / 静海)",
     "examLevel": "cet4+cet6",
     "freq": 4189,
@@ -50338,8 +53435,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "appear（出现） + -ance（名词行为状态） -> 外貌，外表体貌。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disappearance"
+    ],
+    "synonyms": [
+      "show"
+    ],
     "collocation": "appearance of weld (焊缝成形)；appearance quality (外观质量)",
     "examLevel": "cet4",
     "freq": 1684,
@@ -50357,7 +53458,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cad- / cas-（降落/落下） -> 命运巧合偶然掉落发生的事情境遇，另指封装容器外壳 -> 情况，境况；箱盒容器；案件，病例。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "event",
+      "type",
+      "cause",
+      "subject"
+    ],
     "collocation": "case in point (恰当的例子)；case study (个案研究 / 案例研究)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4",
@@ -50381,7 +53487,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古希腊语 kathedra -> 椅子，坐具。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "president",
+      "lead",
+      "chairman",
+      "moderate"
+    ],
     "collocation": "chair cover (椅套)；office chair (办公椅)",
     "examLevel": "cet4",
     "freq": 946,
@@ -50401,7 +53512,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 colonia -> 殖民地，宗主国统治下的海外属地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "settlement",
+      "dependency"
+    ],
     "collocation": "colony formation (群体形成 / 集落形成)；colony count (菌落计数 / 菌落数)",
     "root": "cult / col 耕作/培养/崇拜",
     "examLevel": "cet4+cet6",
@@ -50470,7 +53584,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "deep（深处）同源派生 -> 头朝下纵身跃入深水之中探索，引申指股价数值剧烈俯冲跌落 -> 跳水；潜水，深潜探索；暴跌，急剧俯冲。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "plunge",
+      "diving",
+      "plunk",
+      "dump"
+    ],
     "collocation": "dive into (投入 / 把手伸入)；dive in (开始大吃 / 头朝下跳入水中)",
     "examLevel": "cet4+cet6",
     "freq": 5121,
@@ -50493,7 +53612,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "drink（大量吞咽水流）同源演化 -> 头部深陷急流肺部灌入大量液体导致呼吸断绝窒息身亡，引申指噪音淹没其他声响 -> 溺水，溺死，淹死；浸泡淹没；（噪音）压过淹没。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "overwhelm",
+      "submerge",
+      "swim"
+    ],
     "collocation": "drown out (淹没 / 压过)",
     "examLevel": "cet4+cet6",
     "freq": 4927
@@ -50508,7 +53631,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "exo-（在外部） + -tic（形容词后缀） -> 具有异国情调的，来自异域奇特的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "alien",
+      "unusual",
+      "foreign",
+      "strange"
+    ],
     "collocation": "exotic fruit (异域水果)；exotic culture (异国文化)",
     "examLevel": "cet4+cet6",
     "freq": 4205
@@ -50522,7 +53650,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "in-（不） + teg-（触碰） + -ate（动词后缀） -> 整合，使成一体。",
-    "antonyms": [],
+    "antonyms": [
+      "differentiate",
+      "disintegrate"
+    ],
     "synonyms": [
       {
         "sense": "协调/整合",
@@ -50554,7 +53685,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "kid（孩童） + nap（顺手猛扑一把） -> 绑架，诱拐劫持（尤指人质绑架）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "snatch",
+      "abduct"
+    ],
     "collocation": "kidnap a child (绑架儿童)；attempt to kidnap (企图绑架)",
     "examLevel": "cet4+cet6",
     "freq": 6993,
@@ -50591,7 +53725,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "16 世纪起见于英语，词源不完全确定（可能与中古英语方言 lag“落后的、最后的”及斯堪的纳维亚语同源词有关），原指行动拖沓掉队 -> 落后，滞后于；间隔，滞后时间。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "meanwhile",
+      "jail",
+      "meantime",
+      "interim"
+    ],
     "collocation": "lag behind (落后 / 拖欠)；lag time (滞后时间 / 时滞)",
     "examLevel": "cet4+cet6",
     "freq": 8448,
@@ -50676,7 +53815,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期拉丁语 lancea（投掷轻标枪/长矛） -> ① 像掷标枪般把武器战机猛力射向长空 -> 发射（火箭/导弹）；② 像让崭新战舰滑下船台冲入大海般把新项目推向社会 -> 发起，开展（活动/调查）；③ 将新研制的产品大张旗鼓推入竞争市场 -> 推出，投放市场。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "establish",
+      "found",
+      "plunge",
+      "launching"
+    ],
     "collocation": "launch on (开始 / 着手)；launch into (进入 / 投入)",
     "examLevel": "cet4+cet6",
     "freq": 1743,
@@ -50693,8 +53837,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【42. grad / gress 走/步伐/阶段】",
     "analysis_type": "构词",
     "analysis": "load / lode（道路轨迹）同源 -> 走在前方引路开道指明方向，引申指处于行业统领支配地位 -> 带领，引领；导致，引起；处于领先主导地位。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "deficit"
+    ],
+    "synonyms": [
+      "head",
+      "result",
+      "top",
+      "chair"
+    ],
     "collocation": "lead in (导入 / 引入线)；lead into (导致 / 引起)",
     "root": "grad / gress 走/步伐/阶段",
     "examLevel": "cet4+cet6",
@@ -50713,7 +53864,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "run / spring 同源派生 -> 双足用力登离地面向空中大幅跃起飞跨，引申为数据或思维跳跃式剧增 -> 飞跃，跳跃；剧增，猛涨；质的飞跃。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bounce",
+      "bound",
+      "spring",
+      "jump"
+    ],
     "collocation": "take a leap (迈出一大步)；a leap in the dark (冒险盲动)",
     "examLevel": "cet4+cet6",
     "freq": 3621,
@@ -50744,7 +53900,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "length（长度） + -en（动词后缀） -> 变长，延长。",
-    "antonyms": [],
+    "antonyms": [
+      "shorten"
+    ],
     "synonyms": [],
     "collocation": "lengthen the working hours (延长工作时间)；days lengthen (白天变长)",
     "examLevel": "cet4+cet6",
@@ -50778,7 +53936,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "extended",
+      "prolonged",
+      "protracted",
+      "long"
+    ],
     "collocation": "lengthy discussion (漫长的讨论)；lengthy process (冗长的过程)",
     "examLevel": "cet4",
     "freq": 6031,
@@ -50796,7 +53959,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自法文 lier（捆绑/约束） + -able（能…的） -> 有法律责任的，承担法定义务的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "apt",
+      "likely",
+      "responsible",
+      "susceptible"
+    ],
     "collocation": "liable for (对…有责任)；liable to tax (应纳税 / 应课税)",
     "examLevel": "cet4+cet6",
     "freq": 8305,
@@ -50882,7 +54050,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "raise",
+      "rise",
+      "arise",
+      "reverse"
+    ],
     "collocation": "lift up (举起 / 激励)；lift from (从…提起)",
     "examLevel": "cet4",
     "freq": 1343,
@@ -50987,7 +54160,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "light",
+      "release",
+      "liberal",
+      "relax"
+    ],
     "collocation": "loose sand (疏松砂岩)；loose coupling (疏耦合)",
     "examLevel": "cet4+cet6",
     "freq": 2851,
@@ -51015,7 +54193,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "frown",
+      "depress",
+      "glower"
+    ],
     "collocation": "lower down (降低)；lower oneself (失身份 / 自甘堕落)",
     "examLevel": "cet4",
     "freq": 2052,
@@ -51034,7 +54216,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 mægen（强大的力量与核心气力） -> 占据主导地位、支撑全局的核心部分 -> 主要的，核心的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "independent",
+      "chief",
+      "primary",
+      "master"
+    ],
     "collocation": "main products (主要产品)；main body (主体 / 主要部分)",
     "examLevel": "cet4+cet6",
     "freq": 888,
@@ -51227,7 +54414,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 manipulus -> 操作，操纵设备。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "control",
+      "cook",
+      "fake",
+      "rig"
+    ],
     "collocation": "manipulate data (篡改数据)；manipulate public opinion (操控舆论)",
     "root": "fac / fact / fect / fic / ficient 做/制作/产生",
     "examLevel": "cet4+cet6",
@@ -51248,7 +54440,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *mereg-（边界边界石） -> 古人在国境边陲树立削平的木桩石碑作为边界标志，引申指印记或批改分数 -> 标志，标记；印记，痕迹；分数，成绩；做标记。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "note",
+      "sign",
+      "check",
+      "notice"
+    ],
     "collocation": "mark on (标上 / 在…上做记录)；mark in (加画 / 绘入)",
     "examLevel": "cet4",
     "freq": 1683,
@@ -51459,7 +54656,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 mensura / metiri（利用标尺绳墨精准校核长短） -> 测量，度量；衡量评估。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "value",
+      "step",
+      "amount",
+      "standard"
+    ],
     "collocation": "measure with (用…测量 / 用…衡量)；measure up (合格 / 符合标准)",
     "root": "temp / tempor 时间/时代/适度",
     "examLevel": "cet4+cet6",
@@ -51480,7 +54682,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mere（纯粹的） + -ly（副词后缀） -> 仅仅，只不过。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "simply",
+      "but",
+      "just",
+      "only"
+    ],
     "collocation": "not merely (不仅仅…)；merely a coincidence (纯属巧合)",
     "examLevel": "cet4+cet6",
     "freq": 1988
@@ -51494,8 +54701,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "milit-（士兵） + -ary（关于…的形容） -> 军事的，军用的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "civilian"
+    ],
+    "synonyms": [
+      "martial",
+      "combatant",
+      "expeditionary",
+      "warlike"
+    ],
     "collocation": "military affairs (军事 / 军务)；military training (军事训练 / 军训)",
     "examLevel": "cet4+cet6",
     "freq": 474,
@@ -51740,7 +54954,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "more（更多论据） + over（叠加在已有内容之上） -> 在前面所说的基础上再进一步补充 -> 而且，此外。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "furthermore"
+    ],
     "collocation": "moreover, it is vital (此外，这至关重要)；what is more (而且)",
     "examLevel": "cet4+cet6",
     "freq": 2282
@@ -51755,7 +54971,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mod-（尺寸尺度/模式） -> 浇筑熔融金属泥料使其定型硬化的中空模具，另指潮湿处丛生的霉菌 -> 模具，铸模；塑造打造成型；发霉霉菌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work",
+      "form",
+      "determine",
+      "shape"
+    ],
     "collocation": "mould design (模具设计 / 铸模设计)；mould plate (模板 / 模型板)",
     "examLevel": "cet4+cet6",
     "freq": 24169,
@@ -51884,7 +55105,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "nape（台布小块） + -kin（小件后缀） -> 用餐时铺在膝上或用于擦拭嘴边油腻的小型方布方纸 -> 餐巾，餐巾纸；尿布。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "diaper"
+    ],
     "collocation": "paper napkin (纸巾)；fold a napkin (折叠餐巾)",
     "examLevel": "cet4+cet6",
     "freq": 7155
@@ -51899,7 +55122,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 gnarus（通晓世事心知）之动词形态 narrare -> 叙述，讲述故事。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "recount",
+      "recite"
+    ],
     "collocation": "narrate a story (讲述故事)；narrate a documentary (为纪录片配旁白)",
     "examLevel": "cet4",
     "freq": 10439,
@@ -51918,8 +55144,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "ne-（不） + cess-（退让） -> 必需的，必要的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unnecessary"
+    ],
+    "synonyms": [
+      "requirement",
+      "essential",
+      "necessity",
+      "requisite"
+    ],
     "collocation": "necessary for (所必需 / 对…是必要的)；necessary condition (必要条件 / 充分必要条件)",
     "examLevel": "cet4",
     "freq": 982,
@@ -52014,7 +55247,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "net（丝线交织编成） + work（劳作成品） -> 网络，网状组织。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "net",
+      "web",
+      "mesh"
+    ],
     "collocation": "network environment (网络环境)；network system (网络系统 / 网状制)",
     "examLevel": "cet4+cet6",
     "freq": 882
@@ -52079,7 +55316,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "numer-（数字） + -ous（多…的形容词） -> 为数众多的，大量的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "legion"
+    ],
     "collocation": "numerous attempts (无数次尝试)；numerous reasons (诸多原因)",
     "examLevel": "cet4+cet6",
     "freq": 2275
@@ -52455,7 +55694,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "oc-（朝向） + cup-（抓取） -> 占领，武力进占。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "interest",
+      "fill",
+      "concern",
+      "engage"
+    ],
     "collocation": "occupy in (从事)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -52492,8 +55736,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "order（秩序） + -ly（形容词后缀） -> 井然有序的，整齐有条理的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disorderly"
+    ],
+    "synonyms": [
+      "neat",
+      "tidy"
+    ],
     "collocation": "in an orderly manner (井然有序地)；orderly queue (整齐的队伍)",
     "examLevel": "cet4+cet6",
     "freq": 7744,
@@ -52532,8 +55781,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "organ（器械） + -ize（使动词后缀） -> 组织，筹备筹划。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disorganize"
+    ],
+    "synonyms": [
+      "form",
+      "prepare",
+      "direct",
+      "engineer"
+    ],
     "collocation": "organize an event (组织活动)；well-organized (组织严密的)",
     "examLevel": "cet4+cet6",
     "freq": 1643,
@@ -52552,7 +55808,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "origin（起源） + -ate（动词后缀） -> 发源，源自起于。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "develop",
+      "rise",
+      "arise",
+      "initiate"
+    ],
     "collocation": "originate from (起源于…)；originate an idea (首创一个想法)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -52572,7 +55833,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "orn-（装备） + -ment（名词后缀） -> 装饰品，点缀物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "decorate",
+      "grace",
+      "decoration",
+      "adorn"
+    ],
     "collocation": "Christmas ornament (圣诞装饰品)；ornamental plant (观赏植物)",
     "examLevel": "cet4+cet6",
     "freq": 7737,
@@ -52736,7 +56002,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over（自上方俯瞰） + sight（视线） -> 疏忽，失察疏漏。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "supervision",
+      "lapse",
+      "supervising"
+    ],
     "collocation": "due to an oversight (由于疏忽)；regulatory oversight (监管审查)",
     "examLevel": "cet4",
     "freq": 6063,
@@ -52769,7 +56039,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 passus -> 步调，步伐。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rate",
+      "step",
+      "yard",
+      "footstep"
+    ],
     "collocation": "keep pace (并驾齐驱 / 齐步并进)；keep pace with (并驾齐驱 / 保持同步)",
     "examLevel": "cet4+cet6",
     "freq": 2533,
@@ -52789,8 +56064,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "源自中古低地德语 pak（用麻绳帆布紧） -> 塞入紧凑空间或群聚狩猎 -> 收拾行李，打包。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unpack"
+    ],
+    "synonyms": [
+      "carry",
+      "camp",
+      "gang",
+      "pile"
+    ],
     "collocation": "pack up (整理 / 把…打包)；pack in (停止)",
     "examLevel": "cet4+cet6",
     "freq": 2273,
@@ -52810,7 +56092,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pack（包裹） + -et（指小后缀） -> 小包，小袋。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "package",
+      "bundle",
+      "parcel"
+    ],
     "collocation": "packet switching (包交换技术)；packet radio (无线电分组交换网络)",
     "examLevel": "cet4+cet6",
     "freq": 6240,
@@ -52828,7 +56114,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 pingere（用彩色矿物浆） -> 以颜料描摹形态留存真容 -> 油漆，颜料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "blush",
+      "key",
+      "pigment"
+    ],
     "collocation": "paint film (漆膜 / 漆膜皮)；paint can (油漆罐)",
     "examLevel": "cet4",
     "freq": 1555,
@@ -52871,7 +56161,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "part-（部分） + -el（小件后缀） -> 分割切成的小份物品打包邮寄，引申为地皮地块 -> 包裹，小包邮包；一块，一片；打包，划分。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "share",
+      "package",
+      "portion",
+      "bundle"
+    ],
     "collocation": "parcel out (分配 / 把…分成几份)；parcel of land (地片)",
     "examLevel": "cet4+cet6",
     "freq": 7729
@@ -52945,7 +56240,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "part（部分） + -icle（指小后缀） -> 微粒，粒子。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "molecule",
+      "atom",
+      "speck",
+      "mote"
+    ],
     "collocation": "particle size (粒度 / 颗粒大小)；particle size distribution (粒度分布)",
     "examLevel": "cet4+cet6",
     "freq": 3683
@@ -52998,7 +56298,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "14 世纪拟声/音义象征词，模拟手掌轻拍软面或物体轻落时发出的轻微声响；名词“小块（如黄油块）”源于拍平塑形的小团，形容词“恰好的、脱口而出的”属后续引申 -> 轻拍，抚摩；小块；恰好的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tap",
+      "rap",
+      "slick",
+      "chuck"
+    ],
     "collocation": "pat on the back (鼓励 / 表扬)；stand pat (坚持)",
     "examLevel": "cet4+cet6",
     "freq": 4539
@@ -53073,7 +56378,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 peculium -> 奇怪独特的，罕见的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "special",
+      "particular",
+      "odd",
+      "curious"
+    ],
     "collocation": "peculiar smell (怪味)；be peculiar to (为…所特有)",
     "examLevel": "cet4+cet6",
     "freq": 5505,
@@ -53128,7 +56438,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pen-（在内部深处） + -etrate（动词后缀） -> 彻底看穿伪装迷雾 -> 穿透，刺入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dawn",
+      "permeate",
+      "riddle",
+      "diffuse"
+    ],
     "collocation": "penetrate the market (打入市场)；penetrate darkness (穿透黑暗)",
     "examLevel": "cet4+cet6",
     "freq": 5392,
@@ -53193,7 +56508,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "per-（自始至终） + tain（握住） -> 属于，附属。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "concern",
+      "relate",
+      "refer",
+      "touch"
+    ],
     "collocation": "pertain to (与…有关)；matters pertaining to law (法律相关事宜)",
     "root": "ten / tain / tin 握/持/容纳/保持",
     "examLevel": "cet4",
@@ -53212,7 +56532,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 phasis -> 阶段，时期。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "form",
+      "stage"
+    ],
     "collocation": "phase in (逐步采用 / 分阶段引入)；phase change (相变)",
     "examLevel": "cet4+cet6",
     "freq": 2244,
@@ -53230,7 +56553,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 phrasis -> 短语，词组。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "articulate",
+      "formulate",
+      "idiom",
+      "word"
+    ],
     "collocation": "phrase structure (短语结构 / 词组结构)；key phrase (关键短语)",
     "examLevel": "cet4+cet6",
     "freq": 2589,
@@ -53251,7 +56579,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自法语 pique-nique -> 野餐。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "snap",
+      "breeze",
+      "outing",
+      "cinch"
+    ],
     "collocation": "picnic basket (野餐篮)；picnic lunch (便当 / 野餐)",
     "examLevel": "cet4",
     "freq": 5619,
@@ -53267,7 +56600,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 pertundere -> 刺穿，刺破。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "thrust"
+    ],
     "collocation": "pierce through (突破 / 穿刺入)",
     "examLevel": "cet4+cet6",
     "freq": 6839
@@ -53297,7 +56632,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ped-（脚） + peon（步兵） -> 走在大军最前方逢山开路遇水搭桥的先头工兵，引申为学术开创者 -> 先驱者，倡导者，拓荒者；开拓，开创。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "initiate",
+      "innovator",
+      "trailblazer"
+    ],
     "collocation": "pioneer park (创业园)；pioneer plant (先锋植物)",
     "examLevel": "cet4",
     "freq": 4472
@@ -53446,7 +56785,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 plastikos -> 塑料，人造高分子合成树脂材料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "formative",
+      "shaping",
+      "constructive",
+      "elastic"
+    ],
     "collocation": "plastic deformation (塑性变形 / 塑性应变)；plastic film (塑料薄膜 / 塑胶膜)",
     "examLevel": "cet4+cet6",
     "freq": 1523,
@@ -53561,7 +56905,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 punctum -> 尖端，点。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "head",
+      "level",
+      "period",
+      "indicate"
+    ],
     "collocation": "point of view (观点 / 见地)；point out (指出 / 指明)",
     "root": "cid / cis 切/割/杀/断",
     "isUnexpected": true,
@@ -53586,7 +56935,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 polire -> 擦亮，磨光使光滑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "culture",
+      "finish",
+      "round",
+      "smooth"
+    ],
     "collocation": "polish off (草草完成 / 打败)；polish up (改善 / 润色)",
     "examLevel": "cet4",
     "freq": 5749,
@@ -53604,7 +56958,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pound（被石堤围栏合围的禁锢水面）演变 -> 在村落庭院中人工围筑堤岸用以养鱼蓄水饮牲口的浅水池 -> 池塘，小湖；人工蓄水池。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pool"
+    ],
     "collocation": "lotus pond (荷花池 / 荷塘)；oxidation pond (氧化塘 / 氧化池)",
     "examLevel": "cet4+cet6",
     "freq": 3626,
@@ -53636,7 +56992,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "por-（向前） + tray（拉出/勾勒线条，同 tract） -> 把人物神态或景象用线条色彩勾勒在画布上 -> 描绘，刻画；饰演。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "present",
+      "depict",
+      "impersonate"
+    ],
     "collocation": "portray a character (刻画角色)；portray accurately (如实描绘)",
     "root": "tract / treat 拉/拖/抽取/牵引",
     "examLevel": "cet4+cet6",
@@ -53656,8 +57016,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "pos-（能够） + -ible（能…的） + -ity（抽象名词后缀） -> 可能性，潜在机率。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "impossibility"
+    ],
+    "synonyms": [
+      "theory",
+      "opening",
+      "hypothesis"
+    ],
     "collocation": "production possibility (生产可能性)；by any possibility (万一 / 可能)",
     "examLevel": "cet4+cet6",
     "freq": 1195,
@@ -53726,7 +57092,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE拟声词根 *pur-（喷涌灌注） -> 将容器倾斜使液体连续不断哗哗流淌而出，引申指大雨倾盆或人潮涌出 -> 倾倒，倒出；倾盆而下；大批涌入涌出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stream",
+      "swarm",
+      "pelt",
+      "teem"
+    ],
     "collocation": "pour out (倾吐 / 诉说)；pour into (川流不息地涌入)",
     "examLevel": "cet4+cet6",
     "freq": 1898
@@ -53740,8 +57111,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "pot-（有能力的/强力的） -> 具备冲破阻碍实现预期意志的主控能量，引申指政治支配权或电能 -> 力量，威力；电力，能源；政权，统治权。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "powerlessness"
+    ],
+    "synonyms": [
+      "force",
+      "ability",
+      "index",
+      "electricity"
+    ],
     "collocation": "power supply (电源 / 电源供应器)；power plant (发电厂 / 动力装置)",
     "examLevel": "cet4",
     "freq": 271,
@@ -53792,8 +57170,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "prob-（检验） + -able（能…的） -> 很可能的，大概率发生的（比可能性更高）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "improbable"
+    ],
+    "synonyms": [
+      "likely",
+      "presumptive"
+    ],
     "collocation": "probable cause (可能的原因 / 合理的根据)；probable error (概差 / 概然误差)",
     "examLevel": "cet4+cet6",
     "freq": 6767,
@@ -53814,7 +57197,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（在正前方向前） + file（细线条） -> 个人核心履历画像档案 -> 侧面肖像，侧面轮廓。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "visibility"
+    ],
     "collocation": "high profile (高调/受瞩目)；user profile (用户资料/画像)",
     "examLevel": "cet4+cet6",
     "freq": 2676
@@ -54312,7 +57697,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（公开展现在大） + test（当堂作证） -> 抗议，坚决反对。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "resist",
+      "objection",
+      "dissent",
+      "protestation"
+    ],
     "collocation": "protest about (对...提出抗议)；protest against (反对 / 对…提出抗议)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -54428,7 +57818,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 quartus（第四） -> 四分之一。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "draw",
+      "tail",
+      "stern",
+      "fourth"
+    ],
     "collocation": "quarter century (四分之一世纪)；first quarter (第一个季度 / 上弦月)",
     "examLevel": "cet4",
     "freq": 1401,
@@ -54446,8 +57841,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "gwen-（生育母亲/妇女首领）同源 -> 部落城邦母仪天下或掌握最高统治王权的尊贵君主配偶或女性君王 -> 女王，王后；蜂王，蚁后；纸牌或棋局中的后。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "king"
+    ],
+    "synonyms": [
+      "fairy",
+      "queer",
+      "pansy",
+      "faggot"
+    ],
     "collocation": "queen mother (太后 / 母后)；queen bee (蜂王 / 社交界女王)",
     "examLevel": "cet4+cet6",
     "freq": 43081,
@@ -54529,7 +57931,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "radi-（光线） + -ation（名词后缀） -> 辐射，放射线。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "radioactivity",
+      "irradiation",
+      "radiotherapy"
+    ],
     "collocation": "radiation therapy (放射治疗)；radiation protection (辐射防护)",
     "examLevel": "cet4+cet6",
     "freq": 3652,
@@ -54547,7 +57953,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "radic-（植物根系） + -al（形容词后缀） -> 根本的，彻底的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "base",
+      "theme",
+      "root",
+      "stem"
+    ],
     "collocation": "radical change (根本性变革)；radical reform (彻底改革)",
     "examLevel": "cet4+cet6",
     "freq": 2929,
@@ -54564,8 +57975,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 reisa -> 举起，抬高。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "level",
+      "lower"
+    ],
+    "synonyms": [
+      "produce",
+      "fire",
+      "enter",
+      "rise"
+    ],
     "collocation": "raise up (举起 / 抬起)；raise oneself (长高 / 发迹)",
     "examLevel": "cet4+cet6",
     "freq": 433,
@@ -54590,7 +58009,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 range（排列）同源 -> 排列整齐的层级行列 -> 军衔，军阶。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rate",
+      "range",
+      "grade",
+      "membership"
+    ],
     "collocation": "rank with (与…并列)；rank among (跻身于… / 属于…之列)",
     "examLevel": "cet4+cet6",
     "freq": 2647,
@@ -54608,7 +58032,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 ræde（马匹鞍具齐备、随时可以出发） -> 人和物资都已打点妥当、随时可投入行动 -> 准备就绪的，准备好的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prepare",
+      "quick",
+      "cook",
+      "fix"
+    ],
     "collocation": "ready for something (准备做)；ready for (对...有适合准备)",
     "examLevel": "cet4",
     "freq": 758,
@@ -54626,8 +58055,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "real（真实的） + -ity（抽象名词后缀） -> 现实，客观现实。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unreality"
+    ],
+    "synonyms": [
+      "world",
+      "realism"
+    ],
     "collocation": "reality show (真人秀 / 逼真的表演)；reality tv (现实电视)",
     "examLevel": "cet4+cet6",
     "freq": 1032,
@@ -54707,7 +58141,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 ripan（金秋时节挥镰刀割下成熟谷物） -> 从田间收割庄稼，引申指通过努力收获成果回报 -> 收割，收获。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "draw",
+      "harvest",
+      "glean"
+    ],
     "collocation": "reap the harvest (收割庄稼)；reap benefits (收获利益)",
     "examLevel": "cet4+cet6",
     "freq": 7589,
@@ -54725,7 +58163,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 recipe -> 烹饪食谱，菜谱。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "formula"
+    ],
     "collocation": "secret recipe (秘方)；recipe for success (成功秘诀)",
     "examLevel": "cet4+cet6",
     "freq": 2509,
@@ -54877,8 +58317,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "re-（重新） + fresh（新鲜的） -> 使恢复精力，使精神振作。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "tire"
+    ],
+    "synonyms": [
+      "review",
+      "freshen"
+    ],
     "collocation": "refresh oneself (可以提神 / 清醒头脑)；refresh rate (刷新率)",
     "examLevel": "cet4+cet6",
     "freq": 12356,
@@ -54897,7 +58342,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reg-（统治） + -al（形容词后缀） -> 帝王的，王室的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "purple",
+      "royal",
+      "imperial",
+      "majestic"
+    ],
     "collocation": "regal manner (帝王般的风范)；regal splendor (王室华贵)",
     "examLevel": "cet4",
     "freq": 12160,
@@ -54915,7 +58365,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "regard（注视） + -less（毫无…的） -> 完全脱离、不带有一丝“注视”的 -> 不顾，不管。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "careless",
+      "irrespective",
+      "heedless"
+    ],
     "collocation": "regardless of (不顾 / 不管)",
     "examLevel": "cet4+cet6",
     "freq": 2899
@@ -55014,7 +58468,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "regul-（规矩） + -ate（动词后缀） -> （依法或制定规则）管理 -> 管理，监管控制。",
-    "antonyms": [],
+    "antonyms": [
+      "deregulate"
+    ],
     "synonyms": [
       {
         "sense": "监督/管理",
@@ -55061,7 +58517,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + in-（使入） + force（力量） -> 反复注入力量 -> 增强，加强。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reward"
+    ],
     "collocation": "reinforce the management (加强管理)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -55165,7 +58623,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + late（带来） -> 联系，使发生相互关联。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "concern",
+      "refer",
+      "touch",
+      "associate"
+    ],
     "collocation": "relate with (使相关 / 使符合)",
     "root": "sequ / secut 跟随/伴随",
     "examLevel": "cet4+cet6",
@@ -55184,7 +58647,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "relation（关联） + -ship（状态） -> 关系，关联联系。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "kinship"
+    ],
     "collocation": "relationship management (关系管理)；relationship marketing (关系营销)",
     "examLevel": "cet4+cet6",
     "freq": 486,
@@ -55220,7 +58685,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "relation",
+      "comparative",
+      "proportional",
+      "relational"
+    ],
     "collocation": "relative humidity (相对湿度)；relative error (相对误差)",
     "root": "sequ / secut 跟随/伴随",
     "examLevel": "cet4+cet6",
@@ -55238,8 +58708,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "re-（向后） + lax（松弛） -> 放松，使身心松弛。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "tense"
+    ],
+    "synonyms": [
+      "loose",
+      "loosen",
+      "slack",
+      "unwind"
+    ],
     "collocation": "relax oneself (放松自己 / 放松某人自己)",
     "examLevel": "cet4+cet6",
     "freq": 2861,
@@ -55325,7 +58802,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + mark（标记） -> 言辞，评论议论。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "note",
+      "notice",
+      "observe",
+      "comment"
+    ],
     "collocation": "remark on (评论 / 谈论)",
     "examLevel": "cet4+cet6",
     "freq": 3389
@@ -55340,7 +58822,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（回） + dare（给予） -> 将成果交付回馈官方，引申指致使变成某种状态，或计算机生成图形 -> 使得，致使；翻译，转译；渲染图形；呈现。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "provide",
+      "offer",
+      "deliver",
+      "supply"
+    ],
     "collocation": "render services (提供服务)；render an account (报帐 / 开送账单)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -55391,7 +58878,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + ply（折叠） -> 回答，答复。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "response",
+      "answer",
+      "respond"
+    ],
     "collocation": "reply for (代表…作答)；reply immediately (速复)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -55602,7 +59093,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（反向） + spond（庄严起誓） -> 回答，作出答复。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "answer",
+      "reply",
+      "react"
+    ],
     "collocation": "respond with (回复)；respond by (以…方式反应)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -55626,7 +59121,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "respond（回答） + -ent（人） -> 调查对象，受访者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "answering",
+      "responder",
+      "responsive"
+    ],
     "collocation": "survey respondent (受访者)；majority of respondents (大多数受访者)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4",
@@ -55644,8 +59143,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【05. pon / pos / posit / pound 放置/摆设/立定】",
     "analysis_type": "构词",
     "analysis": "response（回应） + -ible（能…的） -> 负有法律或道德责任的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "irresponsible"
+    ],
+    "synonyms": [
+      "accountable",
+      "liable",
+      "trustworthy",
+      "amenable"
+    ],
     "collocation": "be responsible for (对…负责)；responsible citizen (负责任的公民)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -56445,7 +59951,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *rem-（边缘边框） -> 圆形碗盆容器或金属车轮的最外圈凸起轮廓边沿 -> 外边缘，边沿；轮圈，轮辋；环绕…边缘。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lip",
+      "brim",
+      "flange"
+    ],
     "collocation": "wheel rim (车轮轮圈)；glasses rim (眼镜框)",
     "examLevel": "cet4+cet6",
     "freq": 4602
@@ -56460,7 +59970,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "15 世纪后期见于英语，词源尚无定论（倾向关联低地德语或弗里西亚语中表示“猛拉、划开”的同源动词，兼具短促爆破的音义象征色彩） -> 猛撕，扯开撕裂；强行扯下；裂口，裂缝。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pull",
+      "blood",
+      "steal",
+      "tear"
+    ],
     "collocation": "rip open (撕开)；rip apart (撕成碎片)",
     "examLevel": "cet4+cet6",
     "freq": 3572,
@@ -56610,7 +60125,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE拟声词根 *reu-（咆哮怒号） -> 猛兽咽喉深处迸发出的震天咆哮吼声，引申指发动机引擎轰鸣 -> 咆哮，怒吼；轰鸣，呼啸作响；哄堂大笑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "boom",
+      "thunder",
+      "howl",
+      "wail"
+    ],
     "collocation": "roar with laughter (哄堂大笑)；lion's roar (狮子吼)",
     "examLevel": "cet4+cet6",
     "freq": 5275,
@@ -56692,7 +60212,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "harsh",
+      "fierce",
+      "crude",
+      "approximate"
+    ],
     "collocation": "rough in (草拟 / 大致画出)；rough surface (粗糙表面)",
     "examLevel": "cet4+cet6",
     "freq": 2627,
@@ -56710,7 +60235,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 sanctus（神圣不可侵犯的） -> 宗教中品德极高、被追认为圣洁典范的人 -> 圣人，圣徒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ideal",
+      "angel",
+      "enshrine",
+      "paragon"
+    ],
     "collocation": "patron saint (守护圣人)；patient as a saint (极具耐心)",
     "examLevel": "cet4",
     "freq": 4582,
@@ -56893,7 +60423,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "scene（舞台幕景） + -ery（集合名词后缀） -> 风景，自然景色（不可数名词）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scene"
+    ],
     "collocation": "scenery spot (景点 / 风景区)；natural scenery (自然风光)",
     "examLevel": "cet4+cet6",
     "freq": 8152
@@ -56908,7 +60440,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期词根 schedula -> 日程表，时间进度计划表。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "agenda",
+      "docket"
+    ],
     "collocation": "schedule control (进度控制 / 工程管理)；on schedule (按时 / 按照预定时间)",
     "examLevel": "cet4+cet6",
     "freq": 2144,
@@ -56957,7 +60492,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 skrapa -> 刮，擦。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "skin",
+      "mark",
+      "scratch",
+      "scar"
+    ],
     "collocation": "scrape up (积攒 / 积蓄)；scrape off (刮掉 / 擦去)",
     "examLevel": "cet4+cet6",
     "freq": 5494,
@@ -56979,7 +60519,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 scrape（刮擦）及 crack（裂痕）拟声交织 -> 用指甲或尖锐等 -> 抓，搔抓挠痒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strike",
+      "mark",
+      "rub",
+      "grave"
+    ],
     "collocation": "scratch the surface (只做了肤浅的研究 / 不深刻)；scratch line (起跑线)",
     "examLevel": "cet4+cet6",
     "freq": 4644,
@@ -56997,7 +60542,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自中古英语 scremen（可能与古挪威语 skræma“惊吓”及日耳曼语发声词根同源），以清擦音组合模拟骤然迸发的尖锐高喊 -> 尖叫，发出一声声刺耳惨叫；呼啸；尖叫声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "yell",
+      "riot",
+      "shriek",
+      "call"
+    ],
     "collocation": "scream for help (大声呼救)；let out a scream (发出尖叫)",
     "examLevel": "cet4+cet6",
     "freq": 2118,
@@ -57018,8 +60568,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "scrofa（螺旋盘旋母猪尾） -> 表面刻有螺旋纹理受旋转扭力咬紧木石的金属紧固螺钉 -> 螺丝，螺钉；螺旋桨；用螺丝拧紧固紧。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unscrew"
+    ],
+    "synonyms": [
+      "ass",
+      "cheat",
+      "bang",
+      "shaft"
+    ],
     "collocation": "screw in (把…拧入)；screw up (拧紧 / 鼓舞)",
     "examLevel": "cet4+cet6",
     "freq": 4750
@@ -57048,7 +60605,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sect-（切割） + -ion（名词后缀） -> 部分，节。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "department",
+      "division",
+      "segment",
+      "part"
+    ],
     "collocation": "section steel (型钢)；section chief (部门主管)",
     "examLevel": "cet4+cet6",
     "freq": 818
@@ -57063,7 +60625,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sect-（切割） + -or（实体） -> 部门，行业领域。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sphere"
+    ],
     "collocation": "private sector (私营部门)；service sector (服务业)",
     "examLevel": "cet4+cet6",
     "freq": 1974
@@ -57078,7 +60642,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "seg-（切开） + -ment（具体片段后缀） -> 段，节。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "section"
+    ],
     "collocation": "market segment (细分市场)；news segment (新闻片段)",
     "examLevel": "cet4+cet6",
     "freq": 2922,
@@ -57096,7 +60662,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sequ-（紧紧跟随） + -ence（名词后缀） -> 连续，前后相继的顺序。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "episode",
+      "succession"
+    ],
     "collocation": "sequence of events (事件顺序 / 作业顺序)；sequence analysis (序列分析)",
     "root": "sequ / secut 跟随/伴随",
     "examLevel": "cet4+cet6",
@@ -57115,7 +60684,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 serere -> 一系列，一连串。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "serial"
+    ],
     "collocation": "series of (一系列 / 一连串)；series of strata (层系 / 岩系)",
     "examLevel": "cet4+cet6",
     "freq": 718,
@@ -57319,7 +60890,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "skep- / shape（用利刃砍削刻凿成型） -> 雕刻家挥舞刻刀在木石原料上削出优美轮廓立体外观，引申指身体状态或塑造思想 -> 形状，外形轮廓；健康体态状况；塑造，决定…形态。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work",
+      "form",
+      "figure",
+      "condition"
+    ],
     "collocation": "in good shape (状态良好)；take shape (成形)",
     "examLevel": "cet4+cet6",
     "freq": 1267,
@@ -57428,7 +61004,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "scrape（刮削）同源 -> 用锋利刀刃贴着皮肤表面平推刮除胡须毛发，引申指微调预算额度 -> 剃须，刮脸；削减扣除；侥幸脱险（close shave）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trim",
+      "plane",
+      "shaving"
+    ],
     "collocation": "shave off (剃掉 / 刮掉)；close shave (侥幸的脱险 / 差一点发生的意外)",
     "examLevel": "cet4+cet6",
     "freq": 5779,
@@ -57503,7 +61083,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "shine（光洁透亮）同源派生 -> 纯净得毫无杂质半点掺假，或崖壁平滑陡直如刀削垂直而下 -> 完全的，纯粹的；极陡峭险峻的；薄如蝉翼的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trend",
+      "rank",
+      "absolute",
+      "curve"
+    ],
     "collocation": "sheer luck (纯属运气)；sheer determination (纯粹的决心)",
     "examLevel": "cet4+cet6",
     "freq": 4198,
@@ -57733,7 +61318,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自中古英语 chiveren / shiveren（13 世纪，本义“颤抖、打冷战”，早期多作 chiver，兼具语音颤动感），指因严寒或惊惧引发的身体细碎抖动 -> 打颤，发抖，战栗；冷颤。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shake",
+      "chill",
+      "tremble",
+      "thrill"
+    ],
     "collocation": "shiver with cold (冷得发抖)；send a shiver down one's spine (令人毛骨悚然)",
     "examLevel": "cet4+cet6",
     "freq": 6211,
@@ -57828,7 +61418,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 shoot（射击） -> 之过去分词名词化 -> 射击，开枪开炮。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scene",
+      "guess",
+      "snap",
+      "crack"
+    ],
     "collocation": "shot down (击落 / 打垮)；shot blasting (珠粒喷击清理)",
     "examLevel": "cet4+cet6",
     "freq": 1053
@@ -57843,7 +61438,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "see（看） + -t（名词抽象后缀） -> 视力，视觉视觉感知能力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "view",
+      "deal",
+      "vision",
+      "survey"
+    ],
     "collocation": "catch sight of (看见)；at first sight (乍一看)",
     "examLevel": "cet4+cet6",
     "freq": 1629,
@@ -57970,8 +61570,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "singul-（单一的） + -ar（形容词后缀） -> 数量上仅此一个、或独一无二非同寻常的 -> 单数的；非凡的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "plural"
+    ],
+    "synonyms": [
+      "unique",
+      "remarkable",
+      "odd",
+      "curious"
+    ],
     "collocation": "singular value (奇异值 / 奇值)；singular value decomposition (奇异值分解)",
     "examLevel": "cet4+cet6",
     "freq": 9212,
@@ -57989,7 +61596,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "17 世纪见于英语（可能借自低地德语 slapp 或直接拟声），模拟摊开的手掌击中皮肤或桌面时发出的清脆“啪”声 -> 巴掌拍打，猛击；拍打声，耳光。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bolt",
+      "bang",
+      "bump",
+      "smack"
+    ],
     "collocation": "slap in the face (打耳光/侮辱)；slap on the back (拍背表示祝贺)",
     "examLevel": "cet4+cet6",
     "freq": 4086,
@@ -58010,7 +61622,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "slit / split（劈开裂开）同源 -> 锋利刀刃水平划过薄薄片下的肉块面包，引申指利润配额中分走的一杯羹 -> 薄片，切片；一份份额；切成薄片。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fade",
+      "slit",
+      "cut",
+      "piece"
+    ],
     "collocation": "slice of bread (面包片)；slice off (切开 / 割掉)",
     "examLevel": "cet4+cet6",
     "freq": 3333,
@@ -58176,7 +61793,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "slip（滑落）同源派生 -> 表面倾斜导致重物极易自然向下滑脱的倾斜坡面 -> 斜坡，斜面；斜率，坡度；倾斜。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pitch",
+      "incline",
+      "gradient",
+      "side"
+    ],
     "collocation": "slope stability (坡面稳定性)；slope protection (边坡保护 / 护坡)",
     "examLevel": "cet4+cet6",
     "freq": 3434,
@@ -58266,7 +61888,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声融合词（模拟重物砸下时碎裂迸溅的巨响） -> 用巨大外力把完整物体猛烈击碎或撞毁 -> 打碎，粉碎；猛撞。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "hit",
+      "strike",
+      "knock"
+    ],
     "collocation": "smash a window (砸碎窗户)；smash hit (轰动一时的成功之作)",
     "examLevel": "cet4+cet6",
     "freq": 5113,
@@ -58298,7 +61925,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "suck（吸吮）同源演化 -> 长期将物体浸泡在清澈液体中使其纤维内部饱饱吸足水分湿透 -> 浸泡，浸湿透；浸透，湿透；吸收吸取（in/up）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hook",
+      "rob",
+      "pluck",
+      "plume"
+    ],
     "collocation": "soak in (吸收 / 被深刻领会)；soak up (吸收)",
     "examLevel": "cet4+cet6",
     "freq": 4835,
@@ -58481,7 +62113,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "plash（飞沫四溅）同源拟音构词 -> 重物从高处砸落水面激起晶莹水花浪沫飞射四溅，引申指大笔挥霍资金 -> 泼洒，飞溅；使溅起水花；扑通溅水声；引人注目的展示。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stir",
+      "sprinkle",
+      "dab",
+      "splatter"
+    ],
     "collocation": "splash water (泼水)；make a splash (引起轰动)",
     "examLevel": "cet4+cet6",
     "freq": 6696,
@@ -58611,8 +62248,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【05. pon / pos / posit / pound 放置/摆设/立定】",
     "analysis_type": "构词",
     "analysis": "spont-（出于自身完全） + -aneous（复合形容词后） -> 自发的，非外力强加自然产生的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "induced"
+    ],
+    "synonyms": [
+      "unwritten",
+      "natural",
+      "intuitive",
+      "impulsive"
+    ],
     "collocation": "spontaneous applause (自发的掌声)；spontaneous reaction (自然反应)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -58634,7 +62278,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古低地德语 sprien -> 浪花，水花。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spraying"
+    ],
     "collocation": "spray on (喷射 / 喷涂)；spray drying (喷雾干燥)",
     "examLevel": "cet4+cet6",
     "freq": 4417,
@@ -58690,7 +62336,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spec- / spic-（看/审视）同源变体 -> 潜伏在暗影视线盲区偷偷侦察刺探敌情机密的核心人员 -> 间谍，特工；暗中监视刺探；暗中从事侦察。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spot",
+      "sight",
+      "snoop",
+      "stag"
+    ],
     "collocation": "spy on (暗中监视…)；industrial spy (商业间谍)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4+cet6",
@@ -58709,7 +62360,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex- + quatere（用力压扁摇晃） -> 从两端或周围施加巨大向心压力逼出汁液或压缩空间 -> 压榨，挤压；紧挤；勒索；拥挤拮据。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "force",
+      "pressure",
+      "stuff",
+      "press"
+    ],
     "collocation": "squeeze out (挤出 / 榨出)；squeeze in (榨出 / 挤出)",
     "examLevel": "cet4+cet6",
     "freq": 2891
@@ -58724,7 +62380,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "distain（褪色/弄脏）演化 -> 色素油污渗透进纤维内部难以清洗的显眼斑渍，引申为名誉蒙羞受损 -> 污染，玷污弄脏；着色染色；污渍，污斑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spot",
+      "mark",
+      "soil",
+      "brand"
+    ],
     "collocation": "stain resistance (抗着色污染 / 防沾污性)；oil stain (油渍 / 油斑)",
     "examLevel": "cet4+cet6",
     "freq": 6708,
@@ -58744,8 +62405,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【03. sta / stat / stit / sist 站立/确立/安置/固定】",
     "analysis_type": "词源",
     "analysis": "源自中古英语 stale（学界多认为关联古法语 estale“站立静置”或古挪威语同源词，溯至印欧语根 stā-“站立”），原指酒液久置失味，后引申为食物变硬不鲜、观念陈腐与人感到倦怠 -> 不新鲜的，发硬变味的；倦怠厌倦的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "fresh"
+    ],
+    "synonyms": [
+      "cold",
+      "dusty",
+      "corrupt",
+      "rotten"
+    ],
     "collocation": "stale bread (不新鲜的面包)；stale joke (老掉牙的笑话)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4+cet6",
@@ -58847,8 +62515,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "steep- / steeplechase（高耸塔楼直冲云霄） -> 山崖断壁如斧劈刀削般以近乎垂直九十度的险峻仰角耸立，引申指价格骤增或过分离谱 -> 陡峭险峻的；急剧大幅的；过高的；浸泡。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "gradual"
+    ],
+    "synonyms": [
+      "absorb",
+      "plunge",
+      "outrageous",
+      "immerse"
+    ],
     "collocation": "steep slope (陡坡 / 急坡)；steep hill (陡坡 / 斜坡)",
     "examLevel": "cet4+cet6",
     "freq": 3973,
@@ -58869,7 +62544,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "starboard / steer 同源 -> 双手握住船舵或车辆方向盘校正航向，引申指领导团队渡过难关 -> 驾驶掌舵操纵；引导引领，带领；阉公牛。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "point",
+      "head",
+      "lead",
+      "direct"
+    ],
     "collocation": "steer clear of (避开 / 绕开)",
     "examLevel": "cet4+cet6",
     "freq": 4623,
@@ -58893,7 +62573,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stand（挺拔矗立）同源 -> 支撑植物枝叶花果向上承重输送水肥养分的挺拔主干支茎，另指高脚杯立柱细柄 -> 植物茎，树干；高脚杯把；词干；遏制制止（stem the tide）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "base",
+      "theme",
+      "root",
+      "radical"
+    ],
     "collocation": "stem from (起源于)；stem cell (干细胞 / 骨髓干细胞)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -58914,7 +62599,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "stimul-（尖锐驯兽刺棒） + -ate（动词后缀） -> 刺激，促使发生。",
-    "antonyms": [],
+    "antonyms": [
+      "stifle",
+      "sedate"
+    ],
     "synonyms": [
       {
         "sense": "促进/激发",
@@ -59014,7 +62702,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古低地德语 stripen -> 脱去衣物，剥夺剥光。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slip",
+      "rifle",
+      "bare",
+      "peel"
+    ],
     "collocation": "strip of (剥夺)；strip off (脱衣 / 脱去)",
     "examLevel": "cet4+cet6",
     "freq": 2754,
@@ -59038,7 +62731,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 strip（长条带）同源 -> 在物体表面画出一道道狭长有规律的色带 -> 条纹，斑纹。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "band",
+      "streak",
+      "bar",
+      "chevron"
+    ],
     "collocation": "magnetic stripe (磁条 / 磁片)",
     "examLevel": "cet4+cet6",
     "freq": 6292,
@@ -59059,7 +62757,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "strife（争斗冲突）的动词形式 -> 咬紧牙关顶着巨大阻力奋起抗争竭力向前突破 -> 努力奋斗，竭尽全力力争；斗争对抗（for/against）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reach",
+      "strain",
+      "endeavor",
+      "endeavour"
+    ],
     "collocation": "strive for excellence (追求卓越)；strive to achieve (努力实现)",
     "examLevel": "cet4+cet6",
     "freq": 5062,
@@ -59083,7 +62786,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自早期现代德语 strolchen -> 散步，漫步。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "amble",
+      "saunter",
+      "promenade"
+    ],
     "collocation": "take a stroll (去散步)；stroll along the beach (沿沙滩漫步)",
     "examLevel": "cet4+cet6",
     "freq": 5880,
@@ -59104,7 +62811,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stop（塞住塞紧）同源 -> 原指填塞在枕头床垫内部柔软蓬松的填充物，泛指一切杂乱材料物品 -> 东西，材料；填满，塞满；塞进。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "material",
+      "block",
+      "squeeze",
+      "shove"
+    ],
     "collocation": "stuff with (用…把…堵住 / 用…装/填/塞)；stuff up (填塞 / 堵住)",
     "examLevel": "cet4+cet6",
     "freq": 996,
@@ -59127,7 +62839,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方） + ject-（投掷） -> 扔在统治力量之下的 -> ① 臣服的人 -> 臣民；② 置于权威支配之下 -> 使遭受；③ 摆在面前探讨的事物 -> 主题，学科。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "case",
+      "national",
+      "study",
+      "issue"
+    ],
     "collocation": "be subject to (受制于/易受…)；core subject (核心科目)",
     "root": "tract / treat 拉/拖/抽取/牵引",
     "isUnexpected": true,
@@ -59144,7 +62861,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在…下方） + merge（浸入） -> 潜入水中，没入水中。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "overwhelm",
+      "drown",
+      "inundate",
+      "deluge"
+    ],
     "collocation": "be submerged in water (浸没在水中)；submerge completely (完全淹没)",
     "examLevel": "cet4+cet6",
     "freq": 11140,
@@ -59329,7 +63051,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sum-（总数） + -ary（名词） -> 总结，概要。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "compact",
+      "succinct",
+      "concise",
+      "unofficial"
+    ],
     "collocation": "in summary (总之)；brief summary (简要总结)",
     "examLevel": "cet4+cet6",
     "freq": 4917,
@@ -59348,7 +63075,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 surgere -> 剧增，急剧上升。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rush",
+      "tide",
+      "soar",
+      "zoom"
+    ],
     "collocation": "power surge (电涌)；surge in demand (需求激增)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4+cet6",
@@ -59707,7 +63439,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *swel-（咕咚吞咽） -> 喉咙肌肉收缩将口腔内的食物药片压送入胃部食道，引申为强咽恶气 -> 吞下，咽下；吞并，吞噬侵吞；勉强忍受。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "accept",
+      "bury",
+      "withdraw",
+      "immerse"
+    ],
     "collocation": "swallow up (淹没 / 吞下去)",
     "examLevel": "cet4+cet6",
     "freq": 3535,
@@ -59725,7 +63462,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "and- + swear（在神前大声庄严起誓） -> 在宗庙法庭神坛当众呼请神明鉴察自己的誓言忠贞，引申为愤极口出恶言爆粗 -> 庄严起誓，发誓；诅咒，咒骂爆粗口；坚信确定。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "look",
+      "count",
+      "depend",
+      "rely"
+    ],
     "collocation": "swear by (对…发誓 / 极其信赖)；swear on (凭…发誓)",
     "examLevel": "cet4+cet6",
     "freq": 3330,
@@ -59748,7 +63490,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *swel-（受热或吸水隆起） -> 细胞组织大量吸足水份向外显著膨胀隆起，海事引申指无风自涌的长浪 -> 膨胀，肿胀；增加，壮大；长涌浪。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "neat",
+      "keen",
+      "great",
+      "bully"
+    ],
     "collocation": "swell up (润胀 / 膨胀)；swell with (膨胀 / 充满)",
     "examLevel": "cet4+cet6",
     "freq": 4867,
@@ -59839,7 +63586,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *swer-（用于劈砍刺击伤敌之利刃） -> 双面开刃、带有剑格护手用以刺击格杀敌军甲士的长金属兵刃 -> 剑，利剑；武装力量，武力；尚方宝剑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "steel",
+      "brand",
+      "blade"
+    ],
     "collocation": "sword of damocles (达摩克利斯之剑 / 临头的危险)；sword and shield (剑与盾)",
     "examLevel": "cet4+cet6",
     "freq": 4105
@@ -59874,7 +63625,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tabula（平板书板） + -et（小件后缀） -> 压制成薄扁平块状的小型药丸片剂，现代引申为便携式触控平板 -> 药片，片剂；平板电脑；纪念石碑，铭牌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pill",
+      "pad",
+      "tab",
+      "lozenge"
+    ],
     "collocation": "take a tablet (服一片药)；tablet computer (平板电脑)",
     "examLevel": "cet4+cet6",
     "freq": 7864
@@ -59928,8 +63684,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "dom- / domus（家宅驯养）同源 -> 猛兽野性经世代圈养人工规训被彻底消磨平复、亲近顺从人类 -> 驯服的，温顺温和的；枯燥平淡乏味的；驯化，驯服。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "wild"
+    ],
+    "synonyms": [
+      "moderate",
+      "cultivate",
+      "reclaim",
+      "subdue"
+    ],
     "collocation": "tame a wild horse (驯服野马)；relatively tame (相对平淡温顺的)",
     "examLevel": "cet4+cet6",
     "freq": 10816,
@@ -60004,7 +63767,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 taedium -> 枯燥乏味的，沉闷单调冗长的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slow",
+      "dull",
+      "windy",
+      "tiresome"
+    ],
     "collocation": "tedious task (枯燥乏味的任务)；tedious lecture (沉闷的讲座)",
     "examLevel": "cet4+cet6",
     "freq": 10501,
@@ -60268,7 +64036,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺尔斯语 thrysta -> 猛推，刺入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "force",
+      "drive",
+      "throw",
+      "push"
+    ],
     "collocation": "thrust in (闯入 / 不恰当地插入)；thrust out (逐出 / 推出)",
     "examLevel": "cet4+cet6",
     "freq": 5904,
@@ -60291,8 +64064,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "源自古英语 tid（合乎时宜、井井有条） -> 一切物品各就各位、干净利落不杂乱 -> 整洁的，整齐的；收拾整理。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "untidy"
+    ],
+    "synonyms": [
+      "straighten",
+      "respectable",
+      "healthy",
+      "hefty"
+    ],
     "collocation": "tidy up (收拾 / 整理)",
     "examLevel": "cet4+cet6",
     "freq": 9867,
@@ -60322,7 +64102,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "mean",
+      "close",
+      "fast",
+      "closely"
+    ],
     "collocation": "tight schedule (紧凑的日程)；tight budget (紧张的预算)",
     "examLevel": "cet4+cet6",
     "freq": 2741,
@@ -60389,7 +64174,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tort-（扭曲） + -ure（名词后缀） -> 拷打，肉刑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rack",
+      "distortion",
+      "agony",
+      "anguish"
+    ],
     "collocation": "mental torture (精神折磨)；suffer torture (遭受酷刑)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -60451,7 +64241,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "torn- / turn（旋转转圈） -> 沿着规划好的闭环路线出发周游多地最终返回原点的旅程 -> 旅行，观光游历；巡回（演说赛事）；巡视巡查；游历参观。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "circuit",
+      "spell",
+      "turn",
+      "hitch"
+    ],
     "collocation": "guided tour (有导游的游览)；world tour (世界巡演)",
     "examLevel": "cet4+cet6",
     "freq": 1474,
@@ -60492,7 +64287,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 tyrris（高筑防御堡垒塔楼） -> 垂直拔地而起俯瞰四周四野的高耸建筑，引申指威仪凌驾于常人 -> 塔，塔楼；高耸，巍然耸立凌驾于（over）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "column",
+      "loom",
+      "tug",
+      "pillar"
+    ],
     "collocation": "tower crane (塔式起重机)；tower above (远远胜过 / 大大高出)",
     "examLevel": "cet4+cet6",
     "freq": 2412,
@@ -60515,7 +64315,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tramp（重重踏足踩踏）同源 -> 布设在兽道林间、猎物一旦踩中弹簧机关便猛然弹起死死咬住皮肉的金属猎夹 -> 陷阱，圈套；诱捕，设圈套诱骗；使陷入困境困住。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hole",
+      "pin",
+      "bunker",
+      "ambush"
+    ],
     "collocation": "trap door (天窗 / 陷阱门)；on trap (可得的 / 随时可用的)",
     "examLevel": "cet4+cet6",
     "freq": 3538,
@@ -60539,7 +64344,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 tremere -> 发抖，战栗（因恐惧激动）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shake",
+      "shiver"
+    ],
     "collocation": "tremble with fear (吓得发抖)；hands tremble (双手颤抖)",
     "examLevel": "cet4+cet6",
     "freq": 5233,
@@ -60624,7 +64432,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 tropikos（太阳在天空中折返转向之处） -> 太阳直射点抵达南北极限后折返的纬线地带 -> 回归线；热带地区。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hot",
+      "equatorial"
+    ],
     "collocation": "the Tropic of Cancer (北回归线)；in the tropics (在热带地区)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -60646,7 +64457,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tone（声音音调高低）同源变体 -> 各音符依据和弦法则精密调谐组合成的悦耳歌调，引申指旋转旋钮调整收音机电视频率 -> 曲调，旋律；调谐，调整调校；收听收看，换台调频。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "strain",
+      "melody",
+      "air"
+    ],
     "collocation": "tune in (收听 / 调谐)；tune up (调整 / 调音)",
     "examLevel": "cet4+cet6",
     "freq": 3646,
@@ -60849,7 +64665,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "spread",
+      "extend",
+      "stretch",
+      "blossom"
+    ],
     "collocation": "unfold a map (展开地图)；events unfold (事态展开)",
     "examLevel": "cet4+cet6",
     "freq": 4541,
@@ -60909,7 +64730,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "un-（去除） + load（负重） -> 卸载，卸货。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drop",
+      "discharge",
+      "offload"
+    ],
     "collocation": "unload cargo (卸货)；unload stress (释放压力)",
     "examLevel": "cet4+cet6",
     "freq": 7160
@@ -60963,7 +64788,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 urgere -> 极力敦促，力劝力荐。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "press",
+      "recommend",
+      "inspire",
+      "advocate"
+    ],
     "collocation": "urge sb. to do (敦促某人做…)；resist the urge (克制冲动)",
     "examLevel": "cet4+cet6",
     "freq": 2261,
@@ -60983,7 +64813,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ut-（外部） + -most（最高级后缀） -> 极度的，最大的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "extreme",
+      "maximum",
+      "furthest",
+      "far"
+    ],
     "collocation": "utmost good faith (最大诚信 / 绝对信任)；to the utmost (极度 / 尽力)",
     "examLevel": "cet4+cet6",
     "freq": 11755
@@ -61008,7 +64843,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "mindless",
+      "empty",
+      "foolish"
+    ],
     "collocation": "vacant space (空舱位 / 未用空间)；vacant room (空房)",
     "root": "vac / van 空/虚无",
     "examLevel": "cet4+cet6",
@@ -61028,7 +64867,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vac-（空出） + -ation（名词后缀） -> 假期，休假。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "holiday"
+    ],
     "collocation": "summer vacation (暑假)；go on vacation (去度假)",
     "root": "vac / van 空/虚无",
     "examLevel": "cet4+cet6",
@@ -61051,7 +64892,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vac-（空的） + -uum（中性名词后缀） -> 真空，完全没有任何空气与物质的虚空物理空间。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "void",
+      "vacuity",
+      "emptiness",
+      "vacancy"
+    ],
     "collocation": "vacuum cleaner (吸尘器)；create a vacuum (造成真空)",
     "root": "vac / van 空/虚无",
     "examLevel": "cet4+cet6",
@@ -61199,7 +65045,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 vanus -> 自负虚荣的，爱慕虚荣的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "futile",
+      "conceited",
+      "swollen",
+      "fruitless"
+    ],
     "collocation": "vain glory (虚荣)；in vain (徒然 / 无效)",
     "root": "vac / van 空/虚无",
     "examLevel": "cet4+cet6",
@@ -61630,7 +65481,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "veter-（年老古老） + -an（人） -> 老兵，退役退伍军人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "seasoned",
+      "vet",
+      "experienced"
+    ],
     "collocation": "war veteran (退伍老兵)；veteran journalist (资深记者)",
     "examLevel": "cet4+cet6",
     "freq": 2389
@@ -61645,7 +65500,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vibr-（晃动） + -ate（动词后缀） -> 振动，摆动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hover",
+      "thrill",
+      "tickle",
+      "resonate"
+    ],
     "collocation": "phone vibrates (手机震动)；vibrate gently (轻微振动)",
     "examLevel": "cet4+cet6",
     "freq": 9666,
@@ -61666,7 +65526,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 victima -> 受害者，罹难者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dupe"
+    ],
     "collocation": "fall victim to (成为…的受害者)；innocent victim (无辜受害者)",
     "examLevel": "cet4+cet6",
     "freq": 1063,
@@ -61768,7 +65630,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wake（醒来） + -en（使动词后缀） -> 唤醒，醒来（使从睡眠中清醒）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "awake",
+      "awaken",
+      "arouse",
+      "rouse"
+    ],
     "collocation": "waken up (醒来)",
     "examLevel": "cet4+cet6",
     "freq": 21433,
@@ -61826,7 +65693,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "water（水） + tight（紧密的） -> 水密的，不漏水的（水密隔舱）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bulletproof",
+      "ironclad",
+      "unassailable",
+      "unshakable"
+    ],
     "collocation": "watertight argument (滴水不漏的论点)；watertight container (防水容器)",
     "examLevel": "cet4+cet6",
     "freq": 23518
@@ -61841,7 +65713,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 werig（长途跋涉后筋疲力尽） -> 身体或精神经历长时间消耗后感到极度疲惫厌倦 -> 疲惫的，厌倦的；使疲乏。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tire",
+      "fatigue",
+      "jade",
+      "pall"
+    ],
     "collocation": "weary traveler (疲惫的旅人)；grow weary of (对…感到厌倦)",
     "examLevel": "cet4+cet6",
     "freq": 6761,
@@ -61859,7 +65736,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *webh-（经纬交错穿插） -> 纺织女工挥动飞梭将纵横经纬纱线紧密交织成布匹，引申指构思编织情节故事 -> 编织，织造；穿行穿梭；编排编造（故事）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tissue",
+      "wander",
+      "thread",
+      "waver"
+    ],
     "collocation": "weave into (把...交织在一起)；weave structure (织物组织)",
     "examLevel": "cet4+cet6",
     "freq": 4893,
@@ -61907,7 +65789,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古低地德语 wippen -> 鞭子，皮鞭。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strap",
+      "lash",
+      "scorch",
+      "worst"
+    ],
     "collocation": "whip up (激起 / 鞭打)；whip in (驱赶 / 用鞭子把…往里赶)",
     "examLevel": "cet4+cet6",
     "freq": 4254,
@@ -61927,8 +65814,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "PIE拟声词根 *kwei-（轻柔嘶嘶风声） -> 喉咙振动降到最低、只靠微弱气流贴着耳根悄悄说出的话语 -> 低语，耳语；沙沙作响；耳语声。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "shout"
+    ],
+    "synonyms": [
+      "rustle",
+      "rustling"
+    ],
     "collocation": "in a whisper (低声地 / 悄声地)",
     "examLevel": "cet4+cet6",
     "freq": 2446,
@@ -61946,7 +65838,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自古英语 hwistlian（“吹口哨、发出嘶鸣”），典型拟声词，模拟气流急促穿过收紧双唇或狭窄气孔时的尖锐声响 -> 口哨，哨子；汽笛声；吹口哨，鸣笛。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sing",
+      "whistling"
+    ],
     "collocation": "blow the whistle (告发 / 揭发)；clean as a whistle (擦得净亮)",
     "examLevel": "cet4+cet6",
     "freq": 6463,
@@ -61974,7 +65869,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "unit",
+      "completely",
+      "solid",
+      "altogether"
+    ],
     "collocation": "on the whole (总的来说)；as a whole (作为一个整体)",
     "examLevel": "cet4+cet6",
     "freq": 467,
@@ -61997,8 +65897,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "wide（宽阔的） + -en（使动词后缀） -> 加宽，拓宽（道路/视野）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "narrow"
+    ],
+    "synonyms": [
+      "extend",
+      "broaden",
+      "expand"
+    ],
     "collocation": "widen the gap (扩大差距)；widen one's horizons (开阔视野)",
     "examLevel": "cet4+cet6",
     "freq": 5456,
@@ -62016,7 +65922,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "will（钢铁般的主观） + power（力量） -> 意志力，毅力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "possession"
+    ],
     "collocation": "strong willpower (坚强的意志力)；test one's willpower (考验意志力)",
     "examLevel": "cet4",
     "freq": 19800
@@ -62031,7 +65939,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺尔斯语 vængr（飞禽拍打空气升空的肢体） -> 鸟类或昆虫借以飞翔的器官，引申指建筑或机器两侧伸出的部分 -> 翅膀，机翼；侧翼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "extension",
+      "flank",
+      "annex",
+      "fly"
+    ],
     "collocation": "wing tip (翼尖 / 翼波状盖饰男皮鞋)；wing area (机翼面积)",
     "examLevel": "cet4+cet6",
     "freq": 1889,
@@ -62047,7 +65960,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vir-（柔韧转弯弯折）同源 -> 熔融金属拉丝延展加工成具有良好导电导热性且可任意弯折的细长金属丝绳 -> 金属丝，铁丝；电线，导线；电汇款项；安装窃听器。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cable",
+      "telegram",
+      "telegraph",
+      "electrify"
+    ],
     "collocation": "wire in (努力工作 / 给…接上电源线)；wire rope (钢丝索 / 钢缆)",
     "examLevel": "cet4+cet6",
     "freq": 2370,
@@ -62118,7 +66036,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "work（劳动生产） + force（力量大军） -> 劳动力，劳动人口大军。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "manpower"
+    ],
     "collocation": "skilled workforce (熟练劳动力)；join the workforce (步入职场)",
     "examLevel": "cet4",
     "freq": 6617
@@ -62133,7 +66053,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "work（劳动） + place（场所空间） -> 工作场所，职场。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work"
+    ],
     "collocation": "safe workplace (安全的工作场所)；workplace culture (职场文化)",
     "examLevel": "cet4",
     "freq": 4282
@@ -62147,8 +66069,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "warp（弯曲缠绕）同源 -> 将柔软纸张布匹在物体外层层层层卷曲包裹紧实以防受损泄露 -> 包裹，包扎；披肩围巾；圆满收官收尾（wrap up）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unwrap"
+    ],
+    "synonyms": [
+      "roll",
+      "enclose",
+      "envelop",
+      "wind"
+    ],
     "collocation": "wrap up (伪装 / 使全神贯注)；wrap around (卷绕的 / 环绕的)",
     "examLevel": "cet4+cet6",
     "freq": 2090,
@@ -62261,7 +66190,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "young（年少青春的） + -ster（从事特定身份） -> 年轻人，青少年。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "minor",
+      "fry",
+      "child",
+      "kid"
+    ],
     "collocation": "local youngsters (当地青少年)；talented youngster (有才华的年轻人)",
     "examLevel": "cet4+cet6",
     "freq": 4797
@@ -62276,7 +66210,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ab-（离开） + rupt（断裂） -> 突然的，出其不意的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sharp",
+      "precipitous",
+      "disconnected",
+      "sudden"
+    ],
     "collocation": "abrupt end (突然结束)；abrupt manner (唐突的态度)",
     "root": "rupt 破/裂/断/打破",
     "examLevel": "cet4+cet6",
@@ -62292,7 +66231,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "abrupt（突然折断断裂） + -ly（副词后缀） -> 突然地，出其不意地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "suddenly",
+      "short",
+      "dead"
+    ],
     "collocation": "stop abruptly (突然停止)；end abruptly (戛然而止)",
     "root": "rupt 破/裂/断/打破",
     "examLevel": "cet4",
@@ -62409,8 +66352,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "a-（处于…方位） + head（头颅） -> 在前，向前。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "back"
+    ],
+    "synonyms": [
+      "before",
+      "forward",
+      "leading",
+      "beforehand"
+    ],
     "collocation": "ahead of (在…之前)；ahead of time (提前 / 提早)",
     "examLevel": "cet4+cet6",
     "freq": 1025
@@ -62425,7 +66375,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自意大利语 all'erta -> 机警警觉的，保持戒备的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "alive",
+      "alarm",
+      "awake",
+      "lively"
+    ],
     "collocation": "stay alert (保持警觉)；red alert (红色警报)",
     "examLevel": "cet4+cet6",
     "freq": 5318,
@@ -62448,7 +66403,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（进入特定状态） + loud（响亮） -> 出声地，大声地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "loud",
+      "loudly"
+    ],
     "collocation": "read aloud (大声朗读)；reading aloud (大声朗读 / 大声朗诵)",
     "examLevel": "cet4",
     "freq": 5694,
@@ -62467,7 +66425,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "all（全体） + together（在一起聚拢为） -> 完全，彻底地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "whole",
+      "completely",
+      "raw",
+      "wholly"
+    ],
     "collocation": "stop altogether (完全停止)；altogether different (完全不同)",
     "examLevel": "cet4",
     "freq": 3801
@@ -62482,7 +66445,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ang-（弯曲成折角/拐角） + -le -> 两条直线从同一顶点向外延展所夹出的几何交角，引申指观察分析问题的独特视角 -> 角，角度；观察视角；斜移，斜向移动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "weight",
+      "lean",
+      "tip",
+      "tilt"
+    ],
     "collocation": "angle of view (视角)；angle on (引诱 / 角度对准)",
     "examLevel": "cet4",
     "freq": 2989,
@@ -62504,7 +66472,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "any（任何一个可能） + way（道路） -> 无论如何，不管怎样。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "anyhow"
+    ],
     "collocation": "thanks anyway (无论如何还是要谢谢你)；do it anyway (不管怎样还是做了)",
     "examLevel": "cet4",
     "freq": 1393,
@@ -62520,7 +66490,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "any（任何一个经纬） + where（地点场所） -> 在任何地方，无论何处。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "anyplace"
+    ],
     "collocation": "anywhere near (接近于 / 全然)；anywhere is (无处不在 / 任何地方都是如此)",
     "examLevel": "cet4",
     "freq": 1879,
@@ -62536,7 +66508,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（处于特定方位） + part（部分） -> 分开，相距。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "aside",
+      "obscure",
+      "isolated",
+      "separate"
+    ],
     "collocation": "apart from (远离 / 除…之外)；apart form (除…之外)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -62552,7 +66529,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "arcus（弓形弯月） -> 几何圆周上任意截取的一段平滑优美弯曲曲线，电气工程指高压放电击穿空气形成的耀眼弧光 -> 弧，弧形；电弧；划出弧线，呈弧形飞过。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "curve",
+      "bow",
+      "spark",
+      "discharge"
+    ],
     "collocation": "rainbow arc (彩虹弧线)；story arc (故事弧线)",
     "examLevel": "cet4+cet6",
     "freq": 5923
@@ -62567,7 +66549,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "arcus（弓形/弯曲） -> 顶部呈优美受力弧线跨越空间的建筑物构件，引申指足弓或身体后仰拱起 -> 拱门，拱形结构；足弓；弓起使成拱形。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "curve",
+      "wicked",
+      "patronising",
+      "mischievous"
+    ],
     "collocation": "stone arch (石拱门)；arch one's back (弓起背)",
     "examLevel": "cet4+cet6",
     "freq": 6326
@@ -62582,7 +66569,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 area -> 面积，表面积大小。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "country",
+      "field",
+      "region",
+      "arena"
+    ],
     "collocation": "in the area (在这个地区 / 在该领域)；in the area of (在…领域)",
     "examLevel": "cet4",
     "freq": 230
@@ -62597,7 +66589,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（朝向…方向） + side（侧面） -> 在旁边，到一边。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "apart",
+      "away",
+      "parenthesis",
+      "digression"
+    ],
     "collocation": "aside from (除…以外)；set aside (留出 / 驳回)",
     "examLevel": "cet4",
     "freq": 1878,
@@ -62615,7 +66612,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（完全强化） + wake（清醒） + -en（使动词后缀） -> 唤醒，使醒来。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "arouse",
+      "rouse",
+      "waken",
+      "wake"
+    ],
     "collocation": "awaken interest (唤起兴趣)；awaken from sleep (从睡梦中醒来)",
     "examLevel": "cet4",
     "freq": 5681,
@@ -62633,7 +66635,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ag- / axis（带动车轮旋转承重的中心轴销） -> 车辆左右两只轮子正中间用以支撑底盘做旋转转动的核心枢轴，引申指几何坐标轴 -> 轴，旋转中心轴；坐标轴；枢纽核心轴心。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bloc"
+    ],
     "collocation": "axis of evil (邪恶轴心)；axis of rotation (旋转轴 / 转动轴)",
     "examLevel": "cet4+cet6",
     "freq": 5598,
@@ -62650,8 +66654,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "back（后方） + -ward（朝向…方向后） -> 向后的，倒退的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "forward"
+    ],
+    "synonyms": [
+      "back",
+      "reverse",
+      "retarded",
+      "converse"
+    ],
     "collocation": "backward area (落后地区)；backward country (经济落后国家)",
     "examLevel": "cet4",
     "freq": 5204,
@@ -62669,7 +66680,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bhog-（在温热红炭上烘暖烤熟）同源 -> 将发酵面团放置在密闭烤炉内借助高温干热烘烤出焦香酥脆面包，工业指窑炉烧砖烧瓷 -> 烘烤，烘焙；烤热烤焦；高温烧结固化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "broil"
+    ],
     "collocation": "bake bread (烤面包)；bake a cake (烘蛋糕)",
     "examLevel": "cet4",
     "freq": 2810,
@@ -62693,7 +66706,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ball / blaze（苍白光秃圆球）同源 -> 头顶毛囊萎缩脱落露出光滑发亮的头皮，引申为毫无修饰掩盖的真相 -> 秃顶的，头顶脱发的；光秃寸草不生的；直截了当的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bare",
+      "overt",
+      "open",
+      "hairless"
+    ],
     "collocation": "go bald (变秃)；bald truth (直白的真相)",
     "examLevel": "cet4+cet6",
     "freq": 6185,
@@ -62714,7 +66732,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "16 世纪见于英语（可能借自古挪威语 banga“敲打、捶击”或直接拟声），模拟重物猛烈撞击、摔门或枪炮响动时的“砰”然巨响 -> 砰的一声巨响；猛烈撞击，猛摔。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hit",
+      "charge",
+      "strike",
+      "kick"
+    ],
     "collocation": "bang on (飞中目标 / 了不起)；bang into (偶尔遇见 / 撞上)",
     "examLevel": "cet4+cet6",
     "freq": 5069
@@ -62787,7 +66810,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bare（赤裸露出） + -ly（副词后缀） -> 仅仅，勉强。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hardly",
+      "scarce",
+      "scarcely",
+      "just"
+    ],
     "collocation": "barely enough (勉强够)；barely audible (几乎听不见)",
     "examLevel": "cet4+cet6",
     "freq": 1973,
@@ -62805,7 +66833,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "break（脱落碎皮）同源，另指拟声犬吠 -> 树木主干外层起到防寒防虫保水功效的粗糙木栓层质地 -> 树皮；犬吠声，狗叫；吠叫，狂吠。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "skin"
+    ],
     "collocation": "dog barks (狗叫)；tree bark (树皮)",
     "examLevel": "cet4+cet6",
     "freq": 5831,
@@ -62891,7 +66921,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "beat（击打）同源（击球之棒），另指中世纪拟声借用指暮色中扑翼飞舞的翼手目哺乳动物 -> 蝙蝠；球棒，球拍；击球；眨眼（not bat an eye）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cream",
+      "lick",
+      "flutter",
+      "thrash"
+    ],
     "collocation": "bat around (详细讨论 / 到处游荡)；at bat (轮到击球)",
     "examLevel": "cet4",
     "freq": 3692,
@@ -62910,7 +66945,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "baum / boom（粗壮笔直的挺拔大树木） -> 房屋顶棚横跨左右承担整座屋顶全部垂直荷载的受力主大梁，另指投射出的平行光柱 -> 大梁，横梁；光束，光柱；灿烂微笑面露喜色。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shine",
+      "broadcast",
+      "ray",
+      "transmit"
+    ],
     "collocation": "beam on (微笑)；beam of light (光束)",
     "examLevel": "cet4+cet6",
     "freq": 3741
@@ -62924,8 +66964,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "band / bind（拉紧绳索把两端向内勒弯） -> 强行对笔直材料施加侧向杠杆力使之产生永久弧形弯曲变形，引申指意志屈从顺服 -> 弯曲，使折弯曲折；屈服，弯腰顺从；转弯处，急转弯道。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "straighten"
+    ],
+    "synonyms": [
+      "curve",
+      "fold",
+      "twist",
+      "bow"
+    ],
     "collocation": "bend in (把…往里弯)；bend down (蹲下 / 弯腰)",
     "examLevel": "cet4+cet6",
     "freq": 2194,
@@ -62948,7 +66995,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "be-（处于…位置） + neath（向下） -> 在…正下方，在…底下。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "below"
+    ],
     "collocation": "beneath one (不会做出 / 不合身份)",
     "examLevel": "cet4",
     "freq": 1977
@@ -62963,7 +67012,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "be-（在旁边） + side（侧翼） + -s（副词所有格后） -> 除了A之外还有B -> 除…之外。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "likewise",
+      "also",
+      "too"
+    ],
     "collocation": "besides that (除此之外)；many others besides (此外还有许多)",
     "examLevel": "cet4",
     "freq": 3012
@@ -63048,7 +67101,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "flat / broad（扁平展开）同源 -> 刀剑上锻造极其扁平纤薄锋利用于斩切的受力面，植物学借指狭长草叶叶片 -> 刀刃，刀片；桨叶，叶片；草叶。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "steel",
+      "brand",
+      "sword",
+      "vane"
+    ],
     "collocation": "blade profile (叶片轮廓 / 叶片剖面)；blade tip (叶尖 / 叶梢)",
     "examLevel": "cet4+cet6",
     "freq": 3148,
@@ -63067,7 +67125,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blanc（白色/光亮无墨） -> 纸面上完全未曾留下墨水笔迹一片雪白，引申指眼神表情空洞茫然 -> 空白的，未填写的；空虚茫然的；空白处，空格。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "space",
+      "utter",
+      "white",
+      "clean"
+    ],
     "collocation": "blank holder (压边圈 / 防皱压板)；blank space (空白区)",
     "examLevel": "cet4",
     "freq": 4578,
@@ -63085,7 +67148,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blanc（白色羊毛原色） + -et（织物后缀） -> 质地厚实紧密铺在床上保暖的纯羊毛织物，引申为如雪被般彻底覆盖 -> 毛毯，羊毛毯；厚覆盖层；全面覆盖笼罩。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cover",
+      "wide",
+      "broad",
+      "extensive"
+    ],
     "collocation": "a blanket of snow (一层厚雪)；blanket policy (总括保险单)",
     "examLevel": "cet4",
     "freq": 3306
@@ -63100,7 +67168,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 blæst（风箱或强风猛烈吹出的一股气流） -> 炸药瞬间释放出的强烈气浪与巨响 -> 爆炸，冲击波；猛烈抨击。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fire",
+      "shoot",
+      "attack",
+      "blow"
+    ],
     "collocation": "blast off (点火起飞 / 发射升空)；blast furnace (鼓风炉 / 高炉)",
     "examLevel": "cet4+cet6",
     "freq": 4739,
@@ -63119,7 +67192,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blink / flash（强烈白光闪耀迸发）同源 -> 枯木受烈火吞噬瞬间窜起数米之高照亮四野夜空的熊熊熊大火，引申指开创道路 -> 熊熊烈火，烈焰；光彩夺目璀璨；熊熊燃烧；开辟道路（blaze a trail）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hell",
+      "glare",
+      "brilliance",
+      "blazing"
+    ],
     "collocation": "blaze a trail (开辟道路)；in a blaze of light (一片火光/辉煌)",
     "examLevel": "cet4+cet6",
     "freq": 8056,
@@ -63138,7 +67216,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺尔斯语 blanda -> 混合，调和。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "combine",
+      "merge",
+      "flux",
+      "fuse"
+    ],
     "collocation": "blend in (混合 / 加入)；blend with (与…混和)",
     "examLevel": "cet4+cet6",
     "freq": 3914,
@@ -63161,8 +67244,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "blood（古代涂抹祭血祈神）演化 -> 祈请神明垂怜眷顾降下福祉恩泽，引申为幸运拥有天生禀赋 -> 保佑，祈求赐福；使有幸拥有（with）；祝圣。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "curse"
+    ],
+    "synonyms": [
+      "sign",
+      "sanctify",
+      "consecrate"
+    ],
     "collocation": "god bless (上帝保佑)",
     "examLevel": "cet4+cet6",
     "freq": 4161,
@@ -63180,7 +67269,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 blench（因恐惧而退缩）及 glance 拟声交织 -> 上下眼等 -> 眨眼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flash",
+      "wink",
+      "twinkle",
+      "blinking"
+    ],
     "collocation": "in the blink of an eye (转瞬之间)；blink back tears (忍住眼泪)",
     "examLevel": "cet4+cet6",
     "freq": 4607,
@@ -63299,7 +67393,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 blostma（植物枝头鼓胀绽放的花蕾） -> 果树在春日成簇开放的花朵，引申指事业或青春蓬勃盛开 -> 开花；花朵；兴旺。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flower",
+      "prime",
+      "peak",
+      "unfold"
+    ],
     "collocation": "blossom out (开花)；peach blossom (桃花)",
     "examLevel": "cet4+cet6",
     "freq": 6437
@@ -63314,7 +67413,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 blawan（从胸腔吐出强劲气流） -> 空气流动刮风或用嘴吹气，引申指打击挫折 -> 吹，刮风；打击。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "waste",
+      "shock",
+      "float",
+      "reverse"
+    ],
     "collocation": "blow to something (款待 / 请)；blow up (爆发 / 爆炸)",
     "examLevel": "cet4",
     "freq": 1414,
@@ -63350,7 +67454,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "crude",
+      "dull",
+      "stark",
+      "frank"
+    ],
     "collocation": "blunt knife (钝刀)；blunt truth (直言不讳的真相)",
     "examLevel": "cet4+cet6",
     "freq": 7053
@@ -63364,8 +67473,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "blot / slur（污斑涂抹）同源 -> 镜头对焦失准或泪水蒙眼使清晰边界晕散成一团模糊光影 -> 变得模糊不清，使模糊；模糊的印记；记忆中的模糊影像。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "focus"
+    ],
+    "synonyms": [
+      "confuse",
+      "dim",
+      "obscure",
+      "smear"
+    ],
     "collocation": "blur the line (模糊界限)；vision blurs (视线模糊)",
     "examLevel": "cet4+cet6",
     "freq": 6364,
@@ -63386,7 +67502,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bogh- / boast（张扬膨胀） -> 挺起胸膛向众人大肆吹嘘炫耀自己的财富成就，引申为自豪地享有优势 -> 自豪地拥有享有；夸耀，吹嘘吹大话；吹嘘夸口之词。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sport",
+      "feature",
+      "blow",
+      "gas"
+    ],
     "collocation": "boast of (吹牛 / 自夸)；boast about (自夸 / 吹嘘)",
     "examLevel": "cet4+cet6",
     "freq": 4534,
@@ -63406,8 +67527,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 bullire -> 沸腾，使水沸腾烧开。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "freeze"
+    ],
+    "synonyms": [
+      "churn",
+      "seethe",
+      "roil"
+    ],
     "collocation": "boil down (归结 / 煮浓)；boil up (煮滚 / 烧开)",
     "examLevel": "cet4",
     "freq": 4258,
@@ -63466,7 +67593,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "beld- / blow（重击/撞击射出） -> 原指带有沉重金属头的破甲强弩短箭，引申指贯穿门框的金属门栓或机械紧固高强度螺栓 -> 螺栓，坚固紧固件；门栓闩锁；一道闪电；飞奔窜出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slap",
+      "bang",
+      "dash",
+      "smack"
+    ],
     "collocation": "bolt from the blue (晴天霹雳 / 意外事件)；bolt out (匆忙离开 / 脱口而出)",
     "examLevel": "cet4+cet6",
     "freq": 4899,
@@ -63485,7 +67617,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bombos（希腊语拟声词：轰隆巨响爆炸） -> 外壳铸铁内部装填高爆炸药投掷后瞬间粉碎造成毁灭性杀伤的大型爆炸武器 -> 炸弹；核弹；投弹轰炸；彻底惨败（口语）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "turkey",
+      "fail",
+      "bombard",
+      "flunk"
+    ],
     "collocation": "bomb disposal (未爆弹处理)；bomb calorimeter (弹式量热器 / 弹式热量计)",
     "examLevel": "cet4+cet6",
     "freq": 1992,
@@ -63504,7 +67641,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bind / band（捆扎联系）的派生名词 -> 维系人际关系不可割舍的纽带情感，金融借指发行还本付息的债务契约 -> 债券；纽带，联系；结合，凝结。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stick",
+      "tie",
+      "attach",
+      "bind"
+    ],
     "collocation": "bond strength (粘合强度 / 键强度)；bond fund (债券基金)",
     "examLevel": "cet4+cet6",
     "freq": 1880,
@@ -63723,7 +67865,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "board（木板边缘）同源派生 -> 划分两片领土主权或地块归属的最外侧界线隔离带 -> 边界，国界；边沿；邻近，毗邻（on）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "edge",
+      "surround",
+      "frame",
+      "margin"
+    ],
     "collocation": "cross the border (越过边境)；border dispute (边界争端)",
     "examLevel": "cet4",
     "freq": 1344,
@@ -63740,8 +67887,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "bum（重重落地反弹）拟声派生 -> 弹性物体在重力与地面反作用力下瞬间被弹起升空，引申为走出低谷重振 -> 反弹，弹起；弹跳；弹力；活力；恢复元气（bounce back）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "clear"
+    ],
+    "synonyms": [
+      "leap",
+      "bound",
+      "spring",
+      "rebound"
+    ],
     "collocation": "bounce off (弹开 / 反弹)；bounce up and down (上下弹跳)",
     "examLevel": "cet4+cet6",
     "freq": 3792,
@@ -63762,7 +67916,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【03. sta / stat / stit / sist 站立/确立/安置/固定】",
     "analysis_type": "构词",
     "analysis": "bind（被绳索捆绑约束束缚）的过去分词作形容词 -> 受到物理规律、法律条文或铁定逻辑约束无法挣脱的，航运引申指开往指定目的地 -> 一定必然的；受约束绑定的；开往奔向的（bound for）。",
-    "antonyms": [],
+    "antonyms": [
+      "free"
+    ],
     "synonyms": [
       {
         "sense": "必然/定局",
@@ -63799,7 +67955,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bound（边界极限） + -ary（名词后缀） -> 边界，分界线。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "edge",
+      "limit",
+      "bound"
+    ],
     "collocation": "boundary condition (边界条件 / 界面条件)；boundary value (边值 / 边界值)",
     "examLevel": "cet4+cet6",
     "freq": 2776,
@@ -63817,7 +67977,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bheug-（身体或树枝向下折弯成弓形） -> 遇见长官尊长时收拢双臂从腰部向前深鞠躬致敬，另指拉满如弯月般发射箭矢的弓箭 -> 鞠躬弯腰致敬；屈服低头顺从；弓箭；船头。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bend",
+      "submit",
+      "stem",
+      "arc"
+    ],
     "collocation": "bow down (鞠躬)；bow in (恭敬)",
     "examLevel": "cet4+cet6",
     "freq": 4098
@@ -63832,7 +67997,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ball / bulb（圆球隆起）同源 -> 中部向下深凹圆弧形盛装汤羹饭食的圆形敞口器皿，另指深陷盆地地形 -> 碗，深钵；盆地，天然碗状体育场；保龄球；滚球。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roll",
+      "arena",
+      "stadium",
+      "trough"
+    ],
     "collocation": "bowl mill (碗形磨 / 盆式辊磨机)；mixing bowl (搅拌钵 / 混料罐)",
     "examLevel": "cet4",
     "freq": 1829,
@@ -63854,7 +68024,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 pyxos（黄杨木制成的坚实箱匣） -> 用木板纸板拼接而成的长方体封闭储物容器，另指剧场包厢 -> 盒子，箱子；包厢；方框；拳击（box）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "corner",
+      "package",
+      "boxwood"
+    ],
     "collocation": "box in (矩形缩小 / 盒状收缩)；box girder (箱形梁)",
     "examLevel": "cet4",
     "freq": 795,
@@ -63875,7 +68049,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古荷兰语 brake（压碎机） -> 刹车，制动器。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bracken"
+    ],
     "collocation": "brake system (煞车系统)；brake pad (刹车片 / 盘式刹车片)",
     "examLevel": "cet4",
     "freq": 4693,
@@ -63896,7 +68072,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期拉丁语 branca（爪状枝杈） -> 树木主干向四周伸展分叉的大枝杈，引申指企业跨区域设立的支行分部 -> 分支，分科；树枝；分部，分行；分支（out）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "arm",
+      "separate",
+      "limb",
+      "fork"
+    ],
     "collocation": "branch out (长出枝条 / 扩展范围)；branch off (分叉)",
     "examLevel": "cet4",
     "freq": 1807
@@ -63911,7 +68092,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "broad（宽阔广袤的） + -th（名词后缀） -> 宽度，幅度。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "width"
+    ],
     "collocation": "breadth of mind (心胸)；breadth of view (见识的广阔 / 眼光的远大)",
     "examLevel": "cet4+cet6",
     "freq": 9348
@@ -63925,8 +68108,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "bhreg-（暴力击打使成碎片）同源 -> 外力重击超出材料极限导致器皿骨骼生硬断裂为两截碎裂，引申指打破纪录破坏规章 -> 打破，折断碎裂；违反破坏（规则）；中断，暂停休息。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "keep",
+      "repair"
+    ],
+    "synonyms": [
+      "develop",
+      "check",
+      "reveal",
+      "discover"
+    ],
     "collocation": "break up (打碎 / 破碎)；break down (分解 / 发生故障)",
     "examLevel": "cet4",
     "freq": 494,
@@ -64168,7 +68359,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rim（边沿）同源变体 -> 杯碗边缘或礼帽外翻伸出的帽檐，引申指情绪或液体盈溢充盈即将溢出 -> （茶杯草帽的）帽檐；边缘；充盈洋溢，满溢而出（with）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lip",
+      "rim"
+    ],
     "collocation": "brim with (洋溢着 / 充满着)；to the brim (充满 / 满到边缘上)",
     "examLevel": "cet4+cet6",
     "freq": 12307,
@@ -64189,7 +68383,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "brusque / break（脆性清脆/敏捷利索） -> 步履干脆利落不拖泥带水，引申指秋高气爽微凉提神的空气或商铺生意红火活跃 -> 轻快敏捷充满生机活力的；清爽凛冽的；生意兴隆活跃的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fresh",
+      "alert",
+      "lively",
+      "merry"
+    ],
     "collocation": "brisk walk (快步走)；brisk business (兴隆的生意)",
     "examLevel": "cet4+cet6",
     "freq": 9149,
@@ -64362,7 +68561,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 brom（欧洲原野上常用来扎扫把的荆棘灌木） -> 用枝条扎成的清扫地面的工具 -> 扫帚，扫把。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sweep",
+      "heather"
+    ],
     "collocation": "broom corn millet (黍 / 稷)；new broom (新上任者 / 新晋升者)",
     "examLevel": "cet4+cet6",
     "freq": 9418,
@@ -64383,7 +68585,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 buccula（头盔下巴处用来扣紧带子的金属环） -> 将皮带或鞋带穿过金属扣环卡紧固定，引申指在重压下弯折 -> 扣环；扣紧；弯曲变形。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clasp",
+      "heave",
+      "crumple",
+      "warp"
+    ],
     "collocation": "buckle up (系好安全带)；belt buckle (皮带扣)",
     "examLevel": "cet4",
     "freq": 8961,
@@ -64446,7 +68653,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bulla（圆球气泡） + -et（小件后缀） -> 由枪械枪管膛线高速旋转射出的铅芯金属杀伤弹丸 -> 子弹，弹头；项目符号小黑点；咬紧牙关硬挺（bite the bullet）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "heater",
+      "smoke",
+      "slug",
+      "fastball"
+    ],
     "collocation": "bullet train (高速列车)；bullet proof (防弹的)",
     "examLevel": "cet4",
     "freq": 2739,
@@ -64464,7 +68676,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bind / band（捆扎成团） + -le -> 将散落零碎的柴草衣服用麻绳紧密包扎束缚成的大包裹卷，商业借指软件或套餐捆绑打包 -> 捆，扎；包裹，包袱；一大笔钱；捆绑销售打包。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "package",
+      "pack",
+      "bunch",
+      "pile"
+    ],
     "collocation": "bundle of sticks (一捆木柴)；bundle of joy (小宝贝)",
     "examLevel": "cet4+cet6",
     "freq": 6005
@@ -64530,7 +68747,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bhrevi-（水沸腾腾跃翻滚/烈焰狂燃） -> 物质与氧气剧烈反应产生烈火浓烟并释放巨大光热高温，引申指皮肤烫伤或内心愤懑灼痛 -> 燃烧，着火；烧伤，烫伤；灼痛，心头刺痛；消耗热量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fire",
+      "glow",
+      "sting",
+      "cut"
+    ],
     "collocation": "burn out (烧坏 / 烧尽)；burn down (烧毁 / 火力减弱)",
     "examLevel": "cet4+cet6",
     "freq": 1422,
@@ -64549,7 +68771,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "break（猛烈碎裂）同源变体 -> 内部承受巨大膨胀压力超出极限瞬间向外崩裂炸开，引申为情感骤然宣泄 -> 爆裂，爆炸；突然爆发（into tears/laughter）；突发阵雨。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "split",
+      "explosion",
+      "explode"
+    ],
     "collocation": "burst into (闯入 / 情绪的突然发作)；burst out (闯出来 / 突发)",
     "examLevel": "cet4+cet6",
     "freq": 3560,
@@ -64569,7 +68796,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "borough / burrow（洞穴掩藏）同源 -> 在泥土岩石深处挖掘坑穴将逝者遗骨或宝藏深深掩藏其中 -> 埋葬，安葬；掩埋深埋；将身躯沉浸埋入（bury oneself in）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sink",
+      "swallow",
+      "immerse",
+      "forget"
+    ],
     "collocation": "bury the dead (埋葬死者)；be buried in work (埋头工作)",
     "examLevel": "cet4",
     "freq": 2398,
@@ -64587,7 +68819,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 cavea（用木条或铁条围成的中空围栏） -> 用来圈养飞禽或猛兽的封闭栅栏空间 -> 笼子，鸟笼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "coop"
+    ],
     "collocation": "cage rotor (鼠笼型转子 / 短路式转子)；cage motor (鼠笼式电动机)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -64603,7 +68837,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "can-（苇管） + -al，人工在大地上挖凿引水连通两大水系通航灌溉的大运河大水渠 -> 运河。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "channel",
+      "duct"
+    ],
     "collocation": "canal system (沟系 / 水沟系)；canal bridge (渠桥 / 运河桥)",
     "examLevel": "cet4+cet6",
     "freq": 5394
@@ -64618,7 +68855,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 kanna -> 手杖，老人盲人拐杖。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flog",
+      "lambast"
+    ],
     "collocation": "sugar cane (甘蔗)；walking cane (手杖)",
     "examLevel": "cet4+cet6",
     "freq": 5299,
@@ -64639,7 +68879,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 cannabis -> 粗帆布，耐磨帆布布料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sheet",
+      "sail"
+    ],
     "collocation": "canvas shoes (帆布鞋)；canvas bag (帆布包 / 帆布垒包)",
     "examLevel": "cet4+cet6",
     "freq": 3732
@@ -64677,7 +68920,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 kasta -> 投掷，抛出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "form",
+      "project",
+      "draw",
+      "throw"
+    ],
     "collocation": "cast off (摆脱 / 抛弃)；cast in (镶铸)",
     "examLevel": "cet4+cet6",
     "freq": 2035,
@@ -64699,7 +68947,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 captiare（在林间四处追逐捕捉） -> 伸手一把拦住并牢牢抓住移动的目标 -> 接住，抓住；赶上。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "view",
+      "grab",
+      "capture",
+      "arrest"
+    ],
     "collocation": "there's a catch (事有蹊跷 / 有潜在难题)；catch a cold (感冒)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -64792,7 +69045,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "caelum（天空/穹顶） -> 房屋建筑室内最顶端封闭遮蔽房梁的结构面，引申为法规价格指标的最高顶格线 -> 天花板，顶棚；最高上限，法定顶格限额；云底高度。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roof",
+      "cap"
+    ],
     "collocation": "ceiling lamp (吊灯 / 顶灯)；ceiling fan (吊风扇 / 天花风扇)",
     "examLevel": "cet4+cet6",
     "freq": 2641,
@@ -64808,7 +69064,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 catena -> 链条，铁链锁链。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "range",
+      "string",
+      "strand"
+    ],
     "collocation": "chain reaction (连锁反应 / 链式反应)；chain store (连锁商店)",
     "examLevel": "cet4+cet6",
     "freq": 1805,
@@ -64828,7 +69088,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "calx（石灰石）同源 -> 用天然碳酸钙或硫酸钙研磨压制用于在黑板上书写划线的白粉笔条 -> 粉笔；用粉笔写划；归咎于记在账上（chalk up to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "glass",
+      "trash",
+      "crank",
+      "ice"
+    ],
     "collocation": "chalk it up (记帐 / 宣布)；chalk up (记下 / 取得)",
     "examLevel": "cet4+cet6",
     "freq": 9095,
@@ -64899,7 +69164,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gyeue-（上下颚臼齿咬磨碾压） -> 咀嚼肌驱动上下排牙齿将大块粗纤维食物反复碾碎磨烂便于吞咽，引申指把文章深思细嚼琢磨 -> 咀嚼，细细嚼碎；反复深思嚼磨；严厉训斥痛骂（chew out）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "jaw",
+      "plug",
+      "wad",
+      "chewing"
+    ],
     "collocation": "chew on (考虑)；chew up (嚼碎 / 毁坏)",
     "examLevel": "cet4+cet6",
     "freq": 4631,
@@ -64918,7 +69188,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "chop（砍削切剁）同源 -> 用利刃削砍飞溅出的小木屑金属薄片，引申为微米级光刻集成的半导体集成电路硅片 -> 微芯片，集成电路芯片；碎片，碎屑；油炸土豆片薯片。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "check",
+      "scrap",
+      "crisp",
+      "flake"
+    ],
     "collocation": "computer chip (电脑芯片)；potato chips (薯片)",
     "examLevel": "cet4+cet6",
     "freq": 2159,
@@ -64939,7 +69214,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "chap / chip（用利斧自上而下猛烈砍劈） -> 挥动重斧砍柴刀垂直向下猛砍瞬间切断硬木排骨，引申指大刀阔斧裁撤预算岗位 -> 剁碎，劈砍；大刀阔斧削减取消；排骨，带骨肉排；劈斩动作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hack",
+      "chopper"
+    ],
     "collocation": "chop down a tree (砍倒树)；chop vegetables (切菜)",
     "examLevel": "cet4+cet6",
     "freq": 3964,
@@ -64961,7 +69239,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟两只手掌在胸前迎面猛烈碰击发出的清脆拍击声 -> 剧场观众鼓掌喝彩 -> 拍手鼓掌；猛拍轻拍；鼓掌声；雷声霹雳。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "blast",
+      "bang",
+      "applaud",
+      "eruption"
+    ],
     "collocation": "clap eyes on (看见 / 注视)；clap hands (拍手)",
     "examLevel": "cet4+cet6",
     "freq": 6723,
@@ -64982,7 +69265,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clip / clap（合拢锁紧）同源 -> 金属搭扣或双手双臂十指交叉紧紧扣死锁牢抱紧绝不松手 -> 紧握，紧抱；金属搭扣，扣钩；紧紧扣住锁死；抱牢。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "grip",
+      "grasp",
+      "clutch"
+    ],
     "collocation": "clasp hands (紧握双手)；metal clasp (金属搭扣)",
     "examLevel": "cet4+cet6",
     "freq": 8998,
@@ -65001,7 +69289,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cleave（撕裂抓取）同源 -> 猛禽猛兽足端生长用于攀爬抓捕撕裂猎物皮肉的尖锐弯曲角质指甲 -> 尖锐利爪，弯爪；大螯钳；用爪子撕扯抓挠。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hook"
+    ],
     "collocation": "claw back (弥补性收入)；claw hammer (羊角锤 / 木工锤)",
     "examLevel": "cet4+cet6",
     "freq": 6934
@@ -65096,7 +69386,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clump（黏连结团）同源 -> 像粘胶膏药般死死贴附在物体表面绝不剥离，引申指思想理念因循守旧绝不放弃 -> 紧贴；死死抱住；黏着依附；恪守坚守（to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hang",
+      "stick",
+      "adhere",
+      "cleave"
+    ],
     "collocation": "cling to hope (抱住希望)；cling to the past (墨守过去)",
     "examLevel": "cet4+cet6",
     "freq": 4605,
@@ -65115,7 +69410,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cleave / chop（剪断/夹紧）同源（两义交融：一是金属回形针夹紧，二是园艺剪刀裁剪枝叶） -> 夹子，回形针；发夹；弹匣；微视频剪辑片段；修剪剪裁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "time",
+      "magazine",
+      "crop",
+      "trim"
+    ],
     "collocation": "video clip (视频片段)；paper clip (回形针)",
     "examLevel": "cet4+cet6",
     "freq": 4208,
@@ -65139,7 +69439,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 cloth（纺织布料） -> 用温暖厚实的棉等 -> 给…穿衣服，供给衣物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "invest",
+      "robe",
+      "garment",
+      "cloak"
+    ],
     "collocation": "feed and clothe (供衣食/提供温饱)；clothed in white (身着白衣)",
     "examLevel": "cet4",
     "freq": 10775,
@@ -65157,7 +69462,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "claw（爪子抓取）同源派生 -> 像鹰隼俯冲般伸出利爪五指并拢死死扣住攥在手心，机械工程指传递动力的结合器 -> 紧握，紧抓；离合器；关键危急时刻（in the clutch）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "seize",
+      "grip",
+      "grasp"
+    ],
     "collocation": "clutch at a straw (抓住救命稻草)；release the clutch (松开离合器)",
     "examLevel": "cet4+cet6",
     "freq": 5145
@@ -65182,7 +69492,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "common",
+      "harsh",
+      "vulgar",
+      "loose"
+    ],
     "collocation": "coarse aggregate (粗集料 / 粗骨料)；coarse grain (谷粒 / 粗晶粒)",
     "examLevel": "cet4+cet6",
     "freq": 7903,
@@ -65200,7 +69515,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 colligere（聚拢收集） -> 线圈，螺线管卷。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roll",
+      "loop",
+      "curl",
+      "spiral"
+    ],
     "collocation": "coil in (进线 / 盘管进入接头)；coil winding (圈式绕组)",
     "root": "sequ / secut 跟随/伴随",
     "examLevel": "cet4+cet6",
@@ -65343,7 +69663,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 coquere -> 烹饪，烧菜做饭。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ready",
+      "prepare",
+      "fix",
+      "manipulate"
+    ],
     "collocation": "cook up (虚构 / 伪造)；cook food (做饭)",
     "examLevel": "cet4",
     "freq": 1419,
@@ -65374,7 +69699,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "fine",
+      "chill",
+      "poise",
+      "okay"
+    ],
     "collocation": "cool down (冷却 / 平静下来)；cool off (变凉 / 平静下来)",
     "examLevel": "cet4",
     "freq": 1451,
@@ -65396,7 +69726,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 khorde -> 粗绳，细麻绳扎带。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "corduroy"
+    ],
     "collocation": "cord blood (脐带血)；cord fabric (帘布)",
     "examLevel": "cet4+cet6",
     "freq": 4314,
@@ -65413,8 +69745,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "词根 cortex -> 软木，软木塞。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "uncork"
+    ],
+    "synonyms": [
+      "bob"
+    ],
     "collocation": "pull the cork (拔出软木塞)；cork board (软木布告板)",
     "examLevel": "cet4+cet6",
     "freq": 12801,
@@ -65432,7 +69768,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cornu（动物头上弯曲硬角/向外凸起的折角） -> 建筑物两条墙壁交汇相交形成九十度折角夹角，引申指逼入穷途末路的绝境死角 -> 角，墙角；街角，路口拐角；逼入死角绝境；垄断囤积。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "box",
+      "recession",
+      "tree",
+      "niche"
+    ],
     "collocation": "corner in (囤积)；corner shop (街角小店)",
     "examLevel": "cet4",
     "freq": 1127,
@@ -65448,7 +69789,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟木石在重压下发出清脆开裂脆响并出现细微纹理 -> 密码破译或重拳打击 -> 破裂，砸开；裂纹，裂缝；清脆响声；破解攻破；重击。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "offer",
+      "break",
+      "check",
+      "shot"
+    ],
     "collocation": "crack down (镇压 / 取缔)；crack down on (镇压 / 制裁)",
     "examLevel": "cet4+cet6",
     "freq": 3008,
@@ -65508,7 +69854,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "crawl（贴地缓慢爬行）同源 -> 身体紧贴地面屈膝弓背悄无声息向前移动，引申指阴暗小人悄悄滋生蔓延 -> 蹑手蹑脚潜行；爬行；悄悄蔓延；怪人令人厌恶者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mouse",
+      "crawl",
+      "sneak",
+      "cringe"
+    ],
     "collocation": "creep in (悄悄混进)；creep up (蠕升 / 渗上来)",
     "examLevel": "cet4+cet6",
     "freq": 5099,
@@ -65533,7 +69884,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 crispus -> 酥脆的，咬上去清脆作响的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sharp",
+      "chip",
+      "toast",
+      "wrinkle"
+    ],
     "collocation": "crisp morning air (清爽的晨风)；crisp potato chips (酥脆的薯片)",
     "examLevel": "cet4+cet6",
     "freq": 6194,
@@ -65553,8 +69909,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "crook（弯钩） + -ed（形容词后缀） -> 弯曲扭曲不平直的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "straight"
+    ],
+    "synonyms": [
+      "corrupt",
+      "asymmetrical",
+      "hunched",
+      "irregular"
+    ],
     "collocation": "crooked path (弯曲的小路)；crooked teeth (不整齐的牙齿)",
     "examLevel": "cet4+cet6",
     "freq": 8300
@@ -65569,7 +69932,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古爱尔兰语 cros（十字架） -> 穿过，跨越。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cover",
+      "track",
+      "mark",
+      "sweep"
+    ],
     "collocation": "cross from (从…传中 / 从…渡过)；cross out (删去 / 注销)",
     "examLevel": "cet4+cet6",
     "freq": 1391,
@@ -65757,7 +70125,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "krusto-（滚烫液体或熔岩冷却凝结成坚硬外表皮） -> 刚出炉新鲜面包表面酥脆焦黄的坚硬硬壳，地质学借指地球最外层岩石地壳圈层 -> 地壳；面包硬皮；硬壳硬结表面层；结成硬壳。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "freshness",
+      "gall"
+    ],
     "collocation": "crust leather (坯革 / 半硝革)；earth's crust (地壳)",
     "examLevel": "cet4+cet6",
     "freq": 5659,
@@ -65778,7 +70149,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古荷兰语 krul -> 卷曲，使卷曲蜷缩。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roll",
+      "wave",
+      "curve",
+      "loop"
+    ],
     "collocation": "curl up (卷起)",
     "examLevel": "cet4+cet6",
     "freq": 5151,
@@ -65798,7 +70174,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 curvus -> 曲线，弧线。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trend",
+      "bend",
+      "twist",
+      "sheer"
+    ],
     "collocation": "curve fitting (曲线拟合)；characteristic curve (特性曲线 / 特征曲线)",
     "examLevel": "cet4+cet6",
     "freq": 3462,
@@ -65869,7 +70250,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 densus -> 稠密的，密集紧凑的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "heavy",
+      "thick",
+      "slow",
+      "dumb"
+    ],
     "collocation": "dense fog (浓雾)；dense population (稠密的人口)",
     "examLevel": "cet4+cet6",
     "freq": 4864,
@@ -66007,8 +70393,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "down（向下） + -ward（朝向…方向后） -> 向下的，朝下的日趋下降走低恶化的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "upward"
+    ],
+    "synonyms": [
+      "down",
+      "descending"
+    ],
     "collocation": "downward trend (向下趋势 / 下跌趋势)；downward spiral (向下旋转 / 螺旋式下跌)",
     "examLevel": "cet4+cet6",
     "freq": 8257
@@ -66023,7 +70414,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dhragh- / draw（克服地面摩擦力费力拖动位移） -> 双手拉紧缰绳绳索在地面上费力拖拽沉重货物，流体力学借指空气阻力，引申指拖延时间 -> 拖，拉；拖延，缓慢费力前行；流体阻力，空气阻力；累赘拖累。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pull",
+      "draw",
+      "trail",
+      "sweep"
+    ],
     "collocation": "drag on (拖延)；drag in (插入讨论中 / 拉进)",
     "examLevel": "cet4+cet6",
     "freq": 2127,
@@ -66095,7 +70491,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "ironic",
+      "wry",
+      "solid",
+      "plain"
+    ],
     "collocation": "dry up (干涸 / 住口)；dry skin (干性皮肤)",
     "examLevel": "cet4",
     "freq": 1561,
@@ -66201,7 +70602,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dheu-（微尘随风扬起化为烟雾） -> 漂浮在空气中或散落沉降在家具地面上的微米级极细土壤碎屑微尘，引申指火化后的遗骸骨灰 -> 灰尘，尘土细碎微尘；遗骸骨灰；除尘，掸去灰尘擦净。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scatter",
+      "dot",
+      "debris",
+      "sprinkle"
+    ],
     "collocation": "dust off (抹去灰尘)；dust removal (除尘 / 除尘设备)",
     "examLevel": "cet4+cet6",
     "freq": 2263,
@@ -66407,7 +70813,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（未受） + tire（触碰碰破） -> 全部的，整个的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "total",
+      "intact",
+      "integral",
+      "stallion"
+    ],
     "collocation": "entire life (总寿命)；entire agreement (全部协议 / 完整合约)",
     "examLevel": "cet4+cet6",
     "freq": 868
@@ -66484,8 +70895,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "PIE词根 *aim-（匹配/类似） -> 地面平整无凹坑毫无起伏，各方数量分量完全一致对等，引申为副词强调甚至连…都 -> 甚至，连…都；平坦平整的；均匀相等的；均分对等。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "odd",
+      "uneven"
+    ],
+    "synonyms": [
+      "still",
+      "level",
+      "regular",
+      "flush"
+    ],
     "collocation": "even up (平均 / 拉平)；even out (使平坦 / 使均等)",
     "isUnexpected": true,
     "examLevel": "cet4",
@@ -66626,8 +71045,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【48. bell / bat 战斗/敲打】",
     "analysis_type": "构词",
     "analysis": "ex-（向外彻底喷出） + plode（拍击手掌喝倒） -> 爆炸，爆裂爆碎突然强烈爆发。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "implode"
+    ],
+    "synonyms": [
+      "burst",
+      "detonate"
+    ],
     "collocation": "explode into (爆发出…)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4+cet6",
@@ -66761,8 +71185,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "fasten（系紧牢固）同源 -> 原指紧紧贴牢紧咬不放向前疾行，引申为行动迅捷飞驰，另指守戒禁食 -> 快速的，迅疾的；牢固紧固的；禁食，斋戒。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "slow"
+    ],
+    "synonyms": [
+      "firm",
+      "quick",
+      "tight",
+      "loyal"
+    ],
     "collocation": "fast food (速食 / 快餐)；fast growth (快速生长)",
     "isUnexpected": true,
     "examLevel": "cet4",
@@ -66863,7 +71294,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "productive",
+      "fertile",
+      "plump",
+      "rich"
+    ],
     "collocation": "low-fat milk (低脂牛奶)；burn fat (燃烧脂肪)",
     "examLevel": "cet4",
     "freq": 1575,
@@ -66892,7 +71328,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "level",
+      "directly",
+      "apartment",
+      "straight"
+    ],
     "collocation": "flat out (竭尽全力 / 用全速)；flat surface (平面 / 平整表面)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -66917,7 +71358,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 flengja -> 猛掷，用力抛扔丢出。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "offer",
+      "toss",
+      "crack",
+      "discard"
+    ],
     "collocation": "fling open the door (猛地推开门)；fling oneself into (全身心投入…)",
     "examLevel": "cet4+cet6",
     "freq": 6172,
@@ -66934,7 +71380,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "flow / fleet（随水漂荡）同源派生 -> 密度小于液体而在浮力托举下静止或游弋在水面之上，经济学指货币汇率自由浮动 -> 浮动，漂浮；浮起；浮标；浮动汇率（floating rate）。",
-    "antonyms": [],
+    "antonyms": [
+      "sink"
+    ],
     "synonyms": [
       {
         "sense": "游荡/漂流",
@@ -66976,7 +71424,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pleu-（水流大浪滔滔奔流不息）同源 -> 水液体在重力推动下顺着河道坡面连绵不断毫无滞碍地向前涌动位移，引申指思路流畅车水马龙 -> 流动，奔流涌动；流畅连贯地流淌；车流，人流；涌出流淌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "course",
+      "period",
+      "current",
+      "hang"
+    ],
     "collocation": "flow in (流入)；flow field (流场 / 痢)",
     "examLevel": "cet4+cet6",
     "freq": 1984,
@@ -67008,7 +71461,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "close",
+      "bend",
+      "congregation",
+      "faithful"
+    ],
     "collocation": "fold up (倒闭 / 撒手)；fold belt (褶皱带)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -67027,8 +71485,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "pu-（有机物腐败变质恶臭难闻） -> 垃圾尸体在细菌发酵分解下散发出的令人掩鼻作呕的浓烈腐臭，体育引申指违反体育道德的犯规动作 -> 恶臭难闻令人作呕的；邪恶肮脏令人唾弃的；极端恶劣狂暴的；犯规动作。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "fair"
+    ],
+    "synonyms": [
+      "nasty",
+      "choke",
+      "contaminate",
+      "wicked"
+    ],
     "collocation": "foul smell (恶臭)；foul weather (恶劣天气)",
     "examLevel": "cet4+cet6",
     "freq": 7712,
@@ -67046,7 +71511,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "from- / perform（促进/构筑成型） -> 支撑整体建筑或机械外壳并承担所有荷载的受力主骨架，引申指起草法律宪章文本 -> 框架，骨架框框；体格身材；制定，起草拟定；陷害栽赃。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "form",
+      "figure",
+      "shape",
+      "border"
+    ],
     "collocation": "frame in (进入 / 框以…)；frame of reference (参照系 / 坐标)",
     "examLevel": "cet4+cet6",
     "freq": 1833,
@@ -67138,7 +71608,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "freeze（结冰冻结）同源派生名词 -> 水汽在寒冷晴朗的夜间降至零度以下在物体表面凝华结晶的白色冰晶 -> 霜，霜冻；严寒低温；结霜于；蒙上霜雪白发。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "freeze",
+      "ice",
+      "icing",
+      "rime"
+    ],
     "collocation": "morning frost (晨霜)；frostbite (冻伤)",
     "examLevel": "cet4+cet6",
     "freq": 21397,
@@ -67157,7 +71632,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 frigere -> 油炸，油煎。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "minor",
+      "youngster",
+      "child",
+      "kid"
+    ],
     "collocation": "stir fry (用大火炒 / 快炒)；deep fry (油炸)",
     "examLevel": "cet4+cet6",
     "freq": 7089,
@@ -67175,7 +71655,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自古挪威语 geispa（“打哈欠”），经中古英语 gaspen 演变而来，由张口深吸气的动作引申为震惊、痛苦或窒息时倒抽冷气 -> 倒抽一口冷气；大口喘气；喘息声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pant",
+      "puff",
+      "heave"
+    ],
     "collocation": "gasp for breath (呼吸十分困难 / 上气不接下气)；last gasp (最终喘息 / 奄奄一息)",
     "examLevel": "cet4+cet6",
     "freq": 5660,
@@ -67338,7 +71822,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ghel-（平滑光洁顺畅滑落）同源 -> 依靠自身流线型气动布局或冰刀在没有多余发动机轰鸣下在平滑介质上无阻力平稳滑移 -> 滑行，滑翔；悄然流逝无声滑过；滑翔飞行运动；滑步。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slide",
+      "coast",
+      "soaring",
+      "sailing"
+    ],
     "collocation": "glide smoothly (平稳滑行)；glide across the ice (在冰面滑行)",
     "examLevel": "cet4+cet6",
     "freq": 7090,
@@ -67359,7 +71848,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gleam（微弱闪光）同源变体 -> 视线在遮蔽物移动间隙捕捉到短暂而若隐若现的一瞥，引申指对未来发展趋势的初步洞察窥见 -> 一瞥，瞥见；短暂展现；隐约闪现的一瞥。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "glance"
+    ],
     "collocation": "glimpse of (瞥见 / 一瞥)；glimpse at (看到 / 瞥见)",
     "examLevel": "cet4+cet6",
     "freq": 4555
@@ -67406,7 +71897,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古低地德语 grabben -> 一把抓住，强行夺取。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "snap",
+      "seize",
+      "snatch"
+    ],
     "collocation": "grab a bite (匆匆吃点东西)；grab attention (吸引眼球)",
     "examLevel": "cet4+cet6",
     "freq": 1477,
@@ -67472,7 +71968,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "grope / grab（伸手摸索抓取）同源 -> 张开手掌五指用力把物体紧紧扣在手心，引申指思维彻底吃透领悟深奥逻辑道理 -> 紧紧抓牢，紧握；彻底理解，透彻掌握；抓住机遇。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "reach",
+      "range",
+      "grip"
+    ],
     "collocation": "grasp at (想抓住 / 攫取)；grasp the overall situation (把握大局)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -67494,7 +71995,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ghrendh-（上下两块沉重大石磨盘相互碾磨） -> 借水力转动石磨将金黄硬麦粒强力研磨压碎成细腻麦粉，引申指枯燥乏味耗费精力的艰辛苦差事 -> 磨碎，碾碎研磨；咬牙切齿摩擦（grind teeth）；枯燥艰辛的苦差事。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "labor",
+      "mill",
+      "crunch",
+      "toil"
+    ],
     "collocation": "grind down (折磨 / 磨损)；grind out (用功做出 / 机械地做出)",
     "examLevel": "cet4+cet6",
     "freq": 5372,
@@ -67516,7 +72022,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "grope / grab（抓紧）同源变体 -> 手掌肌肉收紧紧握不放，引申为轮胎紧咬路面的地面附着摩擦力或戏剧深攫人心 -> 紧握，抓牢；控制力；吸引力；手柄握把；紧紧抓住。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "handle",
+      "grasp",
+      "clutch"
+    ],
     "collocation": "grip strength (握力)；in the grip of (受...控制)",
     "examLevel": "cet4+cet6",
     "freq": 3694,
@@ -67537,7 +72048,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE拟声词根 *ghren-（痛苦低吟） -> 伤员胸腔内部因剧烈创痛无法自抑发出的低沉沉闷呻吟声，引申为巨木受力挤压吱嘎叫 -> 呻吟，发出痛苦低吟；吱嘎受压呻吟；抱怨叹息。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "moan"
+    ],
     "collocation": "groan in pain (痛苦地呻吟)；groan under the weight (因重压发出吱嘎声)",
     "examLevel": "cet4+cet6",
     "freq": 7178,
@@ -67556,8 +72069,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "源自晚期词根 grossus（粗大厚重） -> 总的，毛重的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "net"
+    ],
+    "synonyms": [
+      "perfect",
+      "complete",
+      "revenue",
+      "pure"
+    ],
     "collocation": "Gross Domestic Product (GDP, 国内生产总值)；gross income (总收入)",
     "examLevel": "cet4+cet6",
     "freq": 4409,
@@ -67577,7 +72097,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "kank-（将沉重物体仅由上方单点支撑垂悬于半空） -> 将大钟壁画或风铃用挂钩绳索固定在天花板或横梁上自然向下垂挂，引申指绞刑处决 -> 悬挂，吊挂挂在；处以绞刑，吊死绞死；悬垂垂挂垂落；徘徊逗留。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "attend",
+      "flow",
+      "cling",
+      "fall"
+    ],
     "collocation": "hang on (坚持下去 / 不挂断)；hang out (挂出 / 闲逛)",
     "examLevel": "cet4+cet6",
     "freq": 867,
@@ -67615,7 +72140,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "strong",
+      "difficult",
+      "heavy",
+      "tough"
+    ],
     "collocation": "hard on (严厉对待)；hard by (在近处)",
     "examLevel": "cet4",
     "freq": 438,
@@ -67703,7 +72233,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hale / pull（用力拖曳）同源派生 -> 弯下腰板把重物或渔网费力沿着地面甲板大距离长途拖拉行进 -> 用力拖，使劲拉拽；长途卡车运输；一次捕获量，战利品。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "draw",
+      "drag",
+      "cart"
+    ],
     "collocation": "long-haul flight (长途航班)；haul cargo (运送货物)",
     "examLevel": "cet4+cet6",
     "freq": 4191,
@@ -67725,7 +72260,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 hebban（双臂发力向上抬起） -> 调动全身力气举起沉重物体或胸口剧烈起伏 -> 费力举起，拉动；剧烈起伏。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "raise",
+      "lift",
+      "pant",
+      "surge"
+    ],
     "collocation": "heave a sigh of relief (松一口气)；heave heavy boxes (费力搬起大箱子)",
     "examLevel": "cet4+cet6",
     "freq": 9170,
@@ -67778,7 +72318,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "here（此处）的副词派生形式 -> 从这个基准点或这一既定前提事实顺理成章向下推导出逻辑必然结论 -> 因此，所以；自此以后，今后；由此地离开。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "thus",
+      "therefore",
+      "thence"
+    ],
     "collocation": "hence with (拿开 / 带走)；from hence (从这里)",
     "examLevel": "cet4+cet6",
     "freq": 3639
@@ -67793,7 +72337,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自中古英语 hissen（14 世纪末），典型拟声词，模拟蛇吐信或蒸汽自细缝喷出时的“嘶嘶”摩擦声，后引申为压低喉咙怒斥与发出嘘声喝倒彩 -> 发出嘶嘶声；厉声斥责；喝倒彩。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bird",
+      "snort",
+      "raspberry",
+      "boo"
+    ],
     "collocation": "hiss angrily (愤怒地发出嘶嘶声)；steam hisses (蒸汽嘶嘶作响)",
     "examLevel": "cet4+cet6",
     "freq": 7778,
@@ -67810,8 +72359,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 hitta -> 击打，打击撞击。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "miss"
+    ],
+    "synonyms": [
+      "reach",
+      "shoot",
+      "remove",
+      "strike"
+    ],
     "collocation": "hit it off (合得来)；hit on (偶然发现 / 忽然想到)",
     "examLevel": "cet4+cet6",
     "freq": 535,
@@ -67833,7 +72389,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古荷兰语 hijsen（水手合力拉绳升起风帆） -> 借助滑轮绳索把沉重货物向上吊起 -> 起吊，升起。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lift",
+      "wind"
+    ],
     "collocation": "hoist a flag (升旗)；hoist heavy equipment (吊起重型设备)",
     "examLevel": "cet4+cet6",
     "freq": 9437,
@@ -67862,7 +72421,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "hole",
+      "empty",
+      "dig",
+      "excavate"
+    ],
     "collocation": "hollow out (挖空)；hollow fiber (中空纤维)",
     "examLevel": "cet4+cet6",
     "freq": 7413
@@ -67876,8 +72440,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "PIE词根 *keg-（弯曲尖角） -> 金属条弯折打磨成带有倒刺用以钩挂悬挂重物或捕鱼的弯钩 -> 钩子，铁钩；挂钩；勾拳；钩住，挂住。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unhook"
+    ],
+    "synonyms": [
+      "draw",
+      "lift",
+      "abstract",
+      "sneak"
+    ],
     "collocation": "hook up (以钩钩住)；hook on (挽住手臂 / 迷上)",
     "examLevel": "cet4+cet6",
     "freq": 3791,
@@ -67895,7 +72466,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "kub-（弯曲双腿关节弹跳蹦起）同源拟音构词 -> 单足立地依靠小腿脚踝肌肉瞬间收缩弹力向前做短促轻快的连续跳跃跳动 -> 单脚跳跃，单足蹦跳；轻快跳跃；快速短暂的换乘旅程；短途飞行跳跃。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "skip"
+    ],
     "collocation": "hop on a bus (跳上公交车)；hop on one foot (单脚跳)",
     "examLevel": "cet4+cet6",
     "freq": 5647,
@@ -67913,7 +72486,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟荒原孤狼仰天长啸长嗥时发出的绵长凄厉悲啼声 -> 暴风狂刮怒号呼啸 -> 凄厉长嚎长啸；怒号呼啸；痛哭哀嚎；长嚎哭叫声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roar",
+      "wail",
+      "howling"
+    ],
     "collocation": "wind howls (狂风呼啸)；howl with laughter (放声大笑)",
     "examLevel": "cet4+cet6",
     "freq": 8380,
@@ -67935,7 +72512,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 hugga -> 拥抱，紧紧拥抱搂入怀中。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "embrace",
+      "squeeze",
+      "bosom",
+      "clinch"
+    ],
     "collocation": "give sb. a big hug (给某人一个大拥抱)；hug each other (互相拥抱)",
     "examLevel": "cet4+cet6",
     "freq": 3858
@@ -68018,7 +72600,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声低频闭唇词 -> 或高压变压器变等 -> 哼唱，闭唇轻哼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "buzz",
+      "seethe"
+    ],
     "collocation": "hum a tune (哼唱小曲)；city hums with life (城市充满生机)",
     "examLevel": "cet4+cet6",
     "freq": 6823
@@ -68033,7 +72618,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "whirl（旋转飞舞）拟声派生 -> 扬起手臂像掷铁饼般将沉重物体用尽全身蛮力猛摔狂掷而出，引申为大肆咆哮辱骂 -> 猛投，猛摔；厉声大肆辱骂斥责；猛扑冲向。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "throw",
+      "cast",
+      "thrust",
+      "lunge"
+    ],
     "collocation": "hurl a stone (猛扔石头)；hurl insults at (破口大骂…)",
     "examLevel": "cet4+cet6",
     "freq": 7332,
@@ -68124,8 +72714,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "in（在…内部） + door（房屋大门） -> 室内的，户内的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "outdoor"
+    ],
+    "synonyms": [
+      "interior"
+    ],
     "collocation": "indoor swimming pool (室内游泳池)；indoor activities (室内活动)",
     "examLevel": "cet4+cet6",
     "freq": 6107
@@ -68139,8 +72733,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "indoor（室内） + -s（副词所有格后） -> 在室内，往室内。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "outdoors"
+    ],
+    "synonyms": [
+      "inside"
+    ],
     "collocation": "stay indoors (待在室内)；go indoors (进屋)",
     "examLevel": "cet4+cet6",
     "freq": 8145
@@ -68154,8 +72752,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "in（向内） + -ward（朝向…方向后） -> 向内的，朝向内部的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "outward"
+    ],
+    "synonyms": [
+      "inbound",
+      "private",
+      "internal",
+      "secret"
+    ],
     "collocation": "inward investment (对内投资)；inward remittance (汇入汇款)",
     "examLevel": "cet4+cet6",
     "freq": 11176
@@ -68170,7 +72775,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "16 世纪中叶见于英语，拼写变异自较早动词 yerk（“猛拉、甩动、抽打”），本义为突发而短促的扯拽或肌肉痉挛 -> 猛拉，猝然一扯；抽搐；肌肉抽动。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tug",
+      "buck",
+      "yank",
+      "flick"
+    ],
     "collocation": "jerk open (猛地拉开)；knee-jerk reaction (条件反射)",
     "examLevel": "cet4+cet6",
     "freq": 5703,
@@ -68260,7 +72870,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "古诺尔斯语 kikna（小腿弯曲踢蹬） -> 膝关节发力带动足端向前猛烈弹射蹬击目标，引申指射击枪械后坐力或刺激兴奋快感 -> 踢，踹；后坐力反冲；极大的兴奋快感刺激；踢球动作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "charge",
+      "complain",
+      "rush",
+      "plain"
+    ],
     "collocation": "kick off (中线开球)；kick in (踢开 / 支付)",
     "examLevel": "cet4+cet6",
     "freq": 1815,
@@ -68278,7 +72893,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟手握指节重扣硬木门板发出的清脆重击声 -> 批评家挑刺痛批抨击 -> 敲，打；碰撞猛撞；严厉挑刺批评；敲击声；碰伤受挫。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pink",
+      "criticize",
+      "tap",
+      "bang"
+    ],
     "collocation": "knock on (撞击撞出 / 敲击)；knock at (敲)",
     "examLevel": "cet4",
     "freq": 2087,
@@ -68301,7 +72921,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "knit（紧密编织穿插成团）同源 -> 绳索两端在反复交织受拉后形成无法自然滑脱的结实疙瘩纽结，航海借指航速节 -> （绳索领带打成的）结，绳结；节（航速海里/小时）；打结系紧。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tangle"
+    ],
     "collocation": "tie the knot (喜结连理/结婚)；Chinese knot (中国结)",
     "examLevel": "cet4+cet6",
     "freq": 5079,
@@ -68407,7 +73029,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "long（修长漫长的） + -th（抽象名词后缀） -> 长度，长短距离。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "distance",
+      "duration"
+    ],
     "collocation": "length of time (持续时间 / 时限)；length of service (服务年限)",
     "examLevel": "cet4+cet6",
     "freq": 1855,
@@ -68435,7 +73060,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "even",
+      "point",
+      "degree",
+      "stage"
+    ],
     "collocation": "level of (…的水平 / …的等级)；level with (对…说实话)",
     "examLevel": "cet4+cet6",
     "freq": 338,
@@ -68527,8 +73157,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "line（线条） + -ar（形容词后缀） -> 线性的，直线的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "cubic",
+      "nonlinear"
+    ],
+    "synonyms": [
+      "analogue",
+      "running",
+      "analog",
+      "additive"
+    ],
     "collocation": "linear equation (线性方程)；linear thinking (线性思维)",
     "examLevel": "cet4+cet6",
     "freq": 5802,
@@ -68588,7 +73226,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "leub-（弯折缠绕形成闭合圆环） -> 绳索电缆在两端弯折环绕交错扣合形成的空心圆圈圆环，程序设计借指反复执行的循环代码块 -> 环，圆圈；循环代码段；使成环形；在知情圈内（in the loop）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "curl",
+      "coil",
+      "intertwine",
+      "iteration"
+    ],
     "collocation": "loop control (循环控制)；loop system (环形系统 / 环状管网)",
     "examLevel": "cet4+cet6",
     "freq": 4250,
@@ -68605,8 +73248,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "loose（松散宽松的） + -en（使动词后缀） -> 松开，解开。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "stiffen"
+    ],
+    "synonyms": [
+      "relax",
+      "tease",
+      "undo",
+      "untie"
+    ],
     "collocation": "loosen up (放松肌肉 / 松弛)",
     "examLevel": "cet4+cet6",
     "freq": 6023,
@@ -68626,8 +73276,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "kleu- / hear（声音洪亮刺耳清晰可闻）同源 -> 声带剧烈震动激发出的高分贝强大声压震颤耳膜，引申指服饰颜色搭配刺眼花哨招摇 -> 响亮的，大声高分贝的；刺耳花哨俗气的；大声地，高声喧哗地。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "soft"
+    ],
+    "synonyms": [
+      "flash",
+      "aloud",
+      "cheap",
+      "flashy"
+    ],
     "collocation": "loud and clear (一清二楚)；loud speaker (扩音器 / 扬声器)",
     "examLevel": "cet4",
     "freq": 3094,
@@ -68646,7 +73303,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自 amend（修改改正） -> 修补，修缮缝补（和好）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "doctor",
+      "fix",
+      "restore",
+      "patch"
+    ],
     "collocation": "mend one's fences (修补篱笆 / 争取重新建立好关系)；on the mend (在好转中)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -68665,7 +73327,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自拉丁语 murmur（“低沉的嗡嗡声、潺潺声、低语”），经古法语 murmure 进入英语，以重叠音节模拟连续模糊的低声嘟囔或流水声，医学上指“心脏杂音” -> 小声低语，嘟囔；潺潺声；心脏杂音。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mutter",
+      "grumble",
+      "croak"
+    ],
     "collocation": "murmur softly (轻声低语)；heart murmur (心脏杂音)",
     "examLevel": "cet4+cet6",
     "freq": 6039
@@ -68680,7 +73346,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "14 世纪中古英语拟声词（类似低地德语 mutteren），以低沉闭唇音模拟含糊不清的喃喃自语与小声抱怨 -> 喃喃自语，低声抱怨；咕哝声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "murmur",
+      "grumble",
+      "mumble",
+      "croak"
+    ],
     "collocation": "mutter to oneself (自言自语)；mutter complaints (小声嘀咕抱怨)",
     "examLevel": "cet4+cet6",
     "freq": 4837
@@ -68790,7 +73461,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 nitidus -> 整洁干净的，井井有条的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "straight",
+      "swell",
+      "keen",
+      "orderly"
+    ],
     "collocation": "neat cement (净水泥 / 净水泥浆)",
     "examLevel": "cet4+cet6",
     "freq": 4683,
@@ -68829,7 +73505,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "本义 oche（用锋利小刀在） -> 刻痕，V形凹口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pass",
+      "nick"
+    ],
     "collocation": "top-notch (顶尖的/一流的)；cut a notch (刻一道凹痕)",
     "examLevel": "cet4",
     "freq": 9472
@@ -68858,8 +73537,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "out（在外部） + door（大门） -> 户外的，室外的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "indoor"
+    ],
+    "synonyms": [
+      "outside"
+    ],
     "collocation": "outdoor advertising (户外广告)；outdoor lighting (户外照明 / 户外灯)",
     "examLevel": "cet4+cet6",
     "freq": 3614
@@ -68873,8 +73556,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "out（向外） + -ward（朝向…方向后） -> 向外的，朝外的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inward"
+    ],
+    "synonyms": [
+      "departing",
+      "external",
+      "outer",
+      "outgoing"
+    ],
     "collocation": "outward appearance (外观 / 外表)；outward processing (外发加工)",
     "examLevel": "cet4+cet6",
     "freq": 8599
@@ -68951,7 +73641,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "15 世纪源自古法语 pantoisier（“气喘吁吁、窒息”），多认为其经俗拉丁语溯至希腊语 phantasia（“梦魇压胸导致的喘息”），后引申为“热切渴望” -> 气喘吁吁，大口喘气；热切渴望；喘息声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gasp",
+      "trousers",
+      "puff",
+      "heave"
+    ],
     "collocation": "pant heavily (大口喘气)；pant for breath (喘不过气)",
     "examLevel": "cet4+cet6",
     "freq": 2690,
@@ -68971,7 +73666,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "piece（小片碎布）同源演变 -> 缝补在衣服鞋袜破洞处的小块布料皮革补丁，引申为暂时拼凑的应急修复软件补丁 -> 补丁，小块补片；小块菜地地块；临时修补修复；软件补丁。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spot",
+      "plot",
+      "spell",
+      "bandage"
+    ],
     "collocation": "patch up (修补 / 平息)；patch clamp (膜片箝)",
     "examLevel": "cet4+cet6",
     "freq": 3316,
@@ -68995,7 +73695,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自 patron（保护人） -> 模式，规律机制规律特征。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "form",
+      "figure",
+      "rule",
+      "design"
+    ],
     "collocation": "pattern recognition (模式识别)；pattern design (模型设计 / 图案设计)",
     "examLevel": "cet4+cet6",
     "freq": 1017
@@ -69063,7 +73768,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pix / bitumen（沥青漆黑黏稠物），另指球棒投掷点位高低 -> 划定划线比赛场地，投掷棒球，另指音阶高低频度 -> 球场；沥青；音调高低；投掷倾斜；极力推销兜售（pitch a product）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deliver",
+      "shift",
+      "toss",
+      "gear"
+    ],
     "collocation": "pitch in (投入 / 作出贡献)；pitch on (选中 / 决定)",
     "examLevel": "cet4+cet6",
     "freq": 3157,
@@ -69088,7 +73798,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pull（拔除拽下）同源演变 -> 用食指拇指精准夹住鸡毛羽毛琴弦用力向外拔除拔弹，引申指鼓足勇气面对逆境 -> 拔，拔除拔下；弹拨琴弦；鼓起，振作勇气（pluck up courage）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pull",
+      "roll",
+      "tear",
+      "hook"
+    ],
     "collocation": "pluck up courage (鼓起勇气)；pluck a flower (摘一朵花)",
     "examLevel": "cet4+cet6",
     "freq": 6870,
@@ -69110,7 +73825,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期词根 plumbicare -> 骤降，暴跌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "launch",
+      "absorb",
+      "dump",
+      "steep"
+    ],
     "collocation": "plunge into (投入 / 跳入)；plunge pool (瀑布下的水潭)",
     "examLevel": "cet4+cet6",
     "freq": 4610,
@@ -69128,7 +73848,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 pondus（重物） -> 既指法定衡量重物单位 -> 磅。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "beat",
+      "poke",
+      "hammer",
+      "lumber"
+    ],
     "collocation": "pound of flesh (合乎法律的无礼要求)；pound on (重击 / 猛打)",
     "examLevel": "cet4+cet6",
     "freq": 1306,
@@ -69160,7 +73885,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "draw",
+      "commit",
+      "attract",
+      "tear"
+    ],
     "collocation": "pull out (离开 / 撤离)；pull something on someone (在…方面欺骗某人)",
     "examLevel": "cet4",
     "freq": 471,
@@ -69232,7 +73962,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "force",
+      "drive",
+      "energy",
+      "campaign"
+    ],
     "collocation": "push for (奋力争取)；push up (增加 / 提高)",
     "examLevel": "cet4+cet6",
     "freq": 695,
@@ -69320,7 +74055,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 radius（轮辐/光线/径向射线） -> 从圆心向边缘射出的辐条距离 -> 半径；辐射半径范围。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "spoke"
+    ],
     "collocation": "radius of curvature (曲率半径)；radius of gyration (回转半径)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4+cet6",
@@ -69383,7 +74120,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rostir（铁箅子火烤） -> 将大块肉类或根茎蔬菜直接放置在明火或烤箱炽热炭火上慢火烘烤至外焦里嫩 -> 烤，烘烤；烤熟的；慢火大块烤肉大餐；嘲弄痛斥。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "knock",
+      "joint",
+      "rib",
+      "ridicule"
+    ],
     "collocation": "roast duck (烤鸭 / 烧鸭)；roast beef (烤牛肉)",
     "examLevel": "cet4+cet6",
     "freq": 7679,
@@ -69401,7 +74143,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rot- / rota（轮子转动） -> 圆柱形或球形物体绕自身轴心在平面上连续翻滚旋转推进，引申指成卷书卷人员名册 -> 翻滚，滚动；卷成卷状；卷轴；名单名册；隆隆声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "range",
+      "wave",
+      "bowl",
+      "wheel"
+    ],
     "collocation": "roll out (铺开 / 滚出)；roll in (蜂拥而来 / 有大量的)",
     "examLevel": "cet4+cet6",
     "freq": 1249,
@@ -69464,8 +74211,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "词根 rotundus（车轮状的） -> 环形轮转循环 -> 圆的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "square"
+    ],
+    "synonyms": [
+      "attack",
+      "beat",
+      "circle",
+      "cycle"
+    ],
     "collocation": "year-round (全年的)；round the clock (昼夜不停地)",
     "isUnexpected": true,
     "examLevel": "cet4",
@@ -69484,7 +74238,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reach / rank（直线延展延伸） -> 沿横向直线并排排列整齐的人员队列或坐席座位，另指划船双桨协调拉动，或喧闹争吵 -> 排，行；划船；大声喧闹争吵吵闹争执。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "course",
+      "quarrel",
+      "rowing",
+      "wrangle"
+    ],
     "collocation": "row out (使划得精疲力尽)；row over (从容胜过 / 一路领先)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -69504,7 +74263,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "scrape（刮蹭摩擦）同源拟声演变 -> 两手或抹布紧贴物体表面施加压力来回反复摩擦，引申指涂抹药膏 -> 摩擦，揉搓；涂抹擦上；摩擦动作；难点障碍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wipe",
+      "scratch",
+      "fret",
+      "snag"
+    ],
     "collocation": "rub shoulders with (与…并肩/密切接触)；rub one's eyes (揉眼睛)",
     "examLevel": "cet4+cet6",
     "freq": 2875
@@ -69518,8 +74282,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 rōggva -> 崎岖险峻岩石嶙峋的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "delicate"
+    ],
+    "synonyms": [
+      "tough",
+      "broken",
+      "difficult",
+      "rough"
+    ],
     "collocation": "rugged mountains (崎岖的山脉)；rugged terrain (崎岖地形)",
     "examLevel": "cet4",
     "freq": 6996
@@ -69533,8 +74304,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "拟声演化，模拟水流冲开闸门急速狂涌推进的湍急声势 -> 仓促催促或黄金抢购狂潮 -> 冲，狂奔；急促仓促推进；突发激增狂潮；高峰期（rush hour）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "delay",
+      "linger"
+    ],
+    "synonyms": [
+      "race",
+      "charge",
+      "speed",
+      "kick"
+    ],
     "collocation": "rush into (仓促行动 / 仓促从事)；rush out (冲出 / 突然出现)",
     "examLevel": "cet4+cet6",
     "freq": 1956,
@@ -69553,7 +74332,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 rust（金属表面泛出的红褐色斑层） -> 铁器在潮湿空气中氧化生成的红褐色脆屑，引申指技能因荒废而退化 -> 铁锈；生锈；荒废。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "corrode",
+      "eat",
+      "oxidize",
+      "chromatic"
+    ],
     "collocation": "rust prevention (防锈处理)；rust preventive (防锈剂)",
     "examLevel": "cet4+cet6",
     "freq": 10260,
@@ -69625,7 +74409,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期词根 excurare -> 彻底搜寻，四处掘地三尺严密搜查。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flush",
+      "scrub",
+      "purge"
+    ],
     "collocation": "scour the internet (全网彻底搜寻)；scour a pan (用力刷锅)",
     "examLevel": "cet4",
     "freq": 9501,
@@ -69643,7 +74431,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "shrub / scrape（用硬刷刮擦）同源 -> 握住毛刷沾水沾肥皂用尽臂力在物体表面反复强力来回刷洗污垢，引申指项目取消废止 -> 用力擦洗，刷洗；取消作废废止。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cancel",
+      "scratch",
+      "scour",
+      "bush"
+    ],
     "collocation": "scrub the floor (刷洗地板)；scrub up (洗手消毒)",
     "examLevel": "cet4+cet6",
     "freq": 7546,
@@ -69665,7 +74458,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sed- / sit（坐下占有/封土安置） -> 铁掌出击一把稳准狠死死捉住捕获战机，机械借指发动机轴承严重磨损卡死抱死 -> 抓住，一把捉住；没收查扣；卡死抱死；侵袭击中。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "assume",
+      "strike",
+      "grab",
+      "appropriate"
+    ],
     "collocation": "seize on (抓住 / 占有)；seize up (失灵 / 中止)",
     "examLevel": "cet4+cet6",
     "freq": 3230,
@@ -69753,7 +74551,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "shock（受震动颤抖）同源派生 -> 双手握住物体前后剧烈摇晃摆动，引申指身躯因严寒恐惧发抖战栗，或摆脱纠缠 -> 摇动，摇晃抖动；颤抖发抖战栗；抖落摆脱；握手（shake hands）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rock",
+      "stir",
+      "stimulate",
+      "tremble"
+    ],
     "collocation": "shake hands (握手)；shake one's head (摇头)",
     "examLevel": "cet4+cet6",
     "freq": 942,
@@ -69858,7 +74661,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sheer / sheen（光亮透彻透明）同源 -> 表面光滑向四周强烈反射折射出夺目光辉，引申指在某一学术行业领域才华出类拔萃 -> 闪耀，照耀发光；使锃亮抛光；才华卓越出众。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reflect",
+      "strike",
+      "smooth",
+      "beam"
+    ],
     "collocation": "sun shines (太阳照耀)；shine shoes (擦亮皮鞋)",
     "examLevel": "cet4",
     "freq": 3385,
@@ -69890,7 +74698,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "stuff",
+      "squeeze",
+      "thrust",
+      "jostle"
+    ],
     "collocation": "push and shove (推推搡搡)；shove aside (推到一边)",
     "examLevel": "cet4+cet6",
     "freq": 4384,
@@ -69911,7 +74724,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 screade（从整块布料或纸张上撕下的细条） -> 把文件或织物撕碎切成细长条状 -> 碎片，细条；撕碎，切碎。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tag",
+      "rag",
+      "tatter",
+      "whit"
+    ],
     "collocation": "shred documents (粉碎文件)；shred of evidence (一丝证据)",
     "examLevel": "cet4+cet6",
     "freq": 8713,
@@ -69949,8 +74767,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "shoot（把木栓门闩推入插销槽锁死）演化 -> 将敞开的门窗扇叶紧密闭合压紧插销，引申指商店停业倒闭或勒令闭嘴 -> 关闭，合上关紧；关门歇业停业；闭嘴不语（shut up）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "open"
+    ],
+    "synonyms": [
+      "close",
+      "exclude",
+      "closed",
+      "tight"
+    ],
     "collocation": "shut the door (关门)；shut down (关闭/停业)",
     "examLevel": "cet4+cet6",
     "freq": 1541,
@@ -69969,7 +74794,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "side（侧面） + -ways（副词方向状态） -> 向侧面地，朝旁边横着地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "obliquely",
+      "sidelong",
+      "oblique"
+    ],
     "collocation": "move sideways (横向移动)；glance sideways (斜眼看)",
     "examLevel": "cet4+cet6",
     "freq": 7384
@@ -69999,7 +74828,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 silere -> 寂静无声万籁俱寂的（隐形杀手高血压）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "still",
+      "dumb",
+      "mute",
+      "unspoken"
+    ],
     "collocation": "silent night (寂静的夜)；silent majority (沉默的大多数)",
     "examLevel": "cet4+cet6",
     "freq": 2160,
@@ -70078,7 +74912,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spring（轻跳弹起）同源变体 -> 双足轻盈离地连续向前小跳跃蹦跳前进，引申指阅读中跳过不重要章节，或无故旷课逃班 -> 蹦蹦跳跳前进；跳过，略过；无故旷课逃班；轻快小跳。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hop",
+      "skim",
+      "cut",
+      "jump"
+    ],
     "collocation": "skip breakfast (不吃早饭)；skip class (逃课)",
     "examLevel": "cet4+cet6",
     "freq": 4519,
@@ -70102,7 +74941,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "slip / sled（雪橇滑行）同源 -> 物体底面贴着光滑倾斜表面毫无阻力平顺向下滑落位移，引申指局势不可遏制下滑恶化 -> 滑动，滑落；悄悄溜走；滑道滑梯；幻灯片；恶化下跌。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slip",
+      "coast",
+      "glide",
+      "swoop"
+    ],
     "collocation": "slide down (滑下 / 往下滑)；slide into (不知不觉陷入 / 不知不觉地沾染上)",
     "examLevel": "cet4+cet6",
     "freq": 2174,
@@ -70123,7 +74967,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中古荷兰语 slim -> 苗条修长纤细优美的极其微弱渺茫少之又少的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reduce",
+      "thin",
+      "slight",
+      "slender"
+    ],
     "collocation": "slim chance (微乎其微的机会)；slim figure (苗条身材)",
     "examLevel": "cet4+cet6",
     "freq": 5312,
@@ -70144,7 +74993,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sleep / slide（滑移失控失足）同源 -> 双足底面与潮湿地面摩擦力丧失导致重心不稳身体向后滑倒跌倒，引申指便签纸条或疏忽犯错 -> 滑倒；悄悄溜走；纸条便签；疏漏差错（slip-up）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "case",
+      "trip",
+      "mistake",
+      "shift"
+    ],
     "collocation": "slip on ice (在冰上滑倒)；slip of paper (小纸条)",
     "examLevel": "cet4+cet6",
     "freq": 1786,
@@ -70429,7 +75283,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟坚硬脆性物体在极限弯折下发出啪的一声清脆折断脆响 -> 相机快门咔嚓抓拍或情绪崩溃失控 -> 啪地折断；咔嚓拍下；突然崩溃失控咆哮；迅速敏捷的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "shoot",
+      "shot",
+      "grab"
+    ],
     "collocation": "snap a photo (抓拍照片)；snap in half (啪地折成两半)",
     "examLevel": "cet4+cet6",
     "freq": 2597,
@@ -70452,7 +75311,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "snack / snap（迅疾咬住夺取）同源 -> 趁对方猝不及防之际迅疾伸出利爪双手从对方怀中一把生硬强行夺走掠夺 -> 夺得，夺走抢走；抓紧紧抓时间；强行抢夺一把抢过。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "grab",
+      "snap",
+      "kidnap"
+    ],
     "collocation": "snatch away (抢走)；snatch a victory (险胜/夺取胜利)",
     "examLevel": "cet4+cet6",
     "freq": 6071
@@ -70467,7 +75331,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "14 世纪中古英语拟声词，模拟通过鼻腔短促吸气以辨别气味时的轻响，后引申为“嗅出、察觉”及轻蔑地嗤之以鼻 -> 抽动鼻子嗅，深吸气闻；嗅出；吸鼻声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "whiff",
+      "snuff"
+    ],
     "collocation": "sniff at (嗅/对…嗤之以鼻)；sniff the air (闻空气中的气味)",
     "examLevel": "cet4+cet6",
     "freq": 5870,
@@ -70505,7 +75372,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自中古英语 sobben（12 世纪末），兼具拟声特征（可能关联古英语 seofian“哀叹”），模拟哭泣时因抽气断续而发出的短促抽噎声 -> 抽泣，啜泣，抽噎。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prick",
+      "shit",
+      "bastard",
+      "asshole"
+    ],
     "collocation": "sob uncontrollably (失声痛哭)；sob out a story (哭着讲述经过)",
     "examLevel": "cet4+cet6",
     "freq": 7230
@@ -70530,7 +75402,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "gentle",
+      "delicate",
+      "mild",
+      "diffuse"
+    ],
     "collocation": "soft voice (轻柔的声音)；soft drink (软饮料)",
     "examLevel": "cet4+cet6",
     "freq": 1374,
@@ -70673,7 +75550,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "some（一部分微量） + what（什么东西） -> 稍微，有点儿。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pretty",
+      "slightly",
+      "fairly",
+      "moderately"
+    ],
     "collocation": "somewhat disappointed (有点失望)；improve somewhat (略有改善)",
     "examLevel": "cet4+cet6",
     "freq": 1897
@@ -70688,7 +75570,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "some（某个尚未精确） + where（地点场所） -> 在某处，去某个地方。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "someplace"
+    ],
     "collocation": "somewhere nearby (附近某处)；somewhere around 50 (大约50左右)",
     "examLevel": "cet4",
     "freq": 1588,
@@ -70703,7 +75587,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "词义聚合了不同源流：① 拉丁语 sonus（声音） -> 引起耳膜振动的声波 -> 声音；② 古英语 gesund（健康/无损伤） -> 肢体完好无损、无病无痛 -> 健全完好的；③ 思想论证结构坚固完整、无破绽缺陷 -> 合理明智的；④ 睡眠踏实沉稳不被打扰 -> 酣睡的。",
-    "antonyms": [],
+    "antonyms": [
+      "silence",
+      "unsound"
+    ],
     "synonyms": [
       {
         "sense": "完美/完好",
@@ -70737,8 +75624,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "suh-ro-（因发酵酸化带有酸败刺鼻气味） -> 牛奶受乳酸菌过度酸化发酵变质凝结变酸难以下咽，引申指人际关系恶化生疏敌意 -> 酸的，酸味的；恶化变质的；使变酸变质；使人际关系恶化生嫌。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "sweeten",
+      "sweet"
+    ],
+    "synonyms": [
+      "work",
+      "dark",
+      "false",
+      "sullen"
+    ],
     "collocation": "sour cream (酸奶油)；sour gas (含硫气 / 酸气)",
     "examLevel": "cet4+cet6",
     "freq": 5281,
@@ -70790,7 +75685,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "spin（纺纱拉伸测量）同源 -> 伸开五指从大拇指尖到小指尖张开的手掌间距，引申指桥梁两端桥墩间距或时间跨度 -> 跨度，跨距；持续时间跨度长度；横跨，跨及。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cross",
+      "bridge",
+      "sweep",
+      "brace"
+    ],
     "collocation": "span length (跨度距离 / 杆间距离)；life span (寿命 / 使用期限)",
     "examLevel": "cet4+cet6",
     "freq": 5718,
@@ -70810,7 +75710,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 sparian（节俭留存、舍不得用掉） -> 刻意省下来留作后备或多余出来的 -> 备用的，多余的；抽出，饶恕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "save",
+      "extra",
+      "bare",
+      "plain"
+    ],
     "collocation": "spare oneself (偷懒)；spare time (消遣时间)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -70832,7 +75737,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 sphaira -> 球体，球状三维几何体。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "area",
+      "field",
+      "sector",
+      "arena"
+    ],
     "collocation": "sphere of influence (势力范围)；public sphere (公共领域)",
     "examLevel": "cet4+cet6",
     "freq": 4533,
@@ -70850,7 +75760,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "split（分离分裂）同源派生 -> 液体或颗粒在剧烈晃动下越出容器边沿倾泻洒落地面 -> 溢出，溅出；溢出物；泄密走漏（spill the beans）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "release",
+      "shed",
+      "tumble",
+      "talk"
+    ],
     "collocation": "spill out (溢出 / 溅出)；spill into (涌进)",
     "examLevel": "cet4+cet6",
     "freq": 3671,
@@ -70871,7 +75786,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "span（拉伸纺线）同源 -> 手工纺车飞速绕轴心旋转将羊毛纤维搓捻成纺线，引申指陀螺旋转或舆论公关粉饰包装 -> 旋转；纺纱；旋转眩晕；公关曲解包装（spin control）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "twist",
+      "reel",
+      "whirl",
+      "twirl"
+    ],
     "collocation": "spin out (消磨 / 拖延时间)；spin in (上床 / 睡午觉)",
     "examLevel": "cet4+cet6",
     "freq": 2644,
@@ -70896,7 +75816,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自古英语 spittan（日耳曼语族拟声词根，与 spew 同源，模仿向外喷吐气息与唾液的爆破音） -> 吐痰，吐出；唾液。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tongue",
+      "sprinkle",
+      "spew",
+      "saliva"
+    ],
     "collocation": "no spitting (禁止吐痰)；spit out (吐出)",
     "examLevel": "cet4+cet6",
     "freq": 4932,
@@ -70917,7 +75842,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 spretta -> 全速短跑冲刺，拼尽全力猛冲狂奔。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dash"
+    ],
     "collocation": "final sprint (最后冲刺)；100-meter sprint (百米冲刺)",
     "examLevel": "cet4",
     "freq": 8582,
@@ -70935,7 +75862,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stakkr（在原野中规整堆起的高耸干草垛） -> 将大批方木书本或货物一件件垂直向上整齐叠放形成的高耸垛子，引申指图书馆书库排架 -> 堆，垛；高耸烟囱；图书书库；堆积，堆叠整齐叠加。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deal",
+      "sight",
+      "mass",
+      "plenty"
+    ],
     "collocation": "stack up (堆积 / 累计)；stack up against (争胜负 / 较量)",
     "examLevel": "cet4+cet6",
     "freq": 4466,
@@ -70956,7 +75888,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 stepe（抬脚向前跨出一步） -> 行走的步伐、楼梯的台阶或推进事情的阶段 -> 脚步，台阶；步骤；迈步。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "measure",
+      "abuse",
+      "tone",
+      "pace"
+    ],
     "collocation": "take steps to (采取措施…)；step by step (一步一步地)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "isUnexpected": true,
@@ -71020,8 +75957,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【79. strict / strain / string 拉紧/紧缚】",
     "analysis_type": "构词",
     "analysis": "词根 stretch（拉伸） -> 之古老过去分词形态 -> 笔直的，平直不弯曲的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "crooked",
+      "curly"
+    ],
+    "synonyms": [
+      "directly",
+      "direct",
+      "flat",
+      "square"
+    ],
     "collocation": "go straight ahead (直走)；straight answer (直截了当的回答)",
     "root": "strict / strain / string 拉紧/紧缚",
     "examLevel": "cet4+cet6",
@@ -71042,7 +75987,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "extravagari（游荡漫步于规定疆界之外） -> 家禽牲畜或无知幼儿走失脱离大队漫无目的四处游荡，引申指思想偏离主线 -> 走失，走散迷路；偏离正轨，离题；流浪走失的（stray animal）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "range",
+      "roll",
+      "cast",
+      "wander"
+    ],
     "collocation": "stray dog (流浪狗)；stray from the topic (偏离主题)",
     "examLevel": "cet4+cet6",
     "freq": 9258,
@@ -71063,7 +76013,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 stridan（双腿大幅度张开跨步向前） -> 昂首大步流星行进，引申指事业取得长足飞跃 -> 大步走；大步；长足进步。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "step",
+      "pace",
+      "footstep",
+      "tread"
+    ],
     "collocation": "make great strides (取得长足进步)；take in one's stride (从容应对)",
     "examLevel": "cet4+cet6",
     "freq": 6056,
@@ -71146,7 +76101,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "strike（手臂挥舞向下重击）同源派生名词 -> 突然遭遇脑部血管破裂或血栓堵塞引发的致命中风脑卒中，另指毛笔画出的一笔或轻抚 -> 中风，脑卒中；重拳一击；笔画；击球动作；抚摸轻抚抚慰。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "throw",
+      "shot",
+      "accident",
+      "slash"
+    ],
     "collocation": "stroke unit (卒中单元 / 中风单元)；stroke play (比杆赛 / 划桨法)",
     "examLevel": "cet4+cet6",
     "freq": 3108,
@@ -71165,7 +76125,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺斯语 stumra -> 绊倒，失足绊跌踉跄摔倒。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hit",
+      "trip",
+      "stagger",
+      "lurch"
+    ],
     "collocation": "stumble upon (偶然发现)；stumble and fall (绊倒)",
     "examLevel": "cet4+cet6",
     "freq": 4001
@@ -71180,7 +76145,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sug-（通过口腔面颊收缩负压吸吮汁液）同源拟音构词 -> 婴儿利用口腔收缩形成的负压将母乳或饮料经由细管强力抽取吸入咽喉，引申为抽干榨尽 -> 吸，吸吮吮吸；将…卷入吞噬；吸尽抽干榨取；差劲糟糕（口语）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "draw",
+      "blow",
+      "nurse",
+      "absorb"
+    ],
     "collocation": "suck out (吸出 / 抽出)；suck in (吸收 / 使卷入)",
     "examLevel": "cet4+cet6",
     "freq": 3618,
@@ -71199,7 +76169,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "swoop / swoop（猛禽俯冲扑掠）同源 -> 挥动扫帚大面积贴地平掠将尘土落叶一扫而空，引申指飓风巨浪狂澜席卷平原 -> 扫，打扫；席卷席卷横扫；大获全胜；清扫动作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cross",
+      "drag",
+      "swing",
+      "slam"
+    ],
     "collocation": "sweep up (大扫除 / 收拾干净)；sweep out (清除 / 扫除)",
     "examLevel": "cet4+cet6",
     "freq": 2639,
@@ -71223,7 +76198,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词根 *der-（撕裂剥皮） -> 两手紧抓织物纸张向相反方向用力拉拽导致纤维生硬断裂破损 -> 撕开，扯破；撕裂撕碎；破洞，裂口撕裂伤；眼泪泪水（tear）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pull",
+      "shoot",
+      "charge",
+      "snap"
+    ],
     "collocation": "burst into tears (突然大哭)；tear apart (撕碎/拆散)",
     "examLevel": "cet4+cet6",
     "freq": 1905
@@ -71238,7 +76218,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tai-（吸吮大地温热阳气使冰块消融） -> 严冬过后初春大地气温回升至零度以上、封冻的江河积雪自然化解软化成流水春潮 -> 解冻，融化；融雪天气解冻期；消除敌意使关系缓和缓冻。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "melt",
+      "dissolve",
+      "warming",
+      "melting"
+    ],
     "collocation": "spring thaw (春融)；relations thaw (关系解冻缓和)",
     "examLevel": "cet4",
     "freq": 10385
@@ -71268,7 +76253,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "there（针对那个无可） + for（出于…目的归） -> 因此，所以。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "thus",
+      "hence",
+      "consequently",
+      "thence"
+    ],
     "collocation": "therefore conclude (因此得出结论)；and therefore (因而，因此)",
     "examLevel": "cet4+cet6",
     "freq": 1161
@@ -71293,7 +76283,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "midst",
+      "dense",
+      "compact",
+      "deep"
+    ],
     "collocation": "thick fog (浓雾)；through thick and thin (同甘共苦)",
     "examLevel": "cet4+cet6",
     "freq": 1721,
@@ -71324,7 +76319,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "reduce",
+      "lean",
+      "slight",
+      "fragile"
+    ],
     "collocation": "thin air (稀薄空气)；thin slice (薄片)",
     "root": "ten / tain / tin 握/持/容纳/保持",
     "examLevel": "cet4",
@@ -71345,7 +76345,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "twist（身体旋转扭腰发力）演化 -> 借助手臂与腰腹旋转爆发力将沉重物体向远处猛力抛出 -> 投掷，抛扔；使陷入混乱困境；举办（宴会）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "project",
+      "drop",
+      "cast"
+    ],
     "collocation": "throw away (扔掉)；throw a party (举办派对)",
     "examLevel": "cet4",
     "freq": 677,
@@ -71364,7 +76369,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tight（牢固紧密的） + -en（使动词后缀：） -> 使变紧，系紧。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reduce",
+      "constrain",
+      "fasten",
+      "stiffen"
+    ],
     "collocation": "tighten security (加强安保)；tighten one's belt (勒紧裤腰带/节衣缩食)",
     "examLevel": "cet4+cet6",
     "freq": 4536,
@@ -71385,7 +76395,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tip（尖端微小末端） + toe（脚趾） -> 踮着脚尖走，蹑手蹑脚悄悄走。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tip"
+    ],
     "collocation": "on tiptoe (踮着脚尖)；tiptoe out of the room (蹑手蹑脚走出房间)",
     "examLevel": "cet4",
     "freq": 13538
@@ -71471,7 +76483,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "拟声词，模拟两手托住轻薄物体轻松将其向半空随意抛甩翻动 -> 顺手向上将硬币或球体随意抛扔，引申指夜不能寐在卧榻上辗转反侧反复翻身 -> 抛，扔；掷硬币决定；辗转反侧翻来覆去；剧烈颠簸摇晃抛掷。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pitch",
+      "flip",
+      "discard",
+      "fling"
+    ],
     "collocation": "toss a coin (抛硬币)；toss and turn (辗转反侧)",
     "examLevel": "cet4+cet6",
     "freq": 2396
@@ -71556,7 +76573,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "track / trip（用脚掌重重踏地）同源 -> 双足底面结结实实踩踏在松软泥土或梯级上，引申指行事极其谨慎如履薄冰 -> 踩，踏；踩出小路；如履薄冰小心行事；鞋底花纹。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "step",
+      "pace",
+      "stride",
+      "trample"
+    ],
     "collocation": "tread carefully (小心翼翼地走/谨慎行事)；tire tread (轮胎花纹)",
     "examLevel": "cet4+cet6",
     "freq": 8263,
@@ -71577,7 +76599,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tramp / trip（轻快小步行走） -> 步履轻快地短途外出游历探亲，另指足尖不慎触碰到凸起障碍物而绊倒失去平衡 -> 旅行，出行；绊倒，绊倒失足；绊倒绊跤。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "travel",
+      "slip",
+      "trigger",
+      "stumble"
+    ],
     "collocation": "business trip (出差)；round trip (往返旅程)",
     "isUnexpected": true,
     "examLevel": "cet4",
@@ -71599,7 +76626,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tow / tie（牵引拖拽拉动）同源强力形式 -> 弓起身子咬紧牙关双手牢牢抓住粗大缆绳使劲全力猛拽拉动，航运指大马力拖船 -> 用力拉，猛拽；拖船；猛拉猛拽牵引动作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drive",
+      "push",
+      "labor",
+      "tower"
+    ],
     "collocation": "tug of war (拔河)；tug at one's sleeve (用力拉某人的袖子)",
     "examLevel": "cet4+cet6",
     "freq": 6210
@@ -71614,7 +76646,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "two（二合一搓捻）同源派生 -> 将两股甚至多股麻线棉纱交错反向扭转绞合在一起，引申指情节急转直下峰回路转 -> 搓，捻；拧；扭转；转折；曲折情节反转（plot twist）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pull",
+      "construction",
+      "device",
+      "bend"
+    ],
     "collocation": "twist off (扭断 / 拧开)；twist drill (麻花钻 / 螺旋钻)",
     "examLevel": "cet4+cet6",
     "freq": 3759,
@@ -71686,8 +76723,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "un-（反向逆向拆解） + tie（系紧打结捆绑） -> 解开，解散松开。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "tie"
+    ],
+    "synonyms": [
+      "loosen",
+      "undo"
+    ],
     "collocation": "untie a knot (解开绳结)；untie one's shoelaces (解开鞋带)",
     "examLevel": "cet4+cet6",
     "freq": 14160,
@@ -71704,8 +76746,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "un-（解开） + wind（缠绕） -> 解开缠绕紧绷的线团或神经 -> 放松。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "wind"
+    ],
+    "synonyms": [
+      "relax",
+      "disentangle",
+      "unroll"
+    ],
     "collocation": "unwind after work (下班后放松)；unwind a rope (解开绳子)",
     "examLevel": "cet4",
     "freq": 13945,
@@ -71722,8 +76770,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "up（向上） + -ward（朝向…特定空） -> 向上的，朝上的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "downward"
+    ],
+    "synonyms": [
+      "ascending"
+    ],
     "collocation": "upward pressure (上压力 / 向上压力)；upward tendency (上涨的趋势 / 看涨)",
     "examLevel": "cet4+cet6",
     "freq": 6144
@@ -71738,7 +76790,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "upward（朝上） + -s（副词所有格强） -> 向上地，朝向上方往高处地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "upwardly"
+    ],
     "collocation": "move upwards (向上移动)；from 100 upwards (一百以上)",
     "examLevel": "cet4+cet6",
     "freq": 10989
@@ -71753,7 +76807,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 vocuus（空的） -> 内部空无一物缺乏法律效力 -> 无效的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "avoid",
+      "empty",
+      "vacuum",
+      "evacuate"
+    ],
     "collocation": "null and void (无效)；fill a void (填补空缺)",
     "root": "vac / van 空/虚无",
     "examLevel": "cet4+cet6",
@@ -71772,7 +76831,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁词根 volvere / volumen -> 体积，容积容量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mass",
+      "intensity",
+      "bulk",
+      "book"
+    ],
     "collocation": "volume fraction (体积分率 / 体积分数)；volume ratio (体积比)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -71801,7 +76865,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "strong",
+      "quick",
+      "ardent",
+      "close"
+    ],
     "collocation": "warm welcome (热烈欢迎)；warm up (热身/变暖)",
     "examLevel": "cet4",
     "freq": 1356,
@@ -72012,7 +77081,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wide（宽阔广袤大范） + spread（扩散） -> 广泛分布的，遍布大江南北大范围普遍存在的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "general",
+      "distributed"
+    ],
     "collocation": "widespread concern (广泛关注)；widespread support (广泛支持)",
     "examLevel": "cet4+cet6",
     "freq": 3282
@@ -72027,7 +77099,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wild（狂野未驯服的） + deer（野兽） + -ness（名词后缀） -> 荒野，荒原。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wild"
+    ],
     "collocation": "in the wilderness (在荒野中)；protect the wilderness (保护荒野)",
     "examLevel": "cet4",
     "freq": 3718,
@@ -72045,7 +77119,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wing / wave（振翅快速扇动）同源 -> 单侧眼睑眼皮向下一闭一睁眨动眼皮，在社交中作为暗中使眼色交流默契暗号 -> 眨眼，使眼色；使眼色暗示；眨眼动作；小睡片刻（forty winks）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flash",
+      "instant",
+      "blink",
+      "twinkle"
+    ],
     "collocation": "give a wink (眨眼示意)；not sleep a wink (一夜未合眼)",
     "examLevel": "cet4+cet6",
     "freq": 7901
@@ -72060,7 +77139,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "wip-（在表面来回挥动布条扫除） -> 拿抹布毛巾紧贴水渍油污桌面由近及远平推将污渍一擦而净，引申指彻底清零抹去债务纪录 -> 擦，揩，擦拭擦净；消除抹去；湿纸巾，一次性消毒湿巾；擦拭动作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rub"
+    ],
     "collocation": "wipe away tears (擦干眼泪)；wipe out (彻底消灭)",
     "examLevel": "cet4+cet6",
     "freq": 2711,
@@ -72083,7 +77164,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ring / wrench（旋转扭曲绞榨）同源 -> 双手向相反方向全力扭转湿透织物将浸润其中的水滴残液强力榨出挤出 -> 拧干，绞干；扭绞；榨取逼出；使痛心（wring one's heart）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "squeeze",
+      "rack",
+      "distort",
+      "wrench"
+    ],
     "collocation": "wring out clothes (拧干衣服)；wring one's hands (焦虑地绞着双手)",
     "examLevel": "cet4+cet6",
     "freq": 10500
@@ -72098,7 +77184,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古英语 geonian（困倦时大幅度张开嘴巴深吸气） -> 感到疲倦或无聊时不自觉地张嘴打呵欠 -> 打哈欠；裂开大口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gape",
+      "yawning"
+    ],
     "collocation": "stifle a yawn (忍住哈欠)；wide yawn (张大嘴打哈欠)",
     "examLevel": "cet4+cet6",
     "freq": 10649,
@@ -72116,7 +77205,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "拟声",
     "analysis": "源自古英语 giellan / gellan（“大叫、嚎叫、发出尖声”），属日耳曼语发声拟声动词（与 yowl 同源） -> 大叫，吼叫；呐喊喝彩；叫喊声。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scream",
+      "outcry",
+      "call",
+      "cry"
+    ],
     "collocation": "yell at (对…大吼)；yell for help (大声呼救)",
     "examLevel": "cet4+cet6",
     "freq": 2628
@@ -72203,7 +77297,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ab-（偏离正轨/不当） + use（使用利用） -> 滥用法律授予的公权力侵害公民合法权益，引申指肉体虐待儿童家庭暴力或恶语辱骂 -> 滥用；虐待伤害；恶毒辱骂痛骂；滥用行为弊端。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "step",
+      "insult",
+      "shout",
+      "misuse"
+    ],
     "collocation": "abuse of power (滥用权力)；drug abuse (药物滥用 / 毒品滥用)",
     "examLevel": "cet4+cet6",
     "freq": 1540,
@@ -72391,7 +77490,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ac-（去） + custom（风俗习惯） + -ed（形容词后缀） -> 习惯于…的，适应了特定生活方式的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "customary",
+      "habitual",
+      "usual"
+    ],
     "collocation": "become accustomed to (习惯于 / 对…变得习以为常)；get accustomed to (变得习惯于 / 习惯于)",
     "examLevel": "cet4+cet6",
     "freq": 8524
@@ -72561,8 +77664,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "act-（行动） + -ion（名词后缀） -> 行动，具体大动作行为举措。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inaction"
+    ],
+    "synonyms": [
+      "process",
+      "activity",
+      "accomplish",
+      "sue"
+    ],
     "collocation": "action on (对…的作用)；action plan (行动计划 / 行动方案)",
     "examLevel": "cet4+cet6",
     "freq": 502,
@@ -72632,8 +77742,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "active（活跃的） + -ity（名词后缀） -> 活动。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inactivity"
+    ],
+    "synonyms": [
+      "action"
+    ],
     "collocation": "activity level (活动级 / 活动程度)；economic activity (经济活动)",
     "examLevel": "cet4+cet6",
     "freq": 537,
@@ -72871,8 +77985,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【13. gen / gener / gent 出生/产生/种类/高贵】",
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + ult（生长） -> 成年人，成人在法律上具有完全民事行为能力者。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "juvenile"
+    ],
+    "synonyms": [
+      "pornographic",
+      "grown",
+      "mature",
+      "sexy"
+    ],
     "collocation": "adult education (成人教育)；adult population (成年人口)",
     "root": "gen / gener / gent 出生/产生/种类/高贵",
     "examLevel": "cet4",
@@ -73055,7 +78176,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（去） + vent-（到来） + -ure（名词后缀） -> 冒险，惊险刺激的未知探索旅程。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "chance",
+      "risk",
+      "stake",
+      "venture"
+    ],
     "collocation": "adventure film (惊险片)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -73137,7 +78263,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "for- / forth（向前/推进实施） -> 经济财力或时间精力充裕足以支撑推进某项支出计划而不致破产匮乏 -> 买得起，担负得起（负担得起）；提供，给予创造（条件/机会）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "yield"
+    ],
     "collocation": "can afford (买得起 / 有能力负担)",
     "examLevel": "cet4+cet6",
     "freq": 1846,
@@ -73158,7 +78286,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "affray（受惊吓引发骚乱）的过去分词作形容词 -> 神经遭受突发剧烈惊吓导致心跳加速瑟瑟发抖，礼貌客套语引申为遗憾抱歉 -> 害怕的，恐惧畏惧的；恐怕，遗憾抱歉地（I'm afraid）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fearful",
+      "numb",
+      "concerned",
+      "scared"
+    ],
     "collocation": "be afraid of (害怕…)；I'm afraid that (恐怕…)",
     "examLevel": "cet4",
     "freq": 1400,
@@ -73283,8 +78416,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "a-（处于特定生命） + live（活着） -> 活着的，在世的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "dead"
+    ],
+    "synonyms": [
+      "active",
+      "awake",
+      "alert",
+      "animated"
+    ],
     "collocation": "alive with (充满着 / 洋溢着)；alive and well (盛行的 / 依然存在的)",
     "examLevel": "cet4+cet6",
     "freq": 1532,
@@ -73373,7 +78513,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "all（完全） + one（单一） -> 单独的一人的，孤身一人的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "unique",
+      "lonely",
+      "exclusively",
+      "solely"
+    ],
     "collocation": "alone with (与…一起)；let alone (更不必说 / 听任)",
     "examLevel": "cet4",
     "freq": 1097,
@@ -73411,7 +78556,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "along（顺着） + side（侧翼侧面） -> 在…旁边，沿着…的侧面紧靠着。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "aboard"
+    ],
     "collocation": "work alongside (与…并肩工作)；park alongside the curb (靠路边停车)",
     "examLevel": "cet4+cet6",
     "freq": 4203
@@ -73511,7 +78658,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（ex- 脱离） + mend（瑕疵缺陷） -> 修改，修订（合同/法律）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "improve",
+      "repair",
+      "remedy",
+      "rectify"
+    ],
     "collocation": "amend the law (修订法律)；make amends (做出赔偿)",
     "examLevel": "cet4+cet6",
     "freq": 7371,
@@ -73554,7 +78706,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（朝向） + mount（山峰） -> 数量，总额。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "measure",
+      "total",
+      "sum",
+      "quantity"
+    ],
     "collocation": "amount of information (信息量)；amount of work (工作量)",
     "examLevel": "cet4",
     "freq": 782,
@@ -73622,8 +78779,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【21.2 log / logy / loqu 说话/理性/学科】",
     "analysis_type": "构词",
     "analysis": "ana-（依照） + log-（理性） + -y（名词后缀） -> 类比，比拟。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "contrast"
+    ],
+    "synonyms": [
+      "comparison",
+      "parallel",
+      "similarity"
+    ],
     "collocation": "draw an analogy (做类比)；by analogy (以此类推)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -73642,8 +78805,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "ana-（向上） + lyze（松绑） -> 分析，分解。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "synthesize"
+    ],
+    "synonyms": [
+      "study",
+      "examine",
+      "analyse",
+      "dissect"
+    ],
     "collocation": "analyze data (分析数据)；analyze the problem (分析问题)",
     "examLevel": "cet4",
     "freq": 2316,
@@ -73665,8 +78835,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "an-（在…之前） + cest- /等 -> 祖先，祖宗先人。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "descendant"
+    ],
+    "synonyms": [
+      "root",
+      "antecedent",
+      "ascendant"
+    ],
     "collocation": "ancestor worship (祖先崇拜 / 祭祖)",
     "examLevel": "cet4+cet6",
     "freq": 4137,
@@ -73684,7 +78860,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 agkyra -> 铁锚，船锚。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "backbone",
+      "ground",
+      "mainstay",
+      "keystone"
+    ],
     "collocation": "anchor rod (锚杆 / 地脚螺栓)；anchor bolt (锚栓 / 地脚螺栓)",
     "examLevel": "cet4+cet6",
     "freq": 4961,
@@ -73797,8 +78978,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【41. temp / tempor 时间/时代/适度】",
     "analysis_type": "构词",
     "analysis": "ann-（年） + -ual（形容词后缀） -> 每年的，年度的一年一次的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "perennial",
+      "biennial"
+    ],
+    "synonyms": [
+      "yearly",
+      "yearbook",
+      "periodic",
+      "periodical"
+    ],
     "collocation": "annual meeting (年会)；annual report (年报 / 年度报告)",
     "root": "temp / tempor 时间/时代/适度",
     "examLevel": "cet4",
@@ -73814,7 +79003,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "an-（无） + onym-（名字） + -ous（形容词后缀） -> 匿名的，不知姓名不公开身份的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "unknown",
+      "unidentified",
+      "unnamed",
+      "nameless"
+    ],
     "collocation": "anonymous call (匿名电话)；remain anonymous (保持匿名)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -73832,8 +79026,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "and-（反对/面对面对抗） + swear（发誓宣告） -> 在公开法庭面对面对质抗辩发誓回应指控，引申为重大难题的终极解答钥匙 -> 回答，答复；解法，答案；作出回应反击（answer back）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "question"
+    ],
+    "synonyms": [
+      "result",
+      "serve",
+      "response",
+      "respond"
+    ],
     "collocation": "answer for (因…而受罚 / 对…负责)；answer the needs of (满足...需要)",
     "examLevel": "cet4",
     "freq": 767,
@@ -73970,7 +79171,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "apply（应用） + -ance（实体名词后缀） -> （尤其指家用）电器 -> 电器，家用器具设备。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "convenience",
+      "gadget",
+      "contraption",
+      "gizmo"
+    ],
     "collocation": "appliance industry (器械工业)；home appliance (家电产品 / 家用电器)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -73988,8 +79194,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【18. ple / plet / plen / pli 满/填补/完成】",
     "analysis_type": "构词",
     "analysis": "apply（应用） + -ic- + -able（能够…的形容） -> 适用的，可应用的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "irrelevant"
+    ],
+    "synonyms": [
+      "relevant",
+      "suitable",
+      "appropriate"
+    ],
     "collocation": "applicable scope (适用范围)；applicable law (适用的法律 / 准据法)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -74028,7 +79240,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ap-（向） + plic-（贴附） + -ation，贴近实际操作 -> 申请。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lotion",
+      "diligence",
+      "coating",
+      "covering"
+    ],
     "collocation": "application for (申请)；application form (申请表 / 申请书)",
     "root": "ple / plet / plen / pli 满/填补/完成",
     "examLevel": "cet4+cet6",
@@ -74047,7 +79264,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ap-（朝向） + ply-（折叠/贴合） -> 将方案紧密贴合到实际中 -> 申请。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "employ",
+      "implement",
+      "enforce"
+    ],
     "collocation": "apply for (申请 / 请求)；apply for a job (求职 / 申请工作)",
     "examLevel": "cet4+cet6",
     "freq": 938,
@@ -74103,7 +79325,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ap-（去） + point（点） + -ment（名词后缀） -> 预约，约会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "date",
+      "assignment",
+      "engagement",
+      "designation"
+    ],
     "collocation": "appointment system (委任制)；appointment book (记事簿 / 预约簿)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -74118,8 +79345,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【17. cid / cis 切/割/杀/断】",
     "analysis_type": "构词",
     "analysis": "ap-（向） + preci-（价值） + -ation，肯定其价值 -> 欣赏。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "depreciation"
+    ],
+    "synonyms": [
+      "hold",
+      "taste",
+      "grasp",
+      "admiration"
+    ],
     "collocation": "express appreciation (表达感谢)；art appreciation (艺术鉴赏)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -74135,7 +79369,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ap-（朝向） + proach（接近） -> 逐步走近问题并寻找途径 -> 方法，途径。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "attack",
+      "access",
+      "advance",
+      "near"
+    ],
     "collocation": "approach with (以…方式处理 / 向…提出建议)；approach channel (进港航道 / 引水渠)",
     "examLevel": "cet4+cet6",
     "freq": 750,
@@ -74152,8 +79391,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【67. liber 自由/释放/称量】",
     "analysis_type": "构词",
     "analysis": "ap-（使…成为） + propri-（自家的专属财） -> 恰当的，合适的适宜得体的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inappropriate"
+    ],
+    "synonyms": [
+      "allow",
+      "capture",
+      "seize",
+      "reserve"
+    ],
     "collocation": "appropriate time (适当时间)；appropriate technology (适当的技术 / 适用技术)",
     "root": "liber 自由/释放/称量",
     "examLevel": "cet4+cet6",
@@ -74171,7 +79417,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【38. solv / solut 解开/松弛/溶解】",
     "analysis_type": "构词",
     "analysis": "approve（证明属实满意） + -al（抽象名词后缀） -> 批准，核准。",
-    "antonyms": [],
+    "antonyms": [
+      "disapproval"
+    ],
     "synonyms": [
       {
         "sense": "准许/认可",
@@ -74279,7 +79527,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ap-（朝向） + proxim-（最靠近的邻居/极近） -> 近似的，大约大概的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "guess",
+      "judge",
+      "estimate",
+      "rough"
+    ],
     "collocation": "approximate solution (近似解)；approximate calculation (近似计算)",
     "examLevel": "cet4+cet6",
     "freq": 11835
@@ -74293,8 +79546,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "arbitr-（仲裁人） + -ary（形容词后缀） -> 专断的，任意的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "objective",
+      "rational"
+    ],
+    "synonyms": [
+      "capricious",
+      "random",
+      "subjective"
+    ],
     "collocation": "arbitrary function (随意函数 / 任意函数)；arbitrary value (任意值)",
     "examLevel": "cet4+cet6",
     "freq": 7545,
@@ -74312,7 +79572,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "archi-（最高首长） + tect-（工匠） -> 建筑师，总体建筑设计师。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "designer"
+    ],
     "collocation": "chief architect (总建筑师/总设计师)；landscape architect (景观设计师)",
     "examLevel": "cet4+cet6",
     "freq": 3365
@@ -74342,7 +79604,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "arg-（洁白发光/照亮显明） -> 在法庭辩论中摆出确凿证据将案情核心逻辑彻底阐释清楚、据理力争驳斥对方谬论 -> 争论，争辩；主张提出论点；论证表明说明（argue that）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "indicate",
+      "debate",
+      "fence",
+      "contend"
+    ],
     "collocation": "argue with (争论 / 和…争吵)；argue about (争论 / 议论某事)",
     "examLevel": "cet4+cet6",
     "freq": 778,
@@ -74362,7 +79629,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "argue（辩论） + -ment（名词后缀） -> 争论，辩论。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "statement",
+      "debate",
+      "controversy"
+    ],
     "collocation": "argument list (变元表)；same argument (同理)",
     "examLevel": "cet4",
     "freq": 1185,
@@ -74379,8 +79651,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "ar-（各节骨骼紧密拼接嵌合） -> 连结肩膀与手腕能完成全方位灵活屈伸抓握活动的人体上肢胳膊，军事借指制式兵刃武器 -> 手臂，胳膊；长袖，扶手；武器，军械兵器；装备武装（arm with）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disarm"
+    ],
+    "synonyms": [
+      "weapon",
+      "branch",
+      "limb",
+      "sleeve"
+    ],
     "collocation": "arm in arm (臂挽臂)；arm of the law (执法人)",
     "examLevel": "cet4",
     "freq": 491,
@@ -74418,7 +79697,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "arm-（武器装备武装） + -y（群体集合名词） -> 配备制式刀剑枪械受过系统严格纪律训练的庞大正规武装地面部队 -> 陆军，野战正规军地面部队；大群，大批军团。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "usa"
+    ],
     "collocation": "army group (集团军群)；army man (军人)",
     "examLevel": "cet4",
     "freq": 1539
@@ -74433,7 +79714,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ar-（ad- 朝向） + range（排列成行成列） -> 安排，筹备。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stage",
+      "format",
+      "order",
+      "dress"
+    ],
     "collocation": "arrange for (安排 / 为…做准备)",
     "examLevel": "cet4",
     "freq": 2216,
@@ -74452,7 +79738,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "arrange（安排整理） + -ment（名词后缀） -> 安排，筹备。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "system",
+      "organization",
+      "agreement",
+      "organisation"
+    ],
     "collocation": "arrangement for (对…的安排)；arrangement plan (布置图 / 配置图)",
     "examLevel": "cet4",
     "freq": 2357,
@@ -74470,7 +79761,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ar-（ad- 朝向） + rest（停下） -> 逮捕，拘留。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "stay",
+      "catch",
+      "check"
+    ],
     "collocation": "arrest warrant (逮捕证)；cardiac arrest (心搏停止)",
     "examLevel": "cet4+cet6",
     "freq": 2140
@@ -74485,7 +79781,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "arrive（到达） + -al（名词后缀） -> 到达，来到。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "comer"
+    ],
     "collocation": "arrival time (到达时间)；arrival date (抵达日期)",
     "examLevel": "cet4",
     "freq": 3194,
@@ -74505,8 +79803,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "ar-（ad- 朝向） + rive（河岸） -> 到达，来到。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "leave"
+    ],
+    "synonyms": [
+      "come"
+    ],
     "collocation": "arrive at (达到 / 达成)；arrive in (抵达 / 到达)",
     "examLevel": "cet4",
     "freq": 810,
@@ -74529,7 +79831,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ar-（弓弦张紧对准目标飞射）同源 -> 由弓弦高速释放依靠尾羽保持空气动力平衡直刺猎物喉膛的尖锐刺杀箭矢，引申指指示方向箭头 -> 箭，箭矢；箭头指示标志；像箭一般飞速直奔目标飞射。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pointer"
+    ],
     "collocation": "arrow key (箭头键)；arrow head (箭头)",
     "examLevel": "cet4",
     "freq": 4832
@@ -74544,7 +79848,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "articulus（小关节） + -le -> 文章，论文。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clause"
+    ],
     "collocation": "article of faith (信念 / 信条)；article of association (公司章程)",
     "examLevel": "cet4",
     "freq": 731
@@ -74580,7 +79886,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "artist（艺术家） + -ic（形容词后缀） -> 艺术的，美术艺术创作的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "aesthetic",
+      "esthetic",
+      "tasteful"
+    ],
     "collocation": "artistic conception (意境)；artistic style (艺术风格)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4+cet6",
@@ -74733,7 +80043,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "as-（向） + sembl-（聚集） + -y，汇成整体 -> 集会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gathering",
+      "forum",
+      "fabrication",
+      "assemblage"
+    ],
     "collocation": "assembly line (装配线 / 流水作业线)；assembly language (汇编语言)",
     "root": "equ / equi 平等/相同/公允",
     "examLevel": "cet4+cet6",
@@ -74847,7 +80162,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "temper-（调和体液） + -a- + -ment（名词后缀） -> 气质，性情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "disposition"
+    ],
     "collocation": "artistic temperament (艺术家气质)；calm temperament (沉稳的性情)",
     "root": "temp / tempor 时间/时代/适度",
     "examLevel": "cet4+cet6",
@@ -74903,7 +80220,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（进入） + gred-（迈步） + -i- + -ent（名词后缀） -> 成分，原料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "factor",
+      "element",
+      "component",
+      "constituent"
+    ],
     "collocation": "active ingredient (有效成分)；key ingredient (关键要素)",
     "root": "grad / gress 走/步伐/阶段",
     "examLevel": "cet4+cet6",
@@ -74978,7 +80300,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ag-（ad- 朝向） + gress-（迈步） + -ion（名词后缀） -> 侵略，侵犯。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hostility",
+      "aggressiveness"
+    ],
     "collocation": "act of aggression (侵略行为)；verbal aggression (言语攻击)",
     "root": "grad / gress 走/步伐/阶段",
     "examLevel": "cet4+cet6",
@@ -74994,7 +80319,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后） + gress-（迈步） + -ion（名词后缀） -> 倒退，退化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fixation",
+      "regress"
+    ],
     "collocation": "linear regression (线性回归)；economic regression (经济倒退)",
     "root": "grad / gress 走/步伐/阶段",
     "examLevel": "cet4",
@@ -75015,8 +80343,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【43. val / vail / fort 强壮/力量/价值】",
     "analysis_type": "构词",
     "analysis": "a-（ad- 朝向） + vail-（力量） + -able（能…的） -> 可获得的，可利用的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unavailable"
+    ],
+    "synonyms": [
+      "usable",
+      "uncommitted",
+      "ready",
+      "visible"
+    ],
     "collocation": "available for (可用于…的 / 对…有效的)；available on (仅在…有效)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -75036,7 +80371,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（无法…的） + valuable（能够估价的） -> 极宝贵的，无法估价的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "priceless",
+      "valuable"
+    ],
     "collocation": "invaluable help (极其宝贵的帮助)；invaluable experience (无价的经验)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -75052,7 +80390,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（ad- 朝向） + vail（力量） -> 有益于，利用。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "service",
+      "help"
+    ],
     "collocation": "to no avail (徒劳无功)；avail oneself of (利用…)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -75081,7 +80422,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "handicap",
+      "disable",
+      "incapacitate",
+      "false"
+    ],
     "collocation": "invalid ticket (无效票)；be declared invalid (被宣布无效)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -75096,8 +80442,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【45. alter / ali 其他/变更/改变】",
     "analysis_type": "构词",
     "analysis": "alter-（另一个） + -ate -> 交替，轮流。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "opposite"
+    ],
+    "synonyms": [
+      "alternative",
+      "switch",
+      "replacement",
+      "flip"
+    ],
     "collocation": "alternate between (在…之间轮流)；on alternate days (每隔一天)",
     "root": "alter / ali 其他/变更/改变",
     "examLevel": "cet4+cet6",
@@ -75169,8 +80522,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【47. audi / audit 听/声音】",
     "analysis_type": "构词",
     "analysis": "aud-（听） + -ible（能…的） -> 听得见的，清晰可闻的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inaudible"
+    ],
+    "synonyms": [
+      "sonic",
+      "sounding",
+      "clunky"
+    ],
     "collocation": "barely audible (几乎听不见的)；audible sigh (清晰的叹息)",
     "root": "audi / audit 听/声音",
     "examLevel": "cet4",
@@ -75186,7 +80545,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "aud-（听） + -ition（名词） -> 试演，试镜。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hearing",
+      "tryout"
+    ],
     "collocation": "pass an audition (通过试镜)；audition for a role (试镜一个角色)",
     "root": "audi / audit 听/声音",
     "examLevel": "cet4",
@@ -75347,7 +80709,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cord-（心脏） + -ial（形容词） -> 热情友好的，热诚的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "amiable",
+      "affable",
+      "liqueur",
+      "genial"
+    ],
     "collocation": "cordial welcome (热情欢迎)；cordial relations (友好关系)",
     "root": "cord / card 心/核心",
     "examLevel": "cet4+cet6",
@@ -75426,7 +80793,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cultiv-（耕作） + -ation（名词后缀） -> 耕作，栽培。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "culture",
+      "finish",
+      "polish",
+      "refinement"
+    ],
     "collocation": "land cultivation (土地耕作)；self-cultivation (自我修养)",
     "root": "cult / col 耕作/培养/崇拜",
     "examLevel": "cet4",
@@ -75461,7 +80833,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "doc-（教导） + -trine（名词后缀） -> 教义，主义。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "philosophy"
+    ],
     "collocation": "political doctrine (政治信条)；religious doctrine (宗教教义)",
     "root": "doc / doct 教导/文件/凭证",
     "examLevel": "cet4+cet6",
@@ -75481,7 +80855,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "don-（给予） + -or（人） -> 捐赠者，捐助人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "giver",
+      "presenter"
+    ],
     "collocation": "blood donor (献血者)；organ donor (器官捐献者)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4",
@@ -75538,7 +80915,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "endure（忍耐） + -ance（名词后缀） -> 耐久力，忍耐力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "survival"
+    ],
     "collocation": "physical endurance (体能耐力)；test of endurance (耐力考验)",
     "root": "dur 持久/坚硬/耐受",
     "examLevel": "cet4+cet6",
@@ -75672,8 +81051,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【58. fend / fens 防卫/击退】",
     "analysis_type": "构词",
     "analysis": "defend（辩护） + -ant（人） -> 被告人。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "plaintiff"
+    ],
+    "synonyms": [
+      "suspect"
+    ],
     "collocation": "the defendant pleaded not guilty (被告不认罪)；defense for the defendant (为被告辩护)",
     "root": "fend / fens 防卫/击退",
     "examLevel": "cet4+cet6",
@@ -75697,7 +81080,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + fid-（信任） + -ent + -ial（形容词后缀） -> 秘密的，机密的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "secret",
+      "close",
+      "private",
+      "classified"
+    ],
     "collocation": "strictly confidential (绝密的)；confidential information (机密信息)",
     "root": "fide / feder / cred 信任/信仰/信念/联盟",
     "examLevel": "cet4+cet6",
@@ -75719,8 +81107,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【59. fide / feder / cred 信任/信仰/信念/联盟】",
     "analysis_type": "构词",
     "analysis": "fid-（誓约） + -elity（名词后缀） -> 忠诚，忠实。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "infidelity"
+    ],
+    "synonyms": [
+      "faithfulness"
+    ],
     "collocation": "high fidelity (高保真)；marital fidelity (婚姻忠诚)",
     "root": "fide / feder / cred 信任/信仰/信念/联盟",
     "examLevel": "cet4",
@@ -75791,7 +81183,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内） + fus-（倾倒） -> 注入，灌输。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "steep",
+      "instill",
+      "inculcate",
+      "impregnate"
+    ],
     "collocation": "infuse new life into (为…注入新活力)；tea infused with mint (薄荷茶)",
     "root": "fuse / fund 浇灌/倾倒/熔化",
     "examLevel": "cet4",
@@ -75967,8 +81364,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "e-（出） + lig-（挑选） + -ible（能…的） -> 有资格的，合格的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "ineligible"
+    ],
+    "synonyms": [
+      "legal",
+      "suitable",
+      "worthy",
+      "desirable"
+    ],
     "collocation": "be eligible for (有资格获得…)；eligible voter (合格选民)",
     "examLevel": "cet4+cet6",
     "freq": 4608,
@@ -76015,7 +81419,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "leg- / legatus（依法立遗嘱委派任命使节） -> 前辈先贤在与世长辞后通过遗嘱生前赠与给后世继承人完整继承的宝贵财富资产与精神遗产 -> 遗产，遗留物；历史遗赠历史产物；继承下来的财产。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bequest"
+    ],
     "collocation": "cultural legacy (文化遗产)；leave a lasting legacy (留下深远影响)",
     "examLevel": "cet4+cet6",
     "freq": 3189
@@ -76063,7 +81469,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lev-（轻/抬升） + -er（工具） -> 借助支点撬重物的长条硬质传动杠杆工具，引申指利用优势施加政治杠杆施压撬动资源 -> 杠杆，操纵杆；撬动；施加杠杆作用以影响。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prize",
+      "jimmy",
+      "pry"
+    ],
     "collocation": "lever principle (杠杆原理)；lever handle (手柄 / 杠杆手柄)",
     "root": "lev 轻/举起/升高",
     "examLevel": "cet4+cet6",
@@ -76288,7 +81698,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自意大利语 miniatura -> 微型的，微小的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "toy",
+      "illumination",
+      "small",
+      "little"
+    ],
     "collocation": "miniature model (微缩模型)；in miniature (小规模地/微缩地)",
     "root": "min / mini 微小/变小",
     "examLevel": "cet4+cet6",
@@ -76304,7 +81719,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "not-（获悉知晓） + -ify（使动后缀） -> 通知，告知。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "advise",
+      "apprise"
+    ],
     "collocation": "notify in advance (提前通知)；notify the police (报警)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -76324,7 +81742,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "notify（通知） + -ation（名词后缀） -> 通知，通告。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "notice",
+      "telling"
+    ],
     "collocation": "push notification (推送通知)；written notification (书面通知)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -76343,7 +81764,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "not-（为人所知） + -orious（形容词后缀） -> 因做了坏事而街知巷闻、名声败坏 -> 臭名昭著的，声名狼藉的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "infamous",
+      "disreputable"
+    ],
     "collocation": "be notorious for (因…臭名昭著)；notorious criminal (臭名昭著的罪犯)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -76359,7 +81783,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tribu- / tribus（部落推选首领/交纳赋税配额） -> 战败藩属小国按照宗主国要求定期装车进献入京的珍稀贡品，现代借指对先驱由衷的致敬颂扬 -> 致敬，颂词悼词；进献贡品；充分体现展现（a tribute to）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "protection",
+      "testimonial"
+    ],
     "collocation": "pay tribute to (向…致敬)；a fitting tribute (恰如其分的颂词)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -76446,7 +81873,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在前） + val-（强壮） + -ence -> 流行，普遍存在。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "preponderance"
+    ],
     "collocation": "high prevalence of (…的高发/普遍存在)；increasing prevalence (日益普及)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -76552,7 +81981,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "batter（连续猛击） + -ed（形容词后缀） -> 破旧的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "damaged",
+      "worn",
+      "abused"
+    ],
     "collocation": "battered car (破旧的车)；battered by storms (饱受风暴摧残)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4",
@@ -76627,7 +82060,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cordial（衷心热诚的） + -ly（副词后缀） -> 诚挚地，热情地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "warmly",
+      "heartily"
+    ],
     "collocation": "cordially invite (诚挚邀请)；greet cordially (热情问候)",
     "root": "cord / card 心/核心",
     "examLevel": "cet4",
@@ -76704,7 +82140,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "document（文件） + -ation（名词后缀） -> 证明文件，文献记录。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "support",
+      "certification",
+      "corroboration"
+    ],
     "collocation": "supporting documentation (证明文件)；technical documentation (技术文档)",
     "root": "doc / doct 教导/文件/凭证",
     "examLevel": "cet4",
@@ -76723,7 +82163,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "endow（捐赠财产基金） + -ment（名词后缀） -> 捐赠基金。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "talent",
+      "gift"
+    ],
     "collocation": "university endowment (大学捐赠基金)；natural endowment (天赋才能)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -76742,7 +82185,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 anekdota -> 奇闻轶事，短小趣闻。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "story",
+      "tale",
+      "episode"
+    ],
     "collocation": "funny anecdote (有趣的轶事)；personal anecdote (个人趣闻)",
     "root": "don / dot / dow 赠送/给予",
     "examLevel": "cet4+cet6",
@@ -76761,7 +82208,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "durable（耐用的） + -ility（名词后缀） -> 耐久性，坚固度。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strength"
+    ],
     "collocation": "test durability (测试耐用性)；long-term durability (长期耐用度)",
     "root": "dur 持久/坚硬/耐受",
     "examLevel": "cet4",
@@ -76908,7 +82357,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inhibit（抑制） + -ion（名词后缀） -> 压抑，抑制。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prohibition",
+      "suppression"
+    ],
     "collocation": "lose one's inhibitions (放下拘束)；growth inhibition (生长抑制)",
     "root": "habit / hibit 居住/持有/拥有",
     "examLevel": "cet4+cet6",
@@ -76994,7 +82446,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "elect（挑选） + -ive（形容词） -> 选修的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "elected",
+      "electoral",
+      "optional"
+    ],
     "collocation": "elective course (选修课)；elective surgery (择期手术)",
     "examLevel": "cet4",
     "freq": 11919,
@@ -77015,7 +82471,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（脱离） + loc-（位置） + -ate（动词后缀） -> 使关节脱臼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slip",
+      "splay"
+    ],
     "collocation": "dislocate a shoulder (肩膀脱臼)；dislocate the economy (打乱经济秩序)",
     "root": "loc 地点/放置/位置",
     "examLevel": "cet4",
@@ -77067,7 +82526,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mand-（手） + -ate -> 授权，委托。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mandatory",
+      "authorization",
+      "authorisation"
+    ],
     "collocation": "win a mandate (赢得授权)；government mandate (政府指令)",
     "root": "mand / mend 命令/委托/托付",
     "examLevel": "cet4+cet6",
@@ -77086,7 +82549,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "medi-（中间居中） + -ator（人员） -> 调解人，调停者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "intermediary"
+    ],
     "collocation": "act as a mediator (担任调解人)；neutral mediator (中立调解人)",
     "root": "med / medi 中间/居中",
     "examLevel": "cet4+cet6",
@@ -77105,7 +82570,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + memor-（记忆） + -ate（动词后缀） -> 纪念，庆祝（先烈）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mark",
+      "remember",
+      "memorialize",
+      "immortalize"
+    ],
     "collocation": "commemorate the heroes (纪念英雄)；commemorative stamp (纪念邮票)",
     "root": "memor / member 记忆/纪念",
     "examLevel": "cet4+cet6",
@@ -77169,7 +82639,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "migr-（迁移） + -ant（人） -> 候鸟。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "migratory",
+      "unsettled"
+    ],
     "collocation": "migrant worker (外来务工人员)；migrant birds (候鸟)",
     "root": "migr 迁移/移居/流动",
     "examLevel": "cet4+cet6",
@@ -77187,8 +82660,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【74. min / mini 微小/变小】",
     "analysis_type": "构词",
     "analysis": "minim-（极小） + -al（形容词后缀） -> 极小的，极少的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "maximal"
+    ],
+    "synonyms": [
+      "minimum",
+      "marginal",
+      "token",
+      "nominal"
+    ],
     "collocation": "minimal cost (极低成本)；minimal impact (微乎其微的影响)",
     "root": "min / mini 微小/变小",
     "examLevel": "cet4+cet6",
@@ -77204,7 +82684,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "note（注意） + worthy（值得…的） -> 显著的，值得注意的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "remarkable",
+      "notable",
+      "important",
+      "significant"
+    ],
     "collocation": "noteworthy achievement (显著成就)；particularly noteworthy (尤其值得注意)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -77220,7 +82705,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（进入） + nov-（新奇） + -ator（人） -> 改革者，创新先驱。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pioneer",
+      "trailblazer"
+    ],
     "collocation": "leading innovator (领军创新者)；tech innovator (科技创新先锋)",
     "root": "nov / neo 新/新颖",
     "examLevel": "cet4",
@@ -77238,8 +82726,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【63. habit / hibit 居住/持有/拥有】",
     "analysis_type": "构词",
     "analysis": "inhabit（居住其间） + -ed（形容词后缀） -> 有人居住的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "uninhabited"
+    ],
+    "synonyms": [
+      "occupied",
+      "haunted",
+      "populous",
+      "settled"
+    ],
     "collocation": "densely inhabited (人口稠密的)；inhabited island (有人居住的岛屿)",
     "root": "habit / hibit 居住/持有/拥有",
     "examLevel": "cet4",
@@ -77255,7 +82750,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "capt-（抓住） + -iv- + -ate（使动后缀） -> 迷住，吸引。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "capture",
+      "entrance",
+      "charm"
+    ],
     "collocation": "captivate the audience (迷住观众)；be captivated by (被…深深吸引)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -77368,7 +82868,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "contra-（相反） + dict-（宣说） + -ory -> 矛盾的，对立的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "conflicting",
+      "confounding",
+      "incompatible",
+      "inconsistent"
+    ],
     "collocation": "contradictory evidence (矛盾的证据)；contradictory statements (自相矛盾的陈述)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -77550,8 +83055,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【81. 前缀群：否定与相反】",
     "analysis_type": "构词",
     "analysis": "il-（in- 无） + literate（识字的） -> 文盲的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "literate"
+    ],
+    "synonyms": [
+      "ignorant",
+      "uneducated"
+    ],
     "collocation": "computer illiterate (电脑盲)；illiterate population (文盲人口)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -77618,7 +83128,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mis-（错误） + lead（引导） + -ing（形容词后缀） -> 误导性的，引人入胜歧途的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deceptive",
+      "dishonest",
+      "dishonorable"
+    ],
     "collocation": "misleading information (误导性信息)；misleading advertisement (虚假广告)",
     "root": "否定与相反",
     "examLevel": "cet4",
@@ -77644,7 +83158,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "misunderstand",
+      "misread",
+      "misconstrue"
+    ],
     "collocation": "misinterpret one's words (曲解某人的话)；easily misinterpreted (容易被误读)",
     "root": "否定与相反",
     "examLevel": "cet4",
@@ -77885,7 +83403,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越） + miss-（发送） + -ion -> 播送，传播。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "infection",
+      "contagion"
+    ],
     "collocation": "transmission system (传输系统 / 输电系统)；transmission line (传输线 / 波导线)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -77907,7 +83428,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（相互之间） + dependent（依赖的） -> 相互依赖的，互助的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dependent"
+    ],
     "collocation": "interdependent world (相互依存的世界)；economically interdependent (经济上相互依赖的)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -77941,8 +83464,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "under-（在…之下） + estimate（估算） -> 低估，看轻。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "overestimate"
+    ],
+    "synonyms": [
+      "undervalue",
+      "underrate"
+    ],
     "collocation": "underestimate the difficulty (低估困难)；never underestimate (切勿低估)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -77958,7 +83486,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "over-（在上） + whelm（水浪倾覆淹没） + -ing -> 压倒性的，势不可挡的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "overpowering",
+      "consuming",
+      "intense",
+      "irresistible"
+    ],
     "collocation": "overwhelming majority (绝大多数)；overwhelming support (压倒性支持)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -78082,8 +83615,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "auto-（自己） + mat-（思维行动） + -ic -> 自动的，自发的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "manual"
+    ],
+    "synonyms": [
+      "robotic",
+      "reflex",
+      "reflexive",
+      "smart"
+    ],
     "collocation": "automatic control (自动控制)；automatic control system (自动控制系统)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -78161,7 +83701,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "constant",
+      "strict"
+    ],
     "collocation": "invariable rule (不变的规则)；remain invariable (保持恒定)",
     "root": "否定与相反",
     "examLevel": "cet4",
@@ -78260,8 +83803,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【81. 前缀群：否定与相反】",
     "analysis_type": "构词",
     "analysis": "im-（不） + mortal（终有一死的凡） -> 不朽的，永生的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "mortal"
+    ],
+    "synonyms": [
+      "god",
+      "deity",
+      "divinity",
+      "undying"
+    ],
     "collocation": "immortal soul (不朽的灵魂)；immortal work (不朽著作)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -78302,7 +83852,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "resistant",
+      "exempt",
+      "unaffected"
+    ],
     "collocation": "immune system (免疫系统)；be immune to (对…免疫/不受…影响)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -78320,7 +83874,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【81. 前缀群：否定与相反】",
     "analysis_type": "构词",
     "analysis": "ir-（不能） + replace（替代） + -able -> 不可替代的，无可比拟的。",
-    "antonyms": [],
+    "antonyms": [
+      "replaceable"
+    ],
     "synonyms": [],
     "collocation": "irreplaceable loss (不可弥补的损失)；irreplaceable role (不可替代的作用)",
     "root": "否定与相反",
@@ -78336,8 +83892,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【81. 前缀群：否定与相反】",
     "analysis_type": "构词",
     "analysis": "ir-（无法） + reverse（掉头反转） + -ible -> 不可逆转的，不可挽回的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "reversible"
+    ],
+    "synonyms": [
+      "permanent"
+    ],
     "collocation": "irreversible damage (不可逆的损害)；irreversible trend (不可逆转的趋势)",
     "root": "否定与相反",
     "examLevel": "cet4",
@@ -78363,7 +83923,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "untouchable",
+      "remote",
+      "unavailable",
+      "outback"
+    ],
     "collocation": "inaccessible area (难以到达的地区)；inaccessible data (无法获取的数据)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -78389,7 +83954,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "disillusionment",
+      "disenchantment"
+    ],
     "collocation": "feel disillusioned (感到幻灭)；bitter disillusionment (痛苦的醒悟)",
     "root": "否定与相反",
     "examLevel": "cet4+cet6",
@@ -78418,7 +83986,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "confused",
+      "scattered",
+      "disordered",
+      "disjointed"
+    ],
     "collocation": "illogical argument (不合逻辑的论点)；completely illogical (毫无道理的)",
     "root": "否定与相反",
     "examLevel": "cet4",
@@ -78434,7 +84007,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（在两者中间） + cept（抓取捕获） -> 中途拦截，截获。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tap",
+      "bug",
+      "stop",
+      "wiretap"
+    ],
     "collocation": "intercept a message (截获消息)；intercept a pass (拦截传球)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -78454,7 +84032,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在底下） + conscious（有明确意识的） -> 下意识的，潜意识的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "unconscious"
+    ],
     "collocation": "subconscious mind (潜意识)；subconscious desire (下意识的渴望)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -78470,7 +84050,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "extra-（超越规矩边界） + vag-（游荡漫步） + -ant -> 奢侈的，铺张浪费的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "excessive",
+      "exuberant",
+      "prodigal",
+      "profligate"
+    ],
     "collocation": "extravagant lifestyle (奢侈的生活方式)；extravagant claims (过分的言辞)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -78489,7 +84074,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方） + standard（及格合格标准） -> 不合格的，低于标准的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inferior",
+      "deficient"
+    ],
     "collocation": "substandard goods (劣质商品)；substandard housing (不合标准的住房)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -78505,7 +84093,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "out-（超越胜出） + perform（表现做工） -> 胜过，做得比…好。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exceed",
+      "surpass",
+      "outdo",
+      "outstrip"
+    ],
     "collocation": "outperform competitors (表现优于竞争对手)；outperform expectations (超越预期)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -78537,7 +84130,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（提前走在前面） + ced-（走过） + -ent -> 先例，前例。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "preceding"
+    ],
     "collocation": "set a precedent (开创先例)；without precedent (史无前例)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -78608,7 +84203,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（提前） + requisite（必需品） -> 先决条件，前提。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "requirement",
+      "obligatory"
+    ],
     "collocation": "essential prerequisite (必要前提)；prerequisite for success (成功的先决条件)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -78624,7 +84222,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（提前当众） + phet（开口讲出） -> 先知，预言家。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "oracle",
+      "seer"
+    ],
     "collocation": "false prophet (伪先知)；self-styled prophet (自封的预言家)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -78646,7 +84247,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在前面先行） + de- + cess（退位离开） + -or -> 前任，前辈。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "herald",
+      "precursor",
+      "harbinger",
+      "forerunner"
+    ],
     "collocation": "my predecessor (我的前任)；improve on its predecessor (较前代产品有所改进)",
     "root": "时间与次序递进",
     "examLevel": "cet4+cet6",
@@ -78664,8 +84270,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【83. 前缀群：时间与次序递进】",
     "analysis_type": "构词",
     "analysis": "pro-（走在前头） + active（行动活跃） -> 积极主动的，先发制人的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "retroactive"
+    ],
+    "synonyms": [
+      "active"
+    ],
     "collocation": "proactive approach (积极主动的方法)；take proactive steps (采取主动措施)",
     "root": "时间与次序递进",
     "examLevel": "cet4",
@@ -78681,7 +84291,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "afford（买得起） + -able（能…的） -> 负担得起的，价格适中的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inexpensive",
+      "cheap"
+    ],
     "collocation": "affordable housing (经济适用房)；affordable price (实惠的价格)",
     "examLevel": "cet4",
     "freq": 5234,
@@ -78699,7 +84312,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ag-（做） + -ency（机构） -> 代理处，中介。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "authority",
+      "means",
+      "representation",
+      "bureau"
+    ],
     "collocation": "agency business (代理业务)；agency agreement (代理协议 / 通汇契约)",
     "examLevel": "cet4+cet6",
     "freq": 694,
@@ -78717,7 +84335,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "auct-（增加） + -ion（名词后缀） -> 拍卖，竞卖。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "auctioneer"
+    ],
     "collocation": "online auction (网上拍卖)；sell at auction (公开拍卖)",
     "examLevel": "cet4+cet6",
     "freq": 4632,
@@ -78756,7 +84376,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bode / beodan（宣布宣告出价） -> 在公开拍卖行或政府招标采购现场举牌宣读愿意支付或承揽的报价底线 -> 出价，投标；努力，争取（bid for power）；出价金额。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "offer",
+      "press",
+      "invite",
+      "command"
+    ],
     "collocation": "make a bid (出价/投标)；in a bid to (为了/力图…)",
     "examLevel": "cet4+cet6",
     "freq": 4069,
@@ -78778,7 +84403,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bi-（二） + million（百万） -> 十亿。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trillion",
+      "million",
+      "zillion",
+      "cardinal"
+    ],
     "collocation": "billions of dollars (数十亿美元)；one billion people (十亿人口)",
     "examLevel": "cet4+cet6",
     "freq": 612
@@ -78803,7 +84433,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "adopt"
+    ],
     "collocation": "borrow from (向…借)；borrow ideas from (借鉴)",
     "examLevel": "cet4",
     "freq": 3214,
@@ -78822,7 +84454,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "buy（买） + -er（人） -> 买方，采购员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "purchaser"
+    ],
     "collocation": "potential buyer (潜在买家)；first-time buyer (首次购房者)",
     "examLevel": "cet4",
     "freq": 2953,
@@ -78858,7 +84492,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cuneus（用来冲压货币印花的楔形金属冲模） -> 冲模砸在金银铜片上压制出的圆形官方硬币，引申指首创发明新词汇术语 -> 硬币；创造发明（新词/新表达）（coin a phrase）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strike",
+      "mint"
+    ],
     "collocation": "coin money (暴富 / 获暴利)；coin purse (装硬币的钱包 / 钱包)",
     "examLevel": "cet4+cet6",
     "freq": 4376,
@@ -78877,7 +84514,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁动词 constare（共同立足） -> 成本，价钱。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "price",
+      "toll"
+    ],
     "collocation": "cost control (成本控制)；cost management (成本管理)",
     "examLevel": "cet4+cet6",
     "freq": 550,
@@ -79085,7 +84725,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自德语 Thaler / Joachimsthaler（波希米亚约阿希姆斯塔尔银币） -> 美元。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "buck",
+      "clam"
+    ],
     "collocation": "dollar bill (美元钞票)；dollar depreciation (美元贬值)",
     "examLevel": "cet4",
     "freq": 2340,
@@ -79501,8 +85144,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "inter-（在两者之间） + est（存在/有内在联系，源自拉丁语 interesse） -> 介入其间、与自身生死利害密切相关 -> ① 关乎切身前途与好处之事 -> 利益，权益；② 令人全神贯注介入其中的心理驱动力 -> 兴趣；③ 借贷资本在借贷周期之间所产生的增殖报酬 -> 利息。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "bore"
+    ],
+    "synonyms": [
+      "concern",
+      "stake",
+      "occupy",
+      "sake"
+    ],
     "collocation": "interest in (对…有兴趣)；interest rate (利率)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -79542,7 +85192,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en- + voyer（派遣发送送货） -> 货品装箱起运后随货向买方正式呈递列明品名数量金额催要货款的结算清单 -> 发票，货单；开票，开具发票。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "account",
+      "bill"
+    ],
     "collocation": "issue an invoice (开具发票)；pay an invoice (支付货款发票)",
     "examLevel": "cet4+cet6",
     "freq": 15708
@@ -79557,7 +85210,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lax- / lease（放手/松开租用） -> 双方签订受法律保护的租约将房产土地在固定租期内出让使用权并定期收取租金 -> 租约，租约合同；出租，租得；租用。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "engage",
+      "hire",
+      "rent",
+      "charter"
+    ],
     "collocation": "sign a lease (签订租约)；lease an apartment (租公寓)",
     "examLevel": "cet4+cet6",
     "freq": 6035,
@@ -79585,7 +85243,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "bring",
+      "add",
+      "contribute",
+      "loan"
+    ],
     "collocation": "lend itself to (适用于 / 适宜于)；lend support to (支持 / 支援)",
     "examLevel": "cet4",
     "freq": 3548,
@@ -79750,7 +85413,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "manage（掌控） + -ment（名词后缀） -> 管理，经营。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "direction"
+    ],
     "collocation": "management system (管理系统 / 经营责任制)；management information (管理信息)",
     "examLevel": "cet4+cet6",
     "freq": 906,
@@ -79768,7 +85433,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "manage（管理） + -er（人） -> 经理，管理人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "director",
+      "coach",
+      "handler"
+    ],
     "collocation": "general manager (总经理)；project manager (项目经理)",
     "examLevel": "cet4+cet6",
     "freq": 877,
@@ -79787,7 +85456,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "merc- / merx（买卖货品物料/贸易） -> 商贾云集货比三家以货币换取生活必需物资的公开交易集市，现代指特定行业整体供求行情 -> 市场，商场集市；行情销路；推销营销，推向市场销售。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "grocery",
+      "marketplace",
+      "commercialize",
+      "mart"
+    ],
     "collocation": "stock market (股票市场)；target market (目标市场)",
     "examLevel": "cet4+cet6",
     "freq": 402,
@@ -79861,7 +85535,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pack（包裹） + -age（名词） -> 包裹。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "box",
+      "software",
+      "bundle",
+      "packet"
+    ],
     "collocation": "package design (包装设计)；package tour (包办旅行)",
     "examLevel": "cet4+cet6",
     "freq": 1685,
@@ -79902,7 +85581,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pan / pawn（担保小盘子/小铁片）同源 -> 英国货币体系中面值最小的铜铸辅币便士，引申指微不足道的微末钱财 -> 便士；微小的钱，微末代价（penny-wise）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cent"
+    ],
     "collocation": "penny pincher (守财奴 / 小气鬼)；penny stock (便士股票 / 低价股)",
     "examLevel": "cet4+cet6",
     "freq": 4306,
@@ -79921,7 +85602,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 politeia（城邦宪政） -> 政策，方针。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "insurance"
+    ],
     "collocation": "policy support (政策倾斜 / 政策支持)；policy making (制定政策)",
     "examLevel": "cet4+cet6",
     "freq": 388
@@ -79987,7 +85670,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pretium（价值报酬代价）同源 -> 市场上购买某件特定商品或劳务服务所需支付的货币计量成本数额 -> 价格，代价；标价，定价；付出惨痛代价（pay the price）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cost",
+      "damage",
+      "terms",
+      "toll"
+    ],
     "collocation": "price list (价目表)；price index (物价指数)",
     "examLevel": "cet4",
     "freq": 475,
@@ -80225,7 +85913,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（回） + fund（资金） -> 退款；退还。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "repay",
+      "return",
+      "repayment"
+    ],
     "collocation": "full refund (全额退款)；claim a refund (申请退款)",
     "examLevel": "cet4+cet6",
     "freq": 10901
@@ -80261,7 +85953,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "save（节省） + -ing + -s -> 储蓄，存款。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "economy",
+      "delivery",
+      "rescue",
+      "preservation"
+    ],
     "collocation": "energy saving (节能)；life savings (毕生积蓄)",
     "examLevel": "cet4+cet6",
     "freq": 2193
@@ -80276,7 +85973,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "与 shear（剪切）同源 -> 剪切划分出来的归属份额 -> 分享，分担。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deal",
+      "contribution",
+      "percentage",
+      "portion"
+    ],
     "collocation": "market share (市场份额)；share experience (分享经验)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -80301,7 +86003,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ta'rif（阿拉伯语：港口张榜公布的进出口商品官方征税名录清单） -> 主权国家海关依据进出口货品类别由法律硬性规定的保护性关税税率表 -> 关税，关税税率；价目表，资费收费表。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "duty"
+    ],
     "collocation": "impose tariffs (征收关税)；tariff barrier (关税壁垒)",
     "examLevel": "cet4+cet6",
     "freq": 7354
@@ -80349,7 +86053,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "advertise（做宣传做广告） + -ment（名词后缀） -> 广告，启事。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "advertising"
+    ],
     "collocation": "advertisement company (广告公司)；advertisement plan (广告策划)",
     "examLevel": "cet4+cet6",
     "freq": 5957,
@@ -80431,7 +86137,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bank（银行） + note（字条） -> 钞票，纸币。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "note",
+      "bill"
+    ],
     "collocation": "paper banknote (纸币)；counterfeit banknote (假钞)",
     "examLevel": "cet4",
     "freq": 28997
@@ -80463,7 +86172,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【01.2 cap / capit 头/首要】",
     "analysis_type": "构词",
     "analysis": "capital（资本） + -ism（主义） -> 资本主义。",
-    "antonyms": [],
+    "antonyms": [
+      "socialism"
+    ],
     "synonyms": [],
     "collocation": "modern capitalism (现代资本主义)；global capitalism (全球资本主义)",
     "root": "cap / capit 头/首要",
@@ -80524,7 +86235,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + cess-（退让） + -ion -> 让步。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "grant",
+      "yielding"
+    ],
     "collocation": "make a concession (做出让步)；tariff concession (关税减让)",
     "examLevel": "cet4+cet6",
     "freq": 5001,
@@ -80560,7 +86274,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "convert（转变） + -ible（可…的） -> 可转换的；敞篷车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "adaptable"
+    ],
     "collocation": "convertible currency (可兑换货币)；convertible car (敞篷车)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4",
@@ -80579,7 +86295,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "custod-（守护者） + -ian（专业人员） -> 保管人，托管机构。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "keeper",
+      "steward"
+    ],
     "collocation": "custodian of culture (文化守护者)；bank custodian (银行托管机构)",
     "examLevel": "cet4",
     "freq": 14618,
@@ -80596,7 +86315,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "de-（向下） + preci-（价格） + -ation（名词后缀） -> 折旧。",
-    "antonyms": [],
+    "antonyms": [
+      "appreciation"
+    ],
     "synonyms": [],
     "collocation": "currency depreciation (货币贬值)；asset depreciation (资产折旧)",
     "examLevel": "cet4+cet6",
@@ -80678,7 +86399,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（置于上） + dorse（背部） + -ment -> 体育巨星代言产品公开支持背 -> 背书。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sanction",
+      "warrant",
+      "second",
+      "secondment"
+    ],
     "collocation": "celebrity endorsement (名人代言)；give endorsement (表示支持)",
     "examLevel": "cet4+cet6",
     "freq": 5296,
@@ -80749,7 +86475,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（出） + empt-（购买） + -ion -> 免除，豁免。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "freedom",
+      "immunity"
+    ],
     "collocation": "tax exemption (免税)；grant an exemption (批准豁免)",
     "examLevel": "cet4+cet6",
     "freq": 7116,
@@ -80766,8 +86495,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "ana-（向上） + lysis（分解） -> 分析，解析。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "synthesis"
+    ],
+    "synonyms": [
+      "psychoanalysis"
+    ],
     "collocation": "analysis method (解析法 / 离子微探针质谱仪分析法)；quantitative analysis (定量分析)",
     "examLevel": "cet4+cet6",
     "freq": 811,
@@ -80787,7 +86520,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ap-（ad- 朝向） + parat-（准备） + -us -> 仪器，器械。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "setup"
+    ],
     "collocation": "breathing apparatus (呼吸器)；scientific apparatus (科学仪器)",
     "examLevel": "cet4+cet6",
     "freq": 6978
@@ -80802,7 +86537,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cata-（向下） + agor-（集会宣告） + -y -> 类别，范畴。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "family",
+      "class"
+    ],
     "collocation": "fall into a category (属于某类别)；age category (年龄组别)",
     "examLevel": "cet4+cet6",
     "freq": 1461,
@@ -80821,7 +86559,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "class（班级） + room（房间） -> 教室，课堂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "schoolroom"
+    ],
     "collocation": "classroom teaching (课堂教学)；classroom instruction (课堂教学 / 课程设计)",
     "examLevel": "cet4",
     "freq": 1479,
@@ -80858,7 +86598,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + fer-（带来） + -ence -> 国际会议。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "league"
+    ],
     "collocation": "conference room (会议室 / 会议厅)；conference call (电话会议)",
     "examLevel": "cet4+cet6",
     "freq": 965,
@@ -80891,7 +86633,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dorm-（睡觉） + -itory（场所后缀） -> 学生宿舍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hall",
+      "dorm"
+    ],
     "collocation": "dormitory building (宿舍大楼)；school dormitory (学校宿舍)",
     "examLevel": "cet4+cet6",
     "freq": 10947
@@ -80906,7 +86651,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（出） + dit-（交付） + -ion -> 版次，版本。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "version",
+      "variation",
+      "variant"
+    ],
     "collocation": "new edition (修订版 / 新版)；first edition (初版)",
     "examLevel": "cet4+cet6",
     "freq": 3155,
@@ -80961,7 +86710,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "educate（引导启发） + -ion（名词后缀） -> 教育，培养。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "training",
+      "instruction",
+      "teaching",
+      "breeding"
+    ],
     "collocation": "education and training (教育与培训)；higher education (高等教育)",
     "examLevel": "cet4+cet6",
     "freq": 376,
@@ -80981,7 +86735,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "education（教育） + -al（形容词后缀） -> 教育的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "instructive",
+      "informative"
+    ],
     "collocation": "educational system (教育体系)；educational background (教育背景)",
     "examLevel": "cet4",
     "freq": 1587,
@@ -81074,8 +86831,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "en-（在内） + peir-（尝试） + -ical -> 实证的，凭经验的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "theoretical"
+    ],
+    "synonyms": [
+      "experimental",
+      "existential",
+      "observational",
+      "experiential"
+    ],
     "collocation": "empirical evidence (实证依据)；empirical study (实证研究)",
     "examLevel": "cet4+cet6",
     "freq": 5285,
@@ -81093,7 +86857,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（出） + val-（价值） + -uation -> 评估，评价。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rating",
+      "valuation"
+    ],
     "collocation": "performance evaluation (绩效评估)；critical evaluation (批判性评价)",
     "examLevel": "cet4+cet6",
     "freq": 2354,
@@ -81114,7 +86881,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "由 examination（审查）截头简缩而来 -> 课堂上检验学子对等 -> 考试，测验。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "test",
+      "examination"
+    ],
     "collocation": "exam paper (试卷 / 试题册)；final exam (期末考 / 期末考试)",
     "examLevel": "cet4",
     "freq": 4224,
@@ -81176,7 +86946,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（出） + peri-（尝试） + -ment -> 实验，试验。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "experimentation"
+    ],
     "collocation": "experiment on (对…进行实验 / 试用)；experiment with (进行实验 / 试用)",
     "examLevel": "cet4+cet6",
     "freq": 1990,
@@ -81195,7 +86967,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "experiment（实验） + -al（形容词后缀） -> 实验性的，试验的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "observational",
+      "empirical"
+    ],
     "collocation": "experimental result (实验结果)；experimental data (实验数据 / 试验数据)",
     "examLevel": "cet4+cet6",
     "freq": 3457
@@ -81257,7 +87032,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hypo-（在下方） + thesis（立论） -> 假说，假设。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "guess",
+      "theory",
+      "possibility",
+      "speculation"
+    ],
     "collocation": "test a hypothesis (检验假说)；working hypothesis (工作假设)",
     "examLevel": "cet4+cet6",
     "freq": 3377,
@@ -81276,7 +87056,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lecture（讲课） + -er（人） -> 讲师，大学教师。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reader"
+    ],
     "collocation": "senior lecturer (高级讲师)；university lecturer (大学讲师)",
     "examLevel": "cet4",
     "freq": 10335,
@@ -81294,7 +87076,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lect- / leg-（读/朗诵） -> 原指中世纪修道士每日大声朗读宣讲的经文篇章，引申为学堂传授的知识单元与教训 -> 课程，功课；教训，经验教训。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "moral",
+      "example"
+    ],
     "collocation": "lesson plan (教学计划 / 教案)；lesson notes (课程教案)",
     "examLevel": "cet4+cet6",
     "freq": 1325,
@@ -81329,7 +87114,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "liter-（文字） + -ary（形容词后缀） -> 文学的，文学上的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "formal",
+      "literate"
+    ],
     "collocation": "literary criticism (文艺评论)；literary style (文言体 / 文艺语体)",
     "examLevel": "cet4+cet6",
     "freq": 2700,
@@ -81388,7 +87176,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "para-（在旁） + deigma（展示范例） -> 范式，典范。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "image",
+      "prototype",
+      "epitome"
+    ],
     "collocation": "paradigm shift (范式转移)；new paradigm (新范式)",
     "examLevel": "cet4+cet6",
     "freq": 5201,
@@ -81409,7 +87201,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "philo-（热爱） + sophy（智慧） -> 哲学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "doctrine"
+    ],
     "collocation": "philosophy of life (人生哲学)；philosophy of science (科学哲学)",
     "examLevel": "cet4+cet6",
     "freq": 2252,
@@ -81429,7 +87223,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "present（呈现在人前） + -ation（名词后缀） -> 展示，陈述。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "display",
+      "introduction",
+      "demonstration",
+      "intro"
+    ],
     "collocation": "give a presentation (做演示报告)；powerpoint presentation (PPT演示)",
     "root": "es / ess / sent 存在/本质",
     "examLevel": "cet4+cet6",
@@ -81448,7 +87247,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（在公众面前） + fess-（坦承宣誓宣讲） + -or（人） -> 教授。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prof"
+    ],
     "collocation": "associate professor (副教授)；visiting professor (客座教授)",
     "examLevel": "cet4+cet6",
     "freq": 825,
@@ -81467,7 +87268,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 pupilla（小女孩） -> 小学生，学生。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "student",
+      "schoolchild"
+    ],
     "collocation": "pupil dilation (瞳孔扩张 / 瞳孔放大)；exit pupil (出射光瞳 / 后透光孔)",
     "examLevel": "cet4",
     "freq": 5057,
@@ -81483,7 +87287,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "18 世纪后期出现于英语（早指“古怪滑稽的人”或“捉弄、嘲弄”，19 世纪美式英语发展出“盘问、小测验”义）；具体词源尚无定论（流传的“都柏林剧院老板一夜造词”已被词源学界认定为后世附会传说） -> 小测验，知识竞赛；盘问。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "test"
+    ],
     "collocation": "pop quiz (突击测验)；trivia quiz (趣味知识竞赛)",
     "examLevel": "cet4+cet6",
     "freq": 8784,
@@ -81503,7 +87309,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stud-（热切专注） + -ent（人） -> 学生，学者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "scholar",
+      "pupil",
+      "learner"
+    ],
     "collocation": "college student (大学生)；exchange student (交换生)",
     "examLevel": "cet4",
     "freq": 157,
@@ -81522,7 +87332,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁动词 studere（热切追求） -> 学习。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work",
+      "read",
+      "consider",
+      "field"
+    ],
     "collocation": "conduct a study (开展研究)；study hard (努力学习)",
     "examLevel": "cet4",
     "freq": 240,
@@ -81547,7 +87362,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期拉丁语误读希腊语 sittuba（羊皮纸书名卷轴标签标贴） -> 详细列明一门课程学期教学进度、授课章节考查要点的指导大纲 -> 教学大纲，课程大纲。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "program",
+      "curriculum",
+      "programme"
+    ],
     "collocation": "course syllabus (课程教学大纲)；follow the syllabus (按大纲教学)",
     "examLevel": "cet4",
     "freq": 15285
@@ -81656,7 +87475,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "teach（教导） + -ing（名词） -> 教学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "education",
+      "instruction",
+      "pedagogy",
+      "precept"
+    ],
     "collocation": "teaching methods (教学方法)；teaching career (教学生涯)",
     "examLevel": "cet4+cet6",
     "freq": 1638,
@@ -81674,7 +87498,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "the-（看） + -ory -> 理论，学说。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "possibility",
+      "hypothesis"
+    ],
     "collocation": "in theory (理论上)；put theory into practice (把理论付诸实践)",
     "examLevel": "cet4+cet6",
     "freq": 918,
@@ -81695,7 +87522,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tithemi / the-（把论点郑重端庄立放在桌案前） -> 学者为摘取硕士博士高等学术文凭经过严谨论证撰写呈递的原创学术论文，引申指立论核心论点 -> 学位论文，毕业论文；论点，论题核心假设。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dissertation"
+    ],
     "collocation": "doctoral thesis (博士论文)；write a thesis (撰写论文)",
     "examLevel": "cet4+cet6",
     "freq": 5974
@@ -81762,7 +87591,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cata-（彻底） + log-（挑选） -> 目录，全目。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catalogue"
+    ],
     "collocation": "product catalog (产品目录)；card catalog (图书馆里的卡片目录)",
     "root": "log / logy / loqu 说话/理性/学科",
     "examLevel": "cet4+cet6",
@@ -81875,7 +87706,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + pile（搜集堆叠） -> 汇编，编纂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "collect",
+      "compose",
+      "accumulate",
+      "amass"
+    ],
     "collocation": "compile time (编译时间)",
     "examLevel": "cet4+cet6",
     "freq": 5289,
@@ -81941,7 +87777,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fellow（伙伴） + -ship -> 研究生奖学金。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "society",
+      "family",
+      "company",
+      "companionship"
+    ],
     "collocation": "research fellowship (研究奖学金)；sense of fellowship (同窗情谊)",
     "examLevel": "cet4+cet6",
     "freq": 9276,
@@ -81975,7 +87816,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越） + script（书写文字） -> 成绩单。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "copy"
+    ],
     "collocation": "academic transcript (学业成绩单)；interview transcript (访谈文字记录)",
     "examLevel": "cet4+cet6",
     "freq": 6204
@@ -82000,7 +87843,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "approachable",
+      "available",
+      "handy",
+      "comprehensible"
+    ],
     "collocation": "easily accessible (容易获取/到达的)；accessible to the disabled (方便残障人士使用的)",
     "examLevel": "cet4+cet6",
     "freq": 4377,
@@ -82019,7 +87867,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "adapt（适应） + -ation（名词后缀） -> 适应。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "version",
+      "adjustment"
+    ],
     "collocation": "film adaptation (电影改编版)；climate adaptation (气候适应)",
     "examLevel": "cet4",
     "freq": 5196,
@@ -82037,7 +87888,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "administer（管理） + -ator（人员） -> 管理者，行政官员。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "executive"
+    ],
     "collocation": "school administrator (学校行政人员)；system administrator (系统管理员)",
     "examLevel": "cet4",
     "freq": 2484
@@ -82051,8 +87904,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "ambi-（四周） + ig-（驱动） + -uity -> 模棱两可，含糊。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "clarity"
+    ],
+    "synonyms": [
+      "vagueness",
+      "uncertainty",
+      "obscurity"
+    ],
     "collocation": "avoid ambiguity (避免歧义)；moral ambiguity (道德模糊性)",
     "examLevel": "cet4+cet6",
     "freq": 7034,
@@ -82070,7 +87929,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "articulate（清晰发音） + -ion（名词后缀） -> 清晰表达。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "voice",
+      "joint",
+      "junction",
+      "join"
+    ],
     "collocation": "clear articulation (清晰表达)；speech articulation (吐字发音)",
     "examLevel": "cet4+cet6",
     "freq": 11023,
@@ -82088,7 +87952,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "assert（坚决主张） + -ion（名词后缀） -> 断言，主张。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "statement",
+      "affirmation"
+    ],
     "collocation": "make an assertion (作出断言)；bold assertion (大胆主张)",
     "examLevel": "cet4+cet6",
     "freq": 5339,
@@ -82121,7 +87988,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "break（打破） + through（穿过） -> 重大突破。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "discovery",
+      "find"
+    ],
     "collocation": "make a breakthrough (取得重大突破)；scientific breakthrough (科学突破)",
     "examLevel": "cet4",
     "freq": 5308
@@ -82155,7 +88025,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "certify（证明确信） + -ication（名词后缀） -> 证明，鉴定。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "certificate",
+      "credential",
+      "documentation",
+      "credentials"
+    ],
     "collocation": "professional certification (专业资格认证)；organic certification (有机认证)",
     "examLevel": "cet4+cet6",
     "freq": 6117,
@@ -82173,7 +88048,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cite（引用） + -ation（名词后缀） -> 引用，引文。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "credit",
+      "reference",
+      "cite",
+      "quote"
+    ],
     "collocation": "academic citation (学术引用)；issue a citation (发出传票/嘉奖)",
     "examLevel": "cet4",
     "freq": 8370,
@@ -82191,7 +88071,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clarify（澄清） + -ication（名词后缀） -> 澄清，阐明。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clearing",
+      "illumination"
+    ],
     "collocation": "seek clarification (请求澄清)；need further clarification (需要进一步说明)",
     "examLevel": "cet4",
     "freq": 11316,
@@ -82209,7 +88092,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "co-（共同） + her-（黏附） + -ence -> 连贯性，条理性。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cohesion",
+      "cohesiveness"
+    ],
     "collocation": "logical coherence (逻辑连贯性)；social coherence (社会凝聚力)",
     "examLevel": "cet4",
     "freq": 11502,
@@ -82227,7 +88113,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "compile（汇编） + -ation（名词后缀） -> 汇编，编纂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "digest"
+    ],
     "collocation": "data compilation (数据汇编)；compilation album (精选集)",
     "examLevel": "cet4+cet6",
     "freq": 12566,
@@ -82244,7 +88132,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "complex（错综复杂的） + -ity（名词后缀） -> 复杂性，错综复杂。",
-    "antonyms": [],
+    "antonyms": [
+      "simplicity"
+    ],
     "synonyms": [],
     "collocation": "add complexity (增加复杂性)；handle complexity (应对复杂情况)",
     "examLevel": "cet4+cet6",
@@ -82263,7 +88153,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "compute（计算） + -ation（名词后缀） -> 计算，估算。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "calculation",
+      "computing",
+      "reckoning"
+    ],
     "collocation": "numerical computation (数值计算)；high-speed computation (高速运算)",
     "examLevel": "cet4",
     "freq": 12953,
@@ -82281,8 +88175,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "quality（品质） + -ative（形容词后缀） -> 定性的，性质上的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "quantitative"
+    ],
+    "synonyms": [
+      "soft"
+    ],
     "collocation": "qualitative analysis (定性分析)；qualitative research (质性研究)",
     "examLevel": "cet4+cet6",
     "freq": 7101
@@ -82296,8 +88194,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "quantity（数量） + -ative（形容词后缀） -> 定量的，数量上的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "qualitative"
+    ],
+    "synonyms": [
+      "numerical",
+      "decimal",
+      "valued",
+      "quantifiable"
+    ],
     "collocation": "quantitative research (定量研究)；quantitative easing (量化宽松)",
     "examLevel": "cet4+cet6",
     "freq": 7662
@@ -82327,7 +88232,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "agriculture（农业） + -al（形容词后缀） -> 农业的，农艺的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "farming",
+      "agrarian",
+      "rural"
+    ],
     "collocation": "agricultural production (农业生产)；agricultural products (农产品)",
     "examLevel": "cet4",
     "freq": 3104
@@ -82409,7 +88318,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "19 世纪美式英语新词，最早（约 1829 年）指猛烈的打击、齐射或痛击，1870 年代起在美国中西部用于指代伴随狂风的暴风雪（具体词源存疑，可能具拟声色彩） -> 暴风雪，大风雪。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rash",
+      "snowstorm"
+    ],
     "collocation": "severe blizzard (严重暴风雪)；trapped in a blizzard (被困在暴风雪中)",
     "examLevel": "cet4",
     "freq": 9875
@@ -82442,7 +88354,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "botane（牧场上生机盎然供牲口啃食的青翠牧草植物） -> 系统研究从单细胞藻类到参天红杉所有绿色植物形态解剖生理遗传分类的生命科学 -> 植物学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vegetation",
+      "flora"
+    ],
     "collocation": "study botany (学习植物学)；department of botany (植物学系)",
     "examLevel": "cet4+cet6",
     "freq": 20491,
@@ -82462,7 +88377,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cañón（西班牙语：像巨大圆管般深邃幽闭的岩石管道通道） -> 高原上河流经过数千万年奔腾下切侵蚀在岩层中雕凿出的深邃幽暗陡峭峡谷盆地 -> 峡谷，深谷幽堑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "canon"
+    ],
     "collocation": "Grand Canyon (大峡谷)；deep canyon (深邃的峡谷)",
     "examLevel": "cet4",
     "freq": 4767,
@@ -82516,7 +88433,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clod（沉重大土块/岩块）同源（古指天空中像黑压压巨石岩块团聚漂浮的厚重积雨云团） -> 凝聚悬浮于高空由微小水滴构成的云雾，引申指笼罩阴影疑云 -> 云，云彩；使阴暗，蒙上阴影；破坏。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fog",
+      "corrupt",
+      "obscure",
+      "mist"
+    ],
     "collocation": "cloud computing (云计算)；cloud point (浊点)",
     "examLevel": "cet4",
     "freq": 1914,
@@ -82538,8 +88460,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "cloud（云彩） + -y（形容词后缀） -> 多云的，阴天的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "clear"
+    ],
+    "synonyms": [
+      "muddy",
+      "murky",
+      "nebulous",
+      "heavy"
+    ],
     "collocation": "cloudy day (阴天)；cloudy sky (多云天空 / 阴天)",
     "examLevel": "cet4",
     "freq": 10229,
@@ -82557,8 +88486,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "coast（海岸线） + -al（形容词后缀） -> 沿海的，海岸的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "inland"
+    ],
+    "synonyms": [
+      "maritime",
+      "inshore"
+    ],
     "collocation": "coastal city (沿海城市)；coastal erosion (海岸侵蚀)",
     "examLevel": "cet4+cet6",
     "freq": 4039,
@@ -82576,7 +88510,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "conserve（保存） + -ation（名词后缀） -> 保存，保护。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "preservation"
+    ],
     "collocation": "conservation of energy (能量守恒)；conservation of mass (质量守恒 / 质量守恒定律)",
     "examLevel": "cet4+cet6",
     "freq": 2820,
@@ -82595,7 +88531,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + tin-（握住） -> 大陆，洲。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "celibate",
+      "chaste"
+    ],
     "collocation": "antarctic continent (南极大陆 / 南极洲)",
     "examLevel": "cet4+cet6",
     "freq": 4022,
@@ -82617,7 +88556,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "croup（弯曲饱满圆头） -> 谷物农作物成熟后沉甸甸弯曲下垂的饱满穗头果实，引申指农田收获的庄稼收成或裁剪切去顶端 -> 农作物，庄稼；收成；收获收割；剪短修整。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "work",
+      "range",
+      "clip",
+      "harvest"
+    ],
     "collocation": "crop up (突然出现)；crop yield (粮食产量 / 作物产量)",
     "examLevel": "cet4+cet6",
     "freq": 2461,
@@ -82731,7 +88675,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "drain（排泄液体） + -age（名词后缀） -> 排水，排污系统。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drain"
+    ],
     "collocation": "drainage system (排水系统)；poor drainage (排水不畅)",
     "examLevel": "cet4+cet6",
     "freq": 7695,
@@ -82794,7 +88740,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（出） + ros-（啃咬侵蚀） + -ion -> 侵蚀，腐蚀。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "corrosion",
+      "eroding",
+      "wearing"
+    ],
     "collocation": "soil erosion (水土流失)；coastal erosion (海岸侵蚀)",
     "examLevel": "cet4+cet6",
     "freq": 5930,
@@ -82812,7 +88762,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（向外） + rupt-（破裂迸发） + -ion -> （火山）喷发。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "blast",
+      "bang",
+      "outbreak",
+      "clap"
+    ],
     "collocation": "volcanic eruption (火山喷发)；sudden eruption (突然爆发)",
     "root": "rupt 破/裂/断/打破",
     "examLevel": "cet4+cet6",
@@ -82831,7 +88786,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fam-（饥饿饥馑） + -ine（名词后缀） -> 饥荒，饥饿。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shortage",
+      "dearth"
+    ],
     "collocation": "severe famine (严重饥荒)；famine relief (饥荒救济)",
     "examLevel": "cet4+cet6",
     "freq": 8193
@@ -82846,7 +88804,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自晚期拉丁语 forestis silva -> 森林，林区。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wood",
+      "timber",
+      "woods",
+      "woodland"
+    ],
     "collocation": "forest resources (森林资源)；forest park (森林公园)",
     "examLevel": "cet4+cet6",
     "freq": 1108,
@@ -82987,7 +88950,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "grass（青草）的动词形式 -> 牛羊牲畜在广袤草原上低头悠闲啃食新鲜草料，引申指子弹或皮肤表面浅浅擦伤擦破 -> 放牧，吃草；擦伤，擦破皮；轻微擦过。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "range",
+      "crop",
+      "pasture",
+      "rake"
+    ],
     "collocation": "cattle graze (牛吃草)；graze one's knee (擦伤膝盖)",
     "examLevel": "cet4+cet6",
     "freq": 7524,
@@ -83011,7 +88979,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "carp- / kerp-（采摘收割）同源 -> 秋分时节农人挥舞镰刀颗粒归仓收获辛勤耕耘的一季庄稼成果，引申指耕耘的回报收获 -> 收获，收成；收获季节；收割，采集。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "crop",
+      "reap",
+      "glean",
+      "harvesting"
+    ],
     "collocation": "harvest time (收获季节 / 收割期)；harvest moon (秋分前后的满月)",
     "examLevel": "cet4+cet6",
     "freq": 4839,
@@ -83030,7 +89003,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hawze / misty（空气中弥漫微细干颗粒导致视线模糊） -> 大气中因悬浮大量微细尘埃干烟雾颗粒导致水平能见度严重受阻的阴霾现象，引申指思维迷蒙昏乱 -> 薄雾；阴霾，霾；迷蒙昏乱状态；捉弄戏弄欺凌新生。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fog",
+      "daze"
+    ],
     "collocation": "morning haze (晨雾)；dense haze (浓重阴霾)",
     "examLevel": "cet4",
     "freq": 8157,
@@ -83100,7 +89076,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内） + rig-（湿润灌溉） + -ate -> 灌溉，引水灌溉。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "water"
+    ],
     "collocation": "irrigate farmland (灌溉农田)；irrigate crops (灌溉庄稼)",
     "examLevel": "cet4",
     "freq": 16313,
@@ -83177,7 +89155,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "miner-（开采矿藏） + -al（名词） -> 矿物，矿石。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inorganic"
+    ],
     "collocation": "mineral resources (矿藏)；mineral processing (选矿 / 矿物加工工程)",
     "examLevel": "cet4",
     "freq": 4583
@@ -83192,7 +89172,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "moist（潮湿润泽的） + -ure（名词后缀） -> 水分，湿度。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wet"
+    ],
     "collocation": "moisture content (水分含量 / 含湿量)；moisture absorption (吸湿性 / 水分吸收)",
     "examLevel": "cet4+cet6",
     "freq": 5447,
@@ -83210,7 +89192,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mountain（崇山峻岭） + -ous（多…的） -> 多山的，山区的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hilly",
+      "craggy",
+      "rough",
+      "large"
+    ],
     "collocation": "mountainous region (山区)；mountainous terrain (多山地形)",
     "examLevel": "cet4+cet6",
     "freq": 12342,
@@ -83292,7 +89279,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "词源",
     "analysis": "源自古法语 occean，溯源至拉丁语 oceanus 与希腊语 Ōkeanos（古希腊神话中环绕世界陆地的大洋神俄刻阿诺斯），与内海（sea）相对，指广阔大洋 -> 海洋，大海；洋。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sea"
+    ],
     "collocation": "Pacific Ocean (太平洋)；ocean currents (洋流)",
     "examLevel": "cet4",
     "freq": 1842,
@@ -83311,7 +89300,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ocean（大洋） + -ic（形容词后缀） -> 海洋的，大洋的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pelagic",
+      "marine",
+      "unlimited",
+      "limitless"
+    ],
     "collocation": "oceanic climate (海洋性气候)；oceanic trench (海沟)",
     "examLevel": "cet4",
     "freq": 13541,
@@ -83344,7 +89338,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "past-（喂养） + -ure（场所后缀） -> 牧场，草地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "range",
+      "crop",
+      "graze",
+      "browse"
+    ],
     "collocation": "green pasture (青翠牧场)；put out to pasture (放牧/令退休)",
     "examLevel": "cet4+cet6",
     "freq": 6330,
@@ -83362,7 +89361,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 planetes（流浪漫游者） -> 行星。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "satellite"
+    ],
     "collocation": "planet earth (行星地球)；planet gear (行星齿轮)",
     "examLevel": "cet4+cet6",
     "freq": 1592,
@@ -83383,7 +89384,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "planet（行星） + -ary（形容词后缀） -> 行星的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "global",
+      "world",
+      "worldwide",
+      "terrestrial"
+    ],
     "collocation": "planetary system (行星系统)；planetary health (地球健康)",
     "examLevel": "cet4",
     "freq": 6943,
@@ -83419,7 +89425,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pred-（掠夺物） + -ator（人员） -> 捕食性动物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vulture"
+    ],
     "collocation": "natural predator (天敌)；apex predator (顶级捕食者)",
     "examLevel": "cet4+cet6",
     "freq": 4699
@@ -83434,7 +89442,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + cycle（环行循环） -> 回收利用，再循环。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reuse"
+    ],
     "collocation": "recycle waste (回收废物)；recycle paper (回收纸张)",
     "examLevel": "cet4+cet6",
     "freq": 5806,
@@ -83470,7 +89480,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古诺尔斯语 rif -> 暗礁，礁石。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rand"
+    ],
     "collocation": "coral reef (珊瑚礁)；Great Barrier Reef (大堡礁)",
     "examLevel": "cet4+cet6",
     "freq": 6352
@@ -83485,7 +89497,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + new（更新焕新） + -able（能…的） -> 可再生的，可持续的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inexhaustible"
+    ],
     "collocation": "renewable energy (可再生能源)；renewable resources (可再生资源)",
     "examLevel": "cet4",
     "freq": 7302
@@ -83510,7 +89524,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "force",
+      "rage",
+      "surprise",
+      "ramp"
+    ],
     "collocation": "heavy storm (暴风雨)；weather the storm (渡过难关)",
     "examLevel": "cet4+cet6",
     "freq": 1656,
@@ -83573,7 +89592,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *dem-（建造房屋木料） -> 适合砍伐后用于大兴土木搭建房屋栋梁船舶骨架的优质成材木料 -> 木材，木料；林木，树林；栋梁之材（timber）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "quality",
+      "forest",
+      "tone",
+      "lumber"
+    ],
     "collocation": "timber industry (木材工业)；harvest timber (采伐木材)",
     "examLevel": "cet4+cet6",
     "freq": 4896
@@ -83603,7 +89627,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "val-（凹陷低洼处） -> 夹在两座高耸起伏山脉群峦之间由流水常年冲刷侵蚀形成的平缓低洼狭长谷地 -> 山谷，溪谷；流水流域盆地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vale"
+    ],
     "collocation": "Silicon Valley (硅谷)；deep valley (深谷)",
     "examLevel": "cet4+cet6",
     "freq": 2793,
@@ -83621,7 +89647,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "veget-（生长活跃有生） + -ation（集合名词） -> 植被，植物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "botany",
+      "flora"
+    ],
     "collocation": "dense vegetation (茂密植被)；native vegetation (原生植被)",
     "examLevel": "cet4+cet6",
     "freq": 6271
@@ -83666,7 +89695,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ac-（ad- 朝向） + cid-（掉落） + -ent -> 交通事故。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stroke"
+    ],
     "collocation": "accident insurance (意外保险 / 事故保险)；accident prevention (事故预防 / 安全措施)",
     "examLevel": "cet4",
     "freq": 1707,
@@ -83687,7 +89718,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bi-（两个） + cycle（车轮） -> 自行车；骑自行车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wheel",
+      "cycle",
+      "pedal",
+      "bike"
+    ],
     "collocation": "bicycle frame (车架 / 自行车架)；bicycle pump (气汞 / 自行车打气筒)",
     "examLevel": "cet4",
     "freq": 4366,
@@ -83706,7 +89742,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "brow / plank（像横梁眉骨般横跨）同源 -> 凌空飞架于滔滔江河峡谷两侧上方供车马行人平稳安全穿行的跨河梁柱结构 -> 桥梁；纽带，桥梁作用；架桥跨越；弥合消除分歧（bridge the gap）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "span"
+    ],
     "collocation": "bridge construction (桥梁施工 / 桥梁结构)；bridge over (在…上架桥 / 渡过)",
     "examLevel": "cet4",
     "freq": 1687,
@@ -83725,7 +89763,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "build（打地基砌砖建） + -ing（名词后缀） -> 建筑物，房屋。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "construction",
+      "edifice"
+    ],
     "collocation": "building up (建造 / 装配)；building material (建筑材料)",
     "examLevel": "cet4",
     "freq": 501,
@@ -83744,7 +89785,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "由 omnibus（公共马车）截尾简缩而来 -> 穿行在城市等 -> 公共汽车，大巴。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "coach",
+      "heap",
+      "omnibus"
+    ],
     "collocation": "bus stop (公共汽车站)；bus station (公交车站)",
     "examLevel": "cet4",
     "freq": 1453,
@@ -83760,7 +89805,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "由 cabriolet（两轮轻便弹簧）截头简缩而来 -> 车顶亮等 -> 出租车，计程车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "taxi",
+      "hack",
+      "taxicab"
+    ],
     "collocation": "take a cab (打出租车)；cab driver (出租车司机)",
     "examLevel": "cet4",
     "freq": 4220
@@ -83775,7 +89824,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自高卢凯尔特语 karros（两轮战车） -> 汽车，小轿车。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "automobile",
+      "machine",
+      "auto",
+      "gondola"
+    ],
     "collocation": "car accident (车祸 / 交通事故)；car rental (汽车出租)",
     "examLevel": "cet4+cet6",
     "freq": 289,
@@ -83791,7 +89845,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 civitas -> 城市，都市。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "metropolis"
+    ],
     "collocation": "city water (自来水)；old city (旧城 / 古城)",
     "examLevel": "cet4",
     "freq": 290,
@@ -83807,7 +89863,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "civ-（公民） + -ic（形容词后缀） -> 市民的，城市的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "civil"
+    ],
     "collocation": "civic duty (公民义务)；civic center (市民中心)",
     "examLevel": "cet4",
     "freq": 3970,
@@ -83825,7 +89883,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + mute（变更） -> 乘车往返上下班；上下班路程。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "change",
+      "exchange",
+      "convert",
+      "transpose"
+    ],
     "collocation": "daily commute (日常通勤)；commute to work (乘车上班)",
     "examLevel": "cet4+cet6",
     "freq": 6867,
@@ -83862,7 +89925,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cour-（奔跑） + -ier（人员） -> 快递员，信使。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "messenger"
+    ],
     "collocation": "courier service (快递服务)；bike courier (骑行快递员)",
     "examLevel": "cet4",
     "freq": 13082,
@@ -83880,7 +89945,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cross（交叉） + road（道路） -> 十字路口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "intersection",
+      "crossing"
+    ],
     "collocation": "at a crossroad (处于十字路口/关键转折点)；busy crossroad (繁忙的路口)",
     "examLevel": "cet4",
     "freq": 29443
@@ -83945,7 +90013,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "deliver（交付） + -y（名词后缀） -> 递送，交付。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "speech",
+      "saving",
+      "pitch",
+      "rescue"
+    ],
     "collocation": "delivery of goods (商品的交付 / 货物发送)；delivery time (交货时间)",
     "examLevel": "cet4+cet6",
     "freq": 2804,
@@ -83963,7 +90036,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "depart（启程离开） + -ure（名词后缀） -> 出发，离开。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "difference",
+      "loss",
+      "release",
+      "exit"
+    ],
     "collocation": "departure from (离开 / 违反)；departure time (出发时间 / 撤离时刻)",
     "examLevel": "cet4+cet6",
     "freq": 3867,
@@ -83981,7 +90059,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自法语 dépôt（存物库房） -> 车库，机车段。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "store",
+      "storage",
+      "terminal",
+      "storehouse"
+    ],
     "collocation": "bus depot (公交车总站/车库)；supply depot (物资仓库)",
     "examLevel": "cet4+cet6",
     "freq": 10213,
@@ -84014,7 +90097,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fracht / fraught（承载满仓货品的沉重货船载重） -> 远洋货轮、集装箱班列或重型卡车长途运输的大宗进出口商业货物，另指需要支付的货运运费 -> 货物，大宗货运；货运运费；货运运送，装货运送。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "load",
+      "cargo",
+      "shipment",
+      "loading"
+    ],
     "collocation": "freight train (货运列车)；freight transport (货物运输)",
     "examLevel": "cet4+cet6",
     "freq": 8566,
@@ -84035,7 +90123,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "here（军队） + beorg（庇护躲藏处） -> 港湾天然水深浪静可供舰队商船躲避惊涛骇浪抛锚停泊的安全深水避风港 -> 海港，港口；避难所；心怀抱有（疑虑恶念）；窝藏庇护犯罪。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "bear",
+      "nurse",
+      "entertain"
+    ],
     "collocation": "natural harbor (天然良港)；harbor doubts (心存疑虑)",
     "isUnexpected": true,
     "examLevel": "cet4+cet6",
@@ -84051,7 +90144,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（相互之间） + sect-（切割） + -ion -> 交叉路口，十字路口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "product",
+      "overlap",
+      "convergence",
+      "crossroad"
+    ],
     "collocation": "busy intersection (繁忙的十字路口)；at the intersection (在交叉路口)",
     "examLevel": "cet4+cet6",
     "freq": 5760,
@@ -84069,7 +90167,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "junct-（连接） + -ion（名词后缀） -> 连接点，枢纽。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "joint",
+      "conjunction",
+      "articulation",
+      "join"
+    ],
     "collocation": "railway junction (铁路枢纽)；road junction (道路交叉口)",
     "examLevel": "cet4+cet6",
     "freq": 13186,
@@ -84108,7 +90211,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "loco-（地点） + motive（驱动移动） -> 机车，火车头。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "engine"
+    ],
     "collocation": "locomotive engine (机车发动机 / 机车蒸汽机)；electric locomotive (电气机车)",
     "examLevel": "cet4+cet6",
     "freq": 11729,
@@ -84126,7 +90231,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lug（用力拖拽拉拽） + -age（集合名词） -> 行李（总称）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "baggage"
+    ],
     "collocation": "luggage rack (行李架)；luggage office (行李房)",
     "examLevel": "cet4+cet6",
     "freq": 7333,
@@ -84144,7 +90251,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "由 metropolitan railway（大都市地下铁）截头等 -> 地铁，城市地下铁道。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tube",
+      "underground",
+      "subway"
+    ],
     "collocation": "take the metro (乘地铁)；metro station (地铁站)",
     "examLevel": "cet4",
     "freq": 7110,
@@ -84162,7 +90273,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "metro-（母亲） + polis（城邦） -> 大都市，大都会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "city"
+    ],
     "collocation": "bustling metropolis (繁华大都市)；modern metropolis (现代大都会)",
     "examLevel": "cet4",
     "freq": 12106,
@@ -84180,7 +90293,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ped-（双脚） + -estr- + -ian（人） -> 行人，步行者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "walker",
+      "prosaic",
+      "earthbound",
+      "uninteresting"
+    ],
     "collocation": "pedestrian crossing (人行横道)；pedestrian zone (步行区)",
     "examLevel": "cet4+cet6",
     "freq": 7573
@@ -84195,7 +90313,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rail（铁轨） + way（道路） -> 铁路，铁道。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "railroad"
+    ],
     "collocation": "railway station (火车站)；railway line (铁路线 / 轨道线)",
     "examLevel": "cet4",
     "freq": 8369,
@@ -84211,7 +90331,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stat-（站立） + -ion（场所后缀） -> 车站。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "post",
+      "place",
+      "send"
+    ],
     "collocation": "railway station (火车站)；police station (警察局)",
     "examLevel": "cet4+cet6",
     "freq": 841,
@@ -84251,7 +90375,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "etiquette / stick（粘贴在表面的小标签小凭条） -> 印有日期座次防伪条码作为已付费乘车入场乘机凭据的纸条凭证，亦指违章罚单 -> 票，车票，入场门票；违章罚款单；售票，开罚单。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fine",
+      "tag",
+      "slate"
+    ],
     "collocation": "buy a ticket (买票)；speeding ticket (超速罚单)",
     "examLevel": "cet4",
     "freq": 1576,
@@ -84312,7 +90440,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "travail（痛苦艰难肉体折磨劳作）演变（古时陆路行路坎坷盗贼横行出趟远门实为艰辛历练） -> 离开故土走向陌生远方游历探索的漫长旅途 -> 旅行，行进；漫游漫行；旅行出行历程。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trip",
+      "journey",
+      "move",
+      "traveling"
+    ],
     "collocation": "travel abroad (出国旅游)；business travel (商务旅行)",
     "examLevel": "cet4",
     "freq": 1081,
@@ -84533,7 +90666,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "as-（ad- 朝向） + sist-（站立） + -ance（名词后缀） -> 帮助，援助。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "aid",
+      "assist",
+      "help"
+    ],
     "collocation": "financial assistance (经济援助)；with the assistance of (在…的帮助下)",
     "examLevel": "cet4",
     "freq": 2081,
@@ -84611,7 +90748,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "author-（创作者） + -ity（名词后缀） -> 权力，权威。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "agency",
+      "confidence",
+      "sanction",
+      "bureau"
+    ],
     "collocation": "authority on (有关…的权威 / …的专家)；authority control (权限控制 / 权威控制)",
     "examLevel": "cet4+cet6",
     "freq": 832
@@ -84644,7 +90786,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "void",
+      "avert",
+      "deflect",
+      "invalidate"
+    ],
     "collocation": "avoid doing (避免做某事 / 逃避…)",
     "examLevel": "cet4+cet6",
     "freq": 908,
@@ -84663,7 +90810,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "aware（意识到的） + -ness（名词后缀） -> 意识，认知。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "consciousness"
+    ],
     "collocation": "raise awareness (提高意识)；public awareness (公众意识)",
     "examLevel": "cet4",
     "freq": 2784,
@@ -84698,8 +90847,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "allergy（过敏症） + -ic（形容词后缀） -> 过敏的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "tolerant"
+    ],
+    "synonyms": [
+      "sensitive",
+      "intolerant"
+    ],
     "collocation": "be allergic to (对…过敏)；allergic reaction (过敏反应)",
     "examLevel": "cet4+cet6",
     "freq": 9143,
@@ -84716,8 +90870,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "all-（相异） + erg-（反应） + -y -> 过敏反应。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "tolerance"
+    ],
+    "synonyms": [
+      "sensitivity",
+      "intolerance"
+    ],
     "collocation": "food allergy (食物过敏)；seasonal allergy (季节性过敏)",
     "examLevel": "cet4+cet6",
     "freq": 7220,
@@ -84735,7 +90894,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "blow / bloom（旺盛涌动流淌生机）同源 -> 在心脏强劲搏动泵送下在循环血管网络内奔流不息输送氧气养分的红色生命血液 -> 血液；血统，家族血脉；屠杀杀戮。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "stock",
+      "origin",
+      "rip"
+    ],
     "collocation": "blood pressure (血压)；blood circulation (血液循环 / 血循环)",
     "examLevel": "cet4",
     "freq": 692,
@@ -84760,7 +90924,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "breath（呼吸） + -e（动词化） -> 呼吸，吸入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rest",
+      "emit"
+    ],
     "collocation": "breathe in (吸入)；breathe out (呼出)",
     "examLevel": "cet4",
     "freq": 2264,
@@ -84779,7 +90946,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊语 karkinos（螃蟹） -> 古希腊名医见恶性肿瘤充血血管向四周蔓延犹如蟹足横行，故以此命名 -> 癌症，恶性肿瘤；社会公害弊端。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "crab"
+    ],
     "collocation": "cancer cell (癌细胞)；cancer research (癌症研究 / 肿瘤研究)",
     "examLevel": "cet4+cet6",
     "freq": 1029,
@@ -84801,7 +90970,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "caps-（盒子） + -ule（指小后缀） -> 胶囊。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "condensation",
+      "encapsulate"
+    ],
     "collocation": "time capsule (时间胶囊)；space capsule (太空舱)",
     "examLevel": "cet4+cet6",
     "freq": 7480
@@ -84826,7 +90998,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "continuing",
+      "inveterate",
+      "usual",
+      "long"
+    ],
     "collocation": "chronic disease (慢性病)；chronic pain (慢性疼痛)",
     "examLevel": "cet4+cet6",
     "freq": 3654,
@@ -84844,7 +91021,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clinic（诊所） + -al（形容词后缀） -> 临床的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "objective"
+    ],
     "collocation": "clinical trial (临床试验)；clinical experience (临床经验)",
     "examLevel": "cet4+cet6",
     "freq": 2584,
@@ -84862,7 +91041,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dia-（穿透） + gnose（知晓） -> 诊断（疾病） -> 诊断（疾病），判断。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "name"
+    ],
     "collocation": "diagnose a disease (诊断疾病)；be diagnosed with (被诊断患有…)",
     "examLevel": "cet4+cet6",
     "freq": 3832,
@@ -84922,8 +91103,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "dis-（破坏） + order（秩序） -> 混乱。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "order"
+    ],
+    "synonyms": [
+      "upset",
+      "distract",
+      "trouble",
+      "disarray"
+    ],
     "collocation": "mental disorder (精神障碍)；eating disorder (饮食失调)",
     "examLevel": "cet4+cet6",
     "freq": 2368
@@ -84937,8 +91125,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "epi-（在…之上） + dem-（民众） + -ic -> 流行病。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "endemic"
+    ],
+    "synonyms": [
+      "pandemic"
+    ],
     "collocation": "flu epidemic (流感疫情)；control an epidemic (控制流行病)",
     "examLevel": "cet4+cet6",
     "freq": 4919
@@ -84953,7 +91145,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fract-（打碎/折断） + -ure（名词/动词后缀） -> 骨骼或岩层在巨大外力冲击下发生断裂 -> 骨折，断裂；（使）破裂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "shift",
+      "crack",
+      "fault"
+    ],
     "collocation": "bone fracture (骨折)；stress fracture (应力性骨折)",
     "examLevel": "cet4+cet6",
     "freq": 6123
@@ -84968,7 +91165,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "heal（愈合） + -th（名词后缀） -> 健康，身体状况。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wellness"
+    ],
     "collocation": "health care (卫生保健)；health education (健康教育 / 卫生教育)",
     "examLevel": "cet4",
     "freq": 344,
@@ -84989,7 +91188,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中世纪词根 hospitale（收容所） -> 医院。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "infirmary"
+    ],
     "collocation": "hospital information system (医院信息系统 / 医院资讯系统)；hospital bed (病床 / 医院病床)",
     "examLevel": "cet4",
     "freq": 647,
@@ -85008,7 +91209,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "im-（免除） + mun-（公共劳役） + -ity -> 古罗马公民享有免服兵役赋税特权，引申指免疫力 -> 免疫力，免疫性。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "resistance",
+      "exemption"
+    ],
     "collocation": "herd immunity (群体免疫)；boost immunity (增强免疫力)",
     "examLevel": "cet4+cet6",
     "freq": 6941,
@@ -85026,7 +91230,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "med-（医治） + -ic- + -ation（名词后缀） -> 药物，药剂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "medicine"
+    ],
     "collocation": "take medication (服药)；prescription medication (处方药物)",
     "examLevel": "cet4+cet6",
     "freq": 3149,
@@ -85047,7 +91253,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "med-（医治） + -icine（学术） -> 医学，医术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "medication",
+      "music",
+      "medicate"
+    ],
     "collocation": "traditional Chinese medicine (中医)；take medicine (吃药)",
     "examLevel": "cet4",
     "freq": 1473,
@@ -85067,7 +91277,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 nerve（神经） -> 之复数形式 -> 神经。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "nervousness"
+    ],
     "collocation": "calm one's nerves (镇定情绪)；bundle of nerves (神经紧绷的人)",
     "examLevel": "cet4"
   },
@@ -85081,7 +91293,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "nutr- / nutrire（滋养哺育） -> 在医院病房日夜守护患者伤员悉心护理照料健康、按医嘱执行药物注射的白衣天使 -> 护士；护理，照料；悉心照料调养；喂奶哺乳；心头暗自怀抱（nurse a grudge）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "bear",
+      "suck",
+      "entertain"
+    ],
     "collocation": "nurse station (护士站)；nurse practitioner (护理师 / 护师)",
     "examLevel": "cet4",
     "freq": 1875,
@@ -85100,8 +91317,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "poena（惩罚罚金）同源（古人视身体剧烈受创痛苦为神明对恶行的降罚） -> 神经末梢感受器向大脑传递的极其剧烈难忍的不适感觉 -> 疼痛；痛苦，悲痛苦恼；使痛苦；费尽心思苦心（take pains）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "pleasure"
+    ],
+    "synonyms": [
+      "hurt",
+      "bother",
+      "anguish",
+      "nuisance"
+    ],
     "collocation": "pain in the neck (极讨厌的人或事)；pain threshold (痛阈)",
     "examLevel": "cet4+cet6",
     "freq": 937,
@@ -85122,8 +91346,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "pati-（承受） + -ent（人） -> 病人；有耐心的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "impatient"
+    ],
+    "synonyms": [
+      "tolerant",
+      "diligent",
+      "enduring",
+      "unhurried"
+    ],
     "collocation": "patient of (能忍受)；patient with (对…有耐心)",
     "examLevel": "cet4+cet6",
     "freq": 572,
@@ -85145,7 +91376,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pharm-（药物） + -acy（场所） -> 药房，药店。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drugstore"
+    ],
     "collocation": "local pharmacy (当地药店)；study pharmacy (学习药学)",
     "examLevel": "cet4+cet6",
     "freq": 8014,
@@ -85234,8 +91467,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "surgery（外科手艺） + -ical（形容词后缀） -> 外科的，外科手术的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "medical"
+    ],
+    "synonyms": [
+      "operative",
+      "accurate",
+      "postoperative",
+      "preoperative"
+    ],
     "collocation": "surgical mask (外科口罩)；surgical operation (外科手术)",
     "examLevel": "cet4",
     "freq": 5305,
@@ -85271,7 +91511,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "词根 therap（照料） -> 系统的专业医疗调理手段 -> 疗法，治疗。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "treatment"
+    ],
     "collocation": "physical therapy (物理治疗)；gene therapy (基因疗法)",
     "examLevel": "cet4+cet6",
     "freq": 2142,
@@ -85290,7 +91532,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "therapy（治疗） + -ist（专业人员） -> 治疗师，心理咨询师。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "healer"
+    ],
     "collocation": "speech therapist (语言治疗师)；physical therapist (理疗师)",
     "examLevel": "cet4",
     "freq": 3916,
@@ -85307,8 +91551,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "tox-（弓箭涂抹之毒） + -ic（形容词后缀） -> 有毒的，中毒的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "nontoxic"
+    ],
+    "synonyms": [
+      "poisonous",
+      "deadly",
+      "virulent",
+      "venomous"
+    ],
     "collocation": "toxic waste (有毒废物)；toxic relationship (有毒的关系)",
     "examLevel": "cet4+cet6",
     "freq": 4090,
@@ -85330,7 +91581,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trao- / tetraino（锐器刺穿撕裂皮肉造成的血腥外伤创口） -> 肉体遭受严重物理机械撞击摧毁的严重创伤，心理学引申指战争灾难留下的持久应激精神创伤 -> 创伤，外伤创口；严重心理创伤，精神创伤后遗症。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hurt",
+      "injury",
+      "harm"
+    ],
     "collocation": "childhood trauma (童年创伤)；emotional trauma (心理创伤)",
     "examLevel": "cet4+cet6",
     "freq": 4824,
@@ -85421,7 +91676,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（向下/偏离/破坏） + form（形状形态） -> 使变形；使扭曲畸变；使变丑陋。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bend",
+      "strain",
+      "twist",
+      "distort"
+    ],
     "collocation": "deform the metal (使金属变形)；severely deformed (严重变形的)",
     "examLevel": "cet4+cet6",
     "freq": 23023,
@@ -85595,8 +91855,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "flat（扁平平坦的） + -en（使动后缀） -> 使变平；夷平；把…压扁。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "sharpen"
+    ],
+    "synonyms": [
+      "drop"
+    ],
     "collocation": "flatten the curve (拉平曲线)；flatten a box (压平纸箱)",
     "examLevel": "cet4+cet6",
     "freq": 7436,
@@ -85740,7 +92004,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mot-（移动/运动） + -ion（名词后缀） -> 运动；动；运转。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "movement",
+      "gesture",
+      "question",
+      "move"
+    ],
     "collocation": "motion control (运动控制 / 拖动控制)；motion equation (运动方程)",
     "examLevel": "cet4+cet6",
     "freq": 1822,
@@ -85758,7 +92027,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "para-（在旁/不正常） + lyze / lysis（松开解体） -> 使瘫痪；使麻痹；使丧失作用。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "paralyse"
+    ],
     "collocation": "paralyze traffic (使交通瘫痪)；paralyzed with fear (吓得动弹不得)",
     "examLevel": "cet4+cet6",
     "freq": 7146,
@@ -85776,7 +92047,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次/循环） + volv-（旋转/滚动） + -e -> 旋转；绕转；循环运转。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "roll",
+      "orbit",
+      "rotate",
+      "orb"
+    ],
     "collocation": "revolve around (围绕…旋转/以…为中心)；revolving door (旋转门)",
     "examLevel": "cet4+cet6",
     "freq": 7394,
@@ -85860,7 +92136,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "extinct（灭绝的） + -ion（名词后缀） -> 灭绝；绝种；熄灭。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "extermination"
+    ],
     "collocation": "face extinction (面临灭绝)；mass extinction (大规模灭绝)",
     "examLevel": "cet4+cet6",
     "freq": 6977,
@@ -85878,7 +92156,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fertilize（使土壤肥沃） + -er（物质） -> 肥料；化学肥料；农用化肥。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fertiliser"
+    ],
     "collocation": "chemical fertilizer (化学肥料)；compound fertilizer (复合肥料)",
     "examLevel": "cet4+cet6",
     "freq": 6367,
@@ -85895,7 +92175,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "in-（进入） + cant- / cent-（歌唱发声） + -ive -> 激励；刺激；动力。",
-    "antonyms": [],
+    "antonyms": [
+      "disincentive"
+    ],
     "synonyms": [
       {
         "sense": "动机/刺激",
@@ -85929,7 +92211,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（在内） + vent-（来/找到） + -ory -> 详细存货清单；库存商品；库存量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stock",
+      "armoury",
+      "armory"
+    ],
     "collocation": "take inventory (盘点存货)；inventory management (库存管理)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -85976,7 +92262,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pre-（在前） + em-（拿取/购买） -> 在诸多选择中抢先挑选最优质部位付，引申指保险费 -> 保险费；额外费用；溢价。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bounty",
+      "superior"
+    ],
     "collocation": "insurance premium (保险费)；pay a premium (支付高价)",
     "examLevel": "cet4+cet6",
     "freq": 4801
@@ -86009,7 +92298,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "share（股票份额） + holder（持有者） -> 股东；股票持有者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stockholder"
+    ],
     "collocation": "major shareholder (大股东)；shareholder value (股东价值)",
     "examLevel": "cet4",
     "freq": 4635
@@ -86024,7 +92315,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方/辅助支撑） + -iary（形容词/名词后缀） -> 子公司；附属机构；辅助的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "subordinate",
+      "auxiliary",
+      "supplementary",
+      "supplemental"
+    ],
     "collocation": "wholly-owned subsidiary (全资子公司)；foreign subsidiary (海外子公司)",
     "examLevel": "cet4+cet6",
     "freq": 7513
@@ -86220,7 +92516,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "angh-（紧勒咽喉使痛苦窒息） -> 遭受不公侮辱或侵害挑衅时胸中热血翻涌脖颈通红暴怒不能自已的激烈情绪 -> 愤怒，气愤；激怒，使狂怒发作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wrath",
+      "ira",
+      "ire"
+    ],
     "collocation": "in anger (生气地 / 愤怒地)；show anger (显示愤怒)",
     "examLevel": "cet4",
     "freq": 2362,
@@ -86310,7 +92610,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "as-（彻底） + ton-（雷霆震响），如晴天霹雳自天而降将人震得目瞪口呆当场石化 -> 使十分惊讶；使大吃一惊；使惊愕。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "amaze",
+      "astound"
+    ],
     "collocation": "be astonished at (对…感到惊讶)；astonishing speed (惊人的速度)",
     "examLevel": "cet4",
     "freq": 12542,
@@ -86369,7 +92672,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "a-（= ex- 向外） + ward / guard（注视观察/守护） -> 奖；奖品；奖项。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "present",
+      "grant",
+      "prize",
+      "honour"
+    ],
     "collocation": "award ceremony (颁奖仪式 / 颁奖典礼)；arbitral award (仲裁裁决 / 公断书)",
     "examLevel": "cet4+cet6",
     "freq": 2573,
@@ -86388,8 +92696,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "a-（处于） + ware（留心/防备） -> 意识到的；知道的；觉察到的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unaware"
+    ],
+    "synonyms": [
+      "mindful",
+      "cognizant",
+      "alive",
+      "careful"
+    ],
     "collocation": "aware of (意识到 / 知道)；become aware of (知道 / 发觉)",
     "examLevel": "cet4",
     "freq": 1439,
@@ -86410,8 +92725,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "base（底座/根基） + -ic（形容词后缀） -> 基础的；基本的；根本的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "incidental"
+    ],
+    "synonyms": [
+      "staple",
+      "introductory",
+      "canonical",
+      "first"
+    ],
     "collocation": "basic principle (基本原理)；basic theory (基本理论)",
     "examLevel": "cet4",
     "freq": 1144,
@@ -86484,7 +92806,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "词源",
     "analysis": "实为两个同形异源古英语词：① 动词“忍受、承担、生育”源自古英语 beran（印欧语根 bher-“携带、运载”，与 birth、burden 及拉丁词根 fer- 同源）；② 名词“熊”源自古英语 bera（印欧语根 bher-“棕色”，意为“棕色的野兽”，与 brown 同源） -> 忍受；承担；生育；熊。",
-    "antonyms": [],
+    "antonyms": [
+      "bull"
+    ],
     "synonyms": [
       {
         "sense": "承受/忍受",
@@ -86535,8 +92859,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "be-（加强语气） + have（持有/掌控自己的举止动作） -> 表现；行为举止；举止端正。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "misbehave"
+    ],
+    "synonyms": [
+      "carry",
+      "act",
+      "conduct",
+      "bear"
+    ],
     "collocation": "behave oneself (使举止规矩)；behave well (表现好 / 举止得体)",
     "examLevel": "cet4+cet6",
     "freq": 3660
@@ -86551,7 +92882,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "behave（表现举止） + -i- + -or（名词后缀） -> 行为；举止；表现。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "conduct",
+      "demeanor",
+      "demeanour",
+      "doings"
+    ],
     "collocation": "behavior analysis (行为分析)；behavior characteristics (行为特征 / 性能特征)",
     "examLevel": "cet4+cet6",
     "freq": 658
@@ -86847,7 +93183,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "deliberate",
+      "thrifty",
+      "measured",
+      "minute"
+    ],
     "collocation": "careful in (在…方面小心)；careful consideration (深思熟虑 / 细心考虑)",
     "examLevel": "cet4+cet6",
     "freq": 1952,
@@ -86997,8 +93338,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "center（中心） + -al（形容词后缀） -> 中心的；中央的；主要的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "peripheral"
+    ],
+    "synonyms": [
+      "exchange",
+      "fundamental",
+      "cardinal",
+      "key"
+    ],
     "collocation": "central committee (中央委员会)；central bank (中央银行)",
     "examLevel": "cet4+cet6",
     "freq": 743,
@@ -87452,7 +93800,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + pare（成对/对等） -> 比较；对照；比作。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "equate",
+      "comparison",
+      "liken",
+      "equivalence"
+    ],
     "collocation": "compare with (与…相比较)；compare favourably with (比…毫不逊色 / 比得上)",
     "examLevel": "cet4+cet6",
     "freq": 831,
@@ -87471,7 +93824,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + dict-（宣说） + -ion -> 状况；状态；条件。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "term",
+      "check",
+      "status",
+      "shape"
+    ],
     "collocation": "present condition (目前的状态)；working condition (工作环境 / 使用状态)",
     "examLevel": "cet4+cet6",
     "freq": 629,
@@ -87719,7 +94077,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自中世纪拉丁语 contrarotulus（对照轮流滚动的副账卷轴） -> 控制；支配；掌控。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "check",
+      "contain",
+      "operate"
+    ],
     "collocation": "control of (对…的控制)；control system (控制系统)",
     "examLevel": "cet4+cet6",
     "freq": 432,
@@ -87736,7 +94099,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "cor-（= com- 彻底） + rect（笔直直挺/端正） -> 正确的 vt. 改正 -> 正确的；对的；恰当得体的。",
-    "antonyms": [],
+    "antonyms": [
+      "incorrect",
+      "falsify"
+    ],
     "synonyms": [
       {
         "sense": "精确/严密",
@@ -88101,7 +94467,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自拉丁语 datum（给出之日期时刻） -> 日期；日子；年代。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "appointment",
+      "engagement",
+      "escort"
+    ],
     "collocation": "date back to (追溯到)；out of date (过时)",
     "examLevel": "cet4+cet6",
     "freq": 1201,
@@ -88407,7 +94777,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（彻底） + tail（剪切/切碎） -> 方案中一丝不苟的细枝末节 -> 细节；琐事；详情。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "point",
+      "particular",
+      "item",
+      "contingent"
+    ],
     "collocation": "detail design (详细设计 / 施工设计)；detail oriented (注重细节)",
     "examLevel": "cet4+cet6",
     "freq": 997,
@@ -88426,7 +94801,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（解开/解封） + velop（包裹/卷绕） -> 将包裹在厚厚襁褓中的事物一层层剥，引申指科技研发或疾病恶化 -> 发展；壮大；开发。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "produce",
+      "rise",
+      "prepare"
+    ],
     "collocation": "develop into (发展成为)；develop from (成长于 / 从…发展出来)",
     "examLevel": "cet4",
     "freq": 484,
@@ -88446,7 +94826,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "develop（发展开发） + -ment（名词后缀） -> 发展；成长；开发。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "growth",
+      "evolution",
+      "exploitation",
+      "maturation"
+    ],
     "collocation": "development strategy (发展战略)；development process (发展进程 / 显色法)",
     "examLevel": "cet4",
     "freq": 448,
@@ -88475,7 +94860,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "unmanageable",
+      "serious",
+      "tough",
+      "rough"
+    ],
     "collocation": "difficult of access (难进入 / 难接近)；difficult problem (难题 / 难问题)",
     "examLevel": "cet4+cet6",
     "freq": 608
@@ -88544,7 +94934,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "di-（彻底） + rect（笔直直挺） -> 当面直截了当发号施令指挥排 -> 直接的；径直的；率直坦率的。",
-    "antonyms": [],
+    "antonyms": [
+      "indirect",
+      "inverse"
+    ],
     "synonyms": [
       {
         "sense": "监督/管理",
@@ -88633,7 +95026,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "direct（指导指挥） + -or（人） -> 导演；主管；主任。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "manager",
+      "conductor"
+    ],
     "collocation": "director general (局长 / 处长)；deputy director (副局长 / 副厅长)",
     "examLevel": "cet4+cet6",
     "freq": 510,
@@ -88651,7 +95047,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（解开/移开） + cover（覆盖遮盖物） -> 发现；发觉；首度察觉到。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "break",
+      "describe",
+      "identify",
+      "reveal"
+    ],
     "collocation": "discover a cure (发现疗法)；discover the truth (查明真相)",
     "examLevel": "cet4+cet6",
     "freq": 956,
@@ -88670,7 +95071,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "discover（发现） + -y（名词后缀） -> 发现；被发现的事物；重大新发现。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "breakthrough",
+      "find"
+    ],
     "collocation": "discovery channel (探索频道)；discovery bay (愉景湾 / 发现湾)",
     "examLevel": "cet4+cet6",
     "freq": 2227,
@@ -88727,7 +95131,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "discuss（讨论探讨） + -ion（名词后缀） -> 讨论；商讨；谈论。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "treatment",
+      "discourse",
+      "word"
+    ],
     "collocation": "discussion forum (讨论区)；discussion group (讨论组)",
     "examLevel": "cet4+cet6",
     "freq": 1041,
@@ -88745,7 +95153,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（分离/相距） + st-（站立） + -ance（名词后缀） -> 距离；间距；远方。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "space",
+      "length",
+      "outstrip"
+    ],
     "collocation": "distance oneself from (使远离 / 使疏远)；distance education (远程教育 / 广播教育)",
     "examLevel": "cet4+cet6",
     "freq": 1235,
@@ -88762,8 +95174,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "词源",
     "analysis": "源自古法语 doble，溯源至拉丁语 duplus（duo“二” + -plus“折叠/倍”，与 duplex 同源），核心意象为对折成两层 -> 两倍的；翻倍。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "single"
+    ],
+    "synonyms": [
+      "image",
+      "repeat",
+      "duplicate",
+      "twice"
+    ],
     "collocation": "double layer (双层)；double room (双人房)",
     "examLevel": "cet4",
     "freq": 2202,
@@ -88946,7 +95365,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "draumr（幻象虚妄梦影） -> 沉睡时大脑皮层潜意识自发编织呈现出的逼真奇幻视听故事，引申指胸怀远大的理想憧憬 -> 梦，梦境；梦想，理想抱负；做梦；梦见向往（of）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ambition",
+      "aspiration",
+      "daydream",
+      "dreaming"
+    ],
     "collocation": "dream of (梦想 / 梦见)；dream about (梦想 / 梦到)",
     "examLevel": "cet4+cet6",
     "freq": 990,
@@ -88971,7 +95395,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *dhreibh-（挥鞭策马驱赶向前） -> 挥动鞭子强迫牲口车辆沿着道路全速飞驰前行，引申指内心不可遏制的欲望内驱力 -> 驾驶，开动车辆；驱使，驱策推动；内驱力，冲劲；大力推进。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "force",
+      "effort",
+      "cause",
+      "campaign"
+    ],
     "collocation": "drive in (钉入 / 赶进)；drive from (从…赶走… / 从…开车来)",
     "examLevel": "cet4",
     "freq": 490,
@@ -89144,7 +95573,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "er-（人类踏足其上辛勤耕耘的松软沃土大地）同源 -> 宇宙中孕育万物生灵蔚蓝行星地球，亦指地表可供播种耕作的泥土土壤与干燥陆地 -> 地球；陆地；泥土，土壤；接地线接地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "globe",
+      "world",
+      "ground",
+      "land"
+    ],
     "collocation": "earth pressure (土压力 / 地压)；earth surface (地表 / 地面)",
     "examLevel": "cet4",
     "freq": 1547,
@@ -89163,8 +95597,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "PIE词根 *aus-（晨曦微露发光初升） -> 清晨旭日初升喷薄而出带来第一道曙光的地理方位朝向 -> 东方，东部；东方的，向东的；向东方地。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "west"
+    ],
+    "synonyms": [
+      "orient",
+      "eastward",
+      "eastern"
+    ],
     "collocation": "east asia (东亚)；east china (华东地区)",
     "examLevel": "cet4",
     "freq": 733,
@@ -89190,7 +95630,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "light",
+      "slowly",
+      "soft",
+      "comfortable"
+    ],
     "collocation": "easy to use (使用方便 / 易用性)；easy to operate (易操作的)",
     "examLevel": "cet4",
     "freq": 549,
@@ -89219,7 +95664,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "drive",
+      "cause",
+      "campaign",
+      "movement"
+    ],
     "collocation": "in an effort to (企图 / 试图要)；great effort (巨大努力)",
     "examLevel": "cet4+cet6",
     "freq": 454
@@ -89234,7 +95684,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "electr-（琥珀） + -ic（形容词后缀） -> 电的；用电操作的；充满强电流的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exciting",
+      "tense"
+    ],
     "collocation": "electric power (电力 / 电功率)；electric field (电场)",
     "examLevel": "cet4+cet6",
     "freq": 2696,
@@ -89256,7 +95709,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "electric（电的） + -al（形容词后缀） -> 电气的；电学的；与电有关的（如 electr）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "electric"
+    ],
     "collocation": "electrical equipment (电气设备 / 电力设备)；electrical engineering (电机工程 / 电气工程)",
     "examLevel": "cet4+cet6",
     "freq": 3789,
@@ -89408,7 +95863,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "eliminate（消除淘汰） + -ion（名词后缀） -> 消除；根除；淘汰赛。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "evacuation",
+      "liquidation",
+      "riddance"
+    ],
     "collocation": "elimination method (消去法 / 消元法)；elimination reaction (消除反应 / 消去反应)",
     "examLevel": "cet4+cet6",
     "freq": 7330,
@@ -89502,7 +95961,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "emerge（浮现） + -ence（名词后缀） -> 出现；浮现；破土崛起。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "issue",
+      "growth",
+      "outgrowth"
+    ],
     "collocation": "emergence of AI (人工智能的兴起)；sudden emergence (突然显现)",
     "examLevel": "cet4",
     "freq": 5719,
@@ -89524,7 +95987,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "em-（= en- 在内） + phas-（显现/发光展现） + -is -> 强调；重点；着重。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "stress",
+      "accent",
+      "vehemence"
+    ],
     "collocation": "emphasis on (着重于 / 对…的强调)；put emphasis on (重视 / 强调)",
     "examLevel": "cet4+cet6",
     "freq": 2346,
@@ -89542,7 +96009,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "en-（使动/赋予能力） + able（有能力的） -> 使能够；使可能；赋予…能力权利。",
-    "antonyms": [],
+    "antonyms": [
+      "disable"
+    ],
     "synonyms": [],
     "collocation": "enable sb. to do (使某人能够做…)；enable access (允许访问)",
     "examLevel": "cet4+cet6",
@@ -89558,7 +96027,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（进入） + counter（相对/对抗） -> 偶遇；邂逅；遭遇（危险/困难）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "receive",
+      "chance",
+      "confrontation",
+      "bump"
+    ],
     "collocation": "encounter with (遭遇 / 遇到)；close encounter (近距离接触 / 紧密交会)",
     "examLevel": "cet4+cet6",
     "freq": 2712
@@ -89572,8 +96046,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "encourage（鼓励） + -ment（名词后缀） -> 鼓励；激励；促进因素。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "discouragement"
+    ],
+    "synonyms": [
+      "boost"
+    ],
     "collocation": "words of encouragement (鼓励的话语)；offer encouragement (给予鼓励)",
     "examLevel": "cet4",
     "freq": 6193,
@@ -89591,7 +96069,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（置于内） + danger（危险境地） -> 使处于危险境地；危及；危害（如 endang）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "threaten",
+      "expose",
+      "peril",
+      "jeopardize"
+    ],
     "collocation": "endanger public health (危及公众健康)；endanger lives (危及生命)",
     "examLevel": "cet4+cet6",
     "freq": 7141
@@ -89606,7 +96089,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（在内） + erg-（工作/劳作） + -y -> 能量；能源；精力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "push",
+      "vigour",
+      "vitality",
+      "zip"
+    ],
     "collocation": "energy consumption (能量损耗)；energy conservation (能量守恒 / 能源节约)",
     "examLevel": "cet4+cet6",
     "freq": 615,
@@ -89772,7 +96260,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "engage（订婚/投身） + -ment（名词后缀） -> 订婚；婚约；约会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fight",
+      "conflict",
+      "battle",
+      "date"
+    ],
     "collocation": "engagement ring (订婚戒指)；social engagement (社交活动)",
     "examLevel": "cet4+cet6",
     "freq": 3812,
@@ -89790,7 +96283,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（在内） + gen-（生育产生智慧能量） -> 汇聚精密机械智慧结构在内部通过热能燃烧做功转化为强劲机械动力的动力机 -> 发动机，引擎；机车机头；推动力引擎。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "locomotive"
+    ],
     "collocation": "engine oil (机器润滑油)；engine room (轮机舱)",
     "examLevel": "cet4+cet6",
     "freq": 1569,
@@ -89808,7 +96303,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "engine（精密动力引擎） + -eer（专业人员） -> 工程师 vt. 精心策划 -> 工程师；技师；工兵。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "direct",
+      "organize",
+      "technologist",
+      "organise"
+    ],
     "collocation": "senior engineer (高级工程师)；chief engineer (总工程师 / 轮机长)",
     "examLevel": "cet4+cet6",
     "freq": 1997,
@@ -89827,7 +96327,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "engineer（工程师业务） + -ing（学科名词后缀） -> 工程；工程学；工程设计与制造技术。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "technology"
+    ],
     "collocation": "engineering design (工程设计)；engineering practice (工程实践)",
     "examLevel": "cet4+cet6",
     "freq": 2385,
@@ -89909,8 +96411,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【89. 场景专题 5：身心健康、医疗生理与情绪心理】",
     "analysis_type": "构词",
     "analysis": "en-（使置身于） + joy（欢欣喜悦） -> 享受；喜爱；欣赏。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "suffer"
+    ],
+    "synonyms": [
+      "delight",
+      "relish",
+      "love",
+      "savor"
+    ],
     "collocation": "enjoy oneself (过得快乐 / 过得快活)；enjoy life (享受生活 / 享受人生)",
     "examLevel": "cet4",
     "freq": 881,
@@ -89932,7 +96441,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "enjoy（喜爱享受） + -able（能…的），让身心无比放松愉悦、回味无穷沉浸其中的 -> 令人愉快的；使人快乐的；有乐趣的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gratifying",
+      "pleasurable",
+      "pleasant"
+    ],
     "collocation": "enjoyable experience (愉快的经历)；enjoyable evening (愉快的夜晚)",
     "examLevel": "cet4",
     "freq": 9019
@@ -89981,7 +96494,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "inter-（在两者内部/深入中间） -> 迈过门槛走向密闭建筑物或房间内部核心，引申指正式报名参加竞赛考试或在系统录入数据 -> 进入，走进；参加，加入；录入输入（enter data）。",
-    "antonyms": [],
+    "antonyms": [
+      "exit"
+    ],
     "synonyms": [
       {
         "sense": "参加/参与",
@@ -90021,7 +96536,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "entertain（招待逗乐） + -ment（名词后缀） -> 娱乐；文娱节目；表演会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "amusement"
+    ],
     "collocation": "entertainment industry (娱乐业)；source of entertainment (消遣方式)",
     "examLevel": "cet4+cet6",
     "freq": 2350,
@@ -90039,7 +96556,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（进入） + the-（神明） + -us- + -iasm（名词后缀） -> 热情；热忱；极大狂热。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exuberance"
+    ],
     "collocation": "enthusiasm for (热爱…)；with enthusiasm (热情洋溢 / 狂热地)",
     "examLevel": "cet4+cet6",
     "freq": 3716,
@@ -90130,7 +96649,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "enter（进入） + -ance（场所名词后缀） -> 入口；大门；进入。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "catch",
+      "capture",
+      "entry",
+      "charm"
+    ],
     "collocation": "entrance examination (入学考试)；entrance exams (入学考试)",
     "examLevel": "cet4+cet6",
     "freq": 2877,
@@ -90148,7 +96672,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "enter（进入） + -y（名词后缀） -> 进入；入场；入口。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "entrance",
+      "introduction",
+      "debut",
+      "submission"
+    ],
     "collocation": "entry into (进入 / 加入)；entry into force (生效)",
     "examLevel": "cet4+cet6",
     "freq": 2338,
@@ -90184,7 +96713,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "epi-（在…旁） + eisodos（进入通道） -> 主线剧情之外穿插进来的一段独立情节 -> （电视剧的）一集；插曲，片段。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sequence",
+      "installment",
+      "instalment"
+    ],
     "collocation": "next episode (下一集)；brief episode (短暂插曲)",
     "examLevel": "cet4+cet6",
     "freq": 2846
@@ -90248,7 +96781,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "aera（用于罗马帝国历法年代计数的小铜币算筹） -> 以重大历史革命发明或政权更迭为里程碑划分出的漫长而风格鲜明的发展时期 -> 时代，纪元，重大历史时期。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "epoch"
+    ],
     "collocation": "new era (新纪元报)；the contemporary era (当代)",
     "examLevel": "cet4+cet6",
     "freq": 1884
@@ -90262,7 +96797,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "e-（向外/去除） + rase（刮擦/削去） -> 抹去痛苦记忆 -> 擦掉；抹去；消除（记忆/痕迹）。",
-    "antonyms": [],
+    "antonyms": [
+      "record"
+    ],
     "synonyms": [
       {
         "sense": "消除/根除",
@@ -90376,7 +96913,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ag-（= ad- 朝向） + greg-（羊群/聚集） + -ate -> 总计；合计；聚集。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "total",
+      "combine",
+      "mass",
+      "sum"
+    ],
     "collocation": "in the aggregate (总的来说)；aggregate demand (总需求)",
     "examLevel": "cet4+cet6",
     "freq": 12841
@@ -90406,7 +96948,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cash（现款金库） + -ier（人） -> 出纳员；收银员；开除。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "teller"
+    ],
     "collocation": "bank cashier (银行出纳员)；supermarket cashier (超市收银员)",
     "examLevel": "cet4",
     "freq": 11211,
@@ -90424,7 +96968,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + sign（签字盖印/委托） -> 托运；寄售；交付。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "charge"
+    ],
     "collocation": "consign goods (托运货物)；consign to oblivion (被遗忘)",
     "examLevel": "cet4",
     "freq": 15519,
@@ -90446,7 +96992,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + dens-（致密/浓缩） + -ation -> 凝结；冷凝；凝结物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "capsule",
+      "compression",
+      "contraction",
+      "condensate"
+    ],
     "collocation": "water condensation (水汽凝结)；prevent condensation (防止冷凝)",
     "examLevel": "cet4",
     "freq": 15298,
@@ -90501,7 +97052,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（置于） + danger（危险之中） + -ed（形容词后缀） -> 濒危的；面临灭绝危险的（如 endang）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vulnerable"
+    ],
     "collocation": "endangered species (濒危物种)；critically endangered (极度濒危的)",
     "examLevel": "cet4",
     "freq": 5283
@@ -90516,7 +97069,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "e-（出/向外） + vapor-（水蒸气） + -ation（名词后缀） -> 蒸发；挥发；消失。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "vapour",
+      "vapor",
+      "dehydration"
+    ],
     "collocation": "rate of evaporation (蒸发速率)；water evaporation (水分蒸发)",
     "examLevel": "cet4+cet6",
     "freq": 15342,
@@ -90549,7 +97106,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "col-（= com- 共同） + later-（侧面/身侧） + -al -> 抵押品；担保物；附带的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "attendant",
+      "indirect",
+      "incidental",
+      "resultant"
+    ],
     "collocation": "collateral damage (连带损害)；provide collateral (提供抵押品)",
     "examLevel": "cet4",
     "freq": 10379
@@ -90564,7 +97126,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（置入内） + stall-（位置/分期） + -ment（名词后缀） -> 把一整笔账款或连载作品按固定节点分次交付 -> 分期付款；一期，一节。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "episode",
+      "installation"
+    ],
     "collocation": "monthly installment (按月分期付款)；pay in installments (分期支付)",
     "examLevel": "cet4+cet6",
     "freq": 10234,
@@ -90582,7 +97147,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fiscus（古罗马皇帝盛装全国国库赋税钱粮的编织钱筐） -> 国家财政预算、公共税收征管及国库资金收支管理维度的 -> 财政的，国库收支维度的；会计年度的（fiscal year）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "financial"
+    ],
     "collocation": "fiscal policy (财政政策)；fiscal year (财政年度)",
     "examLevel": "cet4+cet6",
     "freq": 3635
@@ -90854,7 +97421,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "consistent",
+      "logical",
+      "tenacious",
+      "lucid"
+    ],
     "collocation": "coherent argument (条理清晰的论点)；coherent policy (连贯的政策)",
     "examLevel": "cet4+cet6",
     "freq": 7004,
@@ -90946,7 +97518,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "contra-（相对/相反） + st-（站立） -> 对比；对照；悬殊差距。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "line",
+      "counterpoint",
+      "demarcation"
+    ],
     "collocation": "in contrast to (与…形成对比)；contrast with (与…对比)",
     "examLevel": "cet4+cet6",
     "freq": 1762,
@@ -90964,7 +97540,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（彻底） + vince（征服/制服） -> 使确信；使信服；说服（某人做某事）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "convert"
+    ],
     "collocation": "convince sb. of (使某人确信…)；be convinced that (确信…)",
     "examLevel": "cet4+cet6",
     "freq": 2039,
@@ -91782,7 +98360,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "frustr-（落空/徒劳无功） + -ate（动词后缀） -> 使沮丧；使灰心；阻挠。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cross",
+      "spoil",
+      "rag",
+      "foil"
+    ],
     "collocation": "feel frustrated (感到沮丧)；frustrate plans (挫败计划)",
     "examLevel": "cet4+cet6",
     "freq": 4856,
@@ -91895,7 +98478,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（深入内心内部） + sight（视线/眼界） -> 洞察力；深刻见解；顿悟。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "penetration",
+      "brainstorm"
+    ],
     "collocation": "gain insight into (深入了解…)；deep insight (深刻见解)",
     "examLevel": "cet4+cet6",
     "freq": 2840
@@ -91976,7 +98562,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "motive（动机） + -ate（使动后缀） -> 激励；激发；驱使。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "prompt",
+      "propel",
+      "move",
+      "incite"
+    ],
     "collocation": "motivate employees (激励员工)；highly motivated (积极性高的)",
     "examLevel": "cet4+cet6",
     "freq": 3534,
@@ -92123,7 +98714,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（依照） + portio（份额/部分） -> 比例；比率；部分。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "balance",
+      "dimension",
+      "ratio",
+      "symmetry"
+    ],
     "collocation": "proportion by weight (重量比)；in proportion (成比例 / 相称)",
     "examLevel": "cet4+cet6",
     "freq": 3063
@@ -92148,7 +98744,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "intellectual",
+      "mental",
+      "reasonable",
+      "intelligent"
+    ],
     "collocation": "rational design (合理的设计)；rational choice (理性选择 / 理性抉择)",
     "examLevel": "cet4+cet6",
     "freq": 4481,
@@ -92180,7 +98781,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "loath",
+      "unwilling"
+    ],
     "collocation": "reluctant to help (不情愿帮忙)",
     "examLevel": "cet4+cet6",
     "freq": 3900,
@@ -92358,7 +98962,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ac-（= ad- 朝向） + quisit-（寻求获取） + -ion -> 获得；习得；收购。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "skill",
+      "learning",
+      "accomplishment",
+      "attainment"
+    ],
     "collocation": "language acquisition (语言习得)；mergers and acquisitions (企业并购)",
     "examLevel": "cet4+cet6",
     "freq": 3856,
@@ -92376,7 +98985,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "anticipate（预先把握） + -ation（名词后缀） -> 预料；预期；期望。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expectation",
+      "prediction",
+      "expectancy"
+    ],
     "collocation": "in anticipation of (预期/期待着…)；eager anticipation (热切期盼)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -92392,7 +99005,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "appraise（评估定价） + -al（名词后缀） -> 评估；评价；估价。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "assessment",
+      "estimate",
+      "estimation"
+    ],
     "collocation": "performance appraisal (绩效考核)；critical appraisal (客观评价)",
     "examLevel": "cet4+cet6",
     "freq": 7757,
@@ -92410,7 +99027,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "auto-（自动） + mat-（思维运作） + -ation（名词后缀） -> 自动化；自动化操作；自动控制系统。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mechanisation",
+      "mechanization"
+    ],
     "collocation": "automation equipment (自动化设备 / 自动化装置)；industrial automation (工业自动化)",
     "examLevel": "cet4+cet6",
     "freq": 13580,
@@ -92428,7 +99048,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "available（可获得的/有空的） + -ility（名词后缀） -> 可用性；可获得性；有效性。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "accessibility"
+    ],
     "collocation": "check availability (查询是否有货/空房)；wide availability (广泛普及)",
     "examLevel": "cet4+cet6",
     "freq": 4777,
@@ -92464,7 +99086,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "calculate（精密计算） + -ed（形容词后缀） -> 预先计划好的；蓄意的；有计划的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deliberate",
+      "measured",
+      "intended"
+    ],
     "collocation": "calculated risk (经过权衡的风险)；calculated move (深思熟虑的举动)",
     "examLevel": "cet4",
     "freq": 12454
@@ -92496,8 +99122,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "comply（顺从遵照执行） + -ance（名词后缀） -> 顺从；服从；（对法规/标准的）合规。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "noncompliance"
+    ],
+    "synonyms": [
+      "submission",
+      "conformity",
+      "deference"
+    ],
     "collocation": "in compliance with (遵守/符合…)；regulatory compliance (合规监管)",
     "examLevel": "cet4",
     "freq": 4547,
@@ -92516,7 +99148,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（彻底） + sumpt-（拿取耗尽） + -ion -> 消耗；消费量；消费。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expenditure",
+      "intake",
+      "uptake",
+      "ingestion"
+    ],
     "collocation": "consumption level (消费水平)；consumption structure (消费结构)",
     "examLevel": "cet4+cet6",
     "freq": 3146,
@@ -92556,7 +99193,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（在两者之间） + vent-（来/走入） + -ion -> 干预；介入；调停。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "treatment",
+      "interference",
+      "intercession"
+    ],
     "collocation": "government intervention (政府干预)；early intervention (早期介入)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -92575,7 +99216,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ven- / venire（前来聚拢到达） -> 各方受邀嘉宾从天南海北齐聚一堂举行大型体育赛事峰会演唱会的专用封闭举办场所 -> 举办场地，比赛会场；会议活动聚集地。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "locus",
+      "locale"
+    ],
     "collocation": "concert venue (音乐会场地)；conference venue (会议场所)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4+cet6",
@@ -92590,8 +99234,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【15. vert / vers 转/转向/反转】",
     "analysis_type": "构词",
     "analysis": "diverse（多样的） + -ify（使动后缀） -> 使多样化；使多元化；（投资中）分散投资。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "specialize",
+      "specialise"
+    ],
+    "synonyms": [
+      "broaden",
+      "radiate"
+    ],
     "collocation": "diversify investments (分散投资)；diversify the economy (推动经济多元化)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -92670,7 +99320,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "controversy（争议辩论） + -ial（形容词后缀） -> 引起争论的；有争议的；有分歧的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "debatable",
+      "contentious",
+      "disputed",
+      "moot"
+    ],
     "collocation": "controversial issue (有争议的话题)；highly controversial (极具争议的)",
     "root": "vert / vers 转/转向/反转",
     "examLevel": "cet4+cet6",
@@ -92689,7 +99344,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（重新） + construct（建造/搭建） -> 重建；再建；重塑。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "construct",
+      "restore",
+      "retrace",
+      "rebuild"
+    ],
     "collocation": "reconstruct the scene (还原现场)；reconstruct the city (重建城市)",
     "root": "stru / struct 建造/构筑/堆叠",
     "examLevel": "cet4",
@@ -92709,7 +99369,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（在内） + stru-（构筑/建造） + -ment（工具手段） -> 仪器；器械；乐器。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tool",
+      "pawn"
+    ],
     "collocation": "instrument panel (仪表板 / 仪表操纵板)；instrument system (仪表系统)",
     "root": "stru / struct 建造/构筑/堆叠",
     "examLevel": "cet4+cet6",
@@ -92730,7 +99393,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "account（交代账目） + -able（能…的） -> 负有责任的；应作解释的；（对…）负责任的（to sb for sth）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "answerable",
+      "responsible"
+    ],
     "collocation": "hold accountable (追究责任)；be accountable to (对…负责)",
     "examLevel": "cet4",
     "freq": 5713,
@@ -92803,7 +99469,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "broc-（凿开酒桶品酒/推销葡萄酒的小商贩） -> 在买卖双方之间穿针引线撮合交易达成并按比例收取佣金的专业中间商 -> 经纪人，中间商；股票外汇代理商；撮合达成协议。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "factor",
+      "agent"
+    ],
     "collocation": "stock broker (股票经纪人)；real estate broker (房产中介)",
     "examLevel": "cet4",
     "freq": 4073,
@@ -92871,7 +99540,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "corpor-（身体/实体法人） + -ate（形容词后缀） -> 公司的；企业的；法人的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "collective",
+      "corporal",
+      "incarnate",
+      "incorporated"
+    ],
     "collocation": "corporate culture (企业文化)；corporate social responsibility (企业社会责任)",
     "examLevel": "cet4+cet6",
     "freq": 1579,
@@ -92964,8 +99638,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "de-（向下） + preci-（价格/价值） + -ate（动词后缀） -> （资产等）贬值；跌价；折旧。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "appreciate"
+    ],
+    "synonyms": [
+      "devalue",
+      "undervalue"
+    ],
     "collocation": "depreciate in value (价值贬值)；currency depreciates (货币贬值)",
     "examLevel": "cet4+cet6",
     "freq": 23823,
@@ -92983,7 +99662,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（从…而来） + riv-（溪流/河流） + -ative -> 派生的 n. 金融衍生品 -> 衍生工具；金融衍生产品；派生词。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "differential"
+    ],
     "collocation": "financial derivatives (金融衍生品)；derivative work (衍生作品)",
     "examLevel": "cet4",
     "freq": 10778,
@@ -93001,7 +99682,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "en-（置于上） + dorse（脊背/背面） -> 知名领袖或社会权威出面公开 -> （在支票背面）背书；签字；赞同。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "support",
+      "certify",
+      "back",
+      "second"
+    ],
     "collocation": "endorse a candidate (公开支持候选人)；endorse a product (代言产品)",
     "examLevel": "cet4+cet6",
     "freq": 3884,
@@ -93040,7 +99726,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "analyze（分析） + -ical（形容词后缀） -> 分析的；解析的；善于分析的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "analytic"
+    ],
     "collocation": "analytical skills (分析能力)；analytical thinking (分析性思维)",
     "examLevel": "cet4+cet6",
     "freq": 7338,
@@ -93108,7 +99796,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "attain（达到/获取） + -ment（名词后缀） -> 达到；获得；造诣。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "skill",
+      "acquisition",
+      "accomplishment"
+    ],
     "collocation": "educational attainment (学历/教育成就)；goal attainment (目标达成)",
     "examLevel": "cet4",
     "freq": 10837,
@@ -93126,7 +99818,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "class（班级/教室） + mate（伙伴/同伴） -> 同班同学。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "schoolmate"
+    ],
     "collocation": "former classmate (老同学)；college classmate (大学同学)",
     "examLevel": "cet4",
     "freq": 5247,
@@ -93142,7 +99836,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "co-（共同） + gnit- / gno-（知晓/认知） + -ion -> 认知；认知能力；知觉。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "knowledge"
+    ],
     "collocation": "human cognition (人类认知)；cognition and memory (认知与记忆)",
     "examLevel": "cet4+cet6",
     "freq": 10977
@@ -93171,7 +99867,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "begin",
+      "start"
+    ],
     "collocation": "commence work (开始工作)；commence proceedings (启动程序)",
     "examLevel": "cet4+cet6",
     "freq": 9454,
@@ -93243,7 +99942,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "comprehend（全面把握理解） + -ion（名词后缀） -> 大脑完整消化吸收所读或所听信息的能力 -> 理解，理解力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inclusion"
+    ],
     "collocation": "comprehension and translation (理解与翻译)；reading comprehension (阅读理解 / 阅读测验)",
     "examLevel": "cet4+cet6",
     "freq": 7826,
@@ -93261,7 +99962,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "demonstrate（演示展示） + -ion（名词后缀） -> 示范；演示；证实。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "presentation",
+      "manifestation",
+      "demo"
+    ],
     "collocation": "live demonstration (现场演示)；peaceful demonstration (和平示威)",
     "examLevel": "cet4",
     "freq": 3142,
@@ -93279,7 +99984,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（分开） + part（部分） + -ment（名词后缀） -> 部门；大学系科。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "section"
+    ],
     "collocation": "department of education (教育部 / 教育系)；department store (百货公司 / 百货商店)",
     "examLevel": "cet4+cet6",
     "freq": 1198,
@@ -93297,7 +100004,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "enroll（注册学籍入册） + -ment（名词后缀） -> 入学；注册；招收。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "registration"
+    ],
     "collocation": "university enrollment (大学招生)；open enrollment (开放注册)",
     "examLevel": "cet4",
     "freq": 6365,
@@ -93314,8 +100023,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "con-（共同） + tam- / tag-（触碰/沾染） + -ination -> 污染；弄脏；污染物。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "decontamination"
+    ],
+    "synonyms": [
+      "pollution",
+      "contaminant",
+      "taint"
+    ],
     "collocation": "water contamination (水污染)；prevent contamination (防止污染)",
     "examLevel": "cet4+cet6",
     "freq": 6525,
@@ -93332,8 +100047,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【87. 场景专题 3：自然生态、地理环境与动植物】",
     "analysis_type": "构词",
     "analysis": "e-（向外/展开） + volu（卷/转） + -tion（名词后缀），原义“向外展开卷轴” -> 逐步展开、演化 -> 演变；演化；进化。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "devolution"
+    ],
+    "synonyms": [
+      "development"
+    ],
     "collocation": "evolution theory (进化论)；theory of evolution (进化学说 / 进化论)",
     "examLevel": "cet4+cet6",
     "freq": 2946,
@@ -93352,7 +100071,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hazard（骰子游戏/危险运气） + -ous（充满的） -> 危险的；冒险的；有害的（如 hazard）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "wild",
+      "risky",
+      "dangerous",
+      "unsafe"
+    ],
     "collocation": "hazardous waste (危险废物)；hazardous conditions (危险环境)",
     "examLevel": "cet4+cet6",
     "freq": 5358,
@@ -93370,7 +100094,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pur-（纯净/无杂质） + -ify（使动后缀） -> 使纯净；净化；提纯。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "distil",
+      "purge",
+      "sanctify",
+      "distill"
+    ],
     "collocation": "purify water (净化水)；purify the air (净化空气)",
     "examLevel": "cet4+cet6",
     "freq": 13440,
@@ -93389,7 +100118,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sanct-（神圣） + -uary（场所后缀） -> 鸟兽保护区 -> 避难所；庇护所；（鸟兽）禁猎区。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "refuge",
+      "asylum"
+    ],
     "collocation": "wildlife sanctuary (野生动物保护区)；seek sanctuary (寻求庇护)",
     "examLevel": "cet4+cet6",
     "freq": 5985
@@ -93458,7 +100190,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "accelerate（加速） + -or（装置） -> 控制车辆提速或粒子加速的关键部件 -> 油门，加速踏板；加速器。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "gun",
+      "catalyst",
+      "gas",
+      "throttle"
+    ],
     "collocation": "step on the accelerator (踩油门)；startup accelerator (创业加速器)",
     "examLevel": "cet4",
     "freq": 11455,
@@ -93513,7 +100250,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "accommodate（提供住宿） + -ion（名词后缀） -> 住宿；住处；膳宿。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "adjustment",
+      "fitting"
+    ],
     "collocation": "accommodation space (起居舱室)；hostel accommodation (宿舍单位)",
     "examLevel": "cet4+cet6",
     "freq": 5369,
@@ -93531,7 +100271,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "administer（管理统领） + -ation（名词后缀） -> 行政管理；行政体制；政府。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "government",
+      "organization",
+      "establishment",
+      "presidency"
+    ],
     "collocation": "business administration (工商管理)；public administration (公共行政)",
     "examLevel": "cet4+cet6",
     "freq": 635,
@@ -93581,8 +100326,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "civil（平民的/民事的） + -ian（人） -> 平民；老百姓；平民的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "military",
+      "serviceman"
+    ],
+    "synonyms": [
+      "civil"
+    ],
     "collocation": "innocent civilians (无辜平民)；civilian life (平民生活)",
     "examLevel": "cet4+cet6",
     "freq": 3219
@@ -93628,7 +100378,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向/交付） + dict-（判决言说） -> 瘾；成瘾；沉溺。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dependence",
+      "dependency"
+    ],
     "collocation": "internet addiction (网瘾)；overcome addiction (戒除瘾症)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4",
@@ -93665,7 +100418,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "vit-（生命） + -ality（名词后缀） -> 生机；活力；生命力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "energy",
+      "animation",
+      "verve"
+    ],
     "collocation": "economic vitality (经济活力)；youthful vitality (青春生机)",
     "examLevel": "cet4",
     "freq": 8443,
@@ -93748,7 +100505,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "capt-（抓取/抓获） + -ion（名词后缀） -> 原指抓住重点的一行提要文字，后专指画面配文 -> （图片/漫画的）说明文字；字幕；标题。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "legend",
+      "subtitle"
+    ],
     "collocation": "photo caption (图片说明)；closed captions (字幕)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4+cet6",
@@ -93820,7 +100580,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + stitu-（站立确立） + -ent（人/物） -> 选民；选区选民；成分。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "factor",
+      "element",
+      "component",
+      "portion"
+    ],
     "collocation": "key constituent (核心成分)；local constituents (当地选民)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4+cet6",
@@ -93839,7 +100604,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（向各方展开） + course（奔跑流动） -> 围绕某一议题展开深入系统的口头或书面阐述 -> 论述，演讲，话语。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "treatment",
+      "discuss",
+      "discussion",
+      "sermon"
+    ],
     "collocation": "public discourse (公共话语)；academic discourse (学术论述)",
     "root": "cur / curr / curs / cours 跑/流动/进程",
     "examLevel": "cet4+cet6",
@@ -93877,7 +100647,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bi-（两个） + later-（侧面/边） + -al -> 双边的；双方参与的；（生物学）两侧对称的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mutual",
+      "multilateral",
+      "reciprocal",
+      "symmetrical"
+    ],
     "collocation": "bilateral relations (双边关系)；bilateral trade (双边贸易)",
     "examLevel": "cet4+cet6",
     "freq": 6869
@@ -93891,7 +100666,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【85. 场景专题 1：商业贸易、经济与金融生活】",
     "analysis_type": "构词",
     "analysis": "源自19世纪爱尔兰严苛土地经纪人 Charles Boycott 遭全镇佃农商人绝交抵制之历史事件 -> 众人结成统一战线共同坚决拒绝采购使用该国货物以示抗议 -> 联合抵制，拒绝购买使用；抵制行动。",
-    "antonyms": [],
+    "antonyms": [
+      "patronize",
+      "patronise"
+    ],
     "synonyms": [],
     "collocation": "consumer boycott (消费者抵制)；boycott goods (抵制商品)",
     "examLevel": "cet4+cet6",
@@ -93907,7 +100685,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clear（清除/结清） + -ing（名词后缀） -> 把树木砍光开辟出的空地，或银行把账目相互结清的过程 -> 林间空地；票据交换，清算。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clarification",
+      "glade"
+    ],
     "collocation": "clearing house (票据清算所)；forest clearing (林间空地)",
     "examLevel": "cet4+cet6",
     "freq": 8009,
@@ -93925,7 +100706,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + ting- / tangere（接触碰到机缘） + -ency -> 突发事件；不测风云；意外事故。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "eventuality"
+    ],
     "collocation": "contingency plan (应急预案)；contingency fund (应急基金)",
     "examLevel": "cet4",
     "freq": 8027,
@@ -93943,7 +100726,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cumul-（堆叠） + -ative（形容词后缀） -> 累积的；渐增的；累积而成的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "additive"
+    ],
     "collocation": "cumulative effect (累积效应)；cumulative total (累计总数)",
     "examLevel": "cet4+cet6",
     "freq": 8447
@@ -94012,7 +100797,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "引申",
     "analysis": "源自古英语 hecg（“树篱、灌木围栏”），原指用于界定与防护农田的密集灌木屏障，后引申为言语回避及金融领域反向建仓以抵消风险敞口 -> 对冲；套期保值。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "duck",
+      "dodge",
+      "evade",
+      "skirt"
+    ],
     "collocation": "hedge fund (避险基金 / 套保基金)；hedge against (避免损失的措施)",
     "examLevel": "cet4+cet6",
     "freq": 6032
@@ -94027,7 +100817,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hold（握住/持有） + -ing + -s -> 控股公司（常用 holding company）；持有资产；股票储备（常用复数 holdings）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "property",
+      "retention",
+      "belongings",
+      "keeping"
+    ],
     "collocation": "holding company (控股公司)；majority holding (多数股权)",
     "examLevel": "cet4",
     "freq": 5325,
@@ -94045,7 +100840,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "lever（杠杆） + -age（名词/动词后缀） -> 杠杆作用；杠杆力；撬动借贷资金。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "purchase"
+    ],
     "collocation": "financial leverage (财务杠杆)；leverage technology (借助技术)",
     "root": "lev 轻/举起/升高",
     "examLevel": "cet4+cet6",
@@ -94063,8 +100860,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【29. press / print 压/按/挤压/印刷】",
     "analysis_type": "构词",
     "analysis": "com-（共同） + press-（挤压） + -ion -> 压缩；压紧；浓缩。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "decompression"
+    ],
+    "synonyms": [
+      "contraction",
+      "condensation"
+    ],
     "collocation": "data compression (数据压缩)；air compression (空气压缩)",
     "root": "press / print 压/按/挤压/印刷",
     "examLevel": "cet4+cet6",
@@ -94131,7 +100933,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（向下/变坏） + cept（抓/拿取） + -ion（名词后缀） -> 暗中做手脚把人拿捏住，引申指欺骗 -> 欺骗；骗局。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trick",
+      "magic",
+      "illusion",
+      "deceit"
+    ],
     "collocation": "act of deception (欺骗行为)；victim of deception (欺骗的受害者)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -94150,7 +100957,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "merge（浸没/融合） + -er（名词后缀） -> （企业）合并 -> 兼并；合并。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fusion",
+      "unification",
+      "amalgamation"
+    ],
     "collocation": "corporate merger (企业合并)；merger and acquisition (并购)",
     "examLevel": "cet4+cet6",
     "freq": 5012,
@@ -94168,7 +100979,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "liquid（液体的/流动的） + -ity（名词后缀） -> 流动性；变现性。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "liquid",
+      "fluidity"
+    ],
     "collocation": "market liquidity (市场流动性)；liquidity crisis (流动性危机)",
     "examLevel": "cet4",
     "freq": 15843,
@@ -94196,7 +101010,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "impossible",
+      "unbearable",
+      "unsatisfactory",
+      "intolerable"
+    ],
     "collocation": "unacceptable behavior (不能接受的行为)；unacceptable risk (不可接受的风险)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -94212,7 +101031,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "part-（部分/一份） + -i- + cip- / cap-（抓取/参与） -> 主动握住属于自己的一份责任与权利、深度融入贡献力量 -> 参与，参加。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "engagement",
+      "involvement"
+    ],
     "collocation": "citizen participation (公民参与)；active participation (积极参与)",
     "root": "cap / capt / cept / ceiv / cip 抓/拿/容纳/理解",
     "examLevel": "cet4",
@@ -94230,8 +101052,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【03. sta / stat / stit / sist 站立/确立/安置/固定】",
     "analysis_type": "构词",
     "analysis": "constitution（国家根本大法宪法/身体体质） + -al（的） -> 恪守根本法典具有最高法律效力的，另指人体天生体魄机制 -> 宪法的，合宪法定的；体质上的，本性固有的；强身晨间散步（n.）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unconstitutional"
+    ],
+    "synonyms": [
+      "organic",
+      "inherent",
+      "constituent",
+      "integral"
+    ],
     "collocation": "constitutional rights (宪法权利)；constitutional amendment (宪法修正案)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4",
@@ -94247,7 +101076,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "institution（制度体系/公共常设法人机构） + -al（的） -> 触及体制顶层机制设计深水区层面的，另指具备雄厚资金的法人专业机构投资者 -> 制度的，体制上的，机制维度的；专业法人机构的；制度性固有的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "uninteresting",
+      "institutionalized",
+      "institutionalised"
+    ],
     "collocation": "institutional reform (体制改革)；institutional investor (机构投资者)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4",
@@ -94358,7 +101191,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "shaky",
+      "shifting",
+      "uneven",
+      "flickering"
+    ],
     "collocation": "unsteady hands (颤抖的双手)；unsteady on one's feet (脚步踉跄)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4",
@@ -94374,7 +101212,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方/替代） + stitut-（建立/站立） + -ion -> 派遣替补人员或物品取代原有位置 -> 替代，替换；代用品。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exchange",
+      "switch",
+      "replacement",
+      "permutation"
+    ],
     "collocation": "import substitution (进口替代)；substitution effect (替代效应)",
     "root": "sta / stat / stit / sist 站立/确立/安置/固定",
     "examLevel": "cet4",
@@ -94393,7 +101236,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sub-（在下方） + miss-（送出/放下兵刃） + -ion -> 恭恭敬敬双手将研究论文或投标文件呈递报送上位者审阅，军事上指放下兵器屈膝顺从投降 -> 提交，呈递，报送审查之物；顺从屈服，臣服投降；法庭辩护意见。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "entry",
+      "compliance"
+    ],
     "collocation": "paper submission (论文提交)；force into submission (迫使屈服)",
     "root": "mit / miss / mis / mess 送/放/派/发",
     "examLevel": "cet4+cet6",
@@ -94412,7 +101258,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（分散/向外） + pos-（放置/处理） + -able（可…的） -> 用后即可随手弃置无需回收的卫生耗材，经济学指扣除强制税费后完全可由个人自主开销花销的资金 -> 一次性的，用后即弃的；可自由支配花销的（disposable income）；一次性耗材（复数）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "available",
+      "fluid",
+      "liquid",
+      "usable"
+    ],
     "collocation": "disposable income (可支配收入)；disposable chopsticks (一次性筷子)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -94457,7 +101308,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dis-（分开向各方） + posit-（安排布局/放置） + -ion -> 造物主为个体在灵魂深处安排放置好的天生性情脾气，军事上指兵力兵器战略战役展开部署 -> 性情，秉性脾气；军事战略兵力部署；合法处置财产处分权；倾向意向。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "tendency",
+      "disposal",
+      "inclination",
+      "temperament"
+    ],
     "collocation": "cheerful disposition (开朗的性格)；disposition of assets (财产处置)",
     "root": "pon / pos / posit / pound 放置/摆设/立定",
     "examLevel": "cet4+cet6",
@@ -94476,7 +101332,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（反向/向后） + trace（足迹/拉出的痕迹） -> 顺着原先的足迹原路返回，引申指回顾源头 -> 沿原路折返；追溯，回顾。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "construct",
+      "trace",
+      "reconstruct"
+    ],
     "collocation": "retrace one's steps (折回原路)；retrace origins (追溯起源)",
     "root": "tract / treat 拉/拖/抽取/牵引",
     "examLevel": "cet4",
@@ -94492,7 +101352,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内/在内部） + tens-（拉紧绷紧） + -ity（状态名词后缀） -> 内部力量极限拉紧的状态 -> 强度，强烈；紧张；剧烈。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "strength",
+      "volume",
+      "saturation"
+    ],
     "collocation": "intensity distribution (强度分布)；light intensity (光照强度)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -94512,7 +101376,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "intent-（意图/目的） + -ion + -al（形容词后缀） -> 经过理智规划、抱有明确目的而为之 -> 故意的，蓄意的；有意的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "deliberate",
+      "knowing",
+      "unintentional",
+      "intended"
+    ],
     "collocation": "intentional act (故意行为)；intentional infringement (蓄意侵权)",
     "root": "tend / tens / tent 伸展/拉紧/倾向",
     "examLevel": "cet4+cet6",
@@ -94565,7 +101434,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "speculat-（眺望观望） + -ive（形容词后缀） -> 缺乏实证检验而建立在理论假设思辨模型之上的，另指资本市场上充满不确定性高杠杆追涨杀跌投机属性的 -> 投机性的，高风险投机炒作的；推测假说的，思辨推理性的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "risky",
+      "questioning",
+      "inquisitive",
+      "curious"
+    ],
     "collocation": "speculative bubble (投机泡沫)；speculative hypothesis (推测性假说)",
     "root": "spec / spect / spic 看/查验/审视",
     "examLevel": "cet4",
@@ -94583,8 +101457,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【09. vid / vis / view 看/看见/视线】",
     "analysis_type": "构词",
     "analysis": "individual（个体/个人的） + -ity（名词后缀） -> 作为独立个体所具有的独特性格特征 -> 个性，个人特征。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "commonality"
+    ],
+    "synonyms": [
+      "identity",
+      "individualism",
+      "individuation"
+    ],
     "collocation": "express one's individuality (彰显个性)；preserve individuality (保持独特性)",
     "root": "vid / vis / view 看/看见/视线",
     "examLevel": "cet4",
@@ -94603,7 +101483,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dict-（发号施令/口述说话） + -ation（名词后缀） -> 一人逐字逐句清晰发音朗读由另一人飞速伏案落笔记录的听写练习，政治上指外部霸权势力强行发号施令霸凌干涉 -> 听写，口述记录；发号施令，强行命令霸道干预。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "command",
+      "bid",
+      "bidding"
+    ],
     "collocation": "take dictation (记录口述)；dictation test (听写测验)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -94622,7 +101506,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（深入） + dic-（指示宣说） + -ative（有…倾向的） -> 从显微表象特征中足以敏锐洞见并充分说明未来深层发展大趋势指向的，语法指客观陈述语气 -> 表明的，指示性的，预示说明的（be indicative of）；陈述语气的；陈述语气形态。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "suggestive",
+      "revelatory",
+      "declarative",
+      "revealing"
+    ],
     "collocation": "indicative of (表明 / 显示)；indicative mood (陈述语气)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4+cet6",
@@ -94640,8 +101529,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【10. dic / dict 说/指示/断定/宣称】",
     "analysis_type": "构词",
     "analysis": "pre-（提前） + dict-（宣说） + -able（能…的） -> 1. 依因果逻辑可提前推导掌控的可靠属性（highly predictable）；2. 老套毫无悬念意料之中的平庸属性。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unpredictable"
+    ],
+    "synonyms": [
+      "inevitable",
+      "foreseeable"
+    ],
     "collocation": "predictable result (预料之中的结果)；predictable pattern (可预测模式)",
     "root": "dic / dict 说/指示/断定/宣称",
     "examLevel": "cet4",
@@ -94660,7 +101554,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（在…之间相互） + course（奔跑流淌） -> 双方在思想、文化与商贸间的深入走动交流 -> 交往，交际；交流。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "relation",
+      "copulation"
+    ],
     "collocation": "commercial intercourse (经贸往来)；cultural intercourse (文化交流)",
     "root": "cur / curr / curs / cours 跑/流动/进程",
     "examLevel": "cet4+cet6",
@@ -94757,7 +101654,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（彻底） + bat（击打） + -able（能够…的） -> 观点存在分歧、尚有充足辩驳探讨空间的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "problematic",
+      "moot",
+      "arguable",
+      "controversial"
+    ],
     "collocation": "highly debatable (极具争议的)；debatable point (有待商榷的观点)",
     "root": "bell / bat 战斗/敲打",
     "examLevel": "cet4",
@@ -94786,7 +101688,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "inadequate",
+      "incapable",
+      "deficient",
+      "uneven"
+    ],
     "collocation": "unequal distribution (分配不均)；unequal opportunity (机会不平等)",
     "root": "equ / equi 平等/相同/公允",
     "examLevel": "cet4",
@@ -94904,7 +101811,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "select（挑选） + -ive（具…倾向的） -> 不盲目全盘接纳；而是经过细致严苛的标准进行鉴别过滤取舍。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "exclusive",
+      "discriminating"
+    ],
     "collocation": "highly selective (精挑细选的)；selective memory (选择性记忆)",
     "examLevel": "cet4",
     "freq": 6195,
@@ -94923,7 +101833,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "liber-（自由） + -ate（使…） + -ion（名词后缀） -> 挣脱压迫或束缚、重获自由自主的过程与状态 -> 解放，释放。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "release",
+      "sack",
+      "discharge",
+      "firing"
+    ],
     "collocation": "war of liberation (解放战争)；women's liberation (妇女解放运动 / 女权运动)",
     "root": "liber 自由/释放/称量",
     "examLevel": "cet4+cet6",
@@ -94960,8 +101875,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【76. norm 规范/标准/常态】",
     "analysis_type": "构词",
     "analysis": "norm-（标准/准则） + -ality（名词后缀） -> 常态；正常。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "abnormality"
+    ],
+    "synonyms": [
+      "normalcy"
+    ],
     "collocation": "return to normality (恢复常态)；sense of normality (正常感)",
     "root": "norm 规范/标准/常态",
     "examLevel": "cet4",
@@ -95018,7 +101937,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fore-（预先/在前） + see（看见） + -able（能…的） -> 可预见的（如 in the）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "predictable"
+    ],
     "collocation": "in the foreseeable future (在可预见的未来)；foreseeable risk (可预见的风险)",
     "root": "时间与次序递进",
     "examLevel": "cet4",
@@ -95034,7 +101955,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "govern（治理/掌舵） + -ment（名词后缀） -> 政府；政权体系。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "administration",
+      "politics",
+      "regime",
+      "governance"
+    ],
     "collocation": "government official (政府官员)；government procurement (政府采购业务)",
     "examLevel": "cet4+cet6",
     "freq": 201,
@@ -95051,7 +101977,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "inferior（次等的/较低的） + -ity（名词后缀） -> 自卑感；下等。",
-    "antonyms": [],
+    "antonyms": [
+      "superiority"
+    ],
     "synonyms": [],
     "collocation": "inferiority complex (自卑情结)；sense of inferiority (自卑感)",
     "root": "空间方位与位移",
@@ -95071,7 +101999,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（相互之间） + act（行动/作为） + -ive（形容词后缀） -> 交互式的；互动的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "synergistic",
+      "mutual",
+      "reciprocal"
+    ],
     "collocation": "interactive platform (互动平台)；interactive learning (交互式学习)",
     "root": "空间方位与位移",
     "examLevel": "cet4",
@@ -95090,7 +102022,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "interpret（解释/诠释） + -ation（名词后缀） -> 解释；诠释；口译。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "version",
+      "reading",
+      "rendition",
+      "rendering"
+    ],
     "collocation": "simultaneous interpretation (同声传译)；judicial interpretation (司法解释)",
     "examLevel": "cet4+cet6",
     "freq": 2380,
@@ -95108,7 +102045,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "trans-（跨越） + lat-（运送/携带） + -ion（名词后缀） -> 翻译；转化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "version",
+      "transformation",
+      "displacement",
+      "rendering"
+    ],
     "collocation": "machine translation (机器翻译)；literal translation (直译)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -95127,7 +102069,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（共同） + mun-（服务/公共义务） + -ication（名词后缀） -> 沟通交流；通信系统。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "communicating"
+    ],
     "collocation": "communication with (与…交流 / 与…通讯)；communication system (通信系统)",
     "examLevel": "cet4+cet6",
     "freq": 1250,
@@ -95145,7 +102089,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "communicate（交流） + -ive（具…特性的） -> 善于交际的；交际性的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sign",
+      "narrative",
+      "verbal",
+      "vocal"
+    ],
     "collocation": "communicative competence (交际能力)；communicative approach (交际教学法)",
     "examLevel": "cet4",
     "freq": 15428,
@@ -95163,7 +102112,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "connect（连接） + -ive（形容词/名词后缀） -> 连接的；结缔的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "connection",
+      "conjunction",
+      "connector"
+    ],
     "collocation": "connective tissue (结缔组织)；connective word (连接词)",
     "examLevel": "cet4",
     "freq": 19421,
@@ -95250,7 +102203,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（去/朝向） + preci-（价格/价值） + -ative（形容词后缀） -> 感激的；赏识的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "grateful",
+      "thankful",
+      "discriminating"
+    ],
     "collocation": "appreciative audience (懂得欣赏的观众)；be appreciative of (对…心怀感激)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4",
@@ -95269,7 +102226,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + charge（装载/电荷/冲锋） -> 再充电；恢复体力。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "reload"
+    ],
     "collocation": "recharge batteries (给电池充电)；recharge one's energy (休整恢复精力)",
     "examLevel": "cet4",
     "freq": 13845
@@ -95284,7 +102243,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "class-（等级/最高阶层） + -ic + -al（形容词后缀） -> 古典的；传统的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "standard",
+      "traditional",
+      "neoclassical",
+      "received"
+    ],
     "collocation": "classical music (古典乐)；classical economics (古典经济学)",
     "examLevel": "cet4+cet6",
     "freq": 3489,
@@ -95302,7 +102266,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + sult-（坐/商议） + -ation（名词后缀） -> 咨询；会诊。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "interview",
+      "audience",
+      "reference"
+    ],
     "collocation": "free consultation (免费咨询)；in consultation with (与…商议后)",
     "examLevel": "cet4",
     "freq": 5710,
@@ -95320,7 +102288,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "consume（消耗/吞噬） + -able（能…的） -> 易耗的；消耗品。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expendable"
+    ],
     "collocation": "consumable goods (消费品)；office consumables (办公耗材)",
     "examLevel": "cet4",
     "freq": 34234,
@@ -95356,7 +102326,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + count（计算/述说） -> 叙述；重验选票。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "recite",
+      "narrate"
+    ],
     "collocation": "recount a story (讲述故事)；demand a recount (要求重新计票)",
     "examLevel": "cet4",
     "freq": 5484
@@ -95371,7 +102344,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "estim-（衡量/评估） + -ation（名词后缀） -> 估计；评价。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "estimate",
+      "appraisal",
+      "idea",
+      "approximation"
+    ],
     "collocation": "rough estimation (粗略估计)；in my estimation (依我看)",
     "examLevel": "cet4",
     "freq": 10340,
@@ -95388,8 +102366,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "fashion（时尚/风尚） + -able（符合…的） -> 时髦的；流行的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unfashionable"
+    ],
+    "synonyms": [
+      "stylish",
+      "popular",
+      "modern",
+      "cool"
+    ],
     "collocation": "fashionable clothes (时尚服饰)；become fashionable (流行起来)",
     "examLevel": "cet4+cet6",
     "freq": 7651
@@ -95404,7 +102389,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（深入） + vestig-（脚印/踪迹） + -ation（名词后缀） -> 执法或科研中的严密取证调研 -> 调查；审查。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "probe",
+      "investigating"
+    ],
     "collocation": "investigation report (调查报告书)；investigation team (调查组)",
     "examLevel": "cet4+cet6",
     "freq": 1175,
@@ -95422,7 +102410,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "margin（边缘/页边空白） + -al（形容词后缀） -> 边缘的；边际的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "bare",
+      "borderline",
+      "narrow",
+      "minimum"
+    ],
     "collocation": "marginal effect (微弱影响)；marginal cost (边际成本)",
     "examLevel": "cet4+cet6",
     "freq": 6094,
@@ -95441,7 +102434,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "neg-（不/非） + otium（闲暇） -> 忙于公务商业事务，引申为利益双方为达成互惠协议进行 -> 商务谈判；磋商。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dialogue"
+    ],
     "collocation": "peace negotiation (和平谈判)；under negotiation (正在协商中)",
     "examLevel": "cet4+cet6",
     "freq": 2259,
@@ -95510,8 +102505,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【82. 前缀群：空间方位与位移】",
     "analysis_type": "构词",
     "analysis": "ad-（去/朝向） + sert-（连接/系住） -> 坚定自信的 -> 果断坚决的；充满自信的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "passive",
+      "timid"
+    ],
+    "synonyms": [
+      "confident",
+      "forceful",
+      "emphatic"
+    ],
     "collocation": "assertive behavior (果断的行为)；be more assertive (更坚定自信些)",
     "root": "空间方位与位移",
     "examLevel": "cet4+cet6",
@@ -95541,7 +102543,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "bother",
+      "trouble"
+    ],
     "collocation": "cause inconvenience (造成不便)；apologize for the inconvenience (对造成的不便致歉)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4",
@@ -95559,8 +102564,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【14. ven / vent 来/到达/发生】",
     "analysis_type": "构词",
     "analysis": "prevent（预防） + -ive（形容词/名词后缀） -> 预防性的；防护手段。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "permissive"
+    ],
+    "synonyms": [
+      "interference",
+      "hindrance",
+      "hitch",
+      "contraceptive"
+    ],
     "collocation": "preventive measures (预防措施)；preventive medicine (预防医学)",
     "root": "ven / vent 来/到达/发生",
     "examLevel": "cet4",
@@ -95598,7 +102610,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "instruct（教导） + -ive（形容词后缀） -> 启迪心智大有裨益的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "informative",
+      "educational",
+      "interpretive",
+      "explanatory"
+    ],
     "collocation": "instructive lesson (富有教育意义的一课)；very instructive (很有启发性)",
     "root": "stru / struct 建造/构筑/堆叠",
     "examLevel": "cet4",
@@ -95635,8 +102652,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【16. stru / struct 建造/构筑/堆叠】",
     "analysis_type": "构词",
     "analysis": "instrument（工具/乐器） + -al（形容词后缀） -> 起关键作用的 -> 起重要作用的；器乐的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "vocal"
+    ],
+    "synonyms": [
+      "subservient",
+      "helpful"
+    ],
     "collocation": "be instrumental in (在…中起重要作用)；instrumental music (器乐)",
     "root": "stru / struct 建造/构筑/堆叠",
     "examLevel": "cet4+cet6",
@@ -95793,7 +102815,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "possess（拥有/占有） + -ive（形容词后缀） -> 占有欲强的；所有格的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dominant",
+      "acquisitive"
+    ],
     "collocation": "possessive pronoun (物主代词)；overly possessive (占有欲过强的)",
     "root": "sed / sid / sess 坐/停留/安置/沉淀",
     "examLevel": "cet4",
@@ -95906,7 +102931,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "apathy",
+      "numbness",
+      "nonchalance"
+    ],
     "collocation": "treat with indifference (冷漠对待)；public indifference (公众冷漠)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4",
@@ -95924,8 +102953,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【23. fer / phor 运载/带来/承受】",
     "analysis_type": "构词",
     "analysis": "fertile（肥沃的） + -ity（名词后缀） -> 土壤富含养分能茁壮孕育庄稼、或机体具备繁育后代的能力。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "infertility"
+    ],
+    "synonyms": [
+      "richness",
+      "birthrate",
+      "fecundity"
+    ],
     "collocation": "soil fertility (土壤肥力)；fertility rate (生育率)",
     "root": "fer / phor 运载/带来/承受",
     "examLevel": "cet4",
@@ -95947,7 +102982,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "observe（观察/注意） + -able（能…的） -> 可察觉的；显著的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "evident",
+      "discernible",
+      "noticeable"
+    ],
     "collocation": "observable pattern (可观察到的模式)；directly observable (可直接观察的)",
     "root": "serv / serf 保留/服务/守候",
     "examLevel": "cet4",
@@ -96047,7 +103086,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "conform（顺从） + -ity（名词后缀） -> 从众；遵从规范。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "compliance",
+      "accord",
+      "accordance"
+    ],
     "collocation": "in conformity with (符合/依照…)；social conformity (社会从众)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -96077,7 +103120,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "loose",
+      "intimate",
+      "cozy",
+      "common"
+    ],
     "collocation": "informal meeting (非正式会议)；informal tone (随意的语气)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4",
@@ -96099,7 +103147,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（进入内心） + form（塑造形式） + -ation（名词后缀） -> 将知识构想注入听众头脑中塑型，引申为消除不确定性的数据流 -> 信息；情报。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "data",
+      "info",
+      "entropy"
+    ],
     "collocation": "information desk (服务台 / 问询处)；information system (信息系统)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -96118,7 +103170,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "formula（公式/小形式） + -ation（名词后缀） -> 规划制定；配方制剂。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "expression",
+      "preparation",
+      "conceptualization"
+    ],
     "collocation": "policy formulation (政策制定)；new formulation (新配方)",
     "root": "form 形状/形式/塑造",
     "examLevel": "cet4+cet6",
@@ -96137,7 +103193,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "confine（限制/关闭） + -ment（名词后缀） -> 禁闭；分娩坐月子。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "labor",
+      "restriction",
+      "labour",
+      "travail"
+    ],
     "collocation": "solitary confinement (单独监禁)；escape confinement (逃脱禁闭)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4",
@@ -96156,7 +103217,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "define（界定） + -itive（形容词后缀） -> 最终决定的；权威的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "authoritative",
+      "unequivocal",
+      "standard",
+      "explicit"
+    ],
     "collocation": "definitive answer (最终定论)；definitive guide (权威指南)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4",
@@ -96172,7 +103238,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + fine（纯净/极致） + -ment（名词后缀） -> 精炼；文雅高贵；细化改进。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "culture",
+      "finish",
+      "shade",
+      "civilization"
+    ],
     "collocation": "technical refinement (技术改进)；social refinement (文雅举止)",
     "root": "fin / termin 界限/限制/结束/精细",
     "examLevel": "cet4",
@@ -96191,7 +103262,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sens-（感觉/知觉） + -ation（名词后缀） -> 举国舆论为之震动沸腾的大热 -> 感觉；轰动全城的事物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "sense",
+      "champion",
+      "genius",
+      "adept"
+    ],
     "collocation": "burning sensation (灼烧感)；media sensation (引起媒体轰动的事)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -96209,8 +103285,13 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【28. sens / sent 感觉/感受/意识】",
     "analysis_type": "构词",
     "analysis": "sensitive（敏感的） + -ity（名词后缀） -> 灵敏度；敏感度。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "insensitivity"
+    ],
+    "synonyms": [
+      "sensibility",
+      "predisposition"
+    ],
     "collocation": "cultural sensitivity (文化敏感度)；tooth sensitivity (牙齿敏感)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -96229,7 +103310,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sentiment（情感/情绪） + -al（形容词后缀） -> 多愁善感的 -> 伤感的；多愁善感的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mushy",
+      "maudlin",
+      "emotional",
+      "tender"
+    ],
     "collocation": "sentimental value (情感价值)；sentimental movie (感伤电影)",
     "root": "sens / sent 感觉/感受/意识",
     "examLevel": "cet4+cet6",
@@ -96249,7 +103335,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "de-（彻底） + clar-（清楚/明亮） + -ation（名词后缀） -> 宣言；申报。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "contract",
+      "resolution",
+      "resolve",
+      "announcement"
+    ],
     "collocation": "Declaration of Independence (独立宣言)；customs declaration (海关申报)",
     "root": "cand / cens 白/发光/燃烧",
     "examLevel": "cet4+cet6",
@@ -96268,7 +103359,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（向后/放弃） + sign（签字盖印放弃契约权力） + -ation（名词后缀） -> 辞职；听天由命。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "surrender"
+    ],
     "collocation": "hand in one's resignation (递交辞呈)；letter of resignation (辞职信)",
     "root": "sign / signi 标记/信号/迹象",
     "examLevel": "cet4+cet6",
@@ -96287,7 +103380,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（回/带回） + port（搬运/传递） -> 把前线发生的消息带回来传递给众人 -> 报告，汇报；报道。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "study",
+      "cover",
+      "describe",
+      "account"
+    ],
     "collocation": "report on (就…作报告)；news report (新闻报道)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4",
@@ -96313,7 +103411,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "support（支持） + -ive（形容词后缀） -> 给予支持的；关怀鼓励的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "accessory",
+      "collateral",
+      "auxiliary",
+      "accessary"
+    ],
     "collocation": "supportive family (给予支持的家庭)；be supportive of (支持…)",
     "root": "port 搬运/携带/港口",
     "examLevel": "cet4",
@@ -96332,7 +103435,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "reflect（反射/深思） + -ive（形容词后缀） -> 反射的；深思熟虑的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "contemplative",
+      "brooding",
+      "musing",
+      "meditative"
+    ],
     "collocation": "reflective surface (反光表面)；reflective thinking (反思性思维)",
     "root": "flect / flex 弯曲/折回/折射",
     "examLevel": "cet4",
@@ -96370,7 +103478,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rely（信赖依靠） + -ability（名词后缀） -> 飞机发动机或航天服务器常年高负荷运转依然不崩溃的过硬质量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "dependability"
+    ],
     "collocation": "reliability analysis (可靠性分析)；reliability design (可靠性设计)",
     "examLevel": "cet4+cet6",
     "freq": 4202,
@@ -96388,7 +103498,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "experiment（实验） + -ation（名词后缀） -> 科学实验；尝试。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "experiment"
+    ],
     "collocation": "scientific experimentation (科学试验)；trial and experimentation (反复尝试)",
     "examLevel": "cet4+cet6",
     "freq": 8997,
@@ -96416,7 +103528,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "illogical",
+      "confused",
+      "fuzzy",
+      "scattered"
+    ],
     "collocation": "incoherent speech (语无伦次的讲话)；incoherent policy (缺乏连贯性的政策)",
     "examLevel": "cet4",
     "freq": 16088
@@ -96431,7 +103548,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "frustrate（使受挫） + -ation（名词后缀） -> 挫折；灰心沮丧。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "defeat"
+    ],
     "collocation": "express frustration (表达沮丧)；out of frustration (出于挫败感)",
     "examLevel": "cet4",
     "freq": 3240,
@@ -96449,7 +103568,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "il-（在内/照向） + lustr-（光亮照耀） + -ation（名词后缀） -> 插图图解；生动例证。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "representative",
+      "instance",
+      "example"
+    ],
     "collocation": "book illustration (书籍插图)；clear illustration (清晰例证)",
     "root": "cand / cens 白/发光/燃烧",
     "examLevel": "cet4+cet6",
@@ -96552,7 +103675,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "proportion（比例） + -al（形容词后缀） -> 成比例的；相称的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "relative",
+      "proportionate"
+    ],
     "collocation": "proportional control (比例控制 / 比例调节)；proportional valve (比例阀 / 定量阀)",
     "examLevel": "cet4+cet6",
     "freq": 10513,
@@ -96569,7 +103695,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【90. 场景专题 6：动作触碰、物理力量与核心特质】",
     "analysis_type": "构词",
     "analysis": "ad-（去/朝向） + celer-（迅速敏捷） + -ation（名词后缀） -> 加速；加速度。",
-    "antonyms": [],
+    "antonyms": [
+      "deceleration"
+    ],
     "synonyms": [],
     "collocation": "acceleration of gravity (重力加速度)；acceleration time (加速时间 / 磁带的起动时间)",
     "examLevel": "cet4",
@@ -96588,7 +103716,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + cumul-（堆叠） + -ation（名词后缀） -> 积累；聚集。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "collection",
+      "assemblage",
+      "aggregation",
+      "accretion"
+    ],
     "collocation": "capital accumulation (资本积累)；accumulation of data (数据积累)",
     "examLevel": "cet4",
     "freq": 8460,
@@ -96625,7 +103758,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（去/变得） + simil-（相似/相同） + -ation（名词后缀） -> 同化；吸收消化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "absorption",
+      "acculturation"
+    ],
     "collocation": "cultural assimilation (文化同化)；knowledge assimilation (知识吸收)",
     "examLevel": "cet4+cet6",
     "freq": 9369,
@@ -96643,7 +103779,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "re-（再次） + cognit-（知晓） + -ion（名词后缀） -> 认出；公认表彰；承认。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "credit",
+      "identification",
+      "realization",
+      "realisation"
+    ],
     "collocation": "recognition system (识别系统)；recognition method (再认法 / 确认法)",
     "root": "not 知道/注意/标明",
     "examLevel": "cet4+cet6",
@@ -96662,7 +103803,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "com-（加强） + initiare（开启） + -ment（名词后缀） -> 开始；毕业典礼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "first",
+      "beginning",
+      "graduation",
+      "offset"
+    ],
     "collocation": "commencement ceremony (毕业典礼)；at the commencement of (在…开始时)",
     "examLevel": "cet4",
     "freq": 13566,
@@ -96698,7 +103844,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（去/朝向） + cid-（掉落/发生） + -ent + -al（形容词后缀） -> 偶然的；突发的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "incidental",
+      "inadvertent",
+      "unintended"
+    ],
     "collocation": "accidental death (意外死亡 / 非正常死亡)；accidental damage (意外损坏)",
     "root": "cid / cis 切/割/杀/断",
     "examLevel": "cet4+cet6",
@@ -96717,7 +103867,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "adjust（调整） + -able（能…的），座椅靠背或镜头焦距可以自由拉伸调校角度的 -> 可调节的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "adaptable",
+      "changeable"
+    ],
     "collocation": "adjustable seat (可调节座椅)；adjustable height (可调高度)",
     "examLevel": "cet4+cet6",
     "freq": 10047,
@@ -96735,7 +103888,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "adjust（调整） + -ment（名词后缀） -> 调整校正；心理适应。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "adaptation",
+      "accommodation",
+      "modification",
+      "allowance"
+    ],
     "collocation": "make adjustments (作出调整)；price adjustment (价格调整)",
     "examLevel": "cet4",
     "freq": 3121,
@@ -96753,7 +103911,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "approach（走近/接近） + -able（能…的） -> 和蔼可亲的 -> 平易近人的；可接近的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "accessible",
+      "reachable",
+      "comprehensible"
+    ],
     "collocation": "warm and approachable (热情且平易近人)；approachable teacher (随和的老师)",
     "examLevel": "cet4",
     "freq": 20098,
@@ -96771,7 +103933,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（在内） + tuit-（注视/守护） + -ion（名词后缀） -> 直觉；灵感。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "suspicion",
+      "hunch"
+    ],
     "collocation": "trust one's intuition (相信直觉)；female intuition (女性直觉)",
     "examLevel": "cet4+cet6",
     "freq": 8521
@@ -96801,7 +103966,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（向内） + flux（流动） -> 外资或外国游客如潮水般大举 -> 涌入；汇集大潮。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "inflow"
+    ],
     "collocation": "influx of tourists (游客涌入)；capital influx (资金流入)",
     "root": "flu / flux / fluid 流/流动/溢出",
     "examLevel": "cet4",
@@ -96817,7 +103984,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "category（范畴/门类） + -ization（过程） -> 分类归纳；范畴化。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "classification",
+      "assortment",
+      "sorting"
+    ],
     "collocation": "data categorization (数据分类)；accurate categorization (精准归类)",
     "examLevel": "cet4",
     "freq": 15587,
@@ -96835,7 +104006,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *ger-（扭转/用力） -> 原指具备高超熟练手工技巧的力量，后借指凝聚精密工程造船技艺的运载工具 -> 飞行器，船；工艺，手艺。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "trade",
+      "cunning",
+      "craftsmanship",
+      "workmanship"
+    ],
     "collocation": "craft brother (同行)；craft design (工艺美术设计 / 手工艺设计)",
     "examLevel": "cet4+cet6",
     "freq": 2839,
@@ -96853,7 +104029,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "datum（给予之物）的复数 -> 原指数学哲学论证中预先给定的已知前提事实，现代引申为计算机处理的数值信息 -> 数据；资料。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "information"
+    ],
     "collocation": "data processing (数据处理)；data mining (数据挖掘技术)",
     "examLevel": "cet4",
     "freq": 559,
@@ -96904,7 +104082,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自古法语 garbeau（去除内脏杂物） -> 宰杀禽畜或日常生活清理丢弃的下脚料与废料 -> 垃圾，废弃物；无价值之物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "refuse"
+    ],
     "collocation": "garbage in (无用输入 / 无用数据输入)；garbage out (无用输出)",
     "examLevel": "cet4+cet6",
     "freq": 3934,
@@ -96921,8 +104101,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "PIE词根 *kai-（炎热/灼热） -> 分子剧烈运动释放出的高温能量，引申指物理加热或论辩激烈火爆 -> 热能，热量；加热；激烈。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "cool"
+    ],
+    "synonyms": [
+      "passion",
+      "warmth",
+      "heating",
+      "ignite"
+    ],
     "collocation": "heat up (加热)；heat transfer (热传递 / 传热)",
     "examLevel": "cet4+cet6",
     "freq": 1009,
@@ -96944,7 +104131,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "install（安置/装设） + -ation -> 将设备或构件固定于预定位置使之具备运转功能的全过程 -> 安装；装置，设施。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "facility",
+      "installment",
+      "induction",
+      "instalment"
+    ],
     "collocation": "installation and debugging (安装与调试 / 安装调试人员)；installation and operation (安装和运转)",
     "examLevel": "cet4+cet6",
     "freq": 4436,
@@ -96962,7 +104154,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（进入） + stall（固定展位/坐席） -> 将机器部件或官员安置到位并牢固安设固定 -> 安装，设置；使就职。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "establish"
+    ],
     "collocation": "install software (安装软件)；install equipment (安装设备)",
     "examLevel": "cet4+cet6",
     "freq": 2505,
@@ -96981,7 +104175,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pane（布片/平板木板） + -el -> 镶嵌在墙面或机台上的长方形薄板，引申指围坐桌前评判事务的专门小组 -> 专家咨询组，评审团；控制板，仪表盘。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "board",
+      "jury"
+    ],
     "collocation": "panel of experts (专家小组)；panel data (固定样本数据)",
     "examLevel": "cet4+cet6",
     "freq": 1607,
@@ -97003,7 +104200,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *hrof-（覆顶/屋脊横梁） -> 覆盖在房屋最顶层抵御风雨烈日的建筑构件，引申指遮蔽庇护 -> 屋顶；遮蔽，给…盖顶。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cap",
+      "ceiling"
+    ],
     "collocation": "on the roof (在屋顶上)；raise the roof (欢声雷动/喧闹)",
     "examLevel": "cet4+cet6",
     "freq": 2135,
@@ -97022,7 +104222,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "radius（车轮辐条/光芒射线） -> 像车轮辐条般从中心光源向四周直线辐射发散的光芒 -> 光线，射线；辐射线。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "beam",
+      "shaft",
+      "radiate",
+      "irradiation"
+    ],
     "collocation": "X-ray (X光)；ray of hope (一线希望)",
     "examLevel": "cet4+cet6",
     "freq": 4432
@@ -97052,7 +104257,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自印地语 tankh（人工蓄水池塘） -> 原指盛装水液燃料的大型密闭铁箱容器，军事上为保密借指装甲战车 -> 箱，大容器；水箱；坦克。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cooler"
+    ],
     "collocation": "tank farm (油库 / 油罐区)；tank bottom (槽底)",
     "examLevel": "cet4+cet6",
     "freq": 1874
@@ -97082,7 +104289,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "costa（肋骨/侧边） -> 陆地边缘如身体肋骨般横亘阻挡汹涌海浪拍击的海陆交界地带 -> 海岸，海滨；滑行，沿坡滑下。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "slide",
+      "glide",
+      "seashore"
+    ],
     "collocation": "coast to coast (咫尺天涯)；coast guard (海岸警卫队队员 / 海岸巡逻队队员)",
     "examLevel": "cet4+cet6",
     "freq": 2436,
@@ -97102,7 +104313,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ex-（脱出） + cappa（斗篷/披风） -> 抓捕争斗中扯脱斗篷金蝉脱壳夺路而走 -> 逃跑，逃脱；逃避，避开。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "flight",
+      "leak",
+      "evasion",
+      "leakage"
+    ],
     "collocation": "escape from (逃脱)；escape from freedom (逃离自由)",
     "examLevel": "cet4+cet6",
     "freq": 2034,
@@ -97120,7 +104336,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hentan（抓取/追捕）同源 -> 携带弓箭猎犬在荒野森林中追踪围捕猎杀野生兽禽，引申指四处搜寻目标 -> 打猎，猎取；追踪，搜寻；打猎猎捕过程。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "search",
+      "trace",
+      "hound",
+      "run"
+    ],
     "collocation": "hunt for (搜寻 / 寻找)；hunt down (穷追直至抓获)",
     "examLevel": "cet4+cet6",
     "freq": 3420,
@@ -97164,8 +104385,16 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "in-（进入） + vas- / vad-（行走/踏入） + -ive -> 携外来强力物种或病原体未经许可大肆踏入破坏本土生态平衡的 -> 侵入的，侵袭性的；扩散性的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "confined",
+      "noninvasive"
+    ],
+    "synonyms": [
+      "invading",
+      "aggressive",
+      "offensive",
+      "intrusive"
+    ],
     "collocation": "invasive species (入侵物种)；invasive surgery (侵入性手术)",
     "examLevel": "cet4",
     "freq": 9396,
@@ -97186,7 +104415,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "rain（雨水） + fall（降落） -> 从天空中凝结跌落并汇聚测量出的自然水滴沉降总量 -> 降雨；降雨量。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "rain"
+    ],
     "collocation": "annual rainfall (年降雨量)；heavy rainfall (强降雨)",
     "examLevel": "cet4",
     "freq": 9169
@@ -97216,7 +104447,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "mamma（乳房/乳腺） + -al -> 雌性拥有特化乳腺分泌乳汁哺育幼崽成长的脊椎动物类群 -> 哺乳动物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "mammalian"
+    ],
     "collocation": "marine mammal (海洋哺乳动物)；warm-blooded mammal (温血哺乳动物)",
     "examLevel": "cet4+cet6",
     "freq": 6146
@@ -97246,7 +104479,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "PIE词根 *(s)kwal-os（大型海兽） -> 栖息于广袤大洋之中体型极其庞大用肺呼吸喷水汽的海洋巨兽 -> 鲸，鲸鱼。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "giant",
+      "heavyweight",
+      "hulk"
+    ],
     "collocation": "blue whale (蓝鲸)；whale watching (观鲸)",
     "examLevel": "cet4+cet6",
     "freq": 4232,
@@ -97285,7 +104522,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pall-mall（木槌击球游戏林荫大道）演变 -> 两侧店铺林立供行人漫步闲逛购物的大型室内商业街区 -> 购物中心，商场；林荫步行街。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "centre",
+      "center",
+      "plaza",
+      "promenade"
+    ],
     "collocation": "shopping mall (购物中心)；food court in the mall (商场美食广场)",
     "examLevel": "cet4+cet6",
     "freq": 3050
@@ -97300,7 +104542,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "minus（较小/次席） + -ter（对比后缀） -> 辅佐最高君王国家首脑执掌某一特定行政部门权力的核心辅臣 -> 部长，大臣；牧师。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "pastor",
+      "rector",
+      "curate"
+    ],
     "collocation": "minister of education (教育部长)；minister of state (国务大臣)",
     "examLevel": "cet4+cet6",
     "freq": 1910,
@@ -97317,7 +104563,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "mal-（坏/不良） + function（正常运转机能） -> 机器传动内部零件出现磨损阻滞导致无法执行既定工况指令 -> 故障，失灵；出故障，发生功能障碍。",
-    "antonyms": [],
+    "antonyms": [
+      "function"
+    ],
     "synonyms": [],
     "collocation": "system malfunction (系统故障)；equipment malfunction (设备失灵)",
     "examLevel": "cet4",
@@ -97333,7 +104581,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "stick（粘贴/附着） + -y -> 表面带有粘液遇物即紧紧吸附难以撕下剥离的，引申指处境棘手尴尬 -> 黏的，黏性的；棘手的，难办的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "awkward",
+      "viscous",
+      "embarrassing",
+      "steamy"
+    ],
     "collocation": "sticky rice (糯米)；sticky tape (胶带)",
     "examLevel": "cet4+cet6",
     "freq": 6495
@@ -97348,7 +104601,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "skene（古希腊剧场后台木构舞台布景） -> 戏剧演员在布景前演绎情节悲欢离合的开阔舞台，引申指现实发生事故的地点 -> 现场，场景；舞台，布景；场面。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "view",
+      "shot",
+      "aspect",
+      "setting"
+    ],
     "collocation": "crime scene (犯罪现场)；behind the scenes (在幕后)",
     "examLevel": "cet4+cet6",
     "freq": 738,
@@ -97420,7 +104678,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ad-（朝向） + tourn- / turn（委派/代办） -> 经当事人委托授权全权代表其出庭应诉辩护争取权益的法律专家 -> 律师；代理人；检察官。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "lawyer"
+    ],
     "collocation": "defense attorney (辩护律师)；power of attorney (授权委托书)",
     "examLevel": "cet4+cet6",
     "freq": 1069
@@ -97435,7 +104695,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "clin-（倾斜/依靠依附） -> 古罗马依附庇护于豪门贵族并定期寻求法律经济保护的平民，现代引申指购买专业服务的顾客 -> 客户，委托人；当事人。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "customer",
+      "guest",
+      "node"
+    ],
     "collocation": "key client (重要客户)；meet with a client (与客户会面)",
     "examLevel": "cet4+cet6",
     "freq": 1157
@@ -97450,7 +104714,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "con-（共同） + sult- / salire（商议/跳向） + -ant -> 凭借专业深厚造诣受聘为企业机构答疑解惑出谋划策的高级专家 -> 顾问，咨询专家；会诊医生。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "adviser",
+      "advisor"
+    ],
     "collocation": "management consultant (管理顾问)；financial consultant (财务顾问)",
     "examLevel": "cet4+cet6",
     "freq": 2480,
@@ -97487,7 +104754,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "inter-（在两者之间） + pret- / price（估价/调解） -> 站在语言不通的双方中间现场实时转换言语促成沟通的口译专家 -> 口译员；解释者，译者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "voice",
+      "representative",
+      "translator",
+      "spokesperson"
+    ],
     "collocation": "simultaneous interpreter (同声传译员)",
     "examLevel": "cet4+cet6",
     "freq": 5628,
@@ -97520,8 +104792,14 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "loyal（忠诚的） + -ty（名词后缀） -> 历经威逼利诱艰难考验依然坚守誓约法律、对组织挚友绝无背叛的赤胆忠心 -> 忠诚，忠实；忠心耿耿。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "disloyalty"
+    ],
+    "synonyms": [
+      "commitment",
+      "dedication",
+      "allegiance"
+    ],
     "collocation": "customer loyalty (客户忠诚度 / 顾客信赖)；brand loyalty (品牌忠诚度)",
     "examLevel": "cet4+cet6",
     "freq": 4077
@@ -97634,7 +104912,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bonus（拉丁语：好的/善意的） -> 雇主在固定月薪之外因员工绩效卓越额外犒赏派发的大红包奖励 -> 奖金，红利；额外津贴；意外收获。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "incentive"
+    ],
     "collocation": "annual bonus (年终奖金)；performance bonus (绩效奖金)",
     "examLevel": "cet4+cet6",
     "freq": 4172
@@ -97667,7 +104947,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "campaign（战役/社会运动） + -er（人） -> 积极在基层组织集会演说为某一政治理念或慈善诉求奔走呼号的社会活动家 -> 竞选者；社会活动家，倡导者。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "candidate",
+      "nominee"
+    ],
     "collocation": "human rights campaigner (人权活动家)；veteran campaigner (资深竞选人)",
     "examLevel": "cet4",
     "freq": 16672,
@@ -97685,7 +104968,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "cel-（隐藏/幽暗小室） -> 隐修院修道士独居清修的狭小隔间，胡克用显微镜观察软木薄片借指生命基本微观单元 -> 细胞；单人牢房；电池；蜂窝小室。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "cellphone",
+      "cubicle",
+      "cadre"
+    ],
     "collocation": "cell phone (手机)；cell membrane (细胞膜)",
     "examLevel": "cet4+cet6",
     "freq": 895,
@@ -97702,8 +104989,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "de-（向下/偏离） + fendere（击打反击） -> 构筑城墙工事将敌方的箭矢刀斧重击挡在关隘之外以保家卫国 -> 保卫，防御；防守；辩护，答辩。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "offence"
+    ],
+    "synonyms": [
+      "defense",
+      "denial",
+      "refutation",
+      "vindication"
+    ],
     "collocation": "defence against (防御 / 保卫)；defence construction (国防工程)",
     "examLevel": "cet4+cet6",
     "freq": 21674,
@@ -97724,7 +105018,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "deca-（十） + -ade -> 日历上以整整十年为单位跨越沉淀的完整连续历史时间跨度 -> 十年，十年期。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "ten"
+    ],
     "collocation": "over the past decade (在过去的十年里)",
     "examLevel": "cet4+cet6",
     "freq": 730,
@@ -97742,7 +105038,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "in-（朝向） + vid-（看/带有嫉恨之眼） -> 眼红他人所享有的尊荣财富、内心翻江倒海滋生痛苦酸楚的嫉妒心境 -> 羡慕；嫉妒；羡慕嫉妒的对象。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "begrudge"
+    ],
     "collocation": "envy of (嫉妒… / 羡慕…)；green with envy (非常嫉妒的)",
     "examLevel": "cet4+cet6",
     "freq": 8491,
@@ -97760,7 +105058,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "ward / war-（警惕注视/戒备）同源 -> 顶盔贯甲手持兵刃日夜肃立戒备以阻绝外敌刺客入侵的哨兵警卫 -> 警卫，守卫；防卫装置；保卫，守卫。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "safety",
+      "defend",
+      "ward"
+    ],
     "collocation": "guard of honor (仪仗队)；guard against (防止 / 提防)",
     "examLevel": "cet4+cet6",
     "freq": 1284
@@ -97775,7 +105078,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "hold（停住立足）同源变体 -> 军队行进中接到紧急旗语军令瞬间止步整队不再前进一步 -> 停止，停住；暂停中止；停顿止步。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "hold",
+      "stay",
+      "check",
+      "block"
+    ],
     "collocation": "halt on (出错暂停)；come to a halt (停止前进 / 停下来)",
     "examLevel": "cet4+cet6",
     "freq": 5267,
@@ -97793,7 +105101,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "源自希腊神话 Gigas（地母盖亚所生的力大无穷通天巨神） -> 身形极其巍峨庞大远超凡夫尺度的庞然大物，引申指各界巨擘泰斗 -> 巨人；伟人，巨头；巨大的，庞大的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "monster",
+      "whale",
+      "heavyweight",
+      "behemoth"
+    ],
     "collocation": "giant panda (大熊猫 / 大猫熊)；giant cell (巨细胞 / 巨胞)",
     "examLevel": "cet4+cet6",
     "freq": 2539,
@@ -97814,7 +105127,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "perna（外形像猪腿火腿的珠母贝） -> 珍珠贝体内受到异物刺激分泌珍珠质层层包裹凝结成的温润圆润宝珠 -> 珍珠；极有价值的人或事物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "drop",
+      "bone",
+      "bead",
+      "ivory"
+    ],
     "collocation": "pearl necklace (珍珠项链)；cast pearls before swine (明珠暗投)",
     "examLevel": "cet4+cet6",
     "freq": 45772,
@@ -97868,7 +105186,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "strive / strike（抗争搏斗）同源拟声演化 -> 在逆境泥潭或重敌压迫下用尽全身骨力四肢奋起扭打挣脱抗衡 -> 挣扎，搏斗；努力奋斗，拼搏；艰难的斗争。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "fight",
+      "skin",
+      "conflict",
+      "battle"
+    ],
     "collocation": "struggle against (与…抗争)；power struggle (权力斗争)",
     "examLevel": "cet4+cet6",
     "freq": 1669
@@ -97883,7 +105206,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "sors / sort-（命运抽签分派的份额） -> 将杂乱无章混杂在一起的物料依据既定属性归入不同类别各自安放 -> 种类，类别；分类，整理；挑选（sort out）。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "form",
+      "variety",
+      "screen",
+      "separate"
+    ],
     "collocation": "sort of (有几分地 / 到某种程度)；sort out (挑选出)",
     "examLevel": "cet4+cet6",
     "freq": 835,
@@ -97973,8 +105301,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "debere（欠下应偿债务/归功于） -> 按照借贷契约或规章约定到期必须偿清结算的，引申指因为导致 -> 到期的；应付的；应得的；由于，因为（due to）。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "undue"
+    ],
+    "synonyms": [
+      "collect",
+      "overdue",
+      "expected",
+      "attributable"
+    ],
     "collocation": "due for (应该得到)；due out (待发 / 待退)",
     "examLevel": "cet4+cet6",
     "freq": 1796,
@@ -98057,7 +105392,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "polluted",
+      "impure"
+    ],
     "collocation": "contaminated water (受污染的水)；heavily contaminated (严重污染的)",
     "examLevel": "cet4",
     "freq": 10093
@@ -98071,7 +105409,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "digit（手指/脚趾数数计数） + -al -> 古人用十根手指扳指计数，现代借指将连续信息量化为离散0与1编码的电子科技 -> 数字的，数码的；手指的。",
-    "antonyms": [],
+    "antonyms": [
+      "analogue"
+    ],
     "synonyms": [],
     "collocation": "digital library (数字图书馆)；digital image (数字图象)",
     "examLevel": "cet4+cet6",
@@ -98107,7 +105447,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "mort-（死亡） + -ality -> 任何凡俗血肉之躯终究无法逃脱的肉体寂灭命运，人口学指死亡发生比率 -> 死亡；死亡率；必死性。",
-    "antonyms": [],
+    "antonyms": [
+      "immortality"
+    ],
     "synonyms": [],
     "collocation": "infant mortality (婴儿死亡率)；mortality rate (死亡率)",
     "examLevel": "cet4+cet6",
@@ -98129,7 +105471,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "guard / war-（守卫监视保护） -> 医院内由医护人员集中监视护理伤员病情的专门隔离病区房舍 -> 病房；受监护人（孤儿等）；保卫保护。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "guard"
+    ],
     "collocation": "hospital ward (医院病房)；emergency ward (急诊室)",
     "examLevel": "cet4+cet6",
     "freq": 5065
@@ -98158,7 +105502,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "tend- / tens-（拉伸拉紧帷幔） -> 用坚固立柱支撑并将粗麻帆布向四周用防风绳牢牢拉伸固定的野外临时庇护棚屋 -> 帐篷；帐篷式遮盖物。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "camp"
+    ],
     "collocation": "pitch a tent (搭帐篷)；camping tent (露营帐篷)",
     "examLevel": "cet4+cet6",
     "freq": 3071,
@@ -98179,7 +105525,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "under-（在…下方） + ground（地表地面） -> 位于深厚地层地表泥土下方开凿运行的轨道交通列车网络 -> 地铁；地下的，秘密地下的；秘密组织。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "secret",
+      "resistance",
+      "tube",
+      "subway"
+    ],
     "collocation": "go underground (转入地下)；London Underground (伦敦地铁)",
     "examLevel": "cet4",
     "freq": 5341,
@@ -98195,7 +105546,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "feder-（联盟） + -ation（名词后缀） -> 多个联邦成员结成的政权联盟 -> 联邦；联合会。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "confederation"
+    ],
     "collocation": "trade union federation (工会联合会)；international federation (国际联合会)",
     "root": "fide / feder / cred 信任/信仰/信念/联盟",
     "examLevel": "cet4",
@@ -98221,7 +105574,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "prosperous",
+      "comfy",
+      "wide",
+      "sufficient"
+    ],
     "collocation": "comfortable temperature (舒适温度)",
     "root": "val / vail / fort 强壮/力量/价值",
     "examLevel": "cet4+cet6",
@@ -98376,8 +105734,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【88. 场景专题 4：社会公共、日常居住与文化生活】",
     "analysis_type": "构词",
     "analysis": "fortune（好运） + -ate（形容词后缀） -> 被天赐好运笼罩的 -> 幸运的。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "unfortunate"
+    ],
+    "synonyms": [
+      "golden",
+      "rosy",
+      "happy",
+      "lucky"
+    ],
     "collocation": "fortunate in (有好运气 / 于…很幸运)",
     "examLevel": "cet4+cet6",
     "freq": 5300
@@ -98392,7 +105757,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "photo-（光） + graph（绘制/记录） -> 用光学感光记录下来的画面 -> 照片。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shoot",
+      "exposure",
+      "snap",
+      "picture"
+    ],
     "collocation": "photograph album (相册 / 影集)；aerial photograph (航空照片 / 航摄像片)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -98433,7 +105803,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "bio-（生命/生平） + graph（写） + -y -> 记录某人生平一生传奇的文书 -> 传记。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "life"
+    ],
     "collocation": "write a biography (撰写传记)；official biography (官方传记)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4",
@@ -98453,7 +105825,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "dia-（穿过/通过） + gram（画线图画） -> 穿透直观展现结构的图表 -> 图解；图表。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "plot"
+    ],
     "collocation": "diagram paper (图表纸 / 绘图纸)；block diagram (框图 / 方块图)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -98491,7 +105865,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "pro-（提前） + gram（写出） -> 预先公布写好的议程步骤 -> 程序；规划；节目。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "curriculum",
+      "platform",
+      "broadcast",
+      "syllabus"
+    ],
     "collocation": "program design (程序设计 / 程式设计)；program control (程序控制)",
     "root": "scrib / script / graph / gram 写/画/记录",
     "examLevel": "cet4+cet6",
@@ -98510,7 +105889,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "judic-（裁判） + -ial（形容词后缀） -> 行使国家法定审判权力的 -> 司法的；审判的。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "juridical",
+      "legal",
+      "critical"
+    ],
     "collocation": "judicial system (司法制度)；judicial review (司法审查)",
     "root": "jur / jud / just 法律/审判/正义",
     "examLevel": "cet4+cet6",
@@ -98539,7 +105922,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
         ]
       }
     ],
-    "synonyms": [],
+    "synonyms": [
+      "criminal",
+      "illicit",
+      "outlaw",
+      "black"
+    ],
     "collocation": "illegal activities (违法行为 / 不法活动)；illegal income (非法所得 / 不合法收入)",
     "examLevel": "cet4+cet6",
     "freq": 2071,
@@ -98557,7 +105945,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "fract-（破碎/折断） + -ion（名词后缀） -> 分数；极小一部分。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "divide"
+    ],
     "collocation": "fraction defective (不合格率 / 废品率)；volume fraction (体积分率 / 体积分数)",
     "examLevel": "cet4+cet6",
     "freq": 4719,
@@ -98579,7 +105969,9 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "frag-（破损/打碎） + -ment（名词后缀） -> 碎片；残片。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "shard"
+    ],
     "collocation": "fragment length polymorphism (片段长度多态性)；fragment ion (碎片离子)",
     "examLevel": "cet4+cet6",
     "freq": 4744,
@@ -98598,7 +105990,11 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "frame（边框/骨架） + work（工事/作品） -> 框架；理论体系。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "frame",
+      "fabric",
+      "model"
+    ],
     "collocation": "framework structure (架状结构)；framework material (骨架材料)",
     "examLevel": "cet4+cet6",
     "freq": 2968
@@ -98627,8 +106023,15 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "group": "【86. 场景专题 2：教育学术、校园与科技探索】",
     "analysis_type": "构词",
     "analysis": "funct-（履行/执行） + -ion（名词后缀） -> 功能；函数；运转。",
-    "antonyms": [],
-    "synonyms": [],
+    "antonyms": [
+      "malfunction"
+    ],
+    "synonyms": [
+      "work",
+      "serve",
+      "role",
+      "purpose"
+    ],
     "collocation": "objective function (目标函数)；function as (充当，起……作用)",
     "examLevel": "cet4+cet6",
     "freq": 1442,
@@ -98685,7 +106088,12 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "garn-（装饰/配齐） + -ment（名词后缀），人类遮体御寒穿戴整齐的衣物装束 -> 衣服；服装。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "clothe",
+      "dress",
+      "apparel",
+      "garb"
+    ],
     "collocation": "garment industry (服装行业)；outer garment (外衣)",
     "examLevel": "cet4+cet6",
     "freq": 6112
@@ -98700,7 +106108,10 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
     "analysis_type": "构词",
     "analysis": "gas（气体/轻质挥发物） + -ol（油/液体） + -ine（化学物后缀） -> 汽油。",
     "antonyms": [],
-    "synonyms": [],
+    "synonyms": [
+      "petrol",
+      "gas"
+    ],
     "collocation": "gasoline engine (汽油机 / 汽油发动机)；gasoline tank (油箱 / 汽油箱)",
     "examLevel": "cet4+cet6",
     "freq": 4082
