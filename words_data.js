@@ -72381,7 +72381,7 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
   },
   {
     "word": "hoist",
-    "phonetic": "/hɔːl/",
+    "phonetic": "/hɔɪst/",
     "pos": "vt./n.",
     "meaning": "起吊，吊起升起；用力向上托起抬起；起重升降设备，卷扬机吊车绞盘",
     "part": "第四部分：核心分类专题群",
@@ -73479,7 +73479,7 @@ if (typeof window !== "undefined" && typeof localStorage !== "undefined") {
   },
   {
     "word": "nod",
-    "phonetic": "/nɒk/",
+    "phonetic": "/nɒd/",
     "pos": "vi./vt./n.",
     "meaning": "点头；打瞌睡犯困，头不由自主向下猛垂；点头赞同许可",
     "part": "第四部分：核心分类专题群",

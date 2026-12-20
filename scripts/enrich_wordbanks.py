@@ -1894,6 +1894,15 @@ def main() -> int:
             if _hw in by_word and not str(by_word[_hw].get("collocation") or "").strip():
                 by_word[_hw]["collocation"] = _col
                 _deboil_applied["collocation_backfill"] += 1
+        for _hw, _pfix in (_db.get("phonetic_fixes") or {}).items():
+            if _hw in by_word and by_word[_hw].get("phonetic") != _pfix:
+                by_word[_hw]["phonetic"] = _pfix
+                _deboil_applied["phonetic_fixes"] += 1
+    for _entry in by_word.values():
+        _old_p = str(_entry.get("phonetic") or "")
+        if "є" in _old_p:
+            _entry["phonetic"] = _old_p.replace("є", "e")
+            _deboil_applied["cet6_cyrillic_e_fixed"] += 1
     for _entry in by_word.values():
         _old_a = str(_entry.get("analysis") or "")
         _new_a = _strip_middle_fluff(_old_a)
@@ -2023,6 +2032,10 @@ def main() -> int:
 
         if hw in LEGACY_COLLOCATION_FIXES:
             w["collocation"] = LEGACY_COLLOCATION_FIXES[hw]
+        if _deboil_path.exists():
+            _pfixes_c4 = (_db.get("phonetic_fixes") or {})
+            if hw in _pfixes_c4 and hw in {"hoist", "nod"}:
+                w["phonetic"] = _pfixes_c4[hw]
 
         # Selectively sync WordNet derivatives & verified confusables (never overwrite existing curated fields)
         wn_e = wn_relations.get(hw) or {}

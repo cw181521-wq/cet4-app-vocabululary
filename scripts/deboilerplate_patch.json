@@ -12,7 +12,9 @@
       "meaning_fixes": 84,
       "analysis_upgrades": 52
     },
-    "p1_top100_collocations": 100
+    "p1_top100_collocations": 100,
+    "group_root_fixes_count": 35,
+    "phonetic_fixes_count": 25
   },
   "meaning_fixes": {
     "according": "按照…所说；根据；视…而定",
@@ -128,7 +130,12 @@
     "whirl": "（使）飞旋，（使）旋转；旋转，回旋",
     "work": "工作，工作量；作品；（复）工厂；运转，奏效",
     "workpiece": "工件，加工件",
-    "zip": "拉链，拉锁；用拉链扣上"
+    "zip": "拉链，拉锁；用拉链扣上",
+    "offset": "抵销，补偿；偏移，偏离",
+    "keeper": "看护人，保管人，管理员；守门员",
+    "console": "安慰，慰藉；控制台，仪表板",
+    "lighter": "打火机，引燃器；较轻的",
+    "lighting": "照明，照明设备；采光"
   },
   "analysis_upgrades": {
     "dove": {
@@ -792,8 +799,8 @@
       "analysis_type": "词源"
     },
     "console": {
-      "analysis": "借自法语 console -> 安慰，慰藉控制台。",
-      "analysis_type": "词源"
+      "analysis_type": "词源",
+      "analysis": "借自法语 console（同源 solace 安慰；亦作建筑托架引申为控制台） -> 安慰，慰藉；控制台。"
     },
     "conspicuous": {
       "analysis": "源自拉丁语 conspicuus（同根 spect：看/查验/审视） -> 出色的，引人注目的。",
@@ -1416,8 +1423,8 @@
       "analysis_type": "派生"
     },
     "lighting": {
-      "analysis": "light（光亮/轻） + -ing（行为/正在…） -> 照明，照明设各。",
-      "analysis_type": "派生"
+      "analysis_type": "派生",
+      "analysis": "light（光亮/照明） + -ing（名词后缀） -> 照明，照明设备。"
     },
     "line": {
       "analysis": "借自中古法语 ligner -> 线，排：路线。",
@@ -1692,8 +1699,8 @@
       "analysis_type": "构词"
     },
     "offset": {
-      "analysis": "off-（脱离/离开） + set（日落） -> 可 s 补偿，抵销。",
-      "analysis_type": "构词"
+      "analysis_type": "构词",
+      "analysis": "off-（偏离/抵消） + set（放置/设定） -> 抵销，补偿；偏移。"
     },
     "onion": {
       "analysis": "源自中古英语 onyon -> 洋葱，因洋葱使掉泪。",
@@ -3154,6 +3161,18 @@
     "zip": {
       "analysis_type": "拟声",
       "analysis": "拟声造词，摹仿相关拉合或快速移动的声响演变而来 -> 拉链，拉锁；用拉链扣上。"
+    },
+    "keeper": {
+      "analysis_type": "派生",
+      "analysis": "keep（保持，看管） + -er（…者/工具） -> 看护人，保管人，守门员。"
+    },
+    "illumination": {
+      "analysis_type": "派生",
+      "analysis": "il-（向内/使/加强） + lumin（光/明亮） + -ation（名词后缀） -> 照明，光亮；启迪。"
+    },
+    "lighter": {
+      "analysis_type": "派生",
+      "analysis": "light（光亮/点亮） + -er（…者/工具） -> 打火机，引燃器。"
     }
   },
   "group_root_fixes": {
@@ -3168,6 +3187,134 @@
     "axial": {
       "group": "【ax / axis 轴】",
       "root": "axis 轴"
+    },
+    "eject": {
+      "group": "【ject 投/掷】",
+      "root": "e-(向外) + ject(投掷)"
+    },
+    "jet": {
+      "group": "【ject 投/掷】",
+      "root": "ject(投掷/喷射)"
+    },
+    "objective": {
+      "group": "【ject 投/掷】",
+      "root": "ob-(朝向) + ject(投掷) + -ive"
+    },
+    "project": {
+      "group": "【ject 投/掷】",
+      "root": "pro-(向前) + ject(投掷)"
+    },
+    "reject": {
+      "group": "【ject 投/掷】",
+      "root": "re-(向回) + ject(投掷)"
+    },
+    "subject": {
+      "group": "【ject 投/掷】",
+      "root": "sub-(在…下) + ject(投掷)"
+    },
+    "acquire": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "ac-(强调) + quir(寻求) + -e"
+    },
+    "acquisition": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "ac-(朝向) + quisit(寻求) + -ion"
+    },
+    "acquisitive": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "ac-(朝向) + quisit(寻求) + -ive"
+    },
+    "conquest": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "con-(彻底) + quest(寻求/夺取)"
+    },
+    "inquire": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "in-(向内) + quir(寻求/询问) + -e"
+    },
+    "quest": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "quest(寻求/探求)"
+    },
+    "request": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "re-(再次/恳切) + quest(寻求)"
+    },
+    "require": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "re-(再三) + quir(寻求) + -e"
+    },
+    "requisite": {
+      "group": "【quir / quest 寻求/询问】",
+      "root": "re-(再三) + quisit(寻求) + -e"
+    },
+    "colleague": {
+      "group": "【lig 捆绑/连接】",
+      "root": "col-(共同) + league(结盟/绑缚)"
+    },
+    "liability": {
+      "group": "【lig 捆绑/连接】",
+      "root": "lig(捆绑/承担责任) + -ability"
+    },
+    "reliable": {
+      "group": "【lig 捆绑/连接】",
+      "root": "re-(紧紧) + lig(绑缚/信赖) + -able"
+    },
+    "reliability": {
+      "group": "【lig 捆绑/连接】",
+      "root": "re-(紧紧) + lig(绑缚/信赖) + -ability"
+    },
+    "religion": {
+      "group": "【lig 捆绑/连接】",
+      "root": "re-(紧紧) + lig(捆绑) + -ion"
+    },
+    "circuit": {
+      "group": "【it 行走/去】",
+      "root": "circu-(环绕) + it(行走)"
+    },
+    "transition": {
+      "group": "【it 行走/去】",
+      "root": "trans-(跨越) + it(行走) + -ion"
+    },
+    "context": {
+      "group": "【text 编织/文本】",
+      "root": "con-(共同) + text(编织)"
+    },
+    "pretext": {
+      "group": "【text 编织/文本】",
+      "root": "pre-(预先) + text(编织)"
+    },
+    "subtle": {
+      "group": "【text 编织/文本】",
+      "root": "sub-(在…下) + tle(编织)"
+    },
+    "delegate": {
+      "group": "【leg / lect 读/说/收集】",
+      "root": "de-(向下) + leg(委派) + -ate"
+    },
+    "insect": {
+      "group": "【sect / seg 切/分】",
+      "root": "in-(切入) + sect(切割)"
+    },
+    "illusion": {
+      "group": "【lud / lus 玩耍/暗示/欺骗】",
+      "root": "il-(在…上) + lus(嬉戏/欺骗) + -ion"
+    },
+    "immense": {
+      "group": "【meter / metr 测量/米】",
+      "root": "im-(无) + mens(测量)"
+    },
+    "measure": {
+      "group": "【meter / metr 测量/米】",
+      "root": "mens / metr(测量)"
+    },
+    "measurable": {
+      "group": "【meter / metr 测量/米】",
+      "root": "mens / metr(测量) + -able"
+    },
+    "measurement": {
+      "group": "【meter / metr 测量/米】",
+      "root": "mens / metr(测量) + -ment"
     }
   },
   "collocation_backfill": {
@@ -3271,5 +3418,32 @@
     "fraud": "financial fraud 金融欺诈；commit fraud 实施诈骗",
     "forgive": "forgive sb. for 原谅某人…；forgive and forget 不计前嫌",
     "simultaneously": "occur simultaneously 同时发生；work simultaneously 并行工作"
+  },
+  "phonetic_fixes": {
+    "hoist": "/hɔɪst/",
+    "nod": "/nɒd/",
+    "attachment": "/əˈtætʃmənt/",
+    "earnings": "/ˈɜːnɪŋz/",
+    "liberty": "/ˈlɪbəti/",
+    "maximum": "/ˈmæksɪməm/",
+    "shut": "/ʃʌt/",
+    "burglary": "/ˈbɜːɡləri/",
+    "cigaret": "/ˌsɪɡəˈret/",
+    "conversely": "/ˈkɒnvɜːsli/",
+    "deregulate": "/ˌdiːˈreɡjʊleɪt/",
+    "downgrade": "/ˌdaʊnˈɡreɪd/",
+    "exactly": "/ɪɡˈzæktli/",
+    "granddaughter": "/ˈɡrændɔːtə(r)/",
+    "inauguration": "/ɪˌnɔːɡjʊˈreɪʃən/",
+    "linguistic": "/lɪŋˈɡwɪstɪk/",
+    "permanently": "/ˈpɜːmənəntli/",
+    "strangler": "/ˈstræŋɡlə(r)/",
+    "telegram": "/ˈtelɪɡræm/",
+    "universally": "/ˌjuːnɪˈvɜːsəli/",
+    "particularly": "/pəˈtɪkjʊləli/",
+    "southwards": "/ˈsaʊθwədz/",
+    "surroundings": "/səˈraʊndɪŋz/",
+    "undoubtedly": "/ʌnˈdaʊtɪdli/",
+    "unfortunately": "/ʌnˈfɔːtʃənətli/"
   }
 }

@@ -488,6 +488,13 @@ def main() -> int:
     cet6_ipa_leak = [w["word"] for w in cet6_by_word.values() if ipa_leak_re.search(str(w.get("meaning") or ""))]
     cet6_merged_hw = [w["word"] for w in cet6_by_word.values() if merged_hw_re.search(str(w.get("meaning") or ""))]
 
+    corrupt_ph_re = re.compile(r"[є^\\]|[aəɒɔʌɑj]j")
+    bad_phonetics = [
+        w["word"]
+        for w in list(cet4_words) + list(cet6_by_word.values())
+        if corrupt_ph_re.search(str(w.get("phonetic") or ""))
+    ]
+
     # Checks summary
     checks = {
         "cet4_count_3137": cet4_count_ok,
@@ -501,6 +508,7 @@ def main() -> int:
         "zero_unmatched_parens_analysis_cet6": len(cet6_unm_ana) == 0,
         "zero_ipa_leak_in_meaning_cet6": len(cet6_ipa_leak) == 0,
         "zero_merged_headword_in_meaning_cet6": len(cet6_merged_hw) == 0,
+        "zero_corrupt_phonetics": len(bad_phonetics) == 0,
         "zero_garbled_groups_cet4": len(cet4_garbled_groups) == 0,
         "zero_garbled_groups_cet6": len(cet6_garbled_groups) == 0,
         "zero_garbled_roots_cet6": len(cet6_garbled_roots) == 0,
