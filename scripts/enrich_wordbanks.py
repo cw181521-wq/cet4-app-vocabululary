@@ -871,6 +871,26 @@ def load_ecdict(path: pathlib.Path) -> tuple[dict[str, dict[str, str]], set[str]
 
 def load_cet4_words() -> tuple[str, list[dict[str, Any]]]:
     raw = WORDS_JS.read_text(encoding="utf-8")
+    compact_marker = '(typeof window !== "undefined" ? window : global).WORDS_DATA_COMPACT = '
+    c_idx = raw.find(compact_marker)
+    if c_idx >= 0:
+        payload, _ = json.JSONDecoder().raw_decode(raw, c_idx + len(compact_marker))
+        defaults = payload.get("defaults") or {}
+        parts = payload.get("parts") or []
+        groups = payload.get("groups") or []
+        roots = payload.get("roots") or []
+        data: list[dict[str, Any]] = []
+        for src in payload["words"]:
+            obj = {k: (list(v) if isinstance(v, list) else v) for k, v in defaults.items()}
+            obj.update(src)
+            if isinstance(obj.get("part"), int):
+                obj["part"] = parts[obj["part"]]
+            if isinstance(obj.get("group"), int):
+                obj["group"] = groups[obj["group"]]
+            if isinstance(obj.get("root"), int):
+                obj["root"] = roots[obj["root"]]
+            data.append(obj)
+        return raw[:c_idx] + WORDS_MARKER, data
     idx = raw.find(WORDS_MARKER)
     if idx < 0:
         raise RuntimeError(f"Marker not found in {WORDS_JS}")

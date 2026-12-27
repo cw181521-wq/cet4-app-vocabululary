@@ -364,6 +364,84 @@ def parse_js_json(path: pathlib.Path, marker: str):
     return obj
 
 
+def _parse_marker_from_text(txt: str, marker: str):
+    idx = txt.find(marker)
+    if idx < 0:
+        return None
+    dec = json.JSONDecoder()
+    obj, _ = dec.raw_decode(txt, idx + len(marker))
+    return obj
+
+
+def load_words_js(path: pathlib.Path):
+    txt = path.read_text(encoding="utf-8")
+    payload = _parse_marker_from_text(txt, "WORDS_DATA_COMPACT = ")
+    if payload is not None:
+        defaults = payload.get("defaults") or {}
+        parts = payload.get("parts") or []
+        groups = payload.get("groups") or []
+        roots = payload.get("roots") or []
+        out = []
+        for s in payload.get("words") or []:
+            o = {k: (list(v) if isinstance(v, list) else v) for k, v in defaults.items()}
+            o.update(s)
+            if isinstance(o.get("part"), int):
+                o["part"] = parts[o["part"]]
+            if isinstance(o.get("group"), int):
+                o["group"] = groups[o["group"]]
+            if isinstance(o.get("root"), int):
+                o["root"] = roots[o["root"]]
+            out.append(o)
+        return out
+    legacy = _parse_marker_from_text(txt, "WORDS_DATA = ")
+    if legacy is None:
+        raise ValueError(f"Neither WORDS_DATA_COMPACT nor WORDS_DATA found in {path}")
+    return legacy
+
+
+def load_phrases_js(path: pathlib.Path):
+    txt = path.read_text(encoding="utf-8")
+    payload = _parse_marker_from_text(txt, "var PHRASES_DATA_COMPACT = ")
+    if payload is not None:
+        defaults = payload.get("defaults") or {}
+        schema_labels = payload.get("schema_labels") or {}
+        ep_sets = payload.get("exam_point_sets") or []
+        out = []
+        for s in payload.get("phrases") or []:
+            schema = s.get("particle_schema", defaults.get("particle_schema"))
+            if "exam_points" not in s:
+                pts = list(defaults.get("exam_points") or [])
+            elif isinstance(s["exam_points"], int):
+                pts = list(ep_sets[s["exam_points"]])
+            else:
+                pts = list(s["exam_points"])
+            out.append({
+                "id": s["id"],
+                "phrase": s["phrase"],
+                "category": s.get("category", defaults.get("category")),
+                "core_word": s["core_word"],
+                "meaning": s["meaning"],
+                "structure": s["structure"],
+                "example": s["example"],
+                "exampleCn": s["exampleCn"],
+                "usage_note": s["usage_note"],
+                "frequency": s.get("frequency", defaults.get("frequency")),
+                "exam_points": pts,
+                "related_phrases": s["related_phrases"],
+                "synonym_phrases": s["synonym_phrases"],
+                "particle": s.get("particle", defaults.get("particle")),
+                "particle_schema": schema,
+                "schema_label": s.get("schema_label", schema_labels.get(schema)),
+                "cognitive_chain": s["cognitive_chain"],
+                "image_mnemonic": s["image_mnemonic"],
+            })
+        return out
+    legacy = _parse_marker_from_text(txt, "var PHRASES_DATA = ")
+    if legacy is None:
+        raise ValueError(f"Neither PHRASES_DATA_COMPACT nor PHRASES_DATA found in {path}")
+    return legacy
+
+
 def map_pos_tags(pos_str: str) -> set[str]:
     out: set[str] = set()
     p = (pos_str or "").lower()
@@ -379,9 +457,9 @@ def map_pos_tags(pos_str: str) -> set[str]:
 
 
 def load_all_inputs():
-    w4 = parse_js_json(WORDS_JS, "WORDS_DATA = ")
+    w4 = load_words_js(WORDS_JS)
     c6 = parse_js_json(CET6_JS, "window.CET6_DATA_COMPACT = ")["words"]
-    p4 = parse_js_json(PHRASES4_JS, "var PHRASES_DATA = ")
+    p4 = load_phrases_js(PHRASES4_JS)
     p6 = parse_js_json(PHRASES6_JS, "window.CET6_PHRASES = ")
 
     w4_set = {w["word"].strip().lower() for w in w4 if w.get("word")}

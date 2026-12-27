@@ -40,8 +40,14 @@ def _load_cet4_groups() -> tuple[dict[str, str], list[str], dict[str, str], dict
 
     if WORDS_DATA_JS.exists():
         text = WORDS_DATA_JS.read_text(encoding="utf-8")
-        # Fast & exact extraction of "group": "..."
-        for g in re.findall(r'"group"\s*:\s*"([^"]+)"', text):
+        m_compact = re.search(r"WORDS_DATA_COMPACT\s*=\s*(\{)", text)
+        if m_compact:
+            payload, _ = json.JSONDecoder().raw_decode(text, m_compact.start(1))
+            raw_groups = payload.get("groups") or []
+        else:
+            # Fast & exact extraction of "group": "..."
+            raw_groups = re.findall(r'"group"\s*:\s*"([^"]+)"', text)
+        for g in raw_groups:
             if g in seen:
                 continue
             seen.add(g)

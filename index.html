@@ -10,12 +10,12 @@
   <meta name="mobile-web-app-capable" content="yes">
   <!-- PWA 独立清单与多端桌面图标 -->
   <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icon-192.png">
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.4_etym" onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.4_etym'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.4_etym'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
-  <!-- 词组库增强引入：若 phrases_data.js 未找到则自动降级尝试 phrases_data_1200_universal.js -->
-  <script src="phrases_data.js" onload="window.dispatchEvent(new CustomEvent('phrasesLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='phrases_data_1200_universal.js'; s.onload=function(){window.dispatchEvent(new CustomEvent('phrasesLoaded'))}; s.onerror=function(){/* 可选词组库未就绪时静默忽略 */}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.4_etym" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.4_etym'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.4_etym'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
+  <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发，自动降级尝试 phrases_data_1200_universal.js） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
   <script src="syn_ant_gloss_map.js?v=4.42" defer></script>
   <style>
@@ -226,7 +226,7 @@
     .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 16px; flex-wrap: wrap; gap: 12px; }
     .logo-area { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .app-title { font-size: 1.3rem; font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
-    .pack-selector { padding: 6px 14px; border: 1.5px solid var(--primary); border-radius: 10px; font-weight: 700; color: var(--primary); background: var(--card-bg); cursor: pointer; outline: none; transition: all 0.18s ease; box-shadow: var(--shadow-sm); }
+    .pack-selector { padding: 6px 14px; border: 1.5px solid var(--primary); border-radius: 10px; font-weight: 700; color: var(--primary); background: var(--card-bg); cursor: pointer; outline: none; transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease; box-shadow: var(--shadow-sm); }
     .pack-selector:hover { background: var(--primary-light); }
     .top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .theme-select { padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--card-bg); color: var(--text); font-size: 0.82rem; cursor: pointer; outline: none; transition: border-color 0.15s ease; }
@@ -240,7 +240,7 @@
     select, input[type="text"], input[type="number"] { padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--card-bg); color: var(--text); font-size: 0.85rem; outline: none; transition: border-color 0.15s ease, box-shadow 0.15s ease; }
     select:focus, input[type="text"]:focus, input[type="number"]:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-light); }
     .nav-tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--border); padding-bottom: 10px; align-items: center; }
-    .tab-btn { padding: 7px 12px; border: none; background: transparent; border-radius: 8px; cursor: pointer; font-size: 0.84rem; font-weight: 700; color: var(--muted); transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
+    .tab-btn { padding: 7px 12px; border: none; background: transparent; border-radius: 8px; cursor: pointer; font-size: 0.84rem; font-weight: 700; color: var(--muted); transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s cubic-bezier(0.16, 1, 0.3, 1), transform 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
     .tab-btn.active { background: var(--primary) !important; color: #ffffff !important; box-shadow: 0 2px 8px rgba(13, 148, 136, 0.28) !important; transform: translateY(-1px); }
     .tab-btn:hover:not(.active) { background: var(--primary-light); color: var(--primary); transform: translateY(-1px); }
     .search-panel { display: flex; gap: 8px; }
@@ -252,11 +252,11 @@
     .order-progress { font-size: 0.78rem; color: var(--muted); font-weight: 600; white-space: nowrap; }
     .word-main { font-size: 2.7rem; font-weight: 800; color: var(--text); letter-spacing: -0.025em; margin-top: 14px; margin-bottom: 6px; line-height: 1.15; }
     .word-sub { color: var(--muted); font-size: 1.08rem; margin-bottom: 14px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: 0.03em; display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 999px; background: var(--card-subtle); border: 1px solid var(--border); }
-    .audio-btn { background: var(--primary-light); border: 1.5px solid var(--primary); border-radius: 50%; width: 42px; height: 42px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; font-size: 1.12rem; color: var(--primary); will-change: transform; box-shadow: 0 3px 10px rgba(13, 148, 136, 0.18); transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease; }
+    .audio-btn { background: var(--primary-light); border: 1.5px solid var(--primary); border-radius: 50%; width: 42px; height: 42px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; font-size: 1.12rem; color: var(--primary); box-shadow: 0 3px 10px rgba(13, 148, 136, 0.18); transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease; }
     .audio-btn:hover { transform: scale(1.12); box-shadow: 0 6px 18px rgba(13, 148, 136, 0.32); }
     .audio-btn:active { transform: scale(0.94); }
     .dict-links-bar { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-    .dict-pill { font-size: 0.76rem; font-weight: 700; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--card-bg); color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: all 0.16s ease; }
+    .dict-pill { font-size: 0.76rem; font-weight: 700; padding: 4px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--card-bg); color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease; }
     .dict-pill:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); transform: translateY(-1px); }
     .speech-micro-tip { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 3px 9px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; margin-top: 8px; }
     .speed-timer-wrap { width: 100%; height: 6px; background: var(--border); border-radius: 999px; overflow: hidden; margin-top: 10px; display: none; }
@@ -278,15 +278,15 @@
     .note-textarea { width: 100%; height: 50px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card-bg); color: var(--text); font-size: 0.85rem; resize: vertical; outline: none; margin-top: 4px; transition: border-color 0.15s ease; }
     .note-textarea:focus { border-color: var(--primary); }
     .options-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 10px; }
-    .opt-btn { width: 100%; padding: 15px 18px; text-align: left; background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 14px; font-size: 0.98rem; cursor: pointer; display: flex; flex-direction: column; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease; position: relative; color: var(--text); user-select: none; -webkit-tap-highlight-color: transparent; will-change: transform, box-shadow; box-shadow: var(--shadow-sm); }
+    .opt-btn { width: 100%; padding: 15px 18px; text-align: left; background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 14px; font-size: 0.98rem; cursor: pointer; display: flex; flex-direction: column; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease; position: relative; color: var(--text); user-select: none; -webkit-tap-highlight-color: transparent; box-shadow: var(--shadow-sm); }
     .opt-btn:hover:not(:disabled) { border-color: var(--primary); background: var(--card-bg); transform: translate3d(0, -2px, 0); box-shadow: var(--shadow-md); }
     .opt-btn:active:not(:disabled) { transform: scale(0.99) translate3d(0, 0, 0); }
     .opt-header { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 8px; }
     .opt-header-left { display: flex; align-items: center; flex: 1; min-width: 0; }
-    .opt-key { width: 26px; height: 26px; background: var(--card-subtle); border: 1px solid var(--border); border-radius: 7px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 800; margin-right: 12px; color: var(--muted); flex-shrink: 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all 0.15s ease; }
+    .opt-key { width: 26px; height: 26px; background: var(--card-subtle); border: 1px solid var(--border); border-radius: 7px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 800; margin-right: 12px; color: var(--muted); flex-shrink: 0; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
     .opt-btn:hover:not(:disabled) .opt-key { background: var(--primary-light); border-color: var(--primary); color: var(--primary); }
     .opt-text { font-weight: 600; flex: 1; word-break: break-word; line-height: 1.45; }
-    .opt-toggle-badge { font-size: 0.72rem; font-weight: 700; color: var(--muted); padding: 2px 7px; border-radius: 6px; background: var(--card-subtle); border: 1px solid var(--border); transition: all 0.15s ease; flex-shrink: 0; }
+    .opt-toggle-badge { font-size: 0.72rem; font-weight: 700; color: var(--muted); padding: 2px 7px; border-radius: 6px; background: var(--card-subtle); border: 1px solid var(--border); transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; flex-shrink: 0; }
     .opt-btn.correct { background: var(--success-light) !important; border-color: var(--success) !important; color: var(--text) !important; box-shadow: 0 0 18px rgba(16, 185, 129, 0.22) !important; transform: scale(1.006); }
     .opt-btn.correct .opt-key { background: var(--success) !important; color: #ffffff !important; border-color: var(--success) !important; }
     .opt-btn.wrong { background: var(--error-light) !important; border-color: var(--error) !important; color: var(--text) !important; box-shadow: 0 0 18px rgba(239, 68, 68, 0.22) !important; animation: optShake 0.24s cubic-bezier(0.36, 0.07, 0.19, 0.97) both; }
@@ -315,7 +315,6 @@
                   opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1),
                   transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
                   filter 0.16s ease;
-      will-change: grid-template-rows, opacity, transform, filter;
       overflow: hidden;
     }
     .flashcard-back-inner {
@@ -352,7 +351,7 @@
       max-height: 220px;
       overflow-y: auto;
       overscroll-behavior: contain;
-      transition: all 0.18s ease;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, opacity 0.18s ease, transform 0.18s ease;
     }
     .flashcard-analysis-tag {
       display: inline-block;
@@ -385,7 +384,6 @@
       pointer-events: none;
       transition: opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1),
                   transform 0.18s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: opacity, transform;
     }
     .flashcard-actions.is-revealed {
       opacity: 1 !important;
@@ -442,7 +440,7 @@
       font-weight: 700;
       font-size: 0.82rem;
       cursor: pointer;
-      transition: all 0.16s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), color 0.16s cubic-bezier(0.16, 1, 0.3, 1), transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.16s ease, box-shadow 0.16s ease;
       position: relative;
       touch-action: manipulation;
     }
@@ -494,7 +492,6 @@
       pointer-events: none;
       z-index: 15;
       animation: cardTapRippleAnim 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-      will-change: transform, opacity;
     }
     .card-tap-ripple.ripple-left {
       background: radial-gradient(circle, rgba(239, 68, 68, 0.32) 0%, rgba(239, 68, 68, 0) 70%);
@@ -516,7 +513,7 @@
       transition: opacity 0.16s ease;
     }
 
-    .btn { padding: 11px 18px; border-radius: 8px; font-size: 0.95rem; font-weight: 700; cursor: pointer; border: none; transition: 0.18s cubic-bezier(0.16, 1, 0.3, 1); will-change: transform; }
+    .btn { padding: 11px 18px; border-radius: 8px; font-size: 0.95rem; font-weight: 700; cursor: pointer; border: none; transition: 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-hover); }
     .btn-success { background: var(--success); color: #fff; }
@@ -527,7 +524,7 @@
     .match-panel { display: none; }
     .match-grid-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0; }
     .match-col { display: flex; flex-direction: column; gap: 10px; }
-    .match-tile { padding: 14px; border: 2px solid var(--border); border-radius: 10px; background: var(--card-bg); color: var(--text); font-weight: 700; font-size: 0.95rem; cursor: pointer; text-align: center; transition: all 0.15s ease; user-select: none; will-change: transform; }
+    .match-tile { padding: 14px; border: 2px solid var(--border); border-radius: 10px; background: var(--card-bg); color: var(--text); font-weight: 700; font-size: 0.95rem; cursor: pointer; text-align: center; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, opacity 0.15s ease; user-select: none; }
     .match-tile:hover { border-color: var(--primary); background: var(--primary-light); }
     .match-tile.selected { border-color: var(--primary); background: #dbeafe; color: #1e40af; transform: scale(1.02); }
     .match-tile.matched { opacity: 0; pointer-events: none; transform: scale(0.9); }
@@ -613,7 +610,7 @@
     .companion-card-header { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 0.86rem; color: var(--text); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
     .badge-mini { font-size: 0.72rem; padding: 2px 6px; border-radius: 6px; background: var(--primary-light); color: var(--primary); font-weight: 600; }
     .family-word-list { display: flex; flex-direction: column; gap: 4px; max-height: 240px; overflow-y: auto; padding-right: 4px; }
-    .family-word-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; border-radius: 6px; font-size: 0.8rem; cursor: pointer; transition: all 0.15s ease; border: 1px solid transparent; }
+    .family-word-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; border-radius: 6px; font-size: 0.8rem; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; border: 1px solid transparent; }
     .family-word-item:hover { background: var(--primary-light); color: var(--primary); border-color: var(--primary-light); }
     .family-word-item.current { background: var(--primary); color: #ffffff !important; font-weight: 700; }
     .family-word-item.current .family-word-meaning { color: #e0f2fe !important; }
@@ -627,7 +624,7 @@
     /* === 艾宾浩斯五盒动态罗盘与跳跃动效 === */
     .leitner-compass-wrap { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; display: flex; flex-direction: column; gap: 8px; position: relative; overflow: hidden; }
     .compass-nodes-bar { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
-    .compass-node { flex: 1; background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 8px; padding: 6px 4px; text-align: center; cursor: pointer; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.18s ease, border-color 0.18s ease; position: relative; will-change: transform; }
+    .compass-node { flex: 1; background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 8px; padding: 6px 4px; text-align: center; cursor: pointer; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.18s ease, border-color 0.18s ease; position: relative; }
     .compass-node:hover { border-color: var(--primary); transform: translate3d(0, -2px, 0); }
     .compass-node.active { border-color: var(--primary); background: var(--primary-light); box-shadow: 0 0 12px rgba(15, 118, 110, 0.28); transform: scale(1.03); }
     .compass-node.active::after { content: ''; position: absolute; top: -3px; right: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 6px var(--primary); animation: cnodePulse 1.6s infinite ease-in-out; pointer-events: none; }
@@ -638,9 +635,9 @@
     .compass-arrow { color: var(--border); font-size: 0.75rem; font-weight: 700; user-select: none; }
     .compass-status-bar { display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--muted); border-top: 1px dashed var(--border); padding-top: 6px; flex-wrap: wrap; gap: 6px; }
     .compass-actions { display: flex; gap: 6px; }
-    .compass-mini-btn { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; font-size: 0.72rem; color: var(--text); cursor: pointer; transition: all 0.15s ease; }
+    .compass-mini-btn { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; font-size: 0.72rem; color: var(--text); cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
     .compass-mini-btn:hover { border-color: var(--primary); color: var(--primary); }
-    .box-hop-badge { position: absolute; top: 12px; right: 14px; padding: 5px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; color: #ffffff; pointer-events: none; z-index: 30; animation: hopAndFade 2.2s forwards cubic-bezier(0.16, 1, 0.3, 1); box-shadow: 0 4px 12px rgba(0,0,0,0.15); will-change: transform, opacity; }
+    .box-hop-badge { position: absolute; top: 12px; right: 14px; padding: 5px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 700; color: #ffffff; pointer-events: none; z-index: 30; animation: hopAndFade 2.2s forwards cubic-bezier(0.16, 1, 0.3, 1); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
     @keyframes hopAndFade { 0% { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.9); } 18% { opacity: 1; transform: translate3d(0, 0, 0) scale(1.02); } 82% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); } 100% { opacity: 0; transform: translate3d(0, -10px, 0) scale(0.95); } }
 
     /* === 独立五盒看板 === */
@@ -652,7 +649,7 @@
     .metric-val.due { color: #ef4444; }
     .metric-val.grad { color: #10b981; }
     .leitner-3d-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 20px; }
-    .leitner-card-box { background: var(--bg); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; position: relative; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, border-color 0.18s ease; will-change: transform; }
+    .leitner-card-box { background: var(--bg); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px 14px; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; position: relative; transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, border-color 0.18s ease; }
     .leitner-card-box:hover { transform: translate3d(0, -3px, 0); box-shadow: 0 10px 20px -5px rgba(0,0,0,0.08); border-color: var(--primary); }
     .leitner-card-box.has-due { border-color: #ef4444; box-shadow: 0 0 14px rgba(239, 68, 68, 0.16); }
     .box-header-row { display: flex; justify-content: space-between; align-items: flex-start; }
@@ -663,17 +660,17 @@
     .box-progress-track { height: 6px; background: var(--border); border-radius: 4px; overflow: hidden; margin-top: 4px; }
     .box-progress-fill { height: 100%; border-radius: 4px; transition: width 0.3s ease; }
     .box-btn-group { display: flex; flex-direction: column; gap: 6px; }
-    .box-action-btn { padding: 6px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 8px; border: none; cursor: pointer; transition: all 0.15s ease; text-align: center; }
+    .box-action-btn { padding: 6px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 8px; border: none; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; text-align: center; }
     .box-btn-due { background: #ef4444; color: #ffffff; }
     .box-btn-due:hover { background: #dc2626; }
     .box-btn-all { background: var(--card-bg); border: 1px solid var(--border); color: var(--text); }
     .box-btn-all:hover { border-color: var(--primary); color: var(--primary); }
     .box-btn-preview { background: transparent; color: var(--muted); font-size: 0.72rem; padding: 3px; border: none; cursor: pointer; }
     .box-btn-preview:hover { color: var(--primary); }
-    .leitner-drawer { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: none; flex-direction: column; gap: 12px; margin-top: 10px; will-change: transform, opacity; }
+    .leitner-drawer { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: none; flex-direction: column; gap: 12px; margin-top: 10px; }
     .drawer-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
     .drawer-word-cloud { display: flex; flex-wrap: wrap; gap: 6px; max-height: 220px; overflow-y: auto; padding: 4px 0; }
-    .drawer-word-tag { padding: 4px 9px; border-radius: 6px; font-size: 0.78rem; background: var(--bg); border: 1px solid var(--border); color: var(--text); cursor: pointer; transition: all 0.15s ease; }
+    .drawer-word-tag { padding: 4px 9px; border-radius: 6px; font-size: 0.78rem; background: var(--bg); border: 1px solid var(--border); color: var(--text); cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
     .drawer-word-tag:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
     .drawer-word-tag.due-word { border-color: #ef4444; background: #fef2f2; color: #b91c1c; font-weight: 600; }
 
@@ -698,7 +695,6 @@
       border-radius: 10px;
       padding: 14px 16px;
       transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s ease, border-color 0.18s ease;
-      will-change: transform;
     }
     .lifetime-kpi-card:hover {
       transform: translate3d(0, -2px, 0);
@@ -714,7 +710,7 @@
       border-radius: 10px;
       padding: 11px 15px;
       gap: 12px;
-      transition: all 0.18s ease;
+      transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
     }
     .hardest-word-row:hover {
       background: var(--card-bg);
@@ -756,7 +752,6 @@
       text-align: left;
       animation: fadeIn 0.18s ease;
       box-sizing: border-box;
-      will-change: opacity;
     }
     .typing-mistakes-header {
       display: flex;
@@ -810,7 +805,7 @@
       background: var(--card-bg);
       color: var(--text);
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
     .btn-mini:hover {
       border-color: var(--primary);
@@ -828,7 +823,6 @@
       padding: 12px 16px;
       animation: fadeIn 0.18s ease;
       box-sizing: border-box;
-      will-change: opacity;
     }
     .typing-history-header {
       display: flex;
@@ -864,7 +858,6 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
       user-select: none;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
-      will-change: transform;
     }
     .typing-history-chip:hover {
       transform: translate3d(0, -2px, 0);
@@ -893,10 +886,10 @@
     .tvi-mistake-row { transition: background 0.15s ease; cursor: pointer; }
     .tvi-mistake-row:hover { background: var(--primary-light); }
     .tvi-word-col { display: flex; align-items: center; gap: 6px; }
-    .tvi-speaker-icon { font-size: 0.85rem; opacity: 0.7; transition: transform 0.15s ease, opacity 0.15s ease; will-change: transform; }
+    .tvi-speaker-icon { font-size: 0.85rem; opacity: 0.7; transition: transform 0.15s ease, opacity 0.15s ease; }
     .tvi-word-col:hover .tvi-speaker-icon { transform: scale(1.2); opacity: 1; }
     .tvi-word-name { font-size: 0.95rem; font-weight: 800; color: var(--text); letter-spacing: 0.2px; }
-    .tvi-badge-btn { transition: transform 0.15s ease, box-shadow 0.15s ease; display: inline-block; will-change: transform; }
+    .tvi-badge-btn { transition: transform 0.15s ease, box-shadow 0.15s ease; display: inline-block; }
     .tvi-badge-btn:hover { transform: scale(1.08); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); }
 
     .typing-card-meta-bar {
@@ -936,7 +929,7 @@
       gap: 4px;
       cursor: pointer;
       user-select: none;
-      transition: all 0.16s ease;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
     }
     .typing-meta-pill:hover {
       transform: translateY(-1px);
@@ -1030,11 +1023,11 @@
     }
 
     .mode-nav-accordion { width: 100%; display: flex; flex-direction: column; gap: 6px; margin-bottom: 2px; }
-    .mode-nav-capsule-bar { display: flex; align-items: center; justify-content: space-between; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 8px 16px; cursor: pointer; user-select: none; transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
+    .mode-nav-capsule-bar { display: flex; align-items: center; justify-content: space-between; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 8px 16px; cursor: pointer; user-select: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
     .mode-nav-capsule-bar:hover { background: var(--primary-light); border-color: var(--primary); }
     .mode-nav-capsule-pill { font-size: 0.88rem; font-weight: 700; color: var(--text); display: inline-flex; align-items: center; gap: 6px; }
     .mode-nav-capsule-pill strong { color: var(--primary); font-weight: 800; }
-    .capsule-chevron { font-size: 0.76rem; color: var(--primary); font-weight: 700; background: var(--card-bg); border: 1px solid var(--border); padding: 3px 10px; border-radius: 6px; transition: all 0.18s ease; }
+    .capsule-chevron { font-size: 0.76rem; color: var(--primary); font-weight: 700; background: var(--card-bg); border: 1px solid var(--border); padding: 3px 10px; border-radius: 6px; transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease; }
     .mode-nav-capsule-bar:hover .capsule-chevron { border-color: var(--primary); background: var(--primary); color: #fff; }
     .mode-nav-accordion.is-collapsed .nav-tabs { display: none !important; }
 
@@ -1062,7 +1055,7 @@
       border-radius: 8px;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
     .utility-toggle-row .utility-toggle-btn {
       width: 100% !important;
@@ -1087,7 +1080,7 @@
       body.typing-mode-active .container { max-width: 1240px !important; }
     }
 
-    .view-typing-panel { display: none; width: 100%; animation: fadeIn 0.18s ease; will-change: opacity; }
+    .view-typing-panel { display: none; width: 100%; animation: fadeIn 0.18s ease; }
     .typing-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 350px; gap: 24px; align-items: start; width: 100%; }
     .typing-main-column { display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; gap: 16px; }
     .typing-card {
@@ -1143,7 +1136,7 @@
     .typing-phonetic { font-size: 1.05rem; color: var(--muted); font-family: serif; letter-spacing: 0.5px; }
     .typing-meaning { font-size: 1.35rem; font-weight: 800; color: var(--text); line-height: 1.4; max-width: 92%; }
     .typing-slots-wrap { display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; margin: 14px 0 10px; min-height: 60px; width: 100%; }
-    .typing-char-slot { width: 42px; height: 54px; border-bottom: 3.5px solid var(--border); display: flex; justify-content: center; align-items: center; font-size: 2.05rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; color: var(--text); transition: all 0.15s ease; text-transform: lowercase; border-radius: 6px 6px 2px 2px; background: rgba(0, 0, 0, 0.015); box-sizing: border-box; will-change: transform; }
+    .typing-char-slot { width: 42px; height: 54px; border-bottom: 3.5px solid var(--border); display: flex; justify-content: center; align-items: center; font-size: 2.05rem; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; color: var(--text); transition: background-color 0.15s ease, border-bottom-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; text-transform: lowercase; border-radius: 6px 6px 2px 2px; background: rgba(0, 0, 0, 0.015); box-sizing: border-box; }
     .typing-char-slot.active, .typing-char-slot.slot-cursor { border-bottom-color: var(--primary) !important; background: var(--primary-light); box-shadow: 0 4px 12px rgba(15, 118, 110, 0.18); animation: cursorBlink 0.9s infinite ease-in-out; }
     @keyframes cursorBlink { 0%, 100% { border-bottom-color: var(--primary); opacity: 1; } 50% { border-bottom-color: transparent; opacity: 0.7; } }
     .typing-char-slot.correct, .typing-char-slot.slot-correct { color: var(--success); border-bottom-color: var(--success) !important; background: var(--success-light); transform: translate3d(0, -2px, 0); }
@@ -1201,11 +1194,11 @@
       .print-root { font-size: 7.5pt; color: #666; margin-top: 2pt; }
     }
 
-    .speed-time-num { font-size: 1.25rem; font-weight: 900; font-family: monospace; color: #10b981; padding: 2px 10px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; min-width: 60px; text-align: center; transition: all 0.15s ease; user-select: none; }
+    .speed-time-num { font-size: 1.25rem; font-weight: 900; font-family: monospace; color: #10b981; padding: 2px 10px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; min-width: 60px; text-align: center; transition: color 0.15s ease, border-color 0.15s ease; user-select: none; }
     .speed-time-num.warning { color: #f59e0b; border-color: #f59e0b; }
     .speed-time-num.danger { color: #ef4444; border-color: #ef4444; animation: blitzPulse 0.45s infinite; }
     @keyframes blitzPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
-    .speed-pause-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(15, 23, 42, 0.78); backdrop-filter: blur(6px); z-index: 50; display: none; flex-direction: column; justify-content: center; align-items: center; border-radius: 16px; color: #ffffff; cursor: pointer; text-align: center; padding: 20px; will-change: opacity; transition: opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
+    .speed-pause-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(15, 23, 42, 0.78); backdrop-filter: blur(6px); z-index: 50; display: none; flex-direction: column; justify-content: center; align-items: center; border-radius: 16px; color: #ffffff; cursor: pointer; text-align: center; padding: 20px; transition: opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
     .speed-pause-icon { font-size: 2.4rem; margin-bottom: 8px; }
     .speed-pause-title { font-size: 1.3rem; font-weight: 800; margin-bottom: 6px; }
     .speed-pause-sub { font-size: 0.85rem; color: #cbd5e1; }
@@ -1453,7 +1446,6 @@
         gap: 6px;
         backdrop-filter: blur(10px);
         animation: slideUpBottomBar 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        will-change: transform, opacity;
       }
       .stage-nav-bar .feedback { margin-top: 0; font-size: 0.86rem; min-height: 18px; line-height: 1.25; }
       .stage-nav-bar .nav-action-btns { display: flex; gap: 8px; margin-top: 0; width: 100%; }
@@ -1485,18 +1477,18 @@
     .family-radar-box { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
     .family-radar-head { display: flex; justify-content: space-between; align-items: center; font-weight: 800; font-size: 0.82rem; color: var(--primary); margin-bottom: 6px; }
     .family-radar-list { display: flex; flex-wrap: wrap; gap: 6px; }
-    .family-radar-chip { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; font-size: 0.78rem; cursor: pointer; transition: all 0.15s ease; }
+    .family-radar-chip { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; font-size: 0.78rem; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
     .family-radar-chip:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
-    .audio-btn.loading-pulse { transform: scale(1.15) !important; border-color: var(--primary) !important; box-shadow: 0 0 14px rgba(15, 118, 110, 0.4) !important; transition: all 0.15s ease !important; }
+    .audio-btn.loading-pulse { transform: scale(1.15) !important; border-color: var(--primary) !important; box-shadow: 0 0 14px rgba(15, 118, 110, 0.4) !important; transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease !important; }
     .audio-btn.playing { border-color: var(--primary) !important; box-shadow: 0 0 16px rgba(15, 118, 110, 0.45) !important; animation: audioPulseWave 0.9s infinite alternate ease-in-out !important; }
     @keyframes audioPulseWave { from { transform: scale(1); filter: brightness(1); } to { transform: scale(1.12); filter: brightness(1.15); } }
     .mobile-mode-bar { display: none; align-items: center; justify-content: space-between; gap: 8px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 7px 10px; margin-bottom: 8px; position: sticky; top: 0; z-index: 40; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
-    .mobile-mode-main-btn { display: flex; align-items: center; gap: 6px; background: var(--card-bg); border: 1.5px solid var(--primary); border-radius: 8px; padding: 5px 9px; font-size: 0.82rem; font-weight: 800; color: var(--primary); cursor: pointer; flex-shrink: 0; transition: all 0.15s ease; will-change: transform; }
+    .mobile-mode-main-btn { display: flex; align-items: center; gap: 6px; background: var(--card-bg); border: 1.5px solid var(--primary); border-radius: 8px; padding: 5px 9px; font-size: 0.82rem; font-weight: 800; color: var(--primary); cursor: pointer; flex-shrink: 0; transition: background-color 0.15s ease, transform 0.15s ease; }
     .mobile-mode-main-btn:active { background: var(--primary-light); transform: scale(0.98); }
     .mobile-mode-badge { font-size: 0.68rem; background: var(--primary-light); padding: 2px 5px; border-radius: 4px; }
     .mobile-mode-pills { display: flex; align-items: center; gap: 5px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
     .mobile-mode-pills::-webkit-scrollbar { display: none; }
-    .mobile-pill-btn { padding: 5px 9px; font-size: 0.76rem; font-weight: 700; border-radius: 7px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: all 0.15s ease; }
+    .mobile-pill-btn { padding: 5px 9px; font-size: 0.76rem; font-weight: 700; border-radius: 7px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; }
     .mobile-pill-btn.active { background: var(--primary); color: #ffffff; border-color: var(--primary); box-shadow: 0 2px 8px rgba(15,118,110,0.25); }
     .mobile-pill-btn.more-btn { background: var(--primary-light); color: var(--primary); border-color: rgba(15, 118, 110, 0.25); }
     @media (min-width: 769px) {
@@ -1576,7 +1568,7 @@
     .sheet-scroll-body { padding: 14px 16px 28px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; -webkit-overflow-scrolling: touch; }
     .sheet-group-title { font-size: 0.72rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em; padding-left: 2px; }
     .sheet-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .sheet-item { display: flex; align-items: center; gap: 8px; padding: 10px 10px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; cursor: pointer; transition: all 0.15s ease; user-select: none; will-change: transform; }
+    .sheet-item { display: flex; align-items: center; gap: 8px; padding: 10px 10px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 10px; cursor: pointer; transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; user-select: none; }
     .sheet-item:active { border-color: var(--primary); background: var(--primary-light); transform: scale(0.98); }
     .sheet-item.active { border-color: var(--primary); background: var(--primary-light); box-shadow: 0 0 0 1.5px var(--primary); }
     .sheet-item-icon { font-size: 1.25rem; flex-shrink: 0; }
@@ -1585,10 +1577,10 @@
     .sheet-item-text span { font-size: 0.68rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .card-bottom-root-wrap { display: flex; justify-content: center; align-items: center; margin-top: 10px; width: 100%; }
     .group-tip-bottom { font-size: 0.8rem; background: var(--primary-light); color: var(--primary); padding: 4px 14px; border-radius: 16px; border: 1px solid rgba(15, 118, 110, 0.2); font-weight: 700; text-align: center; max-width: 95%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .preloaded-sentence-box { margin-top: 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; text-align: left; display: none; flex-direction: column; gap: 4px; transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1); }
+    .preloaded-sentence-box { margin-top: 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; text-align: left; display: none; flex-direction: column; gap: 4px; transition: opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1), transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s ease, background-color 0.18s ease; }
     .sentence-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px; }
     .sentence-badge { font-size: 0.72rem; font-weight: 800; color: var(--primary); display: inline-flex; align-items: center; gap: 3px; }
-    .sentence-audio-btn { background: var(--card-bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.72rem; cursor: pointer; color: var(--muted); transition: all 0.15s ease; }
+    .sentence-audio-btn { background: var(--card-bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 6px; font-size: 0.72rem; cursor: pointer; color: var(--muted); transition: border-color 0.15s ease, color 0.15s ease; }
     .sentence-audio-btn:hover { border-color: var(--primary); color: var(--primary); }
     .sentence-en { font-size: 0.88rem; line-height: 1.5; color: var(--text); }
     .sentence-cn { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
@@ -1598,7 +1590,7 @@
     .risk-pill { font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 6px; background: #fef2f2; color: #b91c1c; border: 1px solid rgba(239, 68, 68, 0.25); white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; }
     .risk-pill.safe { background: var(--success-light); color: var(--success); border-color: rgba(16, 185, 129, 0.25); }
     .risk-pill.warning { background: #fffbeb; color: #b45309; border-color: rgba(245, 158, 11, 0.25); }
-    .tested-history-pill { font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 6px; background: var(--bg-alt, #f1f5f9); color: var(--text, #334155); border: 1px solid var(--border, rgba(148, 163, 184, 0.25)); white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; cursor: help; transition: all 0.18s ease; }
+    .tested-history-pill { font-size: 0.72rem; font-weight: 800; padding: 2px 7px; border-radius: 6px; background: var(--bg-alt, #f1f5f9); color: var(--text, #334155); border: 1px solid var(--border, rgba(148, 163, 184, 0.25)); white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; cursor: help; transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.18s ease; }
     .tested-history-pill.is-new { background: #ecfdf5; color: #047857; border-color: rgba(16, 185, 129, 0.25); }
     .tested-history-pill.has-mistakes { background: #fff7ed; color: #c2410c; border-color: rgba(249, 115, 22, 0.25); }
     .tested-history-pill.clean-pass { background: #eff6ff; color: #1d4ed8; border-color: rgba(59, 130, 246, 0.25); }
@@ -1610,7 +1602,7 @@
       .pill-desktop { display: none !important; }
       .pill-mobile { display: inline !important; }
     }
-    .sync-badge { font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; background: var(--bg); border: 1px solid var(--border); color: var(--muted); display: inline-flex; align-items: center; gap: 5px; transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1); user-select: none; }
+    .sync-badge { font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; background: var(--bg); border: 1px solid var(--border); color: var(--muted); display: inline-flex; align-items: center; gap: 5px; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1); user-select: none; }
     .sync-badge.syncing { border-color: var(--primary); color: var(--primary); background: var(--primary-light); animation: syncBadgePulse 1.2s infinite ease-in-out; }
     .sync-badge.synced { border-color: var(--success); color: var(--success); background: var(--success-light); }
     .sync-badge.dirty { border-color: #f59e0b; color: #b45309; background: #fffbeb; }
@@ -1622,12 +1614,12 @@
     .weak-roots-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; display: flex; flex-direction: column; gap: 10px; }
     .weak-roots-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; border-bottom: 1px dashed var(--border); padding-bottom: 8px; }
     .weak-roots-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; max-height: 290px; overflow-y: auto; padding-right: 4px; }
-    .weak-root-item { background: var(--card-bg); border: 1px solid var(--border); border-left: 4px solid var(--error); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; transition: transform 0.15s ease, box-shadow 0.15s ease; will-change: transform; }
+    .weak-root-item { background: var(--card-bg); border: 1px solid var(--border); border-left: 4px solid var(--error); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; transition: transform 0.15s ease, box-shadow 0.15s ease; }
     .weak-root-item:hover { transform: translate3d(0, -2px, 0); box-shadow: 0 4px 12px rgba(0,0,0,0.05); border-color: var(--error); }
     .weak-root-title { font-size: 0.86rem; font-weight: 800; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .weak-root-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--muted); }
     .weak-root-rate { color: var(--error); font-weight: 800; font-size: 0.88rem; }
-    .weak-root-btn { margin-top: 4px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 6px; border: 1px solid var(--primary); background: var(--primary-light); color: var(--primary); cursor: pointer; transition: all 0.15s ease; text-align: center; }
+    .weak-root-btn { margin-top: 4px; padding: 5px 10px; font-size: 0.78rem; font-weight: 700; border-radius: 6px; border: 1px solid var(--primary); background: var(--primary-light); color: var(--primary); cursor: pointer; transition: background-color 0.15s ease, color 0.15s ease; text-align: center; }
     .weak-root-btn:hover { background: var(--primary); color: #ffffff; }
 
     .mastery-matrix-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 14px; padding: 14px 16px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px; }
@@ -1636,7 +1628,7 @@
     .matrix-legend-item { display: flex; align-items: center; gap: 4px; }
     .matrix-legend-dot { width: 8px; height: 8px; border-radius: 1.5px; display: inline-block; }
     .mastery-matrix-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8px, 1fr)); gap: 2.5px; max-height: 240px; overflow-y: auto; padding: 6px 2px; }
-    .matrix-cell { width: 100%; aspect-ratio: 1; min-width: 6px; min-height: 6px; max-width: 10px; max-height: 10px; border-radius: 1.5px; cursor: pointer; transition: transform 0.12s ease, filter 0.12s ease; will-change: transform; }
+    .matrix-cell { width: 100%; aspect-ratio: 1; min-width: 6px; min-height: 6px; max-width: 10px; max-height: 10px; border-radius: 1.5px; cursor: pointer; transition: transform 0.12s ease, filter 0.12s ease; }
     .matrix-cell:hover { transform: scale(1.8); z-index: 10; filter: brightness(1.2); box-shadow: 0 2px 6px rgba(0,0,0,0.25); }
 
     .stage-card.liquid-glass {
@@ -1835,7 +1827,7 @@
       align-items: center;
       gap: 6px;
       font-weight: 600;
-      transition: all 0.18s ease;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
     }
     .reinforce-inspect-toolbar .btn:hover {
       transform: translateY(-1px);
@@ -1893,7 +1885,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: all 0.15s ease;
+      transition: transform 0.15s ease, border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
       box-shadow: 0 2px 6px rgba(0,0,0,0.04);
     }
     .card-focus-quick-btn:hover {
@@ -2028,7 +2020,7 @@
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       box-shadow: var(--shadow-md);
-      transition: all 0.18s ease;
+      transition: background-color 0.18s ease, color 0.18s ease;
     }
     .focus-escape-pill:hover {
       background: var(--primary);
@@ -2070,9 +2062,8 @@
       flex-wrap: wrap;
       gap: 10px;
       font-size: 0.84rem;
-      transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
       box-shadow: 0 4px 14px rgba(0,0,0,0.04);
-      will-change: transform, background, border-color;
     }
     .reinforce-capsule-wrap.state-active {
       background: linear-gradient(135deg, rgba(15, 118, 110, 0.08) 0%, rgba(59, 130, 246, 0.08) 100%);
@@ -2130,7 +2121,6 @@
       gap: 12px;
       box-shadow: 0 8px 24px rgba(245, 158, 11, 0.12);
       animation: modalSlideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-      will-change: transform, opacity;
     }
     .intermission-head {
       display: flex;
@@ -2173,10 +2163,23 @@
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
+        animation: none !important;
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+        will-change: auto !important;
         scroll-behavior: auto !important;
+      }
+      [style*="backdrop-filter"],
+      .stage-card.liquid-glass,
+      .modal-overlay,
+      .ui-modal-overlay,
+      .typing-milestone-overlay,
+      .shortcut-modal-overlay,
+      .speed-pause-overlay {
+        transition-duration: 0.01ms !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
       }
     }
   
@@ -2576,7 +2579,7 @@
       cursor: pointer !important;
       user-select: none !important;
       flex-shrink: 0 !important;
-      transition: all 0.2s ease !important;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease !important;
       box-sizing: border-box !important;
     }
     :root[data-theme="dark"] .leitner-micro-stepper {
@@ -2590,7 +2593,7 @@
       width: 5px !important;
       height: 5px !important;
       border-radius: 50% !important;
-      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+      transition: opacity 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease !important;
       flex-shrink: 0 !important;
     }
     .micro-dot[data-box="1"] {
@@ -2722,7 +2725,7 @@
       color: var(--text);
       white-space: nowrap;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
       user-select: none;
       display: inline-flex;
       align-items: center;
@@ -2767,7 +2770,7 @@
     #top-due-btn {
       background: linear-gradient(135deg, #ef4444, #dc2626) !important;
       box-shadow: 0 2px 8px rgba(239, 68, 68, 0.28) !important;
-      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
     }
     #top-due-btn:hover {
       transform: translateY(-1px) !important;
@@ -2808,7 +2811,7 @@
       font-size: 0.84rem !important;
       border: none !important;
       background: transparent !important;
-      transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1) !important;
+      transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s cubic-bezier(0.16, 1, 0.3, 1), transform 0.18s cubic-bezier(0.16, 1, 0.3, 1) !important;
     }
     .tab-btn:hover:not(.active) {
       background: rgba(13, 148, 136, 0.09) !important;
@@ -2885,7 +2888,7 @@
       background: var(--card-bg) !important;
       color: var(--muted) !important;
       box-shadow: 0 1px 2px rgba(0,0,0,0.02) !important;
-      transition: all 0.16s ease !important;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease !important;
     }
     .dict-pill:hover {
       border-color: var(--primary) !important;
@@ -2961,7 +2964,7 @@
       font-size: 0.82rem;
       text-align: left;
       box-shadow: inset 0 1px 2px rgba(0,0,0,0.02);
-      transition: all 0.2s ease;
+      transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
     }
     .syn-ant-matrix.two-col-layout {
       display: grid !important;
@@ -3067,7 +3070,7 @@
       font-weight: 700;
       display: inline-flex;
       align-items: center;
-      transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: background-color 0.15s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.15s cubic-bezier(0.16, 1, 0.3, 1), color 0.15s cubic-bezier(0.16, 1, 0.3, 1), transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.15s cubic-bezier(0.16, 1, 0.3, 1);
       box-shadow: 0 1px 2px rgba(0,0,0,0.03);
     }
     .syn-ant-pill-btn.syn-pill {
@@ -5654,17 +5657,24 @@
     }
 
     let _synAntGlossMap = null;
-    let _synAntGlossKey = '';
+    let _synAntC4Ref = null;
+    let _synAntC6Ref = null;
+    let _synAntC4Len = -1;
+    let _synAntC6Len = -1;
     function _lookupWordShortMeaning(wordName) {
       if (!wordName || typeof window === 'undefined') return '';
-      const c4Len = Array.isArray(window.WORDS_DATA) ? window.WORDS_DATA.length : 0;
+      const c4List = Array.isArray(window.WORDS_DATA) ? window.WORDS_DATA : null;
+      const c4Len = c4List ? c4List.length : 0;
       const c6List = (window.CET6_VOCABULARY_PACKS && window.CET6_VOCABULARY_PACKS.cet6_all && Array.isArray(window.CET6_VOCABULARY_PACKS.cet6_all.words))
         ? window.CET6_VOCABULARY_PACKS.cet6_all.words
-        : [];
-      const cacheKey = `${c4Len}:${c6List.length}`;
-      if (!_synAntGlossMap || _synAntGlossKey !== cacheKey) {
+        : null;
+      const c6Len = c6List ? c6List.length : 0;
+      if (!_synAntGlossMap || _synAntC4Ref !== c4List || _synAntC6Ref !== c6List || _synAntC4Len !== c4Len || _synAntC6Len !== c6Len) {
         _synAntGlossMap = new Map();
-        _synAntGlossKey = cacheKey;
+        _synAntC4Ref = c4List;
+        _synAntC6Ref = c6List;
+        _synAntC4Len = c4Len;
+        _synAntC6Len = c6Len;
         const addList = (arr) => {
           if (!Array.isArray(arr)) return;
           for (let i = 0; i < arr.length; i++) {
@@ -5684,7 +5694,7 @@
             }
           }
         };
-        addList(window.WORDS_DATA);
+        addList(c4List);
         addList(c6List);
       }
       const key = String(wordName).trim().toLowerCase();
@@ -5889,6 +5899,16 @@
           }
         };
         return debounced;
+      },
+
+      deepClone(value) {
+        if (value === null || typeof value !== 'object') return value;
+        if (typeof structuredClone === 'function') {
+          try {
+            return structuredClone(value);
+          } catch (_) {}
+        }
+        return JSON.parse(JSON.stringify(value));
       }
     };
   })();
@@ -8205,6 +8225,28 @@
             const totalCandidateKeys = ['all_2257', 'all_3000', 'all_2800', 'all_3137', 'all_3271', 'all_3535', 'all_3720', 'all_4061'];
             const mergedTotal = {};
             let mergedCount = 0;
+            const orig2257 = idbStats['all_2257'] || null;
+            const orig3000 = idbStats['all_3000'] || null;
+            const isStatDifferent = (a, b) => {
+              if (a === b) return false;
+              if (!a || !b) return true;
+              const keysA = Object.keys(a);
+              const keysB = Object.keys(b);
+              if (keysA.length !== keysB.length) return true;
+              for (let i = 0; i < keysB.length; i++) {
+                const k = keysB[i];
+                const av = a[k];
+                const bv = b[k];
+                if (av !== bv) {
+                  if (av && bv && typeof av === 'object' && typeof bv === 'object') {
+                    if (JSON.stringify(av) !== JSON.stringify(bv)) return true;
+                  } else {
+                    return true;
+                  }
+                }
+              }
+              return false;
+            };
             totalCandidateKeys.forEach(k => {
               if (idbStats[k]) {
                 for (const [w, st] of Object.entries(idbStats[k])) {
@@ -8225,13 +8267,23 @@
             });
 
             if (mergedCount > 0) {
+              let didChange2257 = !orig2257;
+              let didChange3000 = !orig3000;
+              if (!didChange2257 || !didChange3000) {
+                for (const [w, st] of Object.entries(mergedTotal)) {
+                  if (!didChange2257 && isStatDifferent(orig2257[w], st)) didChange2257 = true;
+                  if (!didChange3000 && isStatDifferent(orig3000[w], st)) didChange3000 = true;
+                  if (didChange2257 && didChange3000) break;
+                }
+              }
               memoryStatsCache['all_2257'] = { ...(memoryStatsCache['all_2257'] || {}), ...mergedTotal };
               memoryStatsCache['all_3000'] = { ...(memoryStatsCache['all_3000'] || {}), ...mergedTotal };
-              if (db) {
-                await this.saveStatsToDB('all_2257', memoryStatsCache['all_2257']);
-                await this.saveStatsToDB('all_3000', memoryStatsCache['all_3000']);
+              const didChange = didChange2257 || didChange3000;
+              if (db && didChange) {
+                if (didChange2257) await this.saveStatsToDB('all_2257', memoryStatsCache['all_2257']);
+                if (didChange3000) await this.saveStatsToDB('all_3000', memoryStatsCache['all_3000']);
+                console.log(`[Storage] 成功跨词包融合 ${mergedCount} 个单词历史五盒学习进度！`);
               }
-              console.log(`[Storage] 成功跨词包融合 ${mergedCount} 个单词历史五盒学习进度！`);
             }
             if (idbStats['cet6_all']) {
               memoryStatsCache['cet6_all'] = { ...idbStats['cet6_all'] };
@@ -8564,9 +8616,14 @@
       function getContext() {
         if (typeof window === 'undefined') return null;
         if (!audioCtx) {
-          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-          if (!AudioContextClass) return null;
-          audioCtx = new AudioContextClass();
+          if (window.__morphoGlobalAudioCtx) {
+            audioCtx = window.__morphoGlobalAudioCtx;
+          } else {
+            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+            if (!AudioContextClass) return null;
+            audioCtx = new AudioContextClass();
+            window.__morphoGlobalAudioCtx = audioCtx;
+          }
         }
 
         if (audioCtx.state === 'suspended') {
@@ -11323,6 +11380,11 @@ Gist ID: ${gistId}
         directionDetermined: false,
         isHorizontalSwipe: false,
         hasVibrated: false,
+        isFlipped: false,
+        rafId: null,
+        pendingDeltaX: 0,
+        lastZone: 0,
+        lastBadgeOpacity: '0',
         badgeLeft: null,
         badgeRight: null
       },
@@ -12006,6 +12068,10 @@ Gist ID: ${gistId}
           const t = e.touches[0];
           if (t.clientX < 18 || t.clientX > window.innerWidth - 18) return;
 
+          if (this.touch.rafId) {
+            cancelAnimationFrame(this.touch.rafId);
+            this.touch.rafId = null;
+          }
           this.touch.targetEl = e.target;
           this.touch.startX = t.clientX;
           this.touch.startY = t.clientY;
@@ -12016,6 +12082,10 @@ Gist ID: ${gistId}
           this.touch.directionDetermined = false;
           this.touch.isHorizontalSwipe = false;
           this.touch.hasVibrated = false;
+          this.touch.isFlipped = Boolean(AppState.get('isCardFlipped'));
+          this.touch.pendingDeltaX = 0;
+          this.touch.lastZone = 0;
+          this.touch.lastBadgeOpacity = '0';
 
           card.classList.remove('touch-animating', 'touch-exit-left', 'touch-exit-right');
         }, { passive: true, signal });
@@ -12051,35 +12121,62 @@ Gist ID: ${gistId}
           if (this.touch.isHorizontalSwipe) {
             if (e.cancelable) e.preventDefault();
             this.touch.isDragging = true;
+            this.touch.pendingDeltaX = deltaX;
 
-            const rotate = deltaX * 0.055;
-            card.style.transform = `translate3d(${deltaX}px, 0, 0) rotate(${rotate}deg)`;
+            if (!this.touch.rafId) {
+              this.touch.rafId = requestAnimationFrame(() => {
+                this.touch.rafId = null;
+                if (!this.touch.startTime || !this.touch.isDragging) return;
+                const dx = this.touch.pendingDeltaX;
+                const rotate = dx * 0.055;
+                card.style.transform = `translate3d(${dx}px, 0, 0) rotate(${rotate}deg)`;
 
-            const isFlipped = AppState.get('isCardFlipped');
-            const bLeft = this.touch.badgeLeft;
-            const bRight = this.touch.badgeRight;
+                if (this.touch.isFlipped) {
+                  const bLeft = this.touch.badgeLeft;
+                  const bRight = this.touch.badgeRight;
+                  const zone = dx < -18 ? -1 : (dx > 18 ? 1 : 0);
 
-            if (isFlipped) {
-              if (deltaX < -18) {
-                card.classList.add('liquid-glow-left');
-                card.classList.remove('liquid-glow-right');
-                if (bLeft) bLeft.style.opacity = String(Math.min(1, Math.abs(deltaX) / 85));
-                if (bRight) bRight.style.opacity = '0';
-              } else if (deltaX > 18) {
-                card.classList.add('liquid-glow-right');
-                card.classList.remove('liquid-glow-left');
-                if (bRight) bRight.style.opacity = String(Math.min(1, deltaX / 85));
-                if (bLeft) bLeft.style.opacity = '0';
-              } else {
-                card.classList.remove('liquid-glow-left', 'liquid-glow-right');
-                if (bLeft) bLeft.style.opacity = '0';
-                if (bRight) bRight.style.opacity = '0';
-              }
+                  let zoneChanged = false;
+                  if (zone !== this.touch.lastZone) {
+                    zoneChanged = true;
+                    this.touch.lastZone = zone;
+                    if (zone === -1) {
+                      card.classList.add('liquid-glow-left');
+                      card.classList.remove('liquid-glow-right');
+                      if (bRight) bRight.style.opacity = '0';
+                      this.touch.lastBadgeOpacity = '';
+                    } else if (zone === 1) {
+                      card.classList.add('liquid-glow-right');
+                      card.classList.remove('liquid-glow-left');
+                      if (bLeft) bLeft.style.opacity = '0';
+                      this.touch.lastBadgeOpacity = '';
+                    } else {
+                      card.classList.remove('liquid-glow-left', 'liquid-glow-right');
+                      if (bLeft) bLeft.style.opacity = '0';
+                      if (bRight) bRight.style.opacity = '0';
+                      this.touch.lastBadgeOpacity = '0';
+                    }
+                  }
+
+                  if (zone !== 0) {
+                    const nextOp = Math.min(1, Math.abs(dx) / 85).toFixed(2);
+                    if (zoneChanged || nextOp !== this.touch.lastBadgeOpacity) {
+                      this.touch.lastBadgeOpacity = nextOp;
+                      if (zone === -1 && bLeft) bLeft.style.opacity = nextOp;
+                      else if (zone === 1 && bRight) bRight.style.opacity = nextOp;
+                    }
+                  }
+                }
+              });
             }
           }
         }, { passive: false, signal });
 
         const handleTouchEnd = (e) => {
+          if (this.touch.rafId) {
+            cancelAnimationFrame(this.touch.rafId);
+            this.touch.rafId = null;
+          }
           if (!this.touch.startTime) return;
           const endX = (e && e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0].clientX : (this.touch.currentX || this.touch.startX);
           const endY = (e && e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0].clientY : (this.touch.currentY || this.touch.startY);
@@ -12093,6 +12190,8 @@ Gist ID: ${gistId}
           this.touch.startTime = 0;
           this.touch.isDragging = false;
           this.touch.targetEl = null;
+          this.touch.lastZone = 0;
+          this.touch.lastBadgeOpacity = '0';
 
           card.classList.remove('liquid-glow-left', 'liquid-glow-right');
           if (this.touch.badgeLeft) this.touch.badgeLeft.style.opacity = '0';
@@ -12142,8 +12241,14 @@ Gist ID: ${gistId}
 
         card.addEventListener('touchend', handleTouchEnd, { signal });
         card.addEventListener('touchcancel', () => {
+          if (this.touch.rafId) {
+            cancelAnimationFrame(this.touch.rafId);
+            this.touch.rafId = null;
+          }
           this.touch.startTime = 0;
           this.touch.isDragging = false;
+          this.touch.lastZone = 0;
+          this.touch.lastBadgeOpacity = '0';
           card.classList.remove('liquid-glow-left', 'liquid-glow-right');
           card.classList.add('touch-animating');
           card.style.transform = '';
@@ -12549,20 +12654,9 @@ Gist ID: ${gistId}
         if (typeof window === 'undefined' || !window.visualViewport) return;
         if (this._vpBound) return;
         this._vpBound = true;
-
-        const updateViewport = () => {
-          const vh = window.visualViewport.height;
-          if (document && document.documentElement && document.documentElement.style) {
-            if (typeof document.documentElement.style.setProperty === 'function') {
-              document.documentElement.style.setProperty('--dynamic-viewport-h', `${vh}px`);
-            } else {
-              document.documentElement.style['--dynamic-viewport-h'] = `${vh}px`;
-            }
-          }
-        };
-        window.visualViewport.addEventListener('resize', updateViewport);
-        window.visualViewport.addEventListener('scroll', updateViewport);
-        updateViewport();
+        if (typeof initGlobalVisualViewportEngine === 'function') {
+          initGlobalVisualViewportEngine();
+        }
       },
 
       initIMEListeners() {
@@ -14187,6 +14281,10 @@ Gist ID: ${gistId}
       render() {
         this.clearAutoAdvance();
         this.loadPhrasesFromGlobal();
+        if (this.phrasesData.length === 0 && typeof ensurePhrasesDataLoaded === 'function' && !this._phrasesLoadAttempted) {
+          this._phrasesLoadAttempted = true;
+          ensurePhrasesDataLoaded();
+        }
         this.applyFilters();
         this.updateStats();
         this.showBrowse();
@@ -14217,6 +14315,10 @@ Gist ID: ${gistId}
         if (baseList.length === 0 && typeof globalThis !== 'undefined') {
           const cand = globalThis.PHRASES_DATA || globalThis.CET4_PHRASES || globalThis.phrasesData || globalThis.PHRASES;
           if (Array.isArray(cand) && cand.length > 0) baseList = cand;
+        }
+        if (baseList.length === 0 && typeof ensurePhrasesDataLoaded === 'function' && !this._phrasesLoadAttempted && typeof AppState !== 'undefined' && AppState.get('currentMode') === 'phrases_drill') {
+          this._phrasesLoadAttempted = true;
+          ensurePhrasesDataLoaded();
         }
         if (curTrack === 'cet6' && cet6List.length > 0) {
           this.phrasesData = [...cet6List, ...baseList];
@@ -14327,48 +14429,46 @@ Gist ID: ${gistId}
       },
 
       applyFilters() {
-        let list = [...(this.phrasesData || [])];
+        const source = this.phrasesData || [];
+        const trackFilter = this.activeTrackFilter;
+        const catFilter = this.activeCategoryFilter && this.activeCategoryFilter !== 'all' ? this.activeCategoryFilter : null;
+        const freqFilter = this.activeFrequencyFilter && this.activeFrequencyFilter !== 'all' ? this.activeFrequencyFilter : null;
+        const pt = this.activeParticleFilter && this.activeParticleFilter !== 'all' ? this.activeParticleFilter.toLowerCase() : null;
+        const kw = this.searchKeyword || '';
 
-        // 0. Track filter (cet6 dedicated vs base 1200 vs all)
-        if (this.activeTrackFilter === 'cet6') {
-          list = list.filter(p => p.track === 'cet6');
-        } else if (this.activeTrackFilter === 'base') {
-          list = list.filter(p => p.track !== 'cet6');
-        }
-
-        // 1. Category filter
-        if (this.activeCategoryFilter && this.activeCategoryFilter !== 'all') {
-          list = list.filter(p => p.category === this.activeCategoryFilter);
-        }
-
-        // 2. Frequency filter
-        if (this.activeFrequencyFilter && this.activeFrequencyFilter !== 'all') {
-          list = list.filter(p => p.frequency === this.activeFrequencyFilter);
-        }
-
-        // 3. Particle Cognitive Schema filter
-        if (this.activeParticleFilter && this.activeParticleFilter !== 'all') {
-          const pt = this.activeParticleFilter.toLowerCase();
-          if (pt === 'in') {
-            list = list.filter(p => p.particle === 'in' || p.particle === 'into');
-          } else if (pt === 'over') {
-            list = list.filter(p => p.particle === 'over' || p.particle === 'through');
-          } else if (pt === 'away') {
-            list = list.filter(p => p.particle === 'away' || p.particle === 'back');
-          } else {
-            list = list.filter(p => (p.particle || '').toLowerCase() === pt);
+        const list = [];
+        for (let i = 0; i < source.length; i++) {
+          const p = source[i];
+          if (!p) continue;
+          // 0. Track filter (cet6 dedicated vs base 1200 vs all)
+          if (trackFilter === 'cet6' && p.track !== 'cet6') continue;
+          if (trackFilter === 'base' && p.track === 'cet6') continue;
+          // 1. Category filter
+          if (catFilter && p.category !== catFilter) continue;
+          // 2. Frequency filter
+          if (freqFilter && p.frequency !== freqFilter) continue;
+          // 3. Particle Cognitive Schema filter
+          if (pt) {
+            if (pt === 'in') {
+              if (p.particle !== 'in' && p.particle !== 'into') continue;
+            } else if (pt === 'over') {
+              if (p.particle !== 'over' && p.particle !== 'through') continue;
+            } else if (pt === 'away') {
+              if (p.particle !== 'away' && p.particle !== 'back') continue;
+            } else if ((p.particle || '').toLowerCase() !== pt) {
+              continue;
+            }
           }
-        }
-
-        // 4. Keyword search
-        if (this.searchKeyword) {
-          const kw = this.searchKeyword;
-          list = list.filter(p =>
-            (p.phrase && p.phrase.toLowerCase().includes(kw)) ||
-            (p.meaning && p.meaning.toLowerCase().includes(kw)) ||
-            (p.core_word && p.core_word.toLowerCase().includes(kw)) ||
-            (p.schema_label && p.schema_label.toLowerCase().includes(kw))
-          );
+          // 4. Keyword search
+          if (kw) {
+            const matched =
+              (p.phrase && p.phrase.toLowerCase().includes(kw)) ||
+              (p.meaning && p.meaning.toLowerCase().includes(kw)) ||
+              (p.core_word && p.core_word.toLowerCase().includes(kw)) ||
+              (p.schema_label && p.schema_label.toLowerCase().includes(kw));
+            if (!matched) continue;
+          }
+          list.push(p);
         }
 
         this.filteredPhrases = list;
@@ -14383,6 +14483,21 @@ Gist ID: ${gistId}
 
       startTest(mode) {
         this.clearAutoAdvance();
+        if (this.phrasesData.length === 0 && typeof ensurePhrasesDataLoaded === 'function' && !this._lazyStartPending) {
+          this._lazyStartPending = true;
+          this.showBrowse();
+          ensurePhrasesDataLoaded().then((ok) => {
+            this._lazyStartPending = false;
+            if (ok && this.filteredPhrases.length > 0) {
+              this.startTest(mode);
+            } else if (typeof UIModal !== 'undefined' && UIModal.alert) {
+              UIModal.alert({ title: '词组库为空', message: '当前筛选下没有词组，请先确认词组库已加载或重置筛选条件！' });
+            } else if (typeof Services !== 'undefined' && Services.Sync) {
+              Services.Sync.showToast('当前筛选下没有词组，请先确认词组库已加载或重置筛选条件！', 'warning', 2500);
+            }
+          });
+          return;
+        }
         if (this.filteredPhrases.length === 0) {
           if (typeof UIModal !== 'undefined' && UIModal.alert) {
             UIModal.alert({ title: '词组库为空', message: '当前筛选下没有词组，请先确认词组库已加载或重置筛选条件！' });
@@ -14472,7 +14587,7 @@ Gist ID: ${gistId}
             data-opt-index="${idx}"
             data-is-correct="${opt.id === phrase.id ? 'true' : 'false'}"
             onclick="Views.PhrasesDrill.checkAnswer(${opt.id === phrase.id}, this)"
-            style="padding:12px 14px; text-align:left; background:var(--card-bg); border:1px solid var(--border); margin-bottom:8px; width:100%; border-radius:8px; cursor:pointer; display:flex; align-items:center; justify-content:space-between; transition:all 0.15s ease;">
+            style="padding:12px 14px; text-align:left; background:var(--card-bg); border:1px solid var(--border); margin-bottom:8px; width:100%; border-radius:8px; cursor:pointer; display:flex; align-items:center; justify-content:space-between; transition:background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;">
             <div>
               <strong style="color:var(--primary); font-size:1.05rem; margin-right:8px;">${String.fromCharCode(65 + idx)}.</strong>
               <span style="color:var(--text); font-size:0.95rem;">${Utils.escapeHTML(opt.meaning)}</span>
@@ -14846,6 +14961,16 @@ Gist ID: ${gistId}
         }
 
         if (!this.filteredPhrases || this.filteredPhrases.length === 0) {
+          if (this._isLoadingPhrases) {
+            browseList.innerHTML = `
+              <div style="text-align:center; padding:40px 20px; color:var(--muted); background:var(--card-bg); border-radius:10px; border:1px solid var(--border);">
+                <div style="font-size:2rem; margin-bottom:10px;">⏳</div>
+                <div style="font-size:1rem; font-weight:700; margin-bottom:6px;">正在加载词组库...</div>
+                <div style="font-size:0.85rem;">首次进入词组专练将按需加载完整短语数据，请稍候。</div>
+              </div>
+            `;
+            return;
+          }
           browseList.innerHTML = `
             <div style="text-align:center; padding:40px 20px; color:var(--muted); background:var(--card-bg); border-radius:10px; border:1px solid var(--border);">
               <div style="font-size:2rem; margin-bottom:10px;">🔍</div>
@@ -16362,7 +16487,7 @@ Gist ID: ${curId}
 
           tip = document.createElement('div');
           tip.id = 'mastery-matrix-tip';
-          tip.style.cssText = 'position:absolute; display:none; pointer-events:none; background:rgba(15,23,42,0.92); color:#fff; font-size:11px; padding:3px 8px; border-radius:4px; z-index:100; white-space:nowrap; box-shadow:0 4px 12px rgba(0,0,0,0.3); transform:translate(-50%, -120%); transition:opacity 0.1s;';
+          tip.style.cssText = 'position:absolute; left:0; top:0; display:none; pointer-events:none; background:rgba(15,23,42,0.92); color:#fff; font-size:11px; padding:3px 8px; border-radius:4px; z-index:100; white-space:nowrap; box-shadow:0 4px 12px rgba(0,0,0,0.3); will-change:transform; transform:translate3d(0,0,0) translate(-50%, -120%); transition:opacity 0.1s;';
           grid.appendChild(tip);
         }
 
@@ -16390,37 +16515,59 @@ Gist ID: ${curId}
         ctx.clearRect(0, 0, displayWidth, displayHeight);
 
         const BOX_COLORS = ['#ef4444', '#ef4444', '#f97316', '#eab308', '#3b82f6', '#10b981'];
+        const buckets = new Map();
 
         for (let i = 0; i < packWords.length; i++) {
           const w = packWords[i];
           const st = stDict[w.word] || {};
           const box = st.box || 1;
           const color = BOX_COLORS[box] || '#ef4444';
-
-          const col = i % cols;
-          const row = Math.floor(i / cols);
-          const x = col * step;
-          const y = row * step;
-
-          ctx.fillStyle = color;
-          if (ctx.roundRect) {
-            ctx.beginPath();
-            ctx.roundRect(x, y, cellSize, cellSize, 1.5);
-            ctx.fill();
-          } else {
-            ctx.fillRect(x, y, cellSize, cellSize);
+          let coords = buckets.get(color);
+          if (!coords) {
+            coords = [];
+            buckets.set(color, coords);
           }
+          const col = i % cols;
+          const row = (i - col) / cols;
+          coords.push(col * step, row * step);
+        }
+
+        const hasRoundRect = typeof ctx.roundRect === 'function';
+        for (const [color, coords] of buckets.entries()) {
+          ctx.fillStyle = color;
+          ctx.beginPath();
+          for (let j = 0; j < coords.length; j += 2) {
+            const x = coords[j];
+            const y = coords[j + 1];
+            if (hasRoundRect) {
+              ctx.roundRect(x, y, cellSize, cellSize, 1.5);
+            } else {
+              ctx.rect(x, y, cellSize, cellSize);
+            }
+          }
+          ctx.fill();
         }
 
         canvas._matrixMeta = { cols, rows, step, cellSize, count: packWords.length, packWords, stDict };
+        canvas._cachedRect = null;
+        canvas._lastHoveredIdx = -1;
 
         if (!canvas._eventsBound) {
           canvas._eventsBound = true;
+          let tipVisible = false;
+
+          const invalidateRect = () => {
+            canvas._cachedRect = null;
+          };
+          window.addEventListener('resize', invalidateRect, { passive: true });
+          window.addEventListener('scroll', invalidateRect, { passive: true });
+          grid.addEventListener('scroll', invalidateRect, { passive: true });
+          canvas.addEventListener('mouseenter', invalidateRect, { passive: true });
 
           const getWordAtEvent = (e) => {
             const meta = canvas._matrixMeta;
             if (!meta) return null;
-            const cRect = canvas.getBoundingClientRect();
+            const cRect = canvas._cachedRect || (canvas._cachedRect = canvas.getBoundingClientRect());
             const clientX = e.clientX - cRect.left;
             const clientY = e.clientY - cRect.top;
 
@@ -16443,21 +16590,32 @@ Gist ID: ${curId}
           canvas.addEventListener('mousemove', (e) => {
             const hit = getWordAtEvent(e);
             if (hit && hit.wordObj) {
-              const st = canvas._matrixMeta.stDict[hit.wordObj.word] || {};
-              const box = st.box || 1;
-              const mastery = st.masteryScore ?? 35;
-              tip.innerText = `${hit.wordObj.word} (Box ${box} · 掌握度: ${mastery}%)`;
-              tip.style.display = 'block';
-              tip.style.left = `${hit.x + 6}px`;
-              tip.style.top = `${hit.y - 6}px`;
-              canvas.style.cursor = 'pointer';
+              if (hit.idx !== canvas._lastHoveredIdx) {
+                canvas._lastHoveredIdx = hit.idx;
+                const st = canvas._matrixMeta.stDict[hit.wordObj.word] || {};
+                const box = st.box || 1;
+                const mastery = st.masteryScore ?? 35;
+                tip.innerText = `${hit.wordObj.word} (Box ${box} · 掌握度: ${mastery}%)`;
+              }
+              if (!tipVisible) {
+                tipVisible = true;
+                tip.style.display = 'block';
+                canvas.style.cursor = 'pointer';
+              }
+              tip.style.transform = `translate3d(${hit.x + 6}px, ${hit.y - 6}px, 0) translate(-50%, -120%)`;
             } else {
-              tip.style.display = 'none';
-              canvas.style.cursor = 'default';
+              canvas._lastHoveredIdx = -1;
+              if (tipVisible) {
+                tipVisible = false;
+                tip.style.display = 'none';
+                canvas.style.cursor = 'default';
+              }
             }
           });
 
           canvas.addEventListener('mouseleave', () => {
+            canvas._lastHoveredIdx = -1;
+            tipVisible = false;
             tip.style.display = 'none';
           });
 
@@ -16811,14 +16969,22 @@ Gist ID: ${curId}
     };
   })();
 
+  let _globalVpEngineReady = false;
+  let _scheduleGlobalVpUpdate = null;
   function initGlobalVisualViewportEngine() {
     if (typeof window === 'undefined') return;
+    if (_globalVpEngineReady) {
+      if (_scheduleGlobalVpUpdate) _scheduleGlobalVpUpdate();
+      return;
+    }
+    _globalVpEngineReady = true;
     let lastH = 0;
     let rAF = null;
 
     const updateHeight = () => {
-      const vh = (window.visualViewport && window.visualViewport.height) 
-        ? window.visualViewport.height 
+      rAF = null;
+      const vh = (window.visualViewport && window.visualViewport.height)
+        ? window.visualViewport.height
         : window.innerHeight;
       if (Math.abs(vh - lastH) < 2) return;
       lastH = vh;
@@ -16830,17 +16996,20 @@ Gist ID: ${curId}
         }
       }
     };
+    const scheduleUpdate = () => {
+      if (rAF) cancelAnimationFrame(rAF);
+      rAF = requestAnimationFrame(updateHeight);
+    };
+    _scheduleGlobalVpUpdate = scheduleUpdate;
 
     if (window.visualViewport) {
-      window.visualViewport.addEventListener('resize', () => {
-        if (rAF) cancelAnimationFrame(rAF);
-        rAF = requestAnimationFrame(updateHeight);
-      });
+      window.visualViewport.addEventListener('resize', scheduleUpdate, { passive: true });
+      window.visualViewport.addEventListener('scroll', scheduleUpdate, { passive: true });
     }
-    window.addEventListener('resize', updateHeight);
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
     window.addEventListener('orientationchange', () => {
-      setTimeout(updateHeight, 150);
-    });
+      setTimeout(scheduleUpdate, 150);
+    }, { passive: true });
     updateHeight();
   }
   
@@ -17083,6 +17252,66 @@ Gist ID: ${curId}
       return _cet6LoadPromise;
     }
 
+    let _phrasesLoadPromise = null;
+    function ensurePhrasesDataLoaded() {
+      if (typeof window === 'undefined') return Promise.resolve(false);
+      const hasBase =
+        (Array.isArray(window.PHRASES_DATA) && window.PHRASES_DATA.length > 0) ||
+        (Array.isArray(window.CET4_PHRASES) && window.CET4_PHRASES.length > 0) ||
+        (Array.isArray(window.phrasesData) && window.phrasesData.length > 0) ||
+        (Array.isArray(window.PHRASES) && window.PHRASES.length > 0);
+      if (hasBase) return Promise.resolve(true);
+      if (_phrasesLoadPromise) return _phrasesLoadPromise;
+      if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+        Views.PhrasesDrill._isLoadingPhrases = true;
+      }
+      _phrasesLoadPromise = new Promise((resolve) => {
+        let done = false;
+        const finish = (ok) => {
+          if (done) return;
+          done = true;
+          if (!ok) _phrasesLoadPromise = null;
+          if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+            Views.PhrasesDrill._isLoadingPhrases = false;
+          }
+          resolve(ok);
+        };
+        const appendScript = (src, onOk, onErr) => {
+          const s = document.createElement('script');
+          s.src = src;
+          s.async = true;
+          s.onload = () => onOk();
+          s.onerror = () => onErr();
+          document.head.appendChild(s);
+        };
+        const onLoaded = () => {
+          if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+            Views.PhrasesDrill._isLoadingPhrases = false;
+            Views.PhrasesDrill._phrasesLoadedHandled = false;
+          }
+          window.dispatchEvent(new CustomEvent('phrasesLoaded'));
+          if (typeof Views !== 'undefined' && Views.PhrasesDrill && !Views.PhrasesDrill._phrasesLoadedHandled) {
+            Views.PhrasesDrill.loadPhrasesFromGlobal();
+            Views.PhrasesDrill.applyFilters();
+          }
+          finish(true);
+        };
+        appendScript('phrases_data.js', onLoaded, () => {
+          appendScript('phrases_data_1200_universal.js', onLoaded, () => {
+            if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+              Views.PhrasesDrill._isLoadingPhrases = false;
+              Views.PhrasesDrill.applyFilters();
+              if (typeof Views.PhrasesDrill.showBrowse === 'function') {
+                Views.PhrasesDrill.showBrowse();
+              }
+            }
+            finish(false);
+          });
+        });
+      });
+      return _phrasesLoadPromise;
+    }
+
     function applyTrackBranding(track) {
       const cfg = EXAM_TRACK_CONFIG[track] || EXAM_TRACK_CONFIG.cet4;
       if (typeof document === 'undefined') return;
@@ -17126,8 +17355,12 @@ const App = (function() {
       { word: "negotiate", phonetic: "/nɪˈɡoʊʃieɪt/", pos: "v.", meaning: "谈判，协商", group: "【neg, otium】商务", analysis: "neg (不) + otium (空闲) + ate → 没有闲暇做买卖 → 谈判", synonyms: ["bargain", "consult"], antonyms: [], example: "The two countries met to negotiate a trade agreement." }
     ];
 
+    const _normalizedWordCache = new WeakMap();
+
     function normalizeWord(item) {
-      if (!item) return null;
+      if (!item || typeof item !== 'object') return null;
+      const cached = _normalizedWordCache.get(item);
+      if (cached) return cached;
       const rawWord = item.word || item.name || '';
       const word = String(rawWord).trim();
       if (!word) return null;
@@ -17139,7 +17372,7 @@ const App = (function() {
       let phonetic = item.phonetic || item.usphone || '';
       if (phonetic && !phonetic.startsWith('/')) phonetic = `/${phonetic}/`;
 
-      return {
+      const normalized = {
         word: word,
         phonetic: phonetic,
         phoneticUk: item.phoneticUk || item.ukphone || '',
@@ -17173,18 +17406,21 @@ const App = (function() {
         antonyms: Array.isArray(item.antonyms) ? item.antonyms : [],
         isGhost: Boolean(item.isGhost)
       };
+      _normalizedWordCache.set(item, normalized);
+      _normalizedWordCache.set(normalized, normalized);
+      return normalized;
     }
 
     return {
       normalizeWord,
       getFallbackWord() { return BUILTIN_WORDS[0]; },
 
-      wordPackMapping: {},
+      wordPackMapping: new Map(),
       statUndoStack: [],
 
       buildWordPackMapping() {
         const packs = AppState.get('allPacks') || {};
-        const mapping = {};
+        const setMap = new Map();
         for (const [packId, pack] of Object.entries(packs)) {
           if (isTotalPack(packId)) continue;
           if (!pack || !Array.isArray(pack.words)) continue;
@@ -17192,13 +17428,17 @@ const App = (function() {
             if (!item || !item.word) continue;
             const key = String(item.word).trim().toLowerCase();
             if (!key) continue;
-            if (!mapping[key]) {
-              mapping[key] = [];
+            let set = setMap.get(key);
+            if (!set) {
+              set = new Set();
+              setMap.set(key, set);
             }
-            if (!mapping[key].includes(packId)) {
-              mapping[key].push(packId);
-            }
+            set.add(packId);
           }
+        }
+        const mapping = new Map();
+        for (const [key, set] of setMap.entries()) {
+          mapping.set(key, Array.from(set));
         }
         this.wordPackMapping = mapping;
         return mapping;
@@ -17207,10 +17447,10 @@ const App = (function() {
       getPacksForWord(wordName) {
         if (!wordName) return [];
         const key = String(wordName).trim().toLowerCase();
-        if (!this.wordPackMapping || Object.keys(this.wordPackMapping).length === 0) {
+        if (!this.wordPackMapping || !(this.wordPackMapping instanceof Map) || this.wordPackMapping.size === 0) {
           this.buildWordPackMapping();
         }
-        return this.wordPackMapping[key] || [];
+        return this.wordPackMapping.get(key) || [];
       },
 
       getAllVocabularyWords(track = null) {
@@ -17357,18 +17597,22 @@ const App = (function() {
           }
         }
 
-        // 仅写入当前考纲对应的总库母包
+        // 仅写入当前考纲对应的总库母包（去重避免同一母包重复写入）
+        const savedPackIds = new Set();
+        const saveOnce = (pId) => {
+          if (!pId || savedPackIds.has(pId)) return;
+          savedPackIds.add(pId);
+          allPStats[pId] = aggregated;
+          Services.Storage.saveStats(pId, aggregated, true);
+        };
         for (const pId of Object.keys(allPacks)) {
           if (isTotalPack(pId) && getTrackForPack(pId) === t) {
-            allPStats[pId] = aggregated;
-            Services.Storage.saveStats(pId, aggregated, true);
+            saveOnce(pId);
           }
         }
-        allPStats[masterId] = aggregated;
-        Services.Storage.saveStats(masterId, aggregated, true);
+        saveOnce(masterId);
         if (t === 'cet4') {
-          allPStats['all_2800'] = aggregated;
-          Services.Storage.saveStats('all_2800', aggregated, true);
+          saveOnce('all_2800');
         }
         AppState.update('packStats', allPStats);
         return aggregated;
@@ -17774,9 +18018,9 @@ const App = (function() {
           sessionSuccesses: profile.sessionSuccesses,
           sessionMistakes: profile.sessionMistakes,
           sourceLane: profile.wordObj?._sourceLane || (profile.firstPassDone ? 'verify' : 'primary'),
-          sourceWordObj: JSON.parse(JSON.stringify(profile.wordObj || {})),
+          sourceWordObj: Utils.deepClone(profile.wordObj || {}),
           isPreCommit: Boolean(profile.wordObj?._isPreCommit || session.isPreCommitStaging),
-          profileSnapshot: JSON.parse(JSON.stringify({
+          profileSnapshot: {
             firstPassDone: profile.firstPassDone,
             firstPassResult: profile.firstPassResult,
             firstPassRT: profile.firstPassRT,
@@ -17791,7 +18035,7 @@ const App = (function() {
             tentativeStabilityDelta: profile.tentativeStabilityDelta,
             lastEncounterIndex: profile.lastEncounterIndex,
             _hasRolledBack: profile._hasRolledBack || false
-          })),
+          },
           enqueuedTo: null
         };
 
@@ -18510,10 +18754,12 @@ const App = (function() {
       hydrateExternalPacks(rawPacks, sourceName = '外载词库', options = {}) {
         if (!rawPacks || typeof rawPacks !== 'object') return false;
         const mergeMode = Boolean(options && options.merge);
+        const skipCacheWrite = Boolean(options && options.skipCacheWrite);
         const defaultTrack = (options && options.track) ? options.track : 'cet4';
         const existingPacks = mergeMode ? { ...(AppState.get('allPacks') || {}) } : {};
         const normalizedPacks = { ...existingPacks };
         let addedCount = 0;
+        let addedCet4Count = 0;
 
         for (const [packId, pack] of Object.entries(rawPacks)) {
           if (!pack) continue;
@@ -18530,6 +18776,7 @@ const App = (function() {
             words: wordsList.map(w => normalizeWord(w)).filter(Boolean)
           };
           addedCount++;
+          if (inferredTrack === 'cet4') addedCet4Count++;
         }
 
         if (addedCount === 0) return false;
@@ -18549,16 +18796,19 @@ const App = (function() {
           this.switchWordPack(targetPack, { skipHistoryPush: true });
         }
 
-        try {
-          const cet4Only = {};
-          for (const [k, p] of Object.entries(normalizedPacks)) {
-            if (getTrackForPack(k) === 'cet4') cet4Only[k] = p;
-          }
-          const totalWordsCount = Object.values(cet4Only).reduce((sum, p) => sum + (p.words ? p.words.length : 0), 0);
-          if (totalWordsCount > 20 && typeof Services !== 'undefined' && Services.Storage && Services.Storage.cachePacksToDB) {
-            Services.Storage.cachePacksToDB(cet4Only);
-          }
-        } catch (_) {}
+        const isOnlyCet6Merge = mergeMode && addedCet4Count === 0;
+        if (!skipCacheWrite && !isOnlyCet6Merge) {
+          try {
+            const cet4Only = {};
+            for (const [k, p] of Object.entries(normalizedPacks)) {
+              if (getTrackForPack(k) === 'cet4') cet4Only[k] = p;
+            }
+            const totalWordsCount = Object.values(cet4Only).reduce((sum, p) => sum + (p.words ? p.words.length : 0), 0);
+            if (totalWordsCount > 20 && typeof Services !== 'undefined' && Services.Storage && Services.Storage.cachePacksToDB) {
+              Services.Storage.cachePacksToDB(cet4Only);
+            }
+          } catch (_) {}
+        }
 
         return true;
       },
@@ -18615,7 +18865,7 @@ const App = (function() {
               if (cachedTotal > 20) {
                 const currentTotal = AppState.get('allPacks')?.['all_2257']?.words?.length || 0;
                 if (currentTotal <= 20) {
-                  this.hydrateExternalPacks(cachedPacks, '本地离线缓存');
+                  this.hydrateExternalPacks(cachedPacks, '本地离线缓存', { skipCacheWrite: true });
                   Services.Sync.showToast(`⚡ 已从本地离线自愈缓存成功恢复全量词库 (${cachedTotal} 词)！`, 'success', 2000);
                 }
               }
@@ -18624,17 +18874,27 @@ const App = (function() {
         }
 
         let attempts = 0;
-        const maxAttempts = 100;
-        const timer = setInterval(() => {
-          attempts++;
-          if (tryHydrateGlobal() || attempts >= maxAttempts) {
+        const maxAttempts = 32;
+        let timer = null;
+        const clearPoll = () => {
+          if (timer) {
             clearInterval(timer);
+            timer = null;
           }
-        }, 80);
+        };
 
         window.addEventListener('morphoWordsLoaded', () => {
-          tryHydrateGlobal();
+          if (tryHydrateGlobal()) {
+            clearPoll();
+          }
         });
+
+        timer = setInterval(() => {
+          attempts++;
+          if (tryHydrateGlobal() || attempts >= maxAttempts) {
+            clearPoll();
+          }
+        }, 250);
         window.addEventListener('morphoCet6Loaded', () => {
           if (window.CET6_VOCABULARY_PACKS) {
             this.hydrateExternalPacks(window.CET6_VOCABULARY_PACKS, 'cet6_words_data.js', { merge: true, track: 'cet6', skipAutoSwitch: getActiveTrack() !== 'cet6' });
@@ -18645,11 +18905,13 @@ const App = (function() {
         // 词组库就绪自动装载
         window.addEventListener('phrasesLoaded', () => {
           if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
-            Views.PhrasesDrill.loadPhrasesFromGlobal();
-            Views.PhrasesDrill.filteredPhrases = [...Views.PhrasesDrill.phrasesData];
-            Views.PhrasesDrill.updateStats();
+            Views.PhrasesDrill._isLoadingPhrases = false;
+            Views.PhrasesDrill._phrasesLoadedHandled = true;
             if (AppState.get('currentMode') === 'phrases_drill') {
               Views.PhrasesDrill.render();
+            } else {
+              Views.PhrasesDrill.loadPhrasesFromGlobal();
+              Views.PhrasesDrill.applyFilters();
             }
             console.log("✅ 词组库 phrasesLoaded 事件捕获成功，当前收录: " + Views.PhrasesDrill.phrasesData.length + " 条");
           }
@@ -20669,7 +20931,7 @@ const App = (function() {
               const pStats = AppState.get('packStats') || {};
               for (const [pId, savedStat] of Object.entries(top.previousStatsMap)) {
                 if (pStats[pId]) {
-                  pStats[pId][top.wordName] = JSON.parse(JSON.stringify(savedStat));
+                  pStats[pId][top.wordName] = Utils.deepClone(savedStat);
                   Services.Storage.saveStats(pId, pStats[pId], true);
                 }
               }
@@ -21093,7 +21355,7 @@ const App = (function() {
         const previousStatsMap = {};
         for (const pId of candidatePacks) {
           if (pStats[pId]?.[wordName]) {
-            previousStatsMap[pId] = JSON.parse(JSON.stringify(pStats[pId][wordName]));
+            previousStatsMap[pId] = Utils.deepClone(pStats[pId][wordName]);
           }
         }
 
@@ -21101,7 +21363,7 @@ const App = (function() {
           wordName: wordName,
           mode: mode,
           previousStatsMap: previousStatsMap,
-          sessionRetestSnapshot: JSON.parse(JSON.stringify(AppState.get('sessionRetestPool') || [])),
+          sessionRetestSnapshot: Utils.deepClone(AppState.get('sessionRetestPool') || []),
           isCorrect: isCorrect,
           roundTotalDelta: 1,
           roundCorrectDelta: isCorrect ? 1 : 0,
@@ -21918,6 +22180,9 @@ const App = (function() {
           } else if (mode === 'phrases_drill') {
             const el = document.getElementById('view-phrases');
             if (el) el.style.display = 'block';
+            if (typeof ensurePhrasesDataLoaded === 'function') {
+              ensurePhrasesDataLoaded();
+            }
             if (Views.PhrasesDrill && typeof Views.PhrasesDrill.render === 'function') {
               Views.PhrasesDrill.render();
             }
@@ -22223,7 +22488,7 @@ const App = (function() {
                 ${originWord ? `<span style="font-size:0.76rem; color:var(--muted);">关联母词 <strong>${Utils.escapeHTML(originWord)}</strong></span>` : ''}
                 ${sense ? `<span style="font-size:0.74rem; background:var(--card-subtle); border:1px solid var(--border); padding:1px 6px; border-radius:4px; color:var(--muted);">${Utils.escapeHTML(sense)}</span>` : ''}
               </div>
-              <button type="button" onclick="App.closeWordMorphologyModal()" style="background:transparent; border:none; color:var(--muted); font-size:1.3rem; line-height:1; cursor:pointer; padding:2px 6px; border-radius:6px; transition:all 0.15s ease;" title="关闭 (Esc)">
+              <button type="button" onclick="App.closeWordMorphologyModal()" style="background:transparent; border:none; color:var(--muted); font-size:1.3rem; line-height:1; cursor:pointer; padding:2px 6px; border-radius:6px; transition:background-color 0.15s ease, color 0.15s ease, opacity 0.15s ease, transform 0.15s ease;" title="关闭 (Esc)">
                 ✕
               </button>
             </div>
@@ -23494,8 +23759,19 @@ const App = (function() {
 
     window.jumpToWord = (w) => App.jumpToWord(w);
     window.clearScopeFilter = () => App.clearScopeFilter();
-    window.handleSearch = Utils.debounce((kw) => App.handleSearch(kw), 150);
-    window.handleRootDictSearch = Utils.debounce((q) => App.handleRootDictSearch(q), 150);
+    const debounce = Utils.debounce;
+    const createInstantClearSearch = (fn, delay = 150) => {
+      const debounced = debounce(fn, delay);
+      return (q) => {
+        if (!q || !String(q).trim()) {
+          debounced.cancel();
+          return fn(q);
+        }
+        return debounced(q);
+      };
+    };
+    window.handleSearch = createInstantClearSearch((kw) => App.handleSearch(kw), 150);
+    window.handleRootDictSearch = createInstantClearSearch((q) => App.handleRootDictSearch(q), 150);
 
     // 词组专练全局函数
     window.resetPhrasesProgress = () => { if (Views.PhrasesDrill) Views.PhrasesDrill.resetMasteredPhrases(); };
@@ -23523,9 +23799,9 @@ const App = (function() {
     window.phrasesPrevQuestion = () => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.prevQuestion();
     };
-    window.searchPhrases = Utils.debounce((kw) => {
+    window.searchPhrases = createInstantClearSearch((kw) => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.searchPhrases(kw);
-    }, 200);
+    }, 150);
     window.filterPhrasesByParticle = (p) => {
       if (Views.PhrasesDrill) Views.PhrasesDrill.filterByParticle(p);
     };
@@ -23552,10 +23828,10 @@ const App = (function() {
           let data = null;
           try { data = JSON.parse(text); } catch (_) {}
           if (!data) {
-            const sandbox = { window: {}, global: {}, self: {} };
-            sandbox.window = sandbox; sandbox.global = sandbox; sandbox.self = sandbox;
-            const fn = new Function('window', 'global', 'self', text);
-            fn(sandbox, sandbox, sandbox);
+            const sandbox = { window: {}, global: {}, self: {}, globalThis: {} };
+            sandbox.window = sandbox; sandbox.global = sandbox; sandbox.self = sandbox; sandbox.globalThis = sandbox;
+            const fn = new Function('window', 'global', 'self', 'globalThis', text);
+            fn.call(sandbox, sandbox, sandbox, sandbox, sandbox);
             data = sandbox.PHRASES_DATA || sandbox.CET4_PHRASES || sandbox.CET6_PHRASES || sandbox.phrasesData || sandbox.PHRASES;
           }
           if (data && Array.isArray(data) && data.length > 0) {
@@ -23672,7 +23948,7 @@ const App = (function() {
           sandbox.globalThis = sandbox;
 
           const fn = new Function('window', 'global', 'self', 'globalThis', cleanJs);
-          fn(sandbox, sandbox, sandbox, sandbox);
+          fn.call(sandbox, sandbox, sandbox, sandbox, sandbox);
 
           if (sandbox.VOCABULARY_PACKS && typeof sandbox.VOCABULARY_PACKS === 'object') {
             packs = sandbox.VOCABULARY_PACKS;

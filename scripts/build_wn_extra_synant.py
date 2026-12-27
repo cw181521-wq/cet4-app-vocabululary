@@ -84,7 +84,12 @@ CURATED_CET6_SYNANT: dict[str, dict[str, list[str]]] = {
 
 def load_bank_words() -> tuple[set[str], set[str], set[str]]:
     t4 = WORDS_JS.read_text(encoding="utf-8")
-    w4, _ = json.JSONDecoder().raw_decode(t4, re.search(r"WORDS_DATA\s*=\s*(\[)", t4).start(1))
+    m4c = re.search(r"WORDS_DATA_COMPACT\s*=\s*(\{)", t4)
+    if m4c:
+        p4, _ = json.JSONDecoder().raw_decode(t4, m4c.start(1))
+        w4 = p4["words"]
+    else:
+        w4, _ = json.JSONDecoder().raw_decode(t4, re.search(r"WORDS_DATA\s*=\s*(\[)", t4).start(1))
     s4 = {str(x["word"]).strip().lower() for x in w4 if x.get("word")}
 
     t6 = CET6_JS.read_text(encoding="utf-8")

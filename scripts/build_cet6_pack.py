@@ -543,18 +543,38 @@ LAYER_A_CURATED: dict[str, dict[str, Any]] = {
 
 def load_cet4_words() -> dict[str, dict[str, Any]]:
     raw = WORDS_JS.read_text(encoding="utf-8")
-    marker = "WORDS_DATA = "
-    idx = raw.find(marker)
-    if idx < 0:
-        raise RuntimeError("Cannot find WORDS_DATA in words_data.js")
-    arr_start = raw.find("[", idx)
-    # Find matching end before the next top-level assignment / EOF
-    end_marker = "\n];"
-    arr_end = raw.find(end_marker, arr_start)
-    if arr_end < 0:
-        arr_end = raw.rfind("]") - 1
-    arr_text = raw[arr_start : arr_end + 2]
-    items = json.loads(arr_text)
+    c_marker = "WORDS_DATA_COMPACT = "
+    c_idx = raw.find(c_marker)
+    if c_idx >= 0:
+        payload, _ = json.JSONDecoder().raw_decode(raw, c_idx + len(c_marker))
+        defaults = payload.get("defaults") or {}
+        parts = payload.get("parts") or []
+        groups = payload.get("groups") or []
+        roots = payload.get("roots") or []
+        items = []
+        for src in payload["words"]:
+            obj = {k: (list(v) if isinstance(v, list) else v) for k, v in defaults.items()}
+            obj.update(src)
+            if isinstance(obj.get("part"), int):
+                obj["part"] = parts[obj["part"]]
+            if isinstance(obj.get("group"), int):
+                obj["group"] = groups[obj["group"]]
+            if isinstance(obj.get("root"), int):
+                obj["root"] = roots[obj["root"]]
+            items.append(obj)
+    else:
+        marker = "WORDS_DATA = "
+        idx = raw.find(marker)
+        if idx < 0:
+            raise RuntimeError("Cannot find WORDS_DATA in words_data.js")
+        arr_start = raw.find("[", idx)
+        # Find matching end before the next top-level assignment / EOF
+        end_marker = "\n];"
+        arr_end = raw.find(end_marker, arr_start)
+        if arr_end < 0:
+            arr_end = raw.rfind("]") - 1
+        arr_text = raw[arr_start : arr_end + 2]
+        items = json.loads(arr_text)
     out: dict[str, dict[str, Any]] = {}
     for it in items:
         w = str(it.get("word", "")).strip()

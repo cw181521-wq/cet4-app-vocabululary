@@ -52,7 +52,13 @@ def compact_gloss(tr: str, max_len: int = 10) -> str:
 
 def collect_out_of_bank() -> tuple[set[str], set[str]]:
     t4 = WORDS_JS.read_text(encoding="utf-8")
-    w4, _ = json.JSONDecoder().raw_decode(t4, re.search(r"WORDS_DATA\s*=\s*(\[)", t4).start(1))
+    m4c = re.search(r"WORDS_DATA_COMPACT\s*=\s*(\{)", t4)
+    if m4c:
+        p4, _ = json.JSONDecoder().raw_decode(t4, m4c.start(1))
+        d4 = p4.get("defaults") or {}
+        w4 = [{**{k: (list(v) if isinstance(v, list) else v) for k, v in d4.items()}, **s} for s in p4["words"]]
+    else:
+        w4, _ = json.JSONDecoder().raw_decode(t4, re.search(r"WORDS_DATA\s*=\s*(\[)", t4).start(1))
     t6 = CET6_JS.read_text(encoding="utf-8")
     compact, _ = json.JSONDecoder().raw_decode(
         t6, re.search(r"window\.CET6_DATA_COMPACT\s*=\s*(\{)", t6).start(1)

@@ -37,6 +37,7 @@ WORDS_JS = WORKSPACE / "words_data.js"
 CET6_JS = WORKSPACE / "cet6_words_data.js"
 
 WORDS_MARKER = '(typeof window !== "undefined" ? window : global).WORDS_DATA = '
+WORDS_COMPACT_MARKER = '(typeof window !== "undefined" ? window : global).WORDS_DATA_COMPACT = '
 CET6_PACKS_MARKER = "window.CET6_VOCABULARY_PACKS = "
 
 VALID_ANALYSIS_TYPES = {"构词", "词源", "派生", "引申", "拟声", "词根"}
@@ -48,8 +49,34 @@ _GARBLE_GUARD_RE = re.compile(
 )
 
 
+def _expand_words_compact(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    defaults = payload.get("defaults") or {}
+    parts = payload.get("parts") or []
+    groups = payload.get("groups") or []
+    roots = payload.get("roots") or []
+    out: list[dict[str, Any]] = []
+    for src in payload["words"]:
+        obj = {k: (list(v) if isinstance(v, list) else v) for k, v in defaults.items()}
+        obj.update(src)
+        if isinstance(obj.get("part"), int):
+            obj["part"] = parts[obj["part"]]
+        if isinstance(obj.get("group"), int):
+            obj["group"] = groups[obj["group"]]
+        if isinstance(obj.get("root"), int):
+            obj["root"] = roots[obj["root"]]
+        out.append(obj)
+    return out
+
+
 def load_words_data() -> tuple[str, list[dict[str, Any]]]:
     raw = WORDS_JS.read_text(encoding="utf-8")
+    c_idx = raw.find(WORDS_COMPACT_MARKER)
+    if c_idx >= 0:
+        payload, _ = json.JSONDecoder().raw_decode(raw, c_idx + len(WORDS_COMPACT_MARKER))
+        if not isinstance(payload, dict) or not isinstance(payload.get("words"), list):
+            raise RuntimeError("words_data.js compact payload is invalid")
+        prefix = raw[:c_idx] + WORDS_MARKER
+        return prefix, _expand_words_compact(payload)
     idx = raw.find(WORDS_MARKER)
     if idx < 0:
         raise RuntimeError(f"Marker not found in {WORDS_JS}: {WORDS_MARKER!r}")

@@ -179,6 +179,25 @@ PREFIX_FALSE_POSITIVE_RULES: list[tuple[str, list[str]]] = [
 
 def load_words_data(path: pathlib.Path) -> tuple[list[dict[str, Any]], str]:
     txt = path.read_text(encoding="utf-8")
+    m_compact = re.search(r"WORDS_DATA_COMPACT\s*=\s*(\{)", txt)
+    if m_compact:
+        payload, _ = json.JSONDecoder().raw_decode(txt, m_compact.start(1))
+        defaults = payload.get("defaults") or {}
+        parts = payload.get("parts") or []
+        groups = payload.get("groups") or []
+        roots = payload.get("roots") or []
+        out: list[dict[str, Any]] = []
+        for src in payload["words"]:
+            obj = {k: (list(v) if isinstance(v, list) else v) for k, v in defaults.items()}
+            obj.update(src)
+            if isinstance(obj.get("part"), int):
+                obj["part"] = parts[obj["part"]]
+            if isinstance(obj.get("group"), int):
+                obj["group"] = groups[obj["group"]]
+            if isinstance(obj.get("root"), int):
+                obj["root"] = roots[obj["root"]]
+            out.append(obj)
+        return out, txt
     m = re.search(r"WORDS_DATA\s*=\s*(\[)", txt)
     if not m:
         raise ValueError(f"Could not find WORDS_DATA array in {path}")

@@ -199,7 +199,12 @@ def clean_target_gloss(meaning: str, max_len: int = 12) -> str:
 def load_union_meanings() -> tuple[dict[str, str], set[str]]:
     meanings: dict[str, str] = {}
     t4 = WORDS_JS.read_text(encoding="utf-8")
-    w4, _ = json.JSONDecoder().raw_decode(t4, re.search(r"WORDS_DATA\s*=\s*(\[)", t4).start(1))
+    m4c = re.search(r"WORDS_DATA_COMPACT\s*=\s*(\{)", t4)
+    if m4c:
+        p4, _ = json.JSONDecoder().raw_decode(t4, m4c.start(1))
+        w4 = p4["words"]
+    else:
+        w4, _ = json.JSONDecoder().raw_decode(t4, re.search(r"WORDS_DATA\s*=\s*(\[)", t4).start(1))
     for w in w4:
         hw = str(w.get("word", "")).strip().lower()
         if hw:

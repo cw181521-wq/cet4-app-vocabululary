@@ -1,14 +1,44 @@
-const CACHE_NAME = 'morpho-pwa-v4.47';
+const APP_CACHE = 'morpho-app-v4.48';
+const DATA_CACHE = 'morpho-data-v1';
+const KEEP_CACHES = new Set([APP_CACHE, DATA_CACHE]);
 const ASSETS = [
   './manifest.json',
   './icon-192.png'
 ];
+const DATA_FILES = [
+  'words_data.js',
+  'phrases_data.js',
+  'cet6_words_data.js',
+  'cet6_phrases_data.js',
+  'syn_ant_gloss_map.js'
+];
+
+function isDataAsset(pathname) {
+  return DATA_FILES.some((file) => pathname.endsWith(`/${file}`) || pathname === file);
+}
+
+// 清理 DATA_CACHE 中同一数据文件的旧查询参数版本（如 ?v=4.4 -> ?v=4.5）
+async function pruneOldDataVariants(cache, currentUrl) {
+  const keys = await cache.keys();
+  await Promise.all(
+    keys
+      .filter((req) => {
+        const reqUrl = new URL(req.url);
+        return (
+          reqUrl.origin === currentUrl.origin &&
+          reqUrl.pathname === currentUrl.pathname &&
+          reqUrl.href !== currentUrl.href
+        );
+      })
+      .map((req) => cache.delete(req))
+  );
+}
 
 // 安装阶段：跳过等待并预缓存基础清单
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(
-    caches.open(CACHE_NAME).then(async (cache) => {
+    caches.open(APP_CACHE).then(async (cache) => {
       for (const asset of ASSETS) {
         try {
           await cache.add(asset);
@@ -18,18 +48,18 @@ self.addEventListener('install', (e) => {
   );
 });
 
-// 激活阶段：清理所有旧版本缓存并立即接管页面
+// 激活阶段：保留当前 APP_CACHE 与 DATA_CACHE，仅清理无关旧缓存并立即接管页面
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys().then((keys) => {
       return Promise.all(
-        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
+        keys.filter((key) => !KEEP_CACHES.has(key)).map((key) => caches.delete(key))
       );
     }).then(() => self.clients.claim())
   );
 });
 
-// 请求阶段：彻底解决 Service Worker 缓存锁死
+// 请求阶段：分流缓存策略
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
 
@@ -40,35 +70,88 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // 2. ★ 核心破除“更新不生效”：主文档采用 Network-First（网络优先）
+  // 2. ★ 核心破除“更新不生效”：主文档采用 Network-First（网络优先，APP_CACHE）
   // 保证只要在线访问，必定从 GitHub Pages 获取最新部署的代码；离线时才使用缓存回退
   if (e.request.mode === 'navigate' || e.request.destination === 'document' || url.pathname.endsWith('.html') || url.pathname.endsWith('/')) {
-    e.respondWith(
-      fetch(e.request).then((networkResp) => {
-        if (networkResp && networkResp.status === 200) {
-          const respClone = networkResp.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(e.request, respClone));
-        }
-        return networkResp;
-      }).catch(() => {
-        return caches.match(e.request).then((cached) => cached || caches.match('./index.html') || caches.match('./'));
-      })
+    let bgPromise = null;
+    const responsePromise = caches.open(APP_CACHE).then((cache) =>
+      fetch(e.request)
+        .then((networkResp) => {
+          if (networkResp && networkResp.status === 200) {
+            const respClone = networkResp.clone();
+            bgPromise = cache.put(e.request, respClone).catch(() => {});
+          }
+          return networkResp;
+        })
+        .catch(async () =>
+          (await cache.match(e.request)) ||
+          (await cache.match('./index.html')) ||
+          (await cache.match('./')) ||
+          Response.error()
+        )
     );
+    e.respondWith(responsePromise);
+    e.waitUntil(responsePromise.then(() => bgPromise).catch(() => {}));
     return;
   }
 
-  // 3. 其余静态资源（图标、字体等）采用 Stale-While-Revalidate 策略
-  e.respondWith(
-    caches.match(e.request).then((cached) => {
-      const fetchPromise = fetch(e.request).then((networkResp) => {
+  // 3. 大型词库/词组 JS 文件采用 Cache-First（DATA_CACHE，按含 ?v= 的完整 URL 命中）
+  // 未变更时零网络请求秒开；版本查询参数变更时自动拉新并清理同文件旧变体
+  if (isDataAsset(url.pathname)) {
+    // 尊重显式 no-store 探测（如自动自愈探测 ./words_data.js），避免误删已缓存的带版本号文件
+    if (e.request.cache === 'no-store') return;
+
+    let bgPromise = null;
+    const responsePromise = caches.open(DATA_CACHE).then(async (cache) => {
+      const cached = await cache.match(e.request);
+      if (cached) {
+        return cached;
+      }
+
+      try {
+        const networkResp = await fetch(e.request);
         if (networkResp && networkResp.status === 200) {
           const respClone = networkResp.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(e.request, respClone));
+          bgPromise = cache
+            .put(e.request, respClone)
+            .then(() => pruneOldDataVariants(cache, url))
+            .catch(() => {});
         }
         return networkResp;
-      }).catch(() => null);
+      } catch (_) {
+        return (await cache.match(e.request, { ignoreSearch: true })) || Response.error();
+      }
+    });
+    e.respondWith(responsePromise);
+    e.waitUntil(responsePromise.then(() => bgPromise).catch(() => {}));
+    return;
+  }
 
-      return cached || fetchPromise;
+  // 4. 其余小型静态资源（manifest、图标、字体等）采用 Stale-While-Revalidate 策略（APP_CACHE）
+  let bgPromise = null;
+  const responsePromise = caches.open(APP_CACHE).then((cache) =>
+    cache.match(e.request).then((cached) => {
+      const fetchPromise = fetch(e.request)
+        .then((networkResp) => {
+          if (networkResp && networkResp.status === 200) {
+            const respClone = networkResp.clone();
+            const putPromise = cache.put(e.request, respClone).catch(() => {});
+            if (cached) {
+              return putPromise.then(() => networkResp);
+            }
+            bgPromise = putPromise;
+          }
+          return networkResp;
+        })
+        .catch(() => cached || Response.error());
+
+      if (cached) {
+        bgPromise = fetchPromise;
+        return cached;
+      }
+      return fetchPromise;
     })
   );
+  e.respondWith(responsePromise);
+  e.waitUntil(responsePromise.then(() => bgPromise).catch(() => {}));
 });

@@ -120,7 +120,28 @@ def canonical_wn_pos(p: str) -> str:
 
 
 def load_wordbanks():
-    w4 = parse_js_json(WORDS_JS, "WORDS_DATA = ")
+    t4 = WORDS_JS.read_text(encoding="utf-8")
+    c_marker = "WORDS_DATA_COMPACT = "
+    c_idx = t4.find(c_marker)
+    if c_idx >= 0:
+        payload, _ = json.JSONDecoder().raw_decode(t4, c_idx + len(c_marker))
+        defaults = payload.get("defaults") or {}
+        parts = payload.get("parts") or []
+        groups = payload.get("groups") or []
+        roots = payload.get("roots") or []
+        w4 = []
+        for src in payload["words"]:
+            obj = {k: (list(v) if isinstance(v, list) else v) for k, v in defaults.items()}
+            obj.update(src)
+            if isinstance(obj.get("part"), int):
+                obj["part"] = parts[obj["part"]]
+            if isinstance(obj.get("group"), int):
+                obj["group"] = groups[obj["group"]]
+            if isinstance(obj.get("root"), int):
+                obj["root"] = roots[obj["root"]]
+            w4.append(obj)
+    else:
+        w4 = parse_js_json(WORDS_JS, "WORDS_DATA = ")
     c6_compact = parse_js_json(CET6_JS, "window.CET6_DATA_COMPACT = ")
     c6 = c6_compact["words"]
 
