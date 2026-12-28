@@ -1,0 +1,178 @@
+{
+  "deadline": {
+    "synonyms": ["cutoff", "limit", "expiration"],
+    "antonyms": []
+  },
+  "oxygen": {
+    "synonyms": [],
+    "antonyms": []
+  },
+  "university": {
+    "synonyms": ["college", "academy", "institution"],
+    "antonyms": []
+  },
+  "college": {
+    "synonyms": ["university", "institute", "academy"],
+    "antonyms": []
+  },
+  "community": {
+    "synonyms": ["society", "neighborhood", "public"],
+    "antonyms": []
+  },
+  "disease": {
+    "synonyms": ["illness", "sickness", "disorder", "ailment"],
+    "antonyms": ["health"]
+  },
+  "sale": {
+    "synonyms": ["auction", "transaction", "deal"],
+    "antonyms": ["purchase"]
+  },
+  "method": {
+    "synonyms": ["approach", "way", "means", "technique"],
+    "antonyms": []
+  },
+  "crime": {
+    "synonyms": ["offense", "violation", "felony"],
+    "antonyms": ["virtue"]
+  },
+  "advice": {
+    "synonyms": ["counsel", "suggestion", "recommendation", "guidance"],
+    "antonyms": []
+  },
+  "throughout": {
+    "synonyms": ["across", "everywhere"],
+    "antonyms": []
+  },
+  "indeed": {
+    "synonyms": ["certainly", "truly", "actually", "undoubtedly"],
+    "antonyms": []
+  },
+  "emotion": {
+    "synonyms": ["feeling", "sentiment", "passion", "mood"],
+    "antonyms": ["reason"]
+  },
+  "temperature": {
+    "synonyms": ["heat", "warmth"],
+    "antonyms": []
+  },
+  "diet": {
+    "synonyms": ["nutrition", "fare", "regimen"],
+    "antonyms": []
+  },
+  "vehicle": {
+    "synonyms": ["transport", "carrier", "conveyance", "medium"],
+    "antonyms": []
+  },
+  "inform": {
+    "synonyms": ["notify", "tell", "advise", "apprise"],
+    "antonyms": ["conceal"]
+  },
+  "symbol": {
+    "synonyms": ["sign", "emblem", "token", "representation"],
+    "antonyms": []
+  },
+  "phenomenon": {
+    "synonyms": ["occurrence", "event", "manifestation"],
+    "antonyms": []
+  },
+  "solar": {
+    "synonyms": ["sunny"],
+    "antonyms": ["lunar"]
+  },
+  "cognitive": {
+    "synonyms": ["mental", "intellectual"],
+    "antonyms": ["physical"]
+  },
+  "symptom": {
+    "synonyms": ["sign", "indication", "manifestation"],
+    "antonyms": []
+  },
+  "depth": {
+    "synonyms": ["deepness", "profundity", "intensity"],
+    "antonyms": ["shallowness", "surface"]
+  },
+  "chapter": {
+    "synonyms": ["section", "division", "phase"],
+    "antonyms": []
+  },
+  "highway": {
+    "synonyms": ["freeway", "expressway", "motorway"],
+    "antonyms": []
+  },
+  "council": {
+    "synonyms": ["committee", "board", "assembly", "panel"],
+    "antonyms": []
+  },
+  "leisure": {
+    "synonyms": ["relaxation", "recreation", "pastime"],
+    "antonyms": ["work", "labor"]
+  },
+  "elsewhere": {
+    "synonyms": ["otherwise"],
+    "antonyms": ["here"]
+  },
+  "interact": {
+    "synonyms": ["communicate", "collaborate", "cooperate"],
+    "antonyms": ["isolate"]
+  },
+  "guideline": {
+    "synonyms": ["principle", "standard", "rule", "criterion"],
+    "antonyms": []
+  },
+  "whereas": {
+    "synonyms": ["while", "although"],
+    "antonyms": []
+  },
+  "prison": {
+    "synonyms": ["jail", "penitentiary"],
+    "antonyms": ["freedom"]
+  },
+  "slave": {
+    "synonyms": ["servant", "captive", "serf"],
+    "antonyms": ["master"]
+  },
+  "absence": {
+    "synonyms": ["lack", "shortage", "deficiency"],
+    "antonyms": ["presence", "attendance"]
+  },
+  "academy": {
+    "synonyms": ["institute", "college", "school"],
+    "antonyms": []
+  },
+  "amid": {
+    "synonyms": ["among", "amidst"],
+    "antonyms": []
+  },
+  "abbreviation": {
+    "synonyms": ["acronym", "shortening", "contraction"],
+    "antonyms": ["expansion"]
+  },
+  "ambassador": {
+    "synonyms": ["envoy", "diplomat", "representative"],
+    "antonyms": []
+  },
+  "allusion": {
+    "synonyms": ["reference", "hint", "implication"],
+    "antonyms": []
+  },
+  "aloft": {
+    "synonyms": ["overhead", "above", "upward"],
+    "antonyms": ["below"]
+  },
+  "alternately": {
+    "synonyms": ["sequentially"],
+    "antonyms": ["simultaneously"]
+  },
+  "aerospace": {
+    "synonyms": ["aviation"],
+    "antonyms": []
+  },
+  "acupuncture": {
+    "synonyms": ["therapy"],
+    "antonyms": []
+  },
+  "ankle": {
+    "synonyms": ["joint"],
+    "antonyms": []
+  }
+}

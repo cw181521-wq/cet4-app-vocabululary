@@ -1,5 +1,5 @@
-const APP_CACHE = 'morpho-app-v4.50';
-const DATA_CACHE = 'morpho-data-v2';
+const APP_CACHE = 'morpho-app-v4.53';
+const DATA_CACHE = 'morpho-data-v4';
 const KEEP_CACHES = new Set([APP_CACHE, DATA_CACHE]);
 const ASSETS = [
   './manifest.json',

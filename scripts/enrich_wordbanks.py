@@ -735,6 +735,13 @@ DEFAULT_ENTRY_VALUES: dict[str, Any] = {
     "sentenceEn": "",
     "sentenceCn": "",
     "sourceTag": "layerB",
+    "cetFreq": 0,
+    "cefr": "",
+    "isCet6Core": False,
+    "isAcademic": False,
+    "isAdvanced": False,
+    "inRefTxt": False,
+    "variants": [],
 }
 
 
@@ -1067,7 +1074,14 @@ def _build_js_compact(rules_data: dict[str, Any], new_packs: dict[str, dict[str,
         "      collocation: src.collocation || d.collocation,\n"
         "      sentenceEn: src.sentenceEn || d.sentenceEn,\n"
         "      sentenceCn: src.sentenceCn || d.sentenceCn,\n"
-        "      sourceTag: src.sourceTag || d.sourceTag\n"
+        "      sourceTag: src.sourceTag || d.sourceTag,\n"
+        "      cetFreq: src.cetFreq || 0,\n"
+        "      cefr: src.cefr || '',\n"
+        "      isCet6Core: Boolean(src.isCet6Core),\n"
+        "      isAcademic: Boolean(src.isAcademic),\n"
+        "      isAdvanced: Boolean(src.isAdvanced),\n"
+        "      inRefTxt: Boolean(src.inRefTxt),\n"
+        "      variants: src.variants || []\n"
         "    };\n"
         "  }\n"
         "  var packs = {};\n"
@@ -1081,6 +1095,146 @@ def _build_js_compact(rules_data: dict[str, Any], new_packs: dict[str, dict[str,
         "})(window);\n"
     )
     return header
+
+
+def _build_cet4_js_compact(prefix: str, cet4_words: list[dict[str, Any]]) -> str:
+    """Emit compact deduplicated WORDS_DATA_COMPACT preserving exact v4.50 schema + new metadata."""
+    marker_idx = prefix.find(WORDS_MARKER)
+    header_prefix = prefix[:marker_idx] if marker_idx >= 0 else prefix
+
+    part_counts: dict[str, int] = {}
+    group_counts: dict[str, int] = {}
+    root_counts: dict[str, int] = {}
+    for w in cet4_words:
+        p = str(w.get("part") or "")
+        g = str(w.get("group") or "")
+        r = str(w.get("root") or "")
+        part_counts[p] = part_counts.get(p, 0) + 1
+        group_counts[g] = group_counts.get(g, 0) + 1
+        if r:
+            root_counts[r] = root_counts.get(r, 0) + 1
+
+    parts = [k for k, _ in sorted(part_counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    groups = [k for k, _ in sorted(group_counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    roots = [k for k, _ in sorted(root_counts.items(), key=lambda kv: (-kv[1], kv[0]))]
+    part_id = {v: i for i, v in enumerate(parts)}
+    group_id = {v: i for i, v in enumerate(groups)}
+    root_id = {v: i for i, v in enumerate(roots)}
+
+    defaults = {
+        "pos": "n.",
+        "part": 0,
+        "group": 0,
+        "analysis_type": "构词",
+        "antonyms": [],
+        "synonyms": [],
+        "examLevel": "cet4+cet6",
+    }
+
+    sparse_words: list[dict[str, Any]] = []
+    for w in cet4_words:
+        s: dict[str, Any] = {
+            "word": w["word"],
+            "phonetic": w.get("phonetic", ""),
+        }
+        if w.get("pos", "n.") != defaults["pos"]:
+            s["pos"] = w.get("pos", "")
+        s["meaning"] = w.get("meaning", "")
+        pi = part_id[str(w.get("part") or "")]
+        if pi != 0:
+            s["part"] = pi
+        gi = group_id[str(w.get("group") or "")]
+        if gi != 0:
+            s["group"] = gi
+        if w.get("analysis_type", "构词") != defaults["analysis_type"]:
+            s["analysis_type"] = w.get("analysis_type", "构词")
+        s["analysis"] = w.get("analysis", "")
+        if w.get("antonyms"):
+            s["antonyms"] = w["antonyms"]
+        if w.get("synonyms"):
+            s["synonyms"] = w["synonyms"]
+        s["collocation"] = w.get("collocation", "")
+        r = str(w.get("root") or "")
+        if r:
+            s["root"] = root_id[r]
+        if w.get("isUnexpected"):
+            s["isUnexpected"] = True
+        if w.get("examLevel", "cet4+cet6") != defaults["examLevel"]:
+            s["examLevel"] = w["examLevel"]
+        if w.get("freq"):
+            s["freq"] = w["freq"]
+        if w.get("isBasic"):
+            s["isBasic"] = True
+        if w.get("derivatives"):
+            s["derivatives"] = w["derivatives"]
+        if w.get("confusables"):
+            s["confusables"] = w["confusables"]
+        if w.get("cetFreq"):
+            s["cetFreq"] = w["cetFreq"]
+        if w.get("cefr"):
+            s["cefr"] = w["cefr"]
+        if w.get("isCet6Core"):
+            s["isCet6Core"] = True
+        if w.get("isAcademic"):
+            s["isAcademic"] = True
+        if w.get("isAdvanced"):
+            s["isAdvanced"] = True
+        if w.get("inRefTxt"):
+            s["inRefTxt"] = True
+        sparse_words.append(s)
+
+    payload = {
+        "schema": 1,
+        "defaults": defaults,
+        "parts": parts,
+        "groups": groups,
+        "roots": roots,
+        "words": sparse_words,
+    }
+    words_lines = ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in sparse_words)
+    head_meta = json.dumps(
+        {"schema": 1, "defaults": defaults, "parts": parts, "groups": groups, "roots": roots},
+        ensure_ascii=False,
+        separators=(",", ":"),
+    )
+    compact_js = head_meta[:-1] + ',"words":[\n' + words_lines + "\n]}"
+    unpacker = (
+        '(function(root){\n'
+        '  var c=root.WORDS_DATA_COMPACT,d=c.defaults,ps=c.parts,gs=c.groups,rs=c.roots,ws=c.words,out=new Array(ws.length);\n'
+        '  for(var i=0;i<ws.length;i++){\n'
+        '    var s=ws[i];\n'
+        '    var o={\n'
+        '      word:s.word,\n'
+        '      phonetic:s.phonetic,\n'
+        '      pos:s.pos!==undefined?s.pos:d.pos,\n'
+        '      meaning:s.meaning,\n'
+        '      part:ps[s.part!==undefined?s.part:d.part],\n'
+        '      group:gs[s.group!==undefined?s.group:d.group],\n'
+        '      analysis_type:s.analysis_type!==undefined?s.analysis_type:d.analysis_type,\n'
+        '      analysis:s.analysis,\n'
+        '      antonyms:s.antonyms!==undefined?s.antonyms:[],\n'
+        '      synonyms:s.synonyms!==undefined?s.synonyms:[],\n'
+        '      collocation:s.collocation\n'
+        '    };\n'
+        '    if(s.root!==undefined)o.root=rs[s.root];\n'
+        '    if(s.isUnexpected!==undefined)o.isUnexpected=s.isUnexpected;\n'
+        '    o.examLevel=s.examLevel!==undefined?s.examLevel:d.examLevel;\n'
+        '    if(s.freq!==undefined)o.freq=s.freq;\n'
+        '    if(s.isBasic!==undefined)o.isBasic=s.isBasic;\n'
+        '    if(s.derivatives!==undefined)o.derivatives=s.derivatives;\n'
+        '    if(s.confusables!==undefined)o.confusables=s.confusables;\n'
+        '    if(s.cetFreq!==undefined)o.cetFreq=s.cetFreq;\n'
+        '    if(s.cefr!==undefined)o.cefr=s.cefr;\n'
+        '    if(s.isCet6Core!==undefined)o.isCet6Core=s.isCet6Core;\n'
+        '    if(s.isAcademic!==undefined)o.isAcademic=s.isAcademic;\n'
+        '    if(s.isAdvanced!==undefined)o.isAdvanced=s.isAdvanced;\n'
+        '    if(s.inRefTxt!==undefined)o.inRefTxt=s.inRefTxt;\n'
+        '    out[i]=o;\n'
+        '  }\n'
+        '  root.WORDS_DATA=out;\n'
+        '})(typeof window!=="undefined"?window:global);\n'
+    )
+    return header_prefix + '(typeof window !== "undefined" ? window : global).WORDS_DATA_COMPACT = ' + compact_js + ';\n' + unpacker
 
 
 def _merge_unique_str_list(existing: list[Any], additions: list[str], self_word: str, limit: int) -> list[Any]:
@@ -1226,10 +1380,25 @@ def main() -> int:
             src["word"] = tgt
             by_word[tgt] = src
 
+    # Preserve v4.50 (c1eae8b) cleanup of duplicate UK/US variants, archaic spellings & noise from ECDICT
+    _V450_CLEANED_NOISE = {
+        "accessary", "ampere", "anode", "attent", "catalog", "centre", "cheque",
+        "cigaret", "datum", "despatch", "dialog", "endeavour", "equipe", "esthetic",
+        "fahrenheit", "faultless", "ferrous", "fibre", "fulfil", "gaol", "gramophone",
+        "grants", "grey", "harbour", "hurrah", "hypotheses", "kilowatt", "lamentation",
+        "lorry", "manoeuvre", "metallurgy", "miser", "motorway", "northwards", "nought",
+        "odour", "offence", "ohm", "onwards", "outskirt", "outwards", "paralyse",
+        "plutocrat", "protend", "radium", "reflexion", "sceptical", "seminate",
+        "sitting-room", "solvable", "strangler", "telex", "touchable", "tyre",
+        "upwards", "vigor", "vitamine", "xerox",
+    }
+    for _nw_drop in _V450_CLEANED_NOISE:
+        by_word.pop(_nw_drop, None)
+
     # Fuse missing ECDICT cet6-tagged words
     added_from_ecdict = 0
     for hw in sorted(ecdict_cet6):
-        if hw in by_word or hw in cr.DROP_GARBAGE_WORDS:
+        if hw in by_word or hw in cr.DROP_GARBAGE_WORDS or hw in _V450_CLEANED_NOISE:
             continue
         row = ecdict[hw]
         pos_ec, mean_ec = parse_ecdict_translation(row.get("translation", ""))
@@ -1966,9 +2135,225 @@ def main() -> int:
     if _c6_extra_syn or _c6_extra_ant:
         print(f"[wn-extra] CET-6 empty-only backfill: syn=+{_c6_extra_syn}, ant=+{_c6_extra_ant}")
 
+    # Apply external references patch (cet_full_list.json + 4 六级-乱序.txt):
+    # 1) Add 44 curated missing high-value CET-6 words (idempotent)
+    # 2) Inject cetFreq / cefr / isCet6Core / isAcademic / isAdvanced / inRefTxt / variant metadata
+    _ext_path = WORKSPACE / "scripts" / "external_refs_patch.json"
+    _ext_stats = Counter()
+    _ext_meta: dict[str, dict[str, Any]] = {}
+    if _ext_path.exists():
+        _ext = json.loads(_ext_path.read_text(encoding="utf-8"))
+        _ext_meta = _ext.get("cet_meta") or {}
+        for _nw in (_ext.get("new_cet6_words") or []):
+            _hw = str(_nw.get("word") or "").strip().lower()
+            if not _hw:
+                continue
+            if _hw not in by_word:
+                _e = dict(DEFAULT_ENTRY_VALUES)
+                _e.update(_nw)
+                _e["word"] = _hw
+                _e["mnemonic_type"] = _normalize_mnemonic_type(_e)
+                by_word[_hw] = _e
+                _ext_stats["cet6_words_added"] += 1
+            elif by_word[_hw].get("sourceTag") == "cet_ref_merged":
+                # Keep idempotent and refresh curated fields if needed
+                for _kf in ("meaning", "pos", "group", "root", "analysis", "analysis_type", "collocation", "stressSyllables"):
+                    if _nw.get(_kf):
+                        by_word[_hw][_kf] = _nw[_kf]
+                if _hw in {"deadline", "oxygen"}:
+                    by_word[_hw]["synonyms"] = list(_nw.get("synonyms") or [])
+                    by_word[_hw]["antonyms"] = list(_nw.get("antonyms") or [])
+                by_word[_hw]["mnemonic_type"] = _normalize_mnemonic_type(by_word[_hw])
+                _ext_stats["cet6_words_refreshed"] += 1
+        for _hw, _entry in by_word.items():
+            _em = _ext_meta.get(_hw)
+            if not _em:
+                continue
+            if _em.get("cetFreq"):
+                _entry["cetFreq"] = int(_em["cetFreq"])
+            if _em.get("cefr"):
+                _entry["cefr"] = str(_em["cefr"])
+            if _em.get("isCet6Core"):
+                _entry["isCet6Core"] = True
+            if _em.get("isAcademic"):
+                _entry["isAcademic"] = True
+            if _em.get("isAdvanced"):
+                _entry["isAdvanced"] = True
+            if _em.get("inRefTxt"):
+                _entry["inRefTxt"] = True
+            _alt_of = _em.get("altOf")
+            if _alt_of and _alt_of != _hw:
+                _vs = list(_entry.get("variants") or [])
+                if _alt_of not in _vs:
+                    _vs.append(_alt_of)
+                    _entry["variants"] = _vs
+            _ext_stats["cet6_meta_tagged"] += 1
+        print(f"[ext-refs] CET-6 applied: {dict(_ext_stats)}")
+
+    # Curated empty-slot syn/ant patch + safe flat-list bidirectional symmetry pass (strictly deterministic)
+    _sa_patch_path = WORKSPACE / "scripts" / "syn_ant_curated_patch.json"
+    _sa_cur_syn = 0
+    _sa_cur_ant = 0
+    if _sa_patch_path.exists():
+        _sa_patch = json.loads(_sa_patch_path.read_text(encoding="utf-8"))
+        for _hw, _val in sorted(_sa_patch.items()):
+            if _hw not in by_word:
+                continue
+            _e = by_word[_hw]
+            if _hw in {"deadline", "oxygen"}:
+                continue
+            if not _e.get("synonyms") and _val.get("synonyms"):
+                _e["synonyms"] = [x for x in _val["synonyms"] if x.lower() != _hw][:5]
+                _sa_cur_syn += 1
+            if not _e.get("antonyms") and _val.get("antonyms"):
+                _e["antonyms"] = [x for x in _val["antonyms"] if x.lower() != _hw][:4]
+                _sa_cur_ant += 1
+
+    def _flat_str_list(arr: Any) -> bool:
+        return isinstance(arr, list) and all(isinstance(x, str) for x in arr)
+
+    def _extract_rel_words(arr: Any) -> list[str]:
+        out: list[str] = []
+        if not isinstance(arr, list):
+            return out
+        for it in arr:
+            if isinstance(it, str):
+                t = it.strip().lower()
+                if t:
+                    out.append(t)
+            elif isinstance(it, dict):
+                if isinstance(it.get("items"), list):
+                    for sub in it["items"]:
+                        if isinstance(sub, str) and sub.strip():
+                            out.append(sub.strip().lower())
+                        elif isinstance(sub, dict) and sub.get("word"):
+                            out.append(str(sub["word"]).strip().lower())
+                elif it.get("word"):
+                    out.append(str(it["word"]).strip().lower())
+        return out
+
+    # Collect reverse edges strictly sorted for deterministic idempotency
+    _rev_syn: dict[str, set[str]] = {}
+    _rev_ant: dict[str, set[str]] = {}
+    for _hw in sorted(by_word):
+        _e = by_word[_hw]
+        for _t in _extract_rel_words(_e.get("synonyms")):
+            if _t in by_word and _t != _hw:
+                _rev_syn.setdefault(_t, set()).add(_hw)
+        for _t in _extract_rel_words(_e.get("antonyms")):
+            if _t in by_word and _t != _hw:
+                _rev_ant.setdefault(_t, set()).add(_hw)
+
+    _sym_syn_added = 0
+    _sym_ant_added = 0
+    for _hw in sorted(by_word):
+        _e = by_word[_hw]
+        _cur_s = _e.get("synonyms") or []
+        if _flat_str_list(_cur_s) and len(_cur_s) < 5 and _hw in _rev_syn:
+            _existing_s = {x.strip().lower() for x in _cur_s} | {_hw}
+            _new_s = list(_cur_s)
+            for _src in sorted(_rev_syn[_hw]):
+                if len(_new_s) >= 5:
+                    break
+                if _src in _existing_s:
+                    continue
+                _new_s.append(_src)
+                _existing_s.add(_src)
+                _sym_syn_added += 1
+            if _new_s != _cur_s:
+                _e["synonyms"] = _new_s
+        _cur_a = _e.get("antonyms") or []
+        if _flat_str_list(_cur_a) and len(_cur_a) < 4 and _hw in _rev_ant:
+            _existing_a = {x.strip().lower() for x in _cur_a} | {_hw}
+            _new_a = list(_cur_a)
+            for _src in sorted(_rev_ant[_hw]):
+                if len(_new_a) >= 4:
+                    break
+                if _src in _existing_a:
+                    continue
+                _new_a.append(_src)
+                _existing_a.add(_src)
+                _sym_ant_added += 1
+            if _new_a != _cur_a:
+                _e["antonyms"] = _new_a
+    if _sa_cur_syn or _sa_cur_ant or _sym_syn_added or _sym_ant_added:
+        print(f"[synant-sym] curated(syn=+{_sa_cur_syn}, ant=+{_sa_cur_ant}) | sym_added(syn=+{_sym_syn_added}, ant=+{_sym_ant_added})")
+
     # Ensure curated CET-6 words also populate synonyms/antonyms in standardized array form compatible with UI wings
     # (note: existing UI renderSideWings supports both string[] and [{sense, items}]!)
     cet6_all = sorted(by_word.values(), key=lambda x: str(x["word"]).lower())
+
+    # Build primary learning pack cet6_exam_5300 (non-basic core words backed by external refs or LayerA/polysemy)
+    # and attach non-core derivative satellite words onto their parent headword's derivatives list (capped at 8).
+    def _is_cet6_exam_core(entry: dict[str, Any]) -> bool:
+        if entry.get("isBasic"):
+            return False
+        hw_l = str(entry.get("word") or "").lower()
+        return bool(
+            entry.get("cetFreq", 0) > 0
+            or entry.get("inRefTxt")
+            or entry.get("isUnexpected")
+            or entry.get("sourceTag") in {"layerA", "layerA+B", "cet_ref_merged"}
+            or (hw_l in _ext_meta and (_ext_meta[hw_l].get("cetFreq") or _ext_meta[hw_l].get("inRefTxt")))
+        )
+
+    cet6_exam_5300 = [w for w in cet6_all if _is_cet6_exam_core(w)]
+    core_hw_set = {str(w["word"]).lower() for w in cet6_exam_5300}
+
+    _SAT_SUFFIX_RULES = [
+        ("ation", "ate"), ("tion", "te"), ("tion", "t"), ("sion", "de"), ("sion", "d"),
+        ("ment", ""), ("ness", ""), ("ity", ""), ("ity", "e"), ("ably", "able"), ("ibly", "ible"),
+        ("ally", "al"), ("ally", ""), ("ily", "y"), ("ly", ""), ("ly", "e"), ("ful", ""), ("less", ""),
+        ("able", ""), ("able", "e"), ("ible", ""), ("ible", "e"), ("ous", ""), ("ous", "e"),
+        ("al", ""), ("al", "e"), ("ic", ""), ("ic", "y"), ("ist", ""), ("ism", ""),
+        ("er", ""), ("er", "e"), ("or", ""), ("or", "e"), ("ize", ""), ("ize", "y"),
+        ("ise", ""), ("ing", ""), ("ing", "e"), ("ed", ""), ("ed", "e"), ("es", ""), ("s", ""),
+    ]
+
+    def _deriv_headword(val: Any) -> str:
+        s = str(val or "").strip()
+        if not s:
+            return ""
+        return re.split(r"[\s(\[（]+", s, maxsplit=1)[0].strip().lower()
+
+    sat_attached_deriv = 0
+    sat_already_linked = 0
+    existing_core_derivs: set[str] = set()
+    for _cw in cet6_exam_5300:
+        _dedup_d: list[Any] = []
+        _seen_dh: set[str] = {str(_cw["word"]).lower()}
+        for _d in (_cw.get("derivatives") or []):
+            _dh = _deriv_headword(_d)
+            if not _dh or _dh in _seen_dh:
+                continue
+            _seen_dh.add(_dh)
+            _dedup_d.append(_d)
+            existing_core_derivs.add(_dh)
+        if _dedup_d != list(_cw.get("derivatives") or []):
+            _cw["derivatives"] = _dedup_d
+
+    for _rw in cet6_all:
+        _rwl = str(_rw["word"]).lower()
+        if _rwl in core_hw_set or _rw.get("isBasic"):
+            continue
+        if _rwl in existing_core_derivs:
+            sat_already_linked += 1
+            continue
+        for _suf, _rep in _SAT_SUFFIX_RULES:
+            if _rwl.endswith(_suf) and len(_rwl) - len(_suf) >= 3:
+                _base = _rwl[: -len(_suf)] + _rep
+                if _base in core_hw_set and _base != _rwl and _base in by_word:
+                    _parent = by_word[_base]
+                    _cur_d = list(_parent.get("derivatives") or [])
+                    _cur_heads = {_deriv_headword(x) for x in _cur_d}
+                    if _rwl not in _cur_heads and len(_cur_d) < 8:
+                        _cur_d.append(_rwl)
+                        _parent["derivatives"] = _cur_d
+                        existing_core_derivs.add(_rwl)
+                        sat_attached_deriv += 1
+                    break
+    print(f"[sat-mount] cet6_exam_5300={len(cet6_exam_5300)} | newly_attached_deriv={sat_attached_deriv}, already_linked_deriv={sat_already_linked}")
+
     cet6_delta = [w for w in cet6_all if w["examLevel"] == "cet6"]
     cet6_xwd_roots = [by_word[hw] for hw in new_xwd_order if hw in by_word]
     cet6_core_dayan = [
@@ -1980,10 +2365,17 @@ def main() -> int:
     new_packs = {
         "cet6_all": {
             "id": "cet6_all",
-            "name": "CET-6 六级全量融合词库（含大纲词典补全）",
+            "name": "CET-6 六级全量底库（含拓展/派生词）",
             "track": "cet6",
             "isTotal": True,
             "words": cet6_all,
+        },
+        "cet6_exam_5300": {
+            "id": "cet6_exam_5300",
+            "name": "CET-6 六级核心精简（默认主学·挂载派生）",
+            "track": "cet6",
+            "isTotal": False,
+            "words": cet6_exam_5300,
         },
         "cet6_delta": {
             "id": "cet6_delta",
@@ -2087,8 +2479,24 @@ def main() -> int:
             if _ant_clean:
                 w["antonyms"] = _ant_clean
 
-    # Write words_data.js
-    WORDS_JS.write_text(c4_prefix + json.dumps(cet4_words, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
+        # Inject external reference metadata into CET-4 (never overwrite w.freq BNC/COCA rank!)
+        _em4 = _ext_meta.get(hw)
+        if _em4:
+            if _em4.get("cetFreq"):
+                w["cetFreq"] = int(_em4["cetFreq"])
+            if _em4.get("cefr"):
+                w["cefr"] = str(_em4["cefr"])
+            if _em4.get("isCet6Core"):
+                w["isCet6Core"] = True
+            if _em4.get("isAcademic"):
+                w["isAcademic"] = True
+            if _em4.get("isAdvanced"):
+                w["isAdvanced"] = True
+            if _em4.get("inRefTxt"):
+                w["inRefTxt"] = True
+
+    # Write compact words_data.js
+    WORDS_JS.write_text(_build_cet4_js_compact(c4_prefix, cet4_words), encoding="utf-8")
 
     # Write compact deduplicated cet6_words_data.js
     out_js = _build_js_compact(rules_data, new_packs)
