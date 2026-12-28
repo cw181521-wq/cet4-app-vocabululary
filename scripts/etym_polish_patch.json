@@ -40,7 +40,94 @@
     "sculpture": "雕像，雕塑作品；雕刻，雕塑",
     "solo": "单独的，独自的；单人表演，独奏，独唱；单独地",
     "viable": "可望成功的，切实可行的",
-    "gradient": "斜坡，倾斜度，梯度；倾斜的"
+    "gradient": "斜坡，倾斜度，梯度；倾斜的",
+    "increase": "增加，增大，增长；提高，增强",
+    "display": "显示，陈列，展示；显示器，展览",
+    "prototype": "原型，样机；典范",
+    "proximity": "接近，邻近；靠近",
+    "rupture": "破裂，断裂，决裂；（使）破裂",
+    "successful": "成功的，顺利的，一帆风顺的",
+    "malice": "恶意，蓄意害人，怨恨",
+    "agitation": "焦虑不安；煽动，鼓动；搅动",
+    "birthday": "生日；诞生的日期",
+    "brigade": "（军队的）旅；队，大队；把……编成旅",
+    "cabbage": "卷心菜，甘蓝",
+    "charter": "宪章；特许状；契约；租车，租用飞机",
+    "coefficient": "系数；协同因素；率",
+    "concern": "涉及，关系到；关心，忧虑",
+    "condolence": "哀悼，吊唁；吊唁词",
+    "congratulation": "祝贺，恭喜；祝贺词",
+    "currently": "当前，目前；普遍地",
+    "daylight": "日光，白昼，黎明",
+    "delicacy": "美味，佳肴；精致；脆弱，娇嫩",
+    "denunciation": "告发，检举；公开谴责，斥责",
+    "devastating": "毁灭性的，极具破坏力的；令人极为震惊的",
+    "differentiate": "区分，区别；使不同；求……的微分",
+    "division": "分，分割；除法；部门，科，处",
+    "flip": "（使）快速翻转；快速翻阅，浏览；轻抛，轻弹；轻率的",
+    "folklore": "民间传说，民俗；民俗学",
+    "frown": "皱眉，蹙额；对……表示不满",
+    "grease": "油脂，润滑油；给……加润滑油",
+    "grill": "烤架；烧烤，烤制；严加盘问",
+    "have": "有，持有，拥有；吃，进行；已经（助动词）",
+    "ideological": "意识形态的，思想体系的",
+    "ignorance": "无知；愚昧；不知情",
+    "illuminate": "照明，照亮；阐明，说明",
+    "imprison": "关押，监禁；束缚，限制",
+    "indictment": "指控，控告；起诉书",
+    "industrial": "工业的；产业的",
+    "initial": "最初的，开始的；词首的；首字母，词首大写字母",
+    "insulate": "使隔热，使隔音，使绝缘；隔离",
+    "intuitive": "直觉的；有直觉力的；易懂的",
+    "irritating": "烦人的，使人恼火的；有刺激性的",
+    "ivory": "象牙，长牙；象牙制品；象牙色，乳白色；象牙制的",
+    "jargon": "行话，黑话，专业术语；锆石",
+    "league": "同盟；联盟；联合；联赛",
+    "loosely": "松弛地，宽松地，松散地；大致地",
+    "lubricate": "润滑，给……加润滑油；促进，使顺利",
+    "masculine": "男性的，男子的，有男子气概的；阳性词",
+    "maternity": "母性，母亲身份；妇产科；怀孕的，产妇的",
+    "minus": "减去；负的，减的；负号，减号",
+    "monarch": "君主，帝王，女王；黑脉金斑蝶",
+    "moor": "荒野，旷野；停泊，系住（船只）",
+    "oath": "誓言，誓约；宣誓；咒骂",
+    "olive": "橄榄；橄榄树；橄榄色；橄榄色的，黄绿色的",
+    "operative": "运转正常的，有效的；手术的；技工，工人",
+    "overestimate": "过高估计，评价过高",
+    "pamphlet": "小册子，活页；向……散发小册子",
+    "perception": "感知，觉察；理解力，看法，概念",
+    "photography": "摄影，摄影术",
+    "pipeline": "管道，管线；传递途径（in the pipeline 在筹备中）",
+    "pleasant": "令人愉快的，讨人喜欢的；和蔼的",
+    "plus": "加上，加；正的，加的；加号，正号；有利因素",
+    "poster": "海报，招贴画；发帖人",
+    "privilege": "特权，优惠；给予特权",
+    "relentless": "无情的，冷酷的；不屈不挠的，持续不断的",
+    "retrieval": "找回，取回；恢复；检索",
+    "rouse": "唤醒，唤起；激励，激起；醒来",
+    "sail": "帆，船帆；帆船；航行，启航",
+    "secular": "非宗教的，世俗的；在俗牧师，平信徒",
+    "segregate": "（因种族、性别、宗教等）使隔离，分离",
+    "shear": "剪，修剪；切变，剪切；大剪刀",
+    "shrewd": "（人）精明的，机敏的，敏锐的",
+    "spotlight": "聚光灯，反光灯；重点突出，聚光照明",
+    "standby": "备用物，后备人员；待命的，备用的",
+    "stereotype": "刻板印象，老一套；对……形成刻板看法",
+    "stigma": "耻辱，污名，烙印",
+    "successor": "继任者，接替的人或事物，继承者",
+    "suit": "套装，一套衣服；起诉，诉讼；适合，使配合",
+    "suppose": "料想，猜想；假定，假设",
+    "tender": "温柔体贴的；脆弱娇嫩的；投标，正式提交；偿付",
+    "terminate": "（使）结束，终止；有结尾的",
+    "terminology": "术语；专门用语；术语学",
+    "thermal": "热的，热量的；上升的热气流",
+    "thrifty": "节俭的，节约的；兴旺的",
+    "tickle": "使觉得痒，挠（某人）痒痒；逗乐",
+    "trillion": "万亿，兆；大量，无数；万亿的",
+    "turbulence": "骚乱，动荡；湍流，紊流",
+    "unbearable": "难堪的，无法忍受的，承受不了的",
+    "unpleasant": "令人不愉快的，讨厌的",
+    "vow": "誓约，誓言，诺言；发誓，起誓"
   },
   "eng_gloss_zh": {
     "Bearer of the Heavens，托天巨人": "托天巨人阿特拉斯",
@@ -1724,6 +1811,342 @@
     "alert": {
       "analysis_type": "词源",
       "analysis": "源自意大利语 all'erta（在瞭望塔/高处守望） -> 警觉的，灵敏的；警报。"
+    },
+    "increase": {
+      "analysis_type": "构词",
+      "analysis": "in-（向内/使） + creas（生长/增长） -> 向内不断生长壮大 -> 增加，增大，增长。"
+    },
+    "display": {
+      "analysis_type": "构词",
+      "analysis": "dis-（展开） + play（折叠，源自拉丁 plicāre，经古法语 despleier） -> 摊开展现于眼前 -> 显示，陈列，展示。"
+    },
+    "prototype": {
+      "analysis_type": "构词",
+      "analysis": "proto-（最初/原始） + type（类型/模型） -> 最初的样本模型 -> 原型，样机。"
+    },
+    "proximity": {
+      "analysis_type": "派生",
+      "analysis": "proxim（接近/邻近，拉丁 proximus） + -ity（名词，状态） -> 接近，邻近。"
+    },
+    "rupture": {
+      "analysis_type": "派生",
+      "analysis": "rupt（破/裂/断） + -ure（名词，行为/结果） -> 破裂，断裂，决裂。"
+    },
+    "successful": {
+      "analysis_type": "派生",
+      "analysis": "success（成功，成就） + -ful（形容词，充满…的） -> 成功的，顺利的。"
+    },
+    "malice": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 malitia（邪恶/恶意，mal 坏），经古法语 malice 进入英语 -> 恶意，蓄意害人，怨恨。"
+    },
+    "agitation": {
+      "analysis_type": "派生",
+      "analysis": "agitate（搅动，煽动） + -ion（名词后缀） -> 内心搅动不安 -> 焦虑不安；煽动。"
+    },
+    "birthday": {
+      "analysis_type": "复合",
+      "analysis": "birth（出生） + day（日/天） -> 出生之日 -> 生日。"
+    },
+    "brigade": {
+      "analysis_type": "词源",
+      "analysis": "源自意大利语 brigata（队伍/团伙），经法语 brigade 进入英语 -> （军队的）旅；队，大队。"
+    },
+    "cabbage": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 caboche（大圆头，与 capit 头同源） -> 形似圆头 -> 卷心菜，甘蓝。"
+    },
+    "charter": {
+      "analysis_type": "派生",
+      "analysis": "chart（纸片/文书） + -er（名词/动词） -> 正式颁发的特许文书 -> 宪章；特许状；租用飞机/车船。"
+    },
+    "coefficient": {
+      "analysis_type": "派生",
+      "analysis": "co-（共同） + efficient（起作用的，有效的） -> 共同起作用的乘数 -> 系数；协同因素。"
+    },
+    "concern": {
+      "analysis_type": "构词",
+      "analysis": "con-（共同） + cern（分辨/筛查） -> 与己息息相关而牵挂 -> 涉及，关系到；关心，忧虑。"
+    },
+    "condolence": {
+      "analysis_type": "构词",
+      "analysis": "con-（共同） + dol（悲痛，拉丁 dolēre，与 doleful 同源） + -ence（名词） -> 一同哀痛 -> 哀悼，吊唁。"
+    },
+    "congratulation": {
+      "analysis_type": "派生",
+      "analysis": "congratulate（祝贺，com- + grat 喜悦） + -ion（名词） -> 祝贺，恭喜；祝贺词。"
+    },
+    "currently": {
+      "analysis_type": "派生",
+      "analysis": "current（当前的，流逝的） + -ly（副词后缀） -> 当前，目前。"
+    },
+    "daylight": {
+      "analysis_type": "复合",
+      "analysis": "day（白天） + light（光线，古英语 lēoht） -> 日光，白昼，黎明。"
+    },
+    "delicacy": {
+      "analysis_type": "派生",
+      "analysis": "delicate（精致的，娇嫩的） + -cy（名词后缀） -> 美味，佳肴；脆弱，娇嫩。"
+    },
+    "denunciation": {
+      "analysis_type": "构词",
+      "analysis": "de-（向下/公开） + nunci（宣告，拉丁 nuntiāre） + -ation（名词） -> 公开宣告罪状 -> 公开谴责，告发。"
+    },
+    "devastating": {
+      "analysis_type": "派生",
+      "analysis": "devastate（毁坏，de- 彻底 + vast 空旷） + -ing（形容词） -> 毁灭性的，令人震惊的。"
+    },
+    "differentiate": {
+      "analysis_type": "派生",
+      "analysis": "different（不同的） + -iate（动词后缀） -> 区分开来 -> 区分，区别；求微分。"
+    },
+    "division": {
+      "analysis_type": "派生",
+      "analysis": "divide（划分，分开） + -sion（名词后缀） -> 分割；部门，科，处。"
+    },
+    "flip": {
+      "analysis_type": "词源",
+      "analysis": "源自拟声/中古英语 flippen（轻弹/拍打） -> 快速翻转，轻抛；轻率的。"
+    },
+    "folklore": {
+      "analysis_type": "复合",
+      "analysis": "folk（民众，人们） + lore（传统知识） -> 民间传说，民俗学。"
+    },
+    "frown": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 froigner，经中古英语 froun 进入英语 -> 皱眉，蹙额；表示不满。"
+    },
+    "grease": {
+      "analysis_type": "词源",
+      "analysis": "源自通俗拉丁语 *crassia（脂肪），经中古英语 grece 进入英语 -> 油脂，润滑油；涂脂润滑。"
+    },
+    "grill": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 crātīcula（铁栅，烤架），经法语 gril 进入英语 -> 烤架；烧烤，严加盘问。"
+    },
+    "have": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 habban（持有，与拉丁 habēre 音形巧合非同源） -> 拥有，持有；已经。"
+    },
+    "ideological": {
+      "analysis_type": "派生",
+      "analysis": "ideology（思想体系，意识形态） + -ical（形容词后缀） -> 意识形态的，思想体系的。"
+    },
+    "ignorance": {
+      "analysis_type": "派生",
+      "analysis": "ignore（忽视，不知） + -ance（名词后缀） -> 无知，愚昧。"
+    },
+    "illuminate": {
+      "analysis_type": "构词",
+      "analysis": "il-（向内/使） + lumin（光/明亮） + -ate（动词后缀） -> 注入光芒 -> 照明，照亮；阐明，说明。"
+    },
+    "indictment": {
+      "analysis_type": "派生",
+      "analysis": "indict（控告，起诉） + -ment（名词后缀） -> 指控，控告；起诉书。"
+    },
+    "industrial": {
+      "analysis_type": "派生",
+      "analysis": "industry（工业，制造业） + -al（形容词后缀） -> 工业的，产业的。"
+    },
+    "initial": {
+      "analysis_type": "构词",
+      "analysis": "in-（进入） + it（走，开始） + -ial（形容词/名词） -> 迈步进入起点 -> 最初的；首字母。"
+    },
+    "insulate": {
+      "analysis_type": "派生",
+      "analysis": "insul（岛/隔离，拉丁 insula） + -ate（动词后缀） -> 如海岛般孤立隔绝 -> 使绝缘，使隔热隔音。"
+    },
+    "intuitive": {
+      "analysis_type": "词源",
+      "analysis": "借自中古法语 intuitif（in- 向内 + tueri 看，内观顿悟） -> 直觉的，有直觉力的。"
+    },
+    "irritating": {
+      "analysis_type": "派生",
+      "analysis": "irritate（刺激，激怒） + -ing（形容词） -> 令人恼火的，有刺激性的。"
+    },
+    "ivory": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 eboreus（象牙制的），经中古英语 yvorie 进入英语 -> 象牙；乳白色。"
+    },
+    "jargon": {
+      "analysis_type": "词源",
+      "analysis": "源自中古英语 jargoun（含糊鸟鸣般的言辞） -> 行话，黑话，专业术语。"
+    },
+    "league": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 ligāre（捆绑/结盟），经盎格鲁-诺曼语 lige 进入英语 -> 同盟，联盟，联赛。"
+    },
+    "loosely": {
+      "analysis_type": "派生",
+      "analysis": "loose（松散的） + -ly（副词后缀） -> 松弛地，宽松地，松散地。"
+    },
+    "lubricate": {
+      "analysis_type": "词源",
+      "analysis": "借自拉丁语 lūbricātus（使光滑易滑） -> 润滑，涂油；促进。"
+    },
+    "masculine": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 masculīnus（男性的），经中古英语 masculyne 进入英语 -> 男性的，阳性的。"
+    },
+    "maternity": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 māternitās（母亲身份，mater 母亲），经法语 maternité 进入英语 -> 母性；妇产科。"
+    },
+    "minus": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 minus（更少，与 mini 同源） -> 减去；负的；负号，减号。"
+    },
+    "monarch": {
+      "analysis_type": "构词",
+      "analysis": "mon-（单一） + arch（统治） -> 独揽大权者 -> 君主，帝王。"
+    },
+    "moor": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 mōr（荒沼），经中古英语 mor 进入英语 -> 荒野，旷野；另作动词“停泊，系住”。"
+    },
+    "oath": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 āþ（誓言），经中古英语 ooth 进入英语 -> 誓言，誓约。"
+    },
+    "olive": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 olīva（橄榄），经中古英语 olyve 进入英语 -> 橄榄，橄榄树；橄榄色。"
+    },
+    "operative": {
+      "analysis_type": "派生",
+      "analysis": "operate（运转，运行） + -ive（形容词/名词） -> 运转正常的，有效的；技工。"
+    },
+    "overestimate": {
+      "analysis_type": "派生",
+      "analysis": "over-（过度） + estimate（估计，估算） -> 过高估计，评价过高。"
+    },
+    "pamphlet": {
+      "analysis_type": "词源",
+      "analysis": "源自中世纪拉丁语 pamfletus（源自流行短诗 Pamphilus），经中古英语 pamflet 进入英语 -> 小册子，活页。"
+    },
+    "perception": {
+      "analysis_type": "构词",
+      "analysis": "per-（彻底） + cept（抓/领会） + -ion（名词） -> 彻底领会于心 -> 感知，觉察；理解力。"
+    },
+    "photography": {
+      "analysis_type": "派生",
+      "analysis": "photograph（照片，photo 光 + graph 写） + -y（名词，学科/技艺） -> 摄影，摄影术。"
+    },
+    "pipeline": {
+      "analysis_type": "复合",
+      "analysis": "pipe（管） + line（线/列） -> 管道，管线。"
+    },
+    "pleasant": {
+      "analysis_type": "派生",
+      "analysis": "please（使愉快，使满意） + -ant（形容词后缀） -> 令人愉快的。"
+    },
+    "plus": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 plūs（更多，与 plen 满同源） -> 加上；加号，正号；有利因素。"
+    },
+    "poster": {
+      "analysis_type": "派生",
+      "analysis": "post（柱子/张贴） + -er（名词） -> 张贴于柱墙上的画 -> 海报，招贴。"
+    },
+    "privilege": {
+      "analysis_type": "构词",
+      "analysis": "priv（私人/单独） + leg（法律） -> 为少数人独设的法律 -> 特权，优惠。"
+    },
+    "relentless": {
+      "analysis_type": "派生",
+      "analysis": "relent（缓和，心软） + -less（形容词，无…的） -> 毫不松口退让 -> 无情的；不屈不挠的。"
+    },
+    "retrieval": {
+      "analysis_type": "派生",
+      "analysis": "retrieve（找回，取回） + -al（名词后缀） -> 找回，取回，检索。"
+    },
+    "rouse": {
+      "analysis_type": "词源",
+      "analysis": "源自盎格鲁-诺曼语 reuser（惊起猎物），经中古英语 rousen 进入英语 -> 唤醒，激励，激起。"
+    },
+    "sail": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 seġl（帆），经中古英语 saile 进入英语 -> 帆，船帆；航行。"
+    },
+    "segregate": {
+      "analysis_type": "构词",
+      "analysis": "se-（分开/脱离） + greg（群/聚集） + -ate（动词） -> 从群体中隔开 -> 使隔离，分离。"
+    },
+    "shear": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 scieran（裁剪，与 share/short 同源） -> 剪，修剪；切变。"
+    },
+    "shrewd": {
+      "analysis_type": "构词",
+      "analysis": "shrew（原义“恶人/狡猾者”） + -ed（形容词） -> 精明练达的 -> 精明的，机敏的。"
+    },
+    "spotlight": {
+      "analysis_type": "复合",
+      "analysis": "spot（点/斑点） + light（光） -> 聚焦于一点的光 -> 聚光灯。"
+    },
+    "standby": {
+      "analysis_type": "词源",
+      "analysis": "由短语 stand by（在旁待命）名词化演变 -> 备用物，后备人员。"
+    },
+    "stereotype": {
+      "analysis_type": "构词",
+      "analysis": "stereo-（立体/固化） + type（铅字/类型） -> 铸死不易改动的铅版 -> 刻板印象，陈规。"
+    },
+    "successor": {
+      "analysis_type": "构词",
+      "analysis": "suc-（接续/在后） + cess（走） + -or（人/物） -> 接着往后走之人 -> 继任者，继承者。"
+    },
+    "suit": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 sequi（跟随） -> 成套随行之物 -> 套装；诉讼；动词引申“适合，迎合”。"
+    },
+    "suppose": {
+      "analysis_type": "构词",
+      "analysis": "sup-（在下面） + pos（放置） + -e -> 放在底作前提 -> 假定，猜想，料想。"
+    },
+    "tender": {
+      "analysis_type": "构词",
+      "analysis": "tend-（伸出/递出）表示“投标/提交”；另源自拉丁 tenuis（纤细柔软）表示“温柔的，娇嫩的”。"
+    },
+    "terminate": {
+      "analysis_type": "派生",
+      "analysis": "termin（界限/结束） + -ate（动词/形容词） -> 到达边界 -> （使）结束，终止。"
+    },
+    "terminology": {
+      "analysis_type": "词源",
+      "analysis": "借自法语 terminologie（termin 界限/术语 + -logy 学科） -> 术语，术语学。"
+    },
+    "thermal": {
+      "analysis_type": "派生",
+      "analysis": "therm（热/温度） + -al（形容词/名词） -> 热的，热量的；上升热气流。"
+    },
+    "thrifty": {
+      "analysis_type": "派生",
+      "analysis": "thrift（节约，节俭） + -y（形容词后缀） -> 节俭的，节约的。"
+    },
+    "tickle": {
+      "analysis_type": "词源",
+      "analysis": "源自中古英语 tikelen（轻触/挠痒） -> 使觉得痒，逗乐。"
+    },
+    "trillion": {
+      "analysis_type": "构词",
+      "analysis": "tri-（三） + -illion（大数后缀，比 million 高三阶） -> 万亿，兆。"
+    },
+    "turbulence": {
+      "analysis_type": "派生",
+      "analysis": "turbulent（动荡的，狂暴的） + -ce（名词后缀） -> 骚乱，动荡；湍流。"
+    },
+    "unbearable": {
+      "analysis_type": "派生",
+      "analysis": "un-（否定） + bear（忍受） + -able（可…的） -> 无法忍受的。"
+    },
+    "unpleasant": {
+      "analysis_type": "派生",
+      "analysis": "un-（否定） + pleasant（令人愉快的） -> 令人不愉快的，讨厌的。"
+    },
+    "vow": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 vōtum（誓言，承诺），经中古英语 vowe 进入英语 -> 誓约，诺言；发誓。"
     }
   },
   "cet4_analysis_upgrades": {
