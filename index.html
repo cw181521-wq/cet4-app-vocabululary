@@ -3983,6 +3983,11 @@
         <select id="daily-new-limit-select" class="theme-select" onchange="changeDailyNewLimit(this.value)" title="每日新词上限">
           <option value="0">新词不限</option><option value="20" selected>新词 20/天</option><option value="40">新词 40/天</option><option value="60">新词 60/天</option><option value="100">新词 100/天</option><option value="150">新词 150/天</option>
         </select>
+        <select id="exam-freq-tilt-select" class="theme-select" onchange="changeExamFreqTilt(this.value)" title="考频倾斜策略：均衡/智能考频/考前冲刺">
+          <option value="balanced">均衡</option><option value="smart" selected>智能考频</option><option value="sprint">考前冲刺</option>
+        </select>
+        <input type="date" id="exam-date-input" class="theme-select" style="padding:3px 6px; font-size:0.76rem; max-width:128px;" onchange="changeExamDate(this.value)" title="设置考试日期，30天内自动提升高频词倾斜" aria-label="考试日期">
+        <span id="exam-date-countdown-badge" style="display:none; align-items:center; font-size:0.70rem; font-weight:700; color:var(--primary); background:var(--primary-light); border:1px solid var(--primary-border); padding:2px 6px; border-radius:999px; white-space:nowrap;"></span>
       </div>
       <button class="utility-toggle-btn mobile-only-btn" id="mobile-tools-btn" style="flex:0 0 auto; width:auto !important; height:32px; padding:4px 10px !important; font-size:0.75rem !important;" onclick="toggleMobileToolsSheet(true)">🛠️ 快捷工具箱</button>
     </div>
@@ -4209,6 +4214,23 @@
                 <option value="100">100/天</option>
                 <option value="150">150/天</option>
               </select>
+            </div>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;">
+            <div>
+              <label style="font-size:0.72rem; color:var(--muted); display:block; margin-bottom:4px;">考频倾斜策略</label>
+              <select id="sheet-exam-freq-tilt-select" class="theme-select" style="width:100%;" onchange="changeExamFreqTilt(this.value); syncSheetControls();">
+                <option value="balanced">均衡覆盖</option>
+                <option value="smart" selected>智能考频</option>
+                <option value="sprint">考前冲刺</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:0.72rem; color:var(--muted); display:flex; align-items:center; justify-content:space-between; margin-bottom:4px;">
+                <span>考试日期</span>
+                <span id="sheet-exam-date-countdown-badge" style="display:none; font-size:0.65rem; font-weight:700; color:var(--primary); background:var(--primary-light); padding:1px 5px; border-radius:999px;"></span>
+              </label>
+              <input type="date" id="sheet-exam-date-input" class="theme-select" style="width:100%; box-sizing:border-box;" onchange="changeExamDate(this.value); syncSheetControls();" title="设置考试日期，30天内自动提升高频词倾斜">
             </div>
           </div>
         </div>
@@ -4459,8 +4481,9 @@
                 <button class="card-focus-quick-btn" id="card-focus-quick-btn" onclick="toggleFocusMode()" title="一键开启/退出专注沉浸模式">🎯</button>
               </div>
             </div>
-            <div class="card-meta-slot-right" id="card-meta-slot-right">
+            <div class="card-meta-slot-right" id="card-meta-slot-right" style="display:flex; align-items:center; gap:6px;">
               <span class="order-progress" id="order-progress">进度: 1 / 531</span>
+              <button type="button" id="daily-new-bonus-btn" onclick="addDailyNewBonus(10)" style="display:none; padding:2px 7px; font-size:0.70rem; font-weight:700; color:var(--primary); background:var(--primary-light); border:1px solid var(--primary-border); border-radius:999px; cursor:pointer; white-space:nowrap;" title="今日新词已达标，点击追加 10 个新词额度">+10 加练</button>
             </div>
           </div>
 
@@ -7096,6 +7119,34 @@
       leitnerMode: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_leitner_mode') : null) || 'instant',
       focusMode: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_focus_mode') === '1' : false),
       dailyNewLimit: parseInt((typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_daily_new_limit') : null) || '20', 10),
+      dailyNewBonus: (function() {
+        if (typeof localStorage === 'undefined') return 0;
+        try {
+          const parsed = JSON.parse(localStorage.getItem('morpho_daily_new_bonus') || 'null');
+          const d = new Date();
+          const todayKey = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+          if (parsed && parsed.date === todayKey) return Math.max(0, parseInt(parsed.bonus, 10) || 0);
+        } catch (_) {}
+        return 0;
+      })(),
+      dailyNewBonusDate: (function() {
+        if (typeof localStorage === 'undefined') return '';
+        try {
+          const parsed = JSON.parse(localStorage.getItem('morpho_daily_new_bonus') || 'null');
+          return (parsed && typeof parsed.date === 'string') ? parsed.date : '';
+        } catch (_) {}
+        return '';
+      })(),
+      examFreqTilt: (function() {
+        const v = (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_exam_freq_tilt') : null) || 'smart';
+        return (v === 'balanced' || v === 'smart' || v === 'sprint') ? v : 'smart';
+      })(),
+      examDate: (function() {
+        const raw = (typeof localStorage !== 'undefined' ? (localStorage.getItem('morpho_exam_date') || '') : '').trim();
+        return /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : '';
+      })(),
+      recentNewTiers: [],
+      examFreqNewPickCount: 0,
       isCardFlipped: false,
       hasAnsweredChoice: false,
       nextBtnShownTimestamp: 0,
@@ -7292,16 +7343,32 @@
         PRIOR: { alpha: 2.0, beta: 8.0 },
         posteriorCache: new Map(),
         isCacheDirty: true,
+        _lastPackWordsRef: null,
+
+        isRealRootGroup(group) {
+          if (!group || typeof group !== 'string') return false;
+          const g = group.trim();
+          if (!g) return false;
+          if (g.includes('未归族') || g.includes('场景专题') || g.includes('核心考点') || g.includes('其它')) {
+            return false;
+          }
+          return true;
+        },
 
         markCacheDirty() {
           this.isCacheDirty = true;
           this.posteriorCache.clear();
+          this._lastPackWordsRef = null;
         },
 
-        computeFamilyPosterior(group, packWords, packStats) {
-          if (!group) return 0.20;
-          if (!this.isCacheDirty && this.posteriorCache.has(group)) {
-            return this.posteriorCache.get(group);
+        computeFamilyPosterior(group, packWords, packStats, packId = '') {
+          if (!this.isRealRootGroup(group)) return 0.20;
+          if (this._lastPackWordsRef && packWords && this._lastPackWordsRef !== packWords) {
+            this.posteriorCache.clear();
+          }
+          const cacheKey = `${packId || ''}::${group}`;
+          if (!this.isCacheDirty && this.posteriorCache.has(cacheKey)) {
+            return this.posteriorCache.get(cacheKey);
           }
           let totalTested = 0;
           let totalMistakes = 0;
@@ -7309,7 +7376,7 @@
           if (Array.isArray(packWords)) {
             for (let i = 0; i < packWords.length; i++) {
               const w = packWords[i];
-              if (w.group === group) {
+              if (w && w.group === group) {
                 const st = packStats?.[w.word];
                 if (st) {
                   totalTested += (st.tested || 0);
@@ -7320,16 +7387,18 @@
           }
 
           const res = (totalMistakes + this.PRIOR.alpha) / (totalTested + this.PRIOR.alpha + this.PRIOR.beta);
-          this.posteriorCache.set(group, res);
+          this._lastPackWordsRef = packWords || null;
+          this.isCacheDirty = false;
+          this.posteriorCache.set(cacheKey, res);
           return res;
         },
 
-        calculatePercolationBoost(group, wordTested, posteriorRate, isHighFrequency = false) {
+        calculatePercolationBoost(group, wordTested, posteriorRate) {
+          if (!this.isRealRootGroup(group)) return 0.0;
           if (posteriorRate <= 0.25) return 0.0;
           const severity = (posteriorRate - 0.25) / 0.75;
           const wordImmunity = wordTested / (wordTested + 2.5);
-          let boost = 32.0 * severity * (1.0 - wordImmunity);
-          if (isHighFrequency) boost *= 0.45; // ★ 高频熟词免疫 55% 的词族连带惩罚阻尼
+          const boost = 32.0 * severity * (1.0 - wordImmunity);
           return Math.round(boost * 10) / 10;
         }
       },
@@ -7342,8 +7411,8 @@
           return this.BOX_STABILITY_MAP[safe - 1];
         },
 
-        evaluateMemoryState(wordStat, effectiveStability = null) {
-          const now = Date.now();
+        evaluateMemoryState(wordStat, effectiveStability = null, nowOverride = null) {
+          const now = (typeof nowOverride === 'number' && nowOverride > 0) ? nowOverride : Date.now();
           const lastReviewed = wordStat?.lastReviewed || 0;
           const stability = (effectiveStability !== null && typeof effectiveStability === 'number')
             ? effectiveStability
@@ -7442,8 +7511,24 @@
           const hybridIntervalDays = Math.max(0.5, 0.4 * boxDays + 0.6 * s);
           // 引入 ±8% 离散抖动，防止同一批单词在同一天/同一小时共振扎堆
           const jitter = 0.92 + Math.random() * 0.16;
-          const intervalMs = Math.round(hybridIntervalDays * 86400000 * jitter);
-          const nextReviewDate = now + intervalMs;
+          // 考频目标保持率间隔缩放：仅缩放 intervalMs，绝不篡改记忆稳定性 s 或 masteryScore
+          const tiltMode = context.examFreqTilt || (typeof AppState !== 'undefined' ? (AppState.get('examFreqTilt') || 'smart') : 'balanced');
+          const intervalScale = (typeof context.examWeight === 'number' && typeof Algorithms !== 'undefined' && Algorithms.ExamPriority)
+            ? Algorithms.ExamPriority.getIntervalScale(context.examWeight, tiltMode, wordStat, fluency)
+            : 1.0;
+          const intervalMs = Math.round(hybridIntervalDays * 86400000 * jitter * intervalScale);
+          let nextReviewDate = now + intervalMs;
+          if (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) {
+            const examDateStr = (typeof context.examDate === 'string')
+              ? context.examDate
+              : (typeof AppState !== 'undefined' ? (AppState.get('examDate') || '') : '');
+            if (typeof context.examWeight === 'number' && examDateStr) {
+              nextReviewDate = Algorithms.ExamPriority.applyExamHorizonClamp(nextReviewDate, context.examWeight, examDateStr, now);
+            }
+            if (context.stDict && typeof context.stDict === 'object') {
+              nextReviewDate = Algorithms.ExamPriority.applyLoadBalancer(nextReviewDate, context.stDict, now);
+            }
+          }
 
           const masteryScore = Math.min(100, Math.max(10, Math.round((Math.atan(s / 3.5) / (Math.PI / 2)) * 100)));
 
@@ -7482,7 +7567,8 @@
 
         let rootBoost = 0;
         if (wordObj.group && context.packWords && context.packStats) {
-          const postRate = this.BayesianRoot.computeFamilyPosterior(wordObj.group, context.packWords, context.packStats);
+          const bPackId = context.packId || (typeof AppState !== 'undefined' ? (AppState.get('currentPackId') || '') : '');
+          const postRate = this.BayesianRoot.computeFamilyPosterior(wordObj.group, context.packWords, context.packStats, bPackId);
           rootBoost = this.BayesianRoot.calculatePercolationBoost(wordObj.group, st.tested || 0, postRate);
         }
 
@@ -7514,8 +7600,360 @@
       }
     };
 
+    const _examPoolCtxCache = new WeakMap();
+    const ExamPriority = {
+      TILT_PRESETS: { balanced: 0.0, smart: 1.5, sprint: 2.2 },
+      CET6_SOURCE_PRIOR: {
+        'layerA+B': 1.00,
+        'layerA': 0.90,
+        'cet6_pdf_ocr_restored': 0.85,
+        'layerB': 0.72,
+        'ecdict_cet6': 0.42
+      },
+      CET4_PART_PRIOR: [
+        ['超级核心母词族', 0.96],
+        ['高频专业词根族', 0.86],
+        ['核心高频构词前缀族', 0.78],
+        ['核心分类专题群', 0.62]
+      ],
+
+      buildPoolContext(pool, packId = '') {
+        if (!Array.isArray(pool) || pool.length === 0) {
+          return { length: 0, freqRankMap: new Map(), examFreqRankMap: new Map(), weightCache: new WeakMap() };
+        }
+        const pidKey = String(packId || '');
+        let byPack = _examPoolCtxCache.get(pool);
+        if (byPack) {
+          const cached = byPack.get(pidKey);
+          if (cached && cached.length === pool.length) return cached;
+        } else {
+          byPack = new Map();
+          _examPoolCtxCache.set(pool, byPack);
+        }
+
+        const freqs = [];
+        const examFreqs = [];
+        for (let i = 0; i < pool.length; i++) {
+          const w = pool[i];
+          if (!w) continue;
+          const f = Number(w.freq) || 0;
+          if (f > 0) freqs.push(f);
+          const ef = Number(w.examFreq) || 0;
+          if (ef > 0) examFreqs.push(ef);
+        }
+
+        // freq 为 BNC/COCA 词频排名（数值越小越常见），升序排列后 idx=0 -> pctRank=1.0
+        const freqRankMap = new Map();
+        if (freqs.length > 0) {
+          freqs.sort((a, b) => a - b);
+          const denom = Math.max(1, freqs.length - 1);
+          for (let i = 0; i < freqs.length; ) {
+            let j = i;
+            while (j + 1 < freqs.length && freqs[j + 1] === freqs[i]) j++;
+            const avgIdx = (i + j) / 2;
+            const pct = freqs.length === 1 ? 0.5 : (1.0 - (avgIdx / denom));
+            freqRankMap.set(freqs[i], Math.max(0.0, Math.min(1.0, pct)));
+            i = j + 1;
+          }
+        }
+
+        // examFreq 为未来历年真题实测出现次数（数值越大越常见），升序排列后 idx=len-1 -> pctRank=1.0
+        const examFreqRankMap = new Map();
+        if (examFreqs.length > 0) {
+          examFreqs.sort((a, b) => a - b);
+          const denom = Math.max(1, examFreqs.length - 1);
+          for (let i = 0; i < examFreqs.length; ) {
+            let j = i;
+            while (j + 1 < examFreqs.length && examFreqs[j + 1] === examFreqs[i]) j++;
+            const avgIdx = (i + j) / 2;
+            const pct = examFreqs.length === 1 ? 0.5 : (avgIdx / denom);
+            examFreqRankMap.set(examFreqs[i], Math.max(0.0, Math.min(1.0, pct)));
+            i = j + 1;
+          }
+        }
+
+        const ctx = {
+          length: pool.length,
+          freqRankMap,
+          examFreqRankMap,
+          weightCache: new WeakMap()
+        };
+        byPack.set(pidKey, ctx);
+        return ctx;
+      },
+
+      computeExamWeight(w, poolCtx = null) {
+        if (!w || typeof w !== 'object') return 0.65;
+        if (poolCtx && poolCtx.weightCache) {
+          const hit = poolCtx.weightCache.get(w);
+          if (hit !== undefined) return hit;
+        }
+
+        let prior = null;
+        let isCurated = false;
+        const sTag = w.sourceTag || '';
+        if (sTag && Object.prototype.hasOwnProperty.call(this.CET6_SOURCE_PRIOR, sTag)) {
+          prior = this.CET6_SOURCE_PRIOR[sTag];
+          isCurated = (sTag === 'layerA+B' || sTag === 'layerA' || sTag === 'layerB' || sTag === 'cet6_pdf_ocr_restored');
+        } else if (w.part) {
+          const partStr = String(w.part);
+          for (let i = 0; i < this.CET4_PART_PRIOR.length; i++) {
+            const [sub, val] = this.CET4_PART_PRIOR[i];
+            if (partStr.includes(sub)) {
+              prior = val;
+              isCurated = (sub === '超级核心母词族' || sub === '高频专业词根族');
+              break;
+            }
+          }
+        }
+
+        const rawFreq = Number(w.freq) || 0;
+        const rawExamFreq = Number(w.examFreq) || 0;
+        let ew = 0.65;
+
+        if (rawExamFreq > 0) {
+          const examPct = (poolCtx && poolCtx.examFreqRankMap && poolCtx.examFreqRankMap.has(rawExamFreq))
+            ? poolCtx.examFreqRankMap.get(rawExamFreq)
+            : 0.50;
+          ew = 0.35 + 0.65 * Math.pow(examPct, 0.85);
+        } else if (prior === null && rawFreq <= 0) {
+          ew = 0.65;
+        } else {
+          const pctRank = (rawFreq > 0 && poolCtx && poolCtx.freqRankMap && poolCtx.freqRankMap.has(rawFreq))
+            ? poolCtx.freqRankMap.get(rawFreq)
+            : 0.40;
+          const freqScore = 0.35 + 0.65 * Math.pow(pctRank, 0.85);
+          if (prior === null) {
+            ew = freqScore;
+          } else if (isCurated) {
+            ew = 0.65 * prior + 0.35 * freqScore;
+          } else {
+            ew = 0.50 * prior + 0.50 * freqScore;
+          }
+        }
+
+        if (w.isUnexpected) ew = Math.min(1.0, ew * 1.15);
+        if (w.isBasic) ew = ew * 0.25;
+        ew = Math.max(0.15, Math.min(1.00, ew));
+
+        if (poolCtx && poolCtx.weightCache) {
+          poolCtx.weightCache.set(w, ew);
+        }
+        return ew;
+      },
+
+      getExamCountdownInfo(examDateStr = '', now = Date.now()) {
+        if (!examDateStr || typeof examDateStr !== 'string') {
+          return { valid: false, daysLeft: null, deltaGamma: 0.0 };
+        }
+        const m = examDateStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})$/);
+        if (!m) return { valid: false, daysLeft: null, deltaGamma: 0.0 };
+        const y = parseInt(m[1], 10);
+        const mo = parseInt(m[2], 10);
+        const d = parseInt(m[3], 10);
+        const target = new Date(y, mo - 1, d);
+        if (target.getFullYear() !== y || target.getMonth() !== mo - 1 || target.getDate() !== d) {
+          return { valid: false, daysLeft: null, deltaGamma: 0.0 };
+        }
+        const todayStart = new Date(now).setHours(0, 0, 0, 0);
+        const targetStart = target.setHours(0, 0, 0, 0);
+        const daysLeft = Math.round((targetStart - todayStart) / 86400000);
+        const deltaGamma = (daysLeft >= 0 && daysLeft < 30) ? (((30 - daysLeft) / 30) * 0.4) : 0.0;
+        return { valid: true, daysLeft, deltaGamma };
+      },
+
+      getEffectiveGamma(tiltMode = 'smart', flowState = 'normal', examDateStr = '', now = Date.now()) {
+        if (tiltMode === 'balanced') return 0.0;
+        let g = Object.prototype.hasOwnProperty.call(this.TILT_PRESETS, tiltMode)
+          ? this.TILT_PRESETS[tiltMode]
+          : this.TILT_PRESETS.smart;
+        if (flowState === 'high') g -= 0.2;
+        else if (flowState === 'fatigued') g += 0.3;
+        const cd = this.getExamCountdownInfo(examDateStr, now);
+        if (cd.valid && cd.daysLeft >= 0 && cd.daysLeft < 30) {
+          g += cd.deltaGamma;
+        }
+        return Math.round(Math.max(0.0, Math.min(2.6, g)) * 1000) / 1000;
+      },
+
+      getTierMeta(ew) {
+        const val = Number(ew) || 0;
+        if (val >= 0.82) return { code: 'S', label: '核心S' };
+        if (val >= 0.65) return { code: 'A', label: '高频A' };
+        if (val >= 0.45) return { code: 'B', label: '进阶B' };
+        return { code: 'C', label: '拓展C' };
+      },
+
+      scoreDueCandidate(wordObj, st = {}, now = Date.now(), ew = 0.65, gammaEff = 1.5) {
+        if (gammaEff <= 0) {
+          return -((st && st.nextReviewDate) || 0);
+        }
+        const overdueDays = Math.max(0, (now - ((st && st.nextReviewDate) || 0)) / 86400000);
+        const risk = AdaptiveEngine.CRSE.evaluateMemoryState(st || {}, null, now).risk;
+        const safeEw = Math.max(0.15, Math.min(1.0, Number(ew) || 0.65));
+        return (1 + Math.log(1 + overdueDays)) * (risk / 100) * (0.55 + 0.65 * safeEw);
+      },
+
+      getIntervalScale(ew, tiltMode = 'smart', wordStat = null, fluency = null) {
+        if (tiltMode === 'balanced') return 1.0;
+        const safeEw = Math.max(0.15, Math.min(1.0, Number(ew) || 0.65));
+        const Rstar = 0.78 + 0.12 * safeEw;
+        let scale = Math.log(Rstar) / Math.log(0.85);
+        scale = Math.max(0.72, Math.min(1.40, scale));
+        if (wordStat && (wordStat.box || 1) >= 4 && (wordStat.streak || 0) >= 3 && fluency && fluency.factor >= 1.1) {
+          scale = Math.max(1.0, scale);
+        }
+        return scale;
+      },
+
+      pickWeightedUnlearned(candidates, poolCtx = null, gammaEff = 1.5, recentNewTiers = [], totalNewPicks = 0) {
+        if (!Array.isArray(candidates) || candidates.length === 0 || gammaEff <= 0) return null;
+        let drawPool = candidates;
+        if (totalNewPicks < 30 && Array.isArray(recentNewTiers)) {
+          const tail = recentNewTiers.slice(-4);
+          let saCount = 0;
+          for (let i = 0; i < tail.length; i++) {
+            if (tail[i] === 'S' || tail[i] === 'A') saCount++;
+          }
+          if (saCount < 3) {
+            const saOnly = [];
+            for (let i = 0; i < candidates.length; i++) {
+              const code = this.getTierMeta(this.computeExamWeight(candidates[i], poolCtx)).code;
+              if (code === 'S' || code === 'A') saOnly.push(candidates[i]);
+            }
+            if (saOnly.length > 0) drawPool = saOnly;
+          }
+        }
+
+        let best = drawPool[0];
+        let bestKey = -Infinity;
+        for (let i = 0; i < drawPool.length; i++) {
+          const w = drawPool[i];
+          const ew = this.computeExamWeight(w, poolCtx);
+          const weight = Math.max(1e-6, Math.pow(ew, gammaEff));
+          const key = Math.pow(Math.max(1e-9, Math.random()), 1 / weight);
+          if (key > bestKey) {
+            bestKey = key;
+            best = w;
+          }
+        }
+        return best;
+      },
+
+      _statsVersion: 0,
+      _coverageCache: new WeakMap(),
+      _dayLoadCache: new WeakMap(),
+
+      bumpStatsVersion() {
+        this._statsVersion = (this._statsVersion || 0) + 1;
+      },
+
+      applyExamHorizonClamp(nextReviewDate, ew, examDateStr = '', now = Date.now()) {
+        if (typeof nextReviewDate !== 'number' || nextReviewDate <= now) return nextReviewDate;
+        const safeEw = Number(ew) || 0;
+        if (safeEw < 0.65) return nextReviewDate; // 仅对 S/A 档核心词生效，永不封顶 B/C 词
+        const cd = this.getExamCountdownInfo(examDateStr, now);
+        if (!cd.valid || cd.daysLeft < 3 || cd.daysLeft > 45) return nextReviewDate;
+        const maxDate = now + Math.max(2, cd.daysLeft * 0.75) * 86400000;
+        return Math.min(nextReviewDate, Math.round(maxDate));
+      },
+
+      applyLoadBalancer(targetMs, stDict = {}, now = Date.now()) {
+        if (typeof targetMs !== 'number' || targetMs <= now) return targetMs;
+        if (!stDict || typeof stDict !== 'object') return targetMs;
+        const intervalDays = (targetMs - now) / 86400000;
+        if (intervalDays < 4) return targetMs;
+
+        const todayStart = new Date(now).setHours(0, 0, 0, 0);
+        const targetDayStart = new Date(targetMs).setHours(0, 0, 0, 0);
+        const targetDay = Math.round((targetDayStart - todayStart) / 86400000);
+        const minDay = (targetDay <= 4) ? targetDay : (targetDay - 1);
+        const maxDay = targetDay + 1;
+
+        let loadEntry = this._dayLoadCache.get(stDict);
+        if (!loadEntry || loadEntry.statsVersion !== this._statsVersion || loadEntry.todayStart !== todayStart) {
+          const dayCounts = new Map();
+          for (const st of Object.values(stDict)) {
+            if (!st || typeof st.nextReviewDate !== 'number' || st.nextReviewDate <= todayStart) continue;
+            const dStart = new Date(st.nextReviewDate).setHours(0, 0, 0, 0);
+            const offset = Math.round((dStart - todayStart) / 86400000);
+            if (offset >= 1 && offset <= 90) {
+              dayCounts.set(offset, (dayCounts.get(offset) || 0) + 1);
+            }
+          }
+          loadEntry = { statsVersion: this._statsVersion, todayStart, dayCounts };
+          this._dayLoadCache.set(stDict, loadEntry);
+        }
+
+        let bestDay = targetDay;
+        let bestCount = loadEntry.dayCounts.get(targetDay) || 0;
+        for (let d = minDay; d <= maxDay; d++) {
+          if (d === targetDay) continue;
+          const cnt = loadEntry.dayCounts.get(d) || 0;
+          if (cnt < bestCount) {
+            bestCount = cnt;
+            bestDay = d;
+          }
+        }
+
+        if (bestDay === targetDay) return targetMs;
+        const origTimeOfDay = targetMs - targetDayStart;
+        const jitterMs = (origTimeOfDay >= 0 && origTimeOfDay < 8 * 3600000)
+          ? origTimeOfDay
+          : Math.floor(Math.random() * 8 * 3600000);
+        const balanced = todayStart + bestDay * 86400000 + jitterMs;
+        return Math.max(now + 86400000, balanced);
+      },
+
+      computeWeightedCoverage(pool, stDict = {}, poolCtx = null) {
+        if (!Array.isArray(pool) || pool.length === 0) {
+          return { totalWeight: 0, learnedWeight: 0, pct: 0 };
+        }
+        const safeDict = (stDict && typeof stDict === 'object') ? stDict : null;
+        if (safeDict) {
+          let byDict = this._coverageCache.get(pool);
+          if (byDict) {
+            const cached = byDict.get(safeDict);
+            if (cached && cached.statsVersion === this._statsVersion && cached.length === pool.length) {
+              return cached.result;
+            }
+          } else {
+            byDict = new WeakMap();
+            this._coverageCache.set(pool, byDict);
+          }
+        }
+
+        let totalWeight = 0;
+        let learnedWeight = 0;
+        for (let i = 0; i < pool.length; i++) {
+          const w = pool[i];
+          if (!w) continue;
+          const ew = this.computeExamWeight(w, poolCtx);
+          totalWeight += ew;
+          const st = safeDict && safeDict[w.word];
+          if (st && st.lastReviewed > 0 && st.tested > 0) {
+            learnedWeight += ew;
+          }
+        }
+        const pct = totalWeight > 0 ? Math.round((learnedWeight / totalWeight) * 1000) / 10 : 0;
+        const result = {
+          totalWeight: Math.round(totalWeight * 100) / 100,
+          learnedWeight: Math.round(learnedWeight * 100) / 100,
+          pct
+        };
+        if (safeDict) {
+          const byDict = this._coverageCache.get(pool);
+          if (byDict) {
+            byDict.set(safeDict, { statsVersion: this._statsVersion, length: pool.length, result });
+          }
+        }
+        return result;
+      }
+    };
+
     return {
       AdaptiveEngine,
+      ExamPriority,
       RootAnalytics: {
         familyStatsCache: new Map(),
         isCacheDirty: true,
@@ -7735,6 +8173,19 @@
           const hasUnresolvedMistake = (!isUnlearned && streak === 0 && mistakes > 0);
           const mistakeBonus = hasUnresolvedMistake ? Math.min(4, mistakes) * 8.0 : 0.0;
 
+          const ep = (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) ? Algorithms.ExamPriority : null;
+          let examGammaEff = 0.0;
+          if (typeof context.examGammaEff === 'number') {
+            examGammaEff = context.examGammaEff;
+          } else if (ep && typeof AppState !== 'undefined') {
+            examGammaEff = ep.getEffectiveGamma(AppState.get('examFreqTilt') || 'smart', 'normal', AppState.get('examDate') || '', now);
+          }
+          let examWeight = 0.65;
+          if (ep && examGammaEff > 0 && wordObj) {
+            const pCtx = context.examPoolCtx || (context.packWords ? ep.buildPoolContext(context.packWords, '') : null);
+            examWeight = ep.computeExamWeight(wordObj, pCtx);
+          }
+
           // 4. 词根连带渗透加权 (引入词频权重阻尼与动态衰减)
           let rootBoost = 0.0;
           if (wordObj && wordObj.group) {
@@ -7744,11 +8195,15 @@
               (wordObj.star && wordObj.star >= 4)
             );
             if (context.packWords && context.packStats) {
-              const postRate = Algorithms.AdaptiveEngine.BayesianRoot.computeFamilyPosterior(wordObj.group, context.packWords, context.packStats);
+              const bPackId = context.packId || (typeof AppState !== 'undefined' ? (AppState.get('currentPackId') || '') : '');
+              const postRate = Algorithms.AdaptiveEngine.BayesianRoot.computeFamilyPosterior(wordObj.group, context.packWords, context.packStats, bPackId);
               rootBoost = Algorithms.AdaptiveEngine.BayesianRoot.calculatePercolationBoost(wordObj.group, tested, postRate, isHighFreq);
             } else if (Algorithms.RootAnalytics && typeof Algorithms.RootAnalytics.getGroupDecayFactor === 'function') {
               const decay = Algorithms.RootAnalytics.getGroupDecayFactor(wordObj.group);
               rootBoost = (isHighFreq ? 9.0 : 20.0) * decay;
+            }
+            if (examGammaEff > 0) {
+              rootBoost *= (0.50 + 0.50 * examWeight);
             }
           }
 
@@ -7769,8 +8224,11 @@
             }
           }
 
-          // ★ 统一自适应综合得分 P(w)
+          // ★ 统一自适应综合得分 P(w)（错题与遗忘风险保持在加法主项不动，考频仅作温和乘数）
           let P = ((risk * 0.50) + (gap * 0.40) + mistakeBonus + isFlagged + rootBoost + pHesitation) * overdueMultiplier;
+          if (examGammaEff > 0) {
+            P *= (0.72 + 0.48 * examWeight);
+          }
 
           // 6. 防短程连续考硬冷却 (Recency Lockout)
           let recencyPenalty = 0.0;
@@ -7800,6 +8258,7 @@
               overdueMultiplier: Math.round(overdueMultiplier * 100) / 100,
               mistakes,
               rootBoost: Math.round(rootBoost * 10) / 10,
+              examWeight: Math.round(examWeight * 100) / 100,
               pHesitation: Math.round(pHesitation * 10) / 10,
               recencyStep,
               penalty: Math.round(recencyPenalty),
@@ -11020,8 +11479,10 @@ Gist ID: ${gistId}
           return false;
         };
 
-        // 1. 第一梯队：同词根族词汇（最高优先级同根派生，极高迷惑辨析度）
-        if (targetWord.group) {
+        // 1. 第一梯队：同真实词根族词汇（排除「未归族」「场景专题」等伪词族）
+        const bayesianRoot = (typeof Algorithms !== 'undefined' && Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) ? Algorithms.AdaptiveEngine.BayesianRoot : null;
+        const isRealGroup = targetWord.group && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(targetWord.group));
+        if (isRealGroup) {
           const sameGroupWords = pool.filter(w => w.group === targetWord.group && w.word !== targetWordName);
           const shuffledSameGroup = sameGroupWords.sort(() => 0.5 - Math.random());
           for (const w of shuffledSameGroup) {
@@ -11053,15 +11514,33 @@ Gist ID: ${gistId}
           }
         }
 
-        // 3. 第三梯队：同词性语法干扰项（相同 POS，语法干扰）
+        // 3. 第三梯队：同词性（归一化主词性）+ 同/相邻考频档位 (S/A/B/C) 干扰项
         if (result.length < count && targetWord.pos) {
-          const cleanPos = targetWord.pos.split('/')[0].trim();
+          const normalizePos = (posStr) => String(posStr || '').split(/[/,;\s]/)[0].replace(/\.+$/, '').trim().toLowerCase();
+          const cleanPos = normalizePos(targetWord.pos);
           if (cleanPos) {
-            const samePosWords = pool.filter(w => w.pos && w.pos.includes(cleanPos) && !chosenNames.has(w.word))
-                                     .sort(() => 0.5 - Math.random());
-            for (const w of samePosWords) {
-              if (result.length >= count) break;
-              tryAdd(w);
+            const ep = (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) ? Algorithms.ExamPriority : null;
+            const TIER_ORDER = { S: 0, A: 1, B: 2, C: 3 };
+            const pCtx = ep ? ep.buildPoolContext(pool, (typeof AppState !== 'undefined' ? (AppState.get('currentPackId') || '') : '')) : null;
+            const targetTierIdx = ep ? (TIER_ORDER[ep.getTierMeta(ep.computeExamWeight(targetWord, pCtx)).code] ?? 1) : null;
+            const samePosWords = pool.filter(w => w && w.pos && !chosenNames.has(w.word) && normalizePos(w.pos) === cleanPos);
+
+            if (ep && targetTierIdx !== null) {
+              const samePosAndTier = samePosWords.filter(w => {
+                const wTierIdx = TIER_ORDER[ep.getTierMeta(ep.computeExamWeight(w, pCtx)).code] ?? 1;
+                return Math.abs(wTierIdx - targetTierIdx) <= 1;
+              }).sort(() => 0.5 - Math.random());
+              for (const w of samePosAndTier) {
+                if (result.length >= count) break;
+                tryAdd(w);
+              }
+            }
+            if (result.length < count) {
+              const fallbackSamePos = samePosWords.filter(w => !chosenNames.has(w.word)).sort(() => 0.5 - Math.random());
+              for (const w of fallbackSamePos) {
+                if (result.length >= count) break;
+                tryAdd(w);
+              }
             }
           }
         }
@@ -17225,9 +17704,9 @@ Gist ID: ${curId}
           done = true;
           resolve(ok);
         };
-        const loadScript = (src, cb) => {
+        const loadScript = (src, cb, version = '4.4') => {
           const s = document.createElement('script');
-          s.src = src + '?v=4.4';
+          s.src = src + '?v=' + version;
           s.async = true;
           s.onload = () => cb(true);
           s.onerror = () => cb(false);
@@ -17239,7 +17718,7 @@ Gist ID: ${curId}
             Views.PhrasesDrill.applyFilters();
             Views.PhrasesDrill.updateStats();
           }
-        });
+        }, '4.4');
         loadScript('cet6_words_data.js', (ok) => {
           if (ok && window.CET6_VOCABULARY_PACKS) {
             window.dispatchEvent(new CustomEvent('morphoCet6Loaded'));
@@ -17247,7 +17726,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        });
+        }, '4.49');
       });
       return _cet6LoadPromise;
     }
@@ -17388,7 +17867,9 @@ const App = (function() {
         mnemonic_type: item.mnemonic_type || item.analysis_type || ((item.analysis || item.mnemonic) ? '构词' : (item.mnemonicAlt ? '谐音' : '待补')),
         mnemonicAlt: item.mnemonicAlt || '',
         examLevel: item.examLevel || '',
+        sourceTag: item.sourceTag || '',
         freq: Number(item.freq) || 0,
+        examFreq: Number(item.examFreq) || 0,
         isUnexpected: Boolean(item.isUnexpected),
         isBasic: Boolean(item.isBasic),
         stressSyllables: item.stressSyllables || '',
@@ -17764,6 +18245,14 @@ const App = (function() {
         });
 
         AppState.update('packStats', pStats);
+        if (typeof Algorithms !== 'undefined') {
+          if (Algorithms.ExamPriority && typeof Algorithms.ExamPriority.bumpStatsVersion === 'function') {
+            Algorithms.ExamPriority.bumpStatsVersion();
+          }
+          if (Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) {
+            Algorithms.AdaptiveEngine.BayesianRoot.markCacheDirty();
+          }
+        }
       },
       startBoxReinforceSession(boxId, boxName) {
         const currentPackId = AppState.get('currentPackId');
@@ -19055,6 +19544,25 @@ const App = (function() {
         const dailySel = document.getElementById('daily-target-select');
         if (dailySel) dailySel.value = localStorage.getItem('morpho_daily_target') || '50';
 
+        const savedTilt = localStorage.getItem('morpho_exam_freq_tilt') || 'smart';
+        const validTilt = (savedTilt === 'balanced' || savedTilt === 'smart' || savedTilt === 'sprint') ? savedTilt : 'smart';
+        AppState.update('examFreqTilt', validTilt);
+        const tiltSel = document.getElementById('exam-freq-tilt-select');
+        const sheetTiltSel = document.getElementById('sheet-exam-freq-tilt-select');
+        if (tiltSel) tiltSel.value = validTilt;
+        if (sheetTiltSel) sheetTiltSel.value = validTilt;
+
+        const savedDateRaw = (localStorage.getItem('morpho_exam_date') || '').trim();
+        const validDate = /^\d{4}-\d{2}-\d{2}$/.test(savedDateRaw) ? savedDateRaw : '';
+        AppState.update('examDate', validDate);
+        const dateInput = document.getElementById('exam-date-input');
+        const sheetDateInput = document.getElementById('sheet-exam-date-input');
+        if (dateInput) dateInput.value = validDate;
+        if (sheetDateInput) sheetDateInput.value = validDate;
+        if (typeof window !== 'undefined' && typeof window.updateExamCountdownBadges === 'function') {
+          window.updateExamCountdownBadges();
+        }
+
         const autoAdvChk = document.getElementById('auto-advance-chk');
         if (autoAdvChk) autoAdvChk.checked = AppState.get('autoAdvanceEnabled');
 
@@ -19232,7 +19740,18 @@ const App = (function() {
         AppState.update('mainQuestionIndex', 0);
         AppState.update('lastSessionRetestIndex', -999);
         this.adaptiveStepCounter = 0;
+        this.sessionLapseQueue = [];
+        this.sessionLapseAttempts = new Map();
+        this.activeLapseWord = null;
+        this.dueInterleaveCounter = 0;
+        this.lastPickedWordGroup = '';
         Algorithms.RootAnalytics.markFamilyCacheDirty();
+        if (Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) {
+          Algorithms.AdaptiveEngine.BayesianRoot.markCacheDirty();
+        }
+        if (Algorithms.ExamPriority && typeof Algorithms.ExamPriority.bumpStatsVersion === 'function') {
+          Algorithms.ExamPriority.bumpStatsVersion();
+        }
         const packDropdown = typeof document !== 'undefined' ? document.getElementById('pack-dropdown') : null;
         if (packDropdown) packDropdown.value = packId;
 
@@ -19338,21 +19857,59 @@ const App = (function() {
 
         this.nextQuestion();
       },
-      getTodayNewLearnedCount(packId) {
-        const pStats = AppState.get('packStats')[packId] || Services.Storage.getStats(packId) || {};
-        const now = new Date();
+      getTodayNewLearnedCount(packIdOrStDict, todayStart = null) {
+        let pStats;
+        if (packIdOrStDict && typeof packIdOrStDict === 'object') {
+          pStats = packIdOrStDict;
+        } else {
+          pStats = AppState.get('packStats')[packIdOrStDict] || Services.Storage.getStats(packIdOrStDict) || {};
+        }
+        const startTs = (typeof todayStart === 'number') ? todayStart : new Date().setHours(0, 0, 0, 0);
         let count = 0;
         for (const st of Object.values(pStats)) {
           if (!st) continue;
           const learnTs = st.firstLearnedAt || ((st.tested === 1 && st.lastReviewed) ? st.lastReviewed : 0);
-          if (!learnTs) continue;
-          const d = new Date(learnTs);
-          const isToday = (d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate());
-          if (isToday) {
+          if (learnTs && learnTs >= startTs) {
             count++;
           }
         }
         return count;
+      },
+
+      getEffectiveDailyNewLimit(now = Date.now()) {
+        const base = parseInt(AppState.get('dailyNewLimit') || 0, 10) || 0;
+        if (base <= 0) return 0;
+        const d = new Date(now);
+        const todayKey = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        const bonusDate = AppState.get('dailyNewBonusDate') || '';
+        const bonus = (bonusDate === todayKey) ? (parseInt(AppState.get('dailyNewBonus') || 0, 10) || 0) : 0;
+        return base + bonus;
+      },
+
+      enqueueLapseWord(wordObj, wordName) {
+        if (!wordName) return false;
+        if (!Array.isArray(this.sessionLapseQueue)) this.sessionLapseQueue = [];
+        const step = (this.adaptiveStepCounter || 0) + 4 + Math.floor(Math.random() * 3); // 4~6 题后回流
+        const existing = this.sessionLapseQueue.find(item => item && item.word === wordName);
+        if (existing) {
+          if (existing.attempts >= 2) return false;
+          existing.attempts += 1;
+          existing.eligibleAtStep = step;
+          return true;
+        }
+        const attemptsKey = `${wordName}`;
+        if (!this.sessionLapseAttempts) this.sessionLapseAttempts = new Map();
+        const prevAttempts = this.sessionLapseAttempts.get(attemptsKey) || 0;
+        if (prevAttempts >= 2) return false;
+        const nextAttempts = prevAttempts + 1;
+        this.sessionLapseAttempts.set(attemptsKey, nextAttempts);
+        this.sessionLapseQueue.push({
+          word: wordName,
+          wordObj: wordObj || { word: wordName },
+          eligibleAtStep: step,
+          attempts: nextAttempts
+        });
+        return true;
       },
 
       getEffectivePool() {
@@ -19387,20 +19944,16 @@ const App = (function() {
           if (filtered.length > 0) pool = filtered;
         }
 
-        const dailyNewLimit = parseInt(AppState.get('dailyNewLimit') || 0, 10) || 0;
-        if (dailyNewLimit > 0 && !mistakeOnly && !unexpectedOnly && pool.length > dailyNewLimit) {
-          const learned = pool.filter(w => (stDict[w.word]?.tested || 0) > 0);
-          const unlearned = pool.filter(w => (stDict[w.word]?.tested || 0) === 0);
-          if (unlearned.length > dailyNewLimit) {
-            pool = [...learned, ...unlearned.slice(0, dailyNewLimit)];
-          }
-        }
-
         if (pool.length === 0) pool = AppState.get('allPacks')[curPack]?.words || [];
         return pool;
       },
 
       adaptiveStepCounter: 0,
+      sessionLapseQueue: [],
+      sessionLapseAttempts: new Map(),
+      activeLapseWord: null,
+      dueInterleaveCounter: 0,
+      lastPickedWordGroup: '',
       startDueReviewSession(options = {}) {
         const boxId = options.boxId !== undefined ? options.boxId : null;
         const boxName = options.boxName || (boxId ? `Box ${boxId} 到期复习` : '今日全盒抗遗忘冲刺');
@@ -20135,6 +20688,69 @@ const App = (function() {
             flowDetailTip = `冷启动中 (${windowLen}/3) | 开荒50%:温故50%`;
           }
 
+          const ep = (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) ? Algorithms.ExamPriority : null;
+          const bayesianRoot = (typeof Algorithms !== 'undefined' && Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) ? Algorithms.AdaptiveEngine.BayesianRoot : null;
+          const flowState = flowStateTitle.includes('心流高效') ? 'high' : (flowStateTitle.includes('减负加固') ? 'fatigued' : 'normal');
+          const tiltMode = AppState.get('examFreqTilt') || 'smart';
+          const examDateStr = AppState.get('examDate') || '';
+          const poolCtx = ep ? ep.buildPoolContext(pool, curPack || '') : null;
+          const gammaEff = ep ? ep.getEffectiveGamma(tiltMode, flowState, examDateStr, now) : 0.0;
+          const getEw = (w) => (ep && poolCtx) ? ep.computeExamWeight(w, poolCtx) : 0.65;
+          const buildExamTooltipLine = (w, reason = '') => {
+            if (!ep || !poolCtx || !w) return '';
+            const ew = getEw(w);
+            const tier = ep.getTierMeta(ew);
+            const cov = ep.computeWeightedCoverage(pool, stDict, poolCtx, curPack || '');
+            const cd = ep.getExamCountdownInfo(examDateStr, now);
+            const cdNote = (cd.valid && cd.daysLeft >= 0 && cd.daysLeft < 30 && tiltMode !== 'balanced') ? ` | 距考${cd.daysLeft}天 Δγ+${cd.deltaGamma.toFixed(2)}` : '';
+            const reasonNote = reason ? ` (${reason})` : '';
+            return `\n· 考频等级: ${tier.label}${reasonNote} | ew=${ew.toFixed(2)} | γ=${gammaEff.toFixed(2)}${cdNote}\n· 考频加权覆盖率: ${cov.pct.toFixed(1)}%`;
+          };
+
+          this.adaptiveStepCounter = (this.adaptiveStepCounter || 0) + 1;
+          const todayStart = new Date(now).setHours(0, 0, 0, 0);
+          const baseDailyNewLimit = parseInt(AppState.get('dailyNewLimit') || 0, 10) || 0;
+          const effectiveDailyLimit = (typeof this.getEffectiveDailyNewLimit === 'function') ? this.getEffectiveDailyNewLimit(now) : baseDailyNewLimit;
+          const todayNewCount = (typeof this.getTodayNewLearnedCount === 'function') ? this.getTodayNewLearnedCount(stDict, todayStart) : 0;
+          const isNewQuotaReached = (baseDailyNewLimit > 0 && todayNewCount >= effectiveDailyLimit);
+
+          const bonusBtn = (typeof document !== 'undefined') ? document.getElementById('daily-new-bonus-btn') : null;
+          if (bonusBtn) bonusBtn.style.display = (isNewQuotaReached && !mistakeOnly) ? 'inline-flex' : 'none';
+
+          const lastGroup = this.lastPickedWordGroup || '';
+          const shouldAvoidCluster = Boolean(lastGroup && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(lastGroup)));
+          const applyAntiCluster = (list) => {
+            if (!shouldAvoidCluster || !Array.isArray(list) || list.length <= 1) return list;
+            const filtered = list.filter(w => w && w.group !== lastGroup);
+            return filtered.length > 0 ? filtered : list;
+          };
+
+          // ★ 同日短时重学队列 (Session Lapse Queue)：遵守 4 题硬冷却锁，间隔 4~6 题自然回流
+          if (Array.isArray(this.sessionLapseQueue) && this.sessionLapseQueue.length > 0) {
+            const lapseIdx = this.sessionLapseQueue.findIndex(item => (
+              item &&
+              this.adaptiveStepCounter >= item.eligibleAtStep &&
+              !recentLocked.includes(item.word)
+            ));
+            if (lapseIdx !== -1) {
+              const entry = this.sessionLapseQueue.splice(lapseIdx, 1)[0];
+              const matchWord = pool.find(w => w.word === entry.word) || entry.wordObj;
+              if (matchWord) {
+                this.activeLapseWord = matchWord.word;
+                this.lastPickedWordGroup = matchWord.group || '';
+                const targetIndex = pool.indexOf(matchWord);
+                const progEl = typeof document !== 'undefined' ? document.getElementById('order-progress') : null;
+                if (progEl) {
+                  const tierTag = (ep && gammaEff > 0) ? ` · ${ep.getTierMeta(getEw(matchWord)).code}` : '';
+                  progEl.innerText = `🔁 [同日重学${tierTag}] ${targetIndex >= 0 ? targetIndex + 1 : 1} / ${pool.length}`;
+                  progEl.title = `【同日短时重学】\n· 第 ${entry.attempts} 次回流巩固（4~6题后检测）\n· 队列剩余: ${this.sessionLapseQueue.length} 词${buildExamTooltipLine(matchWord, '同日短时重学')}`;
+                }
+                return matchWord;
+              }
+            }
+          }
+          this.activeLapseWord = null;
+
           // 动态归一化五盒宏观配额 (高阶盒内部比例保持 24:14:8:4)
           const higherWeight = 1.0 - box1Weight;
           const BASE_BOX_WEIGHTS = {
@@ -20168,33 +20784,104 @@ const App = (function() {
             }
           }
 
-          // ★ 优化1：到期词绝对优先抢救机制 (Review Before New)
-          // 只要全库存在到期词，100% 优先消灭到期词，阻断记忆悬崖！
+          const quotaNote = isNewQuotaReached
+            ? `\n· 今日新词已达标: ${todayNewCount}/${effectiveDailyLimit} (可点「+10 加练」继续)`
+            : (baseDailyNewLimit > 0 ? `\n· 今日新词: ${todayNewCount}/${effectiveDailyLimit}` : '');
+
+          const pickNewWord = (candidates, saPreferred = false) => {
+            if (!Array.isArray(candidates) || candidates.length === 0) return null;
+            let drawPool = applyAntiCluster(candidates);
+            if (saPreferred && ep) {
+              const saOnly = drawPool.filter(w => {
+                const c = ep.getTierMeta(getEw(w)).code;
+                return c === 'S' || c === 'A';
+              });
+              if (saOnly.length > 0) drawPool = saOnly;
+            }
+            let weightedPick = null;
+            if (ep && gammaEff > 0) {
+              const recentTiers = AppState.get('recentNewTiers') || [];
+              const totalNewPicks = AppState.get('examFreqNewPickCount') || 0;
+              weightedPick = ep.pickWeightedUnlearned(drawPool, poolCtx, gammaEff, recentTiers, totalNewPicks);
+              if (weightedPick) {
+                const pickedTier = ep.getTierMeta(getEw(weightedPick)).code;
+                AppState.update('recentNewTiers', [...recentTiers.slice(-3), pickedTier]);
+                AppState.update('examFreqNewPickCount', totalNewPicks + 1);
+                return weightedPick;
+              }
+            }
+            if (this.unlearnedCursor === undefined) this.unlearnedCursor = 0;
+            const picked = drawPool[this.unlearnedCursor % drawPool.length];
+            this.unlearnedCursor = (this.unlearnedCursor + 1) % drawPool.length;
+            return picked;
+          };
+
+          // ★ 优化1：到期词抢救机制 (≤40 词 100% 到期优先；>40 积压时每 8 道到期穿插 1 个 S/A 新词)
           if (allDueCandidates.length > 0) {
-            allDueCandidates.sort((a, b) => {
-              const dueA = stDict[a.word]?.nextReviewDate || 0;
-              const dueB = stDict[b.word]?.nextReviewDate || 0;
-              return dueA - dueB;
-            });
-            const chosenWord = allDueCandidates[0];
+            const availUnlearnedForInterleave = (!isNewQuotaReached && !mistakeOnly && unlearnedInBox1.length > 0)
+              ? unlearnedInBox1.filter(w => !recentLocked.includes(w.word))
+              : [];
+            if (allDueCandidates.length > 40 && availUnlearnedForInterleave.length > 0 && (this.dueInterleaveCounter || 0) >= 8) {
+              const interleaved = pickNewWord(availUnlearnedForInterleave, true);
+              if (interleaved) {
+                this.dueInterleaveCounter = 0;
+                this.lastPickedWordGroup = interleaved.group || '';
+                const targetIndex = pool.indexOf(interleaved);
+                const progEl = typeof document !== 'undefined' ? document.getElementById('order-progress') : null;
+                if (progEl) {
+                  const tierCode = ep ? ep.getTierMeta(getEw(interleaved)).code : 'S';
+                  progEl.innerText = `⚡ [积压穿插 · ${tierCode}] ${targetIndex + 1} / ${pool.length}`;
+                  progEl.title = `【积压柔性缓冲】\n· 到期积压 ${allDueCandidates.length} 词 (>40)，每8道到期穿插1个 S/A 新词\n· 进度: ${targetIndex + 1} / ${pool.length}${quotaNote}${buildExamTooltipLine(interleaved, '积压穿插新词')}`;
+                }
+                return interleaved;
+              }
+            }
+
+            if (ep && gammaEff > 0) {
+              const dueScores = new Map();
+              for (let i = 0; i < allDueCandidates.length; i++) {
+                const w = allDueCandidates[i];
+                dueScores.set(w, ep.scoreDueCandidate(w, stDict[w.word] || {}, now, getEw(w), gammaEff));
+              }
+              allDueCandidates.sort((a, b) => dueScores.get(b) - dueScores.get(a));
+            } else {
+              allDueCandidates.sort((a, b) => {
+                const dueA = stDict[a.word]?.nextReviewDate || 0;
+                const dueB = stDict[b.word]?.nextReviewDate || 0;
+                return dueA - dueB;
+              });
+            }
+            const dueTop = applyAntiCluster(allDueCandidates.slice(0, Math.min(3, allDueCandidates.length)));
+            const chosenWord = dueTop[0];
+            this.dueInterleaveCounter = (this.dueInterleaveCounter || 0) + 1;
+            this.lastPickedWordGroup = chosenWord.group || '';
             const chosenSt = stDict[chosenWord.word] || {};
             const chosenBox = chosenSt.box || 1;
             const chosenType = `盒${chosenBox}到期`;
             const targetIndex = pool.indexOf(chosenWord);
             const progEl = typeof document !== 'undefined' ? document.getElementById('order-progress') : null;
             if (progEl) {
-              progEl.innerText = `🎯 [${chosenType}] ${targetIndex + 1} / ${pool.length}`;
-              progEl.title = `【当前状态: 到期消灭中】\n· 策略: 优先消灭全库临界到期词\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 剩余到期词: ${allDueCandidates.length} 词`;
+              const tierTag = (ep && gammaEff > 0) ? ` · ${ep.getTierMeta(getEw(chosenWord)).code}` : '';
+              const quotaPrefix = isNewQuotaReached ? `今日新词已达标 ${todayNewCount}/${effectiveDailyLimit} · ` : '';
+              progEl.innerText = `🎯 [${chosenType}${tierTag}] ${quotaPrefix}${targetIndex + 1} / ${pool.length}`;
+              progEl.title = `【当前状态: 到期消灭中】\n· 策略: 优先消灭全库临界到期词\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 剩余到期词: ${allDueCandidates.length} 词${quotaNote}${buildExamTooltipLine(chosenWord, gammaEff > 0 ? '核心到期救急' : '到期顺序')}`;
             }
             AppState.update('hadDueWordsInRun', true);
             return chosenWord;
           }
+          this.dueInterleaveCounter = 0;
 
-
-          // ★ 优化2：当全库已无到期词时，若生词也已全部开荒完毕，100% 自动接管为【底部顺推】！
-          if (unlearnedInBox1.length === 0) {
-            const todayStart = new Date().setHours(0, 0, 0, 0);
-            const nonLockedPool = pool.filter(w => !recentLocked.includes(w.word));
+          // ★ 优化2：当全库已无到期词时，若生词也已全部开荒完毕（或今日新词已达标），自动接管为【底部顺推 / 纯温故】！
+          const effectiveUnlearned = isNewQuotaReached ? [] : unlearnedInBox1;
+          if (effectiveUnlearned.length === 0) {
+            const learnedNonLocked = pool.filter(w => {
+              if (recentLocked.includes(w.word)) return false;
+              const st = stDict[w.word];
+              return Boolean(st && st.lastReviewed > 0 && (st.tested || 0) > 0);
+            });
+            const nonLockedPool = isNewQuotaReached && learnedNonLocked.length > 0
+              ? learnedNonLocked
+              : pool.filter(w => !recentLocked.includes(w.word));
             let unreviewedToday = nonLockedPool.filter(w => {
               const st = stDict[w.word];
               return !st || !st.lastReviewed || st.lastReviewed < todayStart;
@@ -20212,14 +20899,18 @@ const App = (function() {
               if (urgencyB !== urgencyA) return urgencyB - urgencyA;
               return tA - tB;
             });
-            const chosenWord = streamPool.length > 0 ? streamPool[0] : pool[0];
+            const streamCandidates = applyAntiCluster(streamPool);
+            const chosenWord = streamCandidates.length > 0 ? streamCandidates[0] : pool[0];
+            this.lastPickedWordGroup = chosenWord.group || '';
             const chosenSt = stDict[chosenWord.word] || {};
             const daysAgo = chosenSt.lastReviewed ? Math.floor((now - chosenSt.lastReviewed) / 86400000) : '未测';
             const targetIndex = pool.indexOf(chosenWord);
             const progEl = typeof document !== 'undefined' ? document.getElementById('order-progress') : null;
             if (progEl) {
-              progEl.innerText = `🌊 [底部顺推] ${targetIndex + 1} / ${pool.length}`;
-              progEl.title = `【当前状态: 底部顺推】\n· 策略: 今日到期词已全清，由远及近打捞词库底层沉睡熟词\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 该词上次测试: ${daysAgo} 天前\n· 掌握度: ${chosenSt.masteryScore ?? 90}%`;
+              progEl.innerText = isNewQuotaReached
+                ? `✅ 今日新词已达标 ${todayNewCount}/${effectiveDailyLimit} · ${targetIndex + 1} / ${pool.length}`
+                : `🌊 [底部顺推] ${targetIndex + 1} / ${pool.length}`;
+              progEl.title = `【当前状态: ${isNewQuotaReached ? '今日新词已达标，纯温故巩固' : '底部顺推'}】\n· 策略: ${isNewQuotaReached ? '当日不再引入新词，巩固已学词汇' : '今日到期词已全清，由远及近打捞词库底层沉睡熟词'}\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 该词上次测试: ${daysAgo} 天前\n· 掌握度: ${chosenSt.masteryScore ?? 90}%${quotaNote}${buildExamTooltipLine(chosenWord, isNewQuotaReached ? '新词达标后温故' : '沉睡熟词打捞')}`;
             }
             return chosenWord;
           }
@@ -20228,6 +20919,12 @@ const App = (function() {
           const availableByBox = {};
           for (let b = 1; b <= 5; b++) {
             let candidates = wordsByBox[b].filter(w => !recentLocked.includes(w.word));
+            if (isNewQuotaReached && !mistakeOnly) {
+              candidates = candidates.filter(w => {
+                const st = stDict[w.word];
+                return Boolean(st && st.lastReviewed > 0 && (st.tested || 0) > 0);
+              });
+            }
             if (mistakeOnly) {
               candidates = candidates.filter(w => {
                 const st = stDict[w.word];
@@ -20267,58 +20964,80 @@ const App = (function() {
           let chosenGap = 50;
           let chosenRisk = 50;
           let chosenProb = 1.0;
+          let chosenReason = '';
 
-          if (targetBox === 1 && !mistakeOnly && unlearnedInBox1.length > 0) {
-            const availableUnlearned = unlearnedInBox1.filter(w => !recentLocked.includes(w.word));
+          if (targetBox === 1 && !mistakeOnly && (effectiveUnlearned.length > 0 || learnedInBox1.length > 0)) {
+            const availableUnlearned = effectiveUnlearned.filter(w => !recentLocked.includes(w.word));
             const availableLearned = learnedInBox1.filter(w => !recentLocked.includes(w.word));
 
             const shouldExploreNew = (availableUnlearned.length > 0) &&
               (availableLearned.length === 0 || Math.random() < 0.50);
 
             if (shouldExploreNew) {
-              if (this.unlearnedCursor === undefined) this.unlearnedCursor = 0;
-              chosenWord = availableUnlearned[this.unlearnedCursor % availableUnlearned.length];
-              this.unlearnedCursor = (this.unlearnedCursor + 1) % availableUnlearned.length;
+              const picked = pickNewWord(availableUnlearned, false);
+              if (picked) {
+                chosenWord = picked;
+                chosenReason = (ep && gammaEff > 0) ? '高频开荒' : '顺序开荒';
+              }
               chosenType = '全新开荒';
               chosenP = 90;
               chosenGap = 80;
               chosenRisk = 100;
               chosenProb = BASE_BOX_WEIGHTS[1] * 0.50;
             } else if (availableLearned.length > 0) {
-              availableLearned.sort((a, b) => {
-                const stA = stDict[a.word] || {};
-                const stB = stDict[b.word] || {};
-                const mistA = stA.mistakes || 0;
-                const mistB = stB.mistakes || 0;
-                if (mistA !== mistB) return mistB - mistA;
-                return (stA.masteryScore || 35) - (stB.masteryScore || 35);
-              });
-              chosenWord = availableLearned[0];
+              if (ep && gammaEff > 0) {
+                availableLearned.sort((a, b) => {
+                  const stA = stDict[a.word] || {};
+                  const stB = stDict[b.word] || {};
+                  const scoreA = (stA.mistakes || 0) * 20 + (100 - (stA.masteryScore ?? 35)) * 0.5 + getEw(a) * 18;
+                  const scoreB = (stB.mistakes || 0) * 20 + (100 - (stB.masteryScore ?? 35)) * 0.5 + getEw(b) * 18;
+                  return scoreB - scoreA;
+                });
+              } else {
+                availableLearned.sort((a, b) => {
+                  const stA = stDict[a.word] || {};
+                  const stB = stDict[b.word] || {};
+                  const mistA = stA.mistakes || 0;
+                  const mistB = stB.mistakes || 0;
+                  if (mistA !== mistB) return mistB - mistA;
+                  return (stA.masteryScore || 35) - (stB.masteryScore || 35);
+                });
+              }
+              chosenWord = applyAntiCluster(availableLearned)[0];
               const stC = stDict[chosenWord.word] || {};
               chosenType = (stC.mistakes > 0) ? '盒1错题' : '盒1巩固';
+              chosenReason = (stC.mistakes > 0) ? '错题优先' : '盒1巩固';
               chosenGap = Math.round(100 - (stC.masteryScore ?? 35));
               chosenRisk = 85;
               chosenP = Math.round(chosenGap * 0.5 + chosenRisk * 0.5 + Math.min(4, stC.mistakes || 0) * 8);
               chosenProb = BASE_BOX_WEIGHTS[1] * 0.50;
             }
           } else if (targetBox === 5) {
-            // ★ 针对 5 盒高阶复习：到期拦截 + 底部顺推 (消除卡顿与随机长尾漂移)
+            // ★ 针对 5 盒高阶复习：到期拦截（接入 ExamPriority） + 底部顺推
             const dueInBox5 = targetPool.filter(w => Algorithms.Leitner.isWordDue(stDict[w.word], now));
             let isOverlearning = false;
 
             if (dueInBox5.length > 0) {
-              // 1. 若有到期词，优先消灭到期词 (按到期紧迫度排序)
-              dueInBox5.sort((a, b) => {
-                const dueA = stDict[a.word]?.nextReviewDate || 0;
-                const dueB = stDict[b.word]?.nextReviewDate || 0;
-                return dueA - dueB;
-              });
-              chosenWord = dueInBox5[0];
+              if (ep && gammaEff > 0) {
+                const due5Scores = new Map();
+                for (let i = 0; i < dueInBox5.length; i++) {
+                  const w = dueInBox5[i];
+                  due5Scores.set(w, ep.scoreDueCandidate(w, stDict[w.word] || {}, now, getEw(w), gammaEff));
+                }
+                dueInBox5.sort((a, b) => due5Scores.get(b) - due5Scores.get(a));
+              } else {
+                dueInBox5.sort((a, b) => {
+                  const dueA = stDict[a.word]?.nextReviewDate || 0;
+                  const dueB = stDict[b.word]?.nextReviewDate || 0;
+                  return dueA - dueB;
+                });
+              }
+              chosenWord = applyAntiCluster(dueInBox5.slice(0, Math.min(3, dueInBox5.length)))[0];
               chosenType = '盒5到期';
+              chosenReason = '盒5到期';
             } else {
               // 2. 到期词已清空，自动启动【底部顺推】：排除今日已答词，严格按最久未见顺推！
               isOverlearning = true;
-              const todayStart = new Date().setHours(0, 0, 0, 0);
               let unreviewedToday = targetPool.filter(w => {
                 const st = stDict[w.word];
                 return !st || !st.lastReviewed || st.lastReviewed < todayStart;
@@ -20336,8 +21055,9 @@ const App = (function() {
                 if (urgencyB !== urgencyA) return urgencyB - urgencyA;
                 return tA - tB;
               });
-              chosenWord = overlearningPool[0];
+              chosenWord = applyAntiCluster(overlearningPool)[0];
               chosenType = '底部顺推';
+              chosenReason = '沉睡熟词打捞';
             }
 
             const chosenSt = stDict[chosenWord.word] || {};
@@ -20350,15 +21070,19 @@ const App = (function() {
               flowDetailTip = `距上次:${daysAgo}天 | 由远及近顺推`;
             }
           } else {
-            // 盒 2, 3, 4 保持标准 Ebbinghaus 打分内核
+            // 盒 2, 3, 4 保持标准 Ebbinghaus 打分内核 (叠加温和考频系数、词根阻尼与防同词族连出)
+            const filteredTarget = applyAntiCluster(targetPool);
             const scoredInner = [];
-            for (let i = 0; i < targetPool.length; i++) {
-              const w = targetPool[i];
+            for (let i = 0; i < filteredTarget.length; i++) {
+              const w = filteredTarget[i];
               const st = stDict[w.word];
-              const detailed = Algorithms.Ebbinghaus.calculateWordPriorityDetailed(w, st, recentBuf, targetPool.length, {
+              const detailed = Algorithms.Ebbinghaus.calculateWordPriorityDetailed(w, st, recentBuf, filteredTarget.length, {
                 mode: AppState.get('currentMode'),
+                packId: curPack || '',
                 packWords: pool,
-                packStats: stDict
+                packStats: stDict,
+                examPoolCtx: poolCtx,
+                examGammaEff: gammaEff
               });
               scoredInner.push({ word: w, score: detailed.score, gap: detailed.debug.gap, risk: detailed.debug.risk });
             }
@@ -20389,14 +21113,19 @@ const App = (function() {
             chosenGap = chosenItem.gap;
             chosenRisk = chosenItem.risk;
             chosenType = `盒${targetBox}温故`;
+            chosenReason = (stDict[chosenWord.word]?.mistakes > 0) ? '错题优先' : '自适应温故';
           }
+
+          this.lastPickedWordGroup = chosenWord?.group || '';
 
           // 4. 更新顶部 HUD：极简高雅呈现，精细调试指标收拢至 Hover Tooltip
           const targetIndex = pool.indexOf(chosenWord);
           const progEl = typeof document !== 'undefined' ? document.getElementById('order-progress') : null;
           if (progEl) {
-            progEl.innerText = `🎯 [${chosenType}] ${targetIndex + 1} / ${pool.length}`;
-            progEl.title = `【智能自适应出题详情】\n· 策略: ${chosenType}\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 心流模式: ${flowStateTitle} (${flowDetailTip})\n· 记忆缺口: ${chosenGap}% | 遗忘风险: ${chosenRisk}% | 综合权重 P: ${chosenP}`;
+            const tierTag = (ep && gammaEff > 0) ? ` · ${ep.getTierMeta(getEw(chosenWord)).code}` : '';
+            const quotaPrefix = isNewQuotaReached ? `今日新词已达标 ${todayNewCount}/${effectiveDailyLimit} · ` : '';
+            progEl.innerText = `🎯 [${chosenType}${tierTag}] ${quotaPrefix}${targetIndex + 1} / ${pool.length}`;
+            progEl.title = `【智能自适应出题详情】\n· 策略: ${chosenType}\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 心流模式: ${flowStateTitle} (${flowDetailTip})\n· 记忆缺口: ${chosenGap}% | 遗忘风险: ${chosenRisk}% | 综合权重 P: ${chosenP}${quotaNote}${buildExamTooltipLine(chosenWord, chosenReason)}`;
           }
 
           return chosenWord;
@@ -21688,6 +22417,27 @@ const App = (function() {
           ? Views.Flashcard.isTouchDevice()
           : false;
 
+        const curTiltMode = AppState.get('examFreqTilt') || 'smart';
+        const curExamDate = AppState.get('examDate') || '';
+        const curPackStatsForBalance = pStats[currentPackId] || {};
+        let curExamWeight = null;
+        const curWordRef = AppState.get('currentWord');
+        let wordForEw = (curWordRef && curWordRef.word === wordName) ? curWordRef : null;
+        if (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority && curTiltMode !== 'balanced') {
+          const effPool = this.getEffectivePool();
+          if (!wordForEw) {
+            wordForEw = effPool.find(w => w.word === wordName) || null;
+          }
+          if (wordForEw) {
+            const pCtx = Algorithms.ExamPriority.buildPoolContext(effPool, currentPackId || '');
+            curExamWeight = Algorithms.ExamPriority.computeExamWeight(wordForEw, pCtx);
+          }
+        }
+        if (wordForEw && wordForEw.group) {
+          this.lastPickedWordGroup = wordForEw.group;
+        }
+
+        const leitnerModeNow = AppState.get('leitnerMode') || 'instant';
         const transition = Algorithms.AdaptiveEngine.CRSE.applyRecallTransition(
           baseStat || {},
           isCorrect,
@@ -21697,7 +22447,11 @@ const App = (function() {
             wordLen: wordName.length,
             isTouch,
             sessionCount: AppState.get('sessionAnswered') || 0,
-            leitnerMode: AppState.get('leitnerMode') || 'instant'
+            leitnerMode: leitnerModeNow,
+            examFreqTilt: curTiltMode,
+            examWeight: curExamWeight,
+            examDate: curExamDate,
+            stDict: curPackStatsForBalance
           }
         );
 
@@ -21708,34 +22462,84 @@ const App = (function() {
 
         const todayDateStr = new Date().toDateString();
         const wasLockedInBox3Today = (baseStat?.demotedToBox3Date === todayDateStr) || Boolean(baseStat?.lockedInBox3Today);
+        const isLapseCheck = (this.activeLapseWord === wordName);
+        if (isLapseCheck) this.activeLapseWord = null;
 
-        // ★ 核心规则 1：方案A（3盒黄金中枢守底准则）
-        // 凡是：顺推模式下未掌握词、到期冲刺错题、或 3 盒及以上错题（盒3、盒4、盒5），统一锁定降入/保持在 3 盒，锁定明日到期抗遗忘必复！
-        // 采用自然日次日 00:00:00 对齐结算，确保次日无论是早晨还是晚上打开，过了夜间 0 点必定作为到期词推送到前台！
+        // 消除次日 00:00:00 子夜扎堆：叠加 0~8 小时随机日间分散偏移
         const startOfTomorrow = new Date(now).setHours(0, 0, 0, 0) + 86400000;
+        const spreadOffsetMs = Math.floor(Math.random() * 8 * 3600000);
+        const spreadTomorrow = startOfTomorrow + spreadOffsetMs;
+        const oldS = (baseStat && typeof baseStat.stability === 'number' && baseStat.stability > 0)
+          ? baseStat.stability
+          : Algorithms.AdaptiveEngine.CRSE.boxStabilityFloor(oldBox);
+
+        // ★ 核心规则 1：方案A（3盒黄金中枢守底准则）— 改用连续稳定性衰减 + 日间分散排期
         if (!isCorrect && (overSession?.isActive || dueSession?.isActive || oldBox >= 3)) {
           newBox = 3;
-          newNextReviewDate = startOfTomorrow; // 锁定次日0点到期必复！
-          transition.stability = 4.0;
+          newNextReviewDate = spreadTomorrow;
+          transition.stability = Math.max(2.6, Math.min(4.4, Math.round(oldS * 0.50 * 100) / 100));
         } else if (!isCorrect && oldBox <= 2) {
-          // 盒 1、盒 2 错题：统一退回 1 盒强化开荒
+          // 盒 1、盒 2 错题：统一退回 1 盒强化开荒（连续衰减 + 同日短时重学队列）
           newBox = 1;
-          newNextReviewDate = startOfTomorrow; // 锁定次日0点到期必复！
-          transition.stability = 0.8;
+          newNextReviewDate = spreadTomorrow;
+          transition.stability = Math.max(0.5, Math.min(1.4, Math.round(oldS * 0.50 * 100) / 100));
+          if (!isSpecialSessionActive && typeof this.enqueueLapseWord === 'function') {
+            this.enqueueLapseWord(wordForEw || { word: wordName }, wordName);
+          }
+        }
+
+        // 若同日重学复测答对，移出重学队列且不再强锁次日0点
+        if (isCorrect && isLapseCheck && Array.isArray(this.sessionLapseQueue)) {
+          this.sessionLapseQueue = this.sessionLapseQueue.filter(item => item.word !== wordName);
         }
 
         // ★ 核心规则 2：未掌握词今日进入三盒中不再考虑升级，只进行复测加强记忆！
-        // 凡是：(1) 当前是顺推/到期复测题 (isOverlearningRetest || isDueRetest || isMainRetestQuestion)，或 (2) 今日已降入三盒锁定的词 (wasLockedInBox3Today)
-        // 哪怕今日后续复测答对任意次，盒号绝对封顶锁定在 3 盒，下次复习日期绝对锁定在明日！
         const isRetestQuestion = Boolean(isOverlearningRetest || isDueRetest || isMainRetestQuestion);
-        if (isRetestQuestion || wasLockedInBox3Today) {
+        if ((isRetestQuestion || wasLockedInBox3Today) && !isLapseCheck) {
           newBox = 3;
-          newNextReviewDate = startOfTomorrow; // 坚决锁定明日到期！
+          newNextReviewDate = spreadTomorrow;
           transition.stability = Math.min(transition.stability || 4.0, 4.5);
         }
 
-        // ★ 核心拦截：检测本次作答是否已被手动保送 (若已手动保送，自动升降盒强制彻底作废！)
+        // ★ 快通识别（Fast-Track）：仅在 instant 模式、非复测/非保送/非锁定情况下生效
         const manualOverride = AppState.get('currentManualBoxOverride');
+        const fluencyFactor = transition.fluency ? (transition.fluency.factor || 0) : 0;
+        const canFastTrack = (
+          leitnerModeNow === 'instant' &&
+          isCorrect &&
+          !manualOverride &&
+          !isRetestQuestion &&
+          !wasLockedInBox3Today &&
+          !isSpecialSessionActive &&
+          !isLapseCheck
+        );
+        const fastFirstPass = canFastTrack && oldTested === 0 && (responseTimeMs <= 1800 || fluencyFactor >= 1.25);
+        const fastSecondPass = canFastTrack && oldTested === 1 && oldBox <= 2 && newStreak >= 2 && (responseTimeMs <= 2200 || fluencyFactor >= 1.15);
+        if (fastFirstPass || fastSecondPass) {
+          newBox = 3;
+          transition.stability = Math.max(transition.stability || 0, 4.0);
+          newMastery = Math.min(100, Math.max(10, Math.round((Math.atan(transition.stability / 3.5) / (Math.PI / 2)) * 100)));
+          newLevel = Algorithms.Scoring.getMasteryLevel(newMastery);
+          const box3Cfg = Algorithms.Leitner.getConfig(3);
+          const box3Days = box3Cfg ? (box3Cfg.ms / 86400000) : 4.0;
+          const ftDays = Math.max(2.0, 0.4 * box3Days + 0.6 * transition.stability);
+          const ftScale = (typeof curExamWeight === 'number' && typeof Algorithms !== 'undefined' && Algorithms.ExamPriority)
+            ? Algorithms.ExamPriority.getIntervalScale(curExamWeight, curTiltMode, baseStat || {}, transition.fluency)
+            : 1.0;
+          let ftDate = now + Math.round(ftDays * 86400000 * ftScale);
+          if (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) {
+            if (typeof curExamWeight === 'number' && curExamDate) {
+              ftDate = Algorithms.ExamPriority.applyExamHorizonClamp(ftDate, curExamWeight, curExamDate, now);
+            }
+            ftDate = Algorithms.ExamPriority.applyLoadBalancer(ftDate, curPackStatsForBalance, now);
+          }
+          newNextReviewDate = ftDate;
+          if (typeof Services !== 'undefined' && Services.Sync && typeof Services.Sync.showToast === 'function') {
+            Services.Sync.showToast('⚡ 秒答快通至盒 3', 'success', 1600);
+          }
+        }
+
+        // ★ 核心拦截：检测本次作答是否已被手动保送 (若已手动保送，自动升降盒强制彻底作废！)
         if (manualOverride && typeof manualOverride === 'number') {
           newBox = manualOverride;
           const boxCfg = Algorithms.Leitner.getConfig(newBox);
@@ -21777,7 +22581,7 @@ const App = (function() {
           }
           if (st.demotedToBox3Date === todayDateStr) {
             st.box = 3;
-            st.nextReviewDate = Math.min(st.nextReviewDate, startOfTomorrow);
+            st.nextReviewDate = Math.min(st.nextReviewDate, startOfTomorrow + 12 * 3600000);
           }
         });
 
@@ -22918,6 +23722,19 @@ const App = (function() {
       const sheetTargetSel = document.getElementById('sheet-daily-target-select');
       if (targetSel && sheetTargetSel) sheetTargetSel.value = targetSel.value;
 
+      const tiltVal = (typeof AppState !== 'undefined' ? AppState.get('examFreqTilt') : 'smart') || 'smart';
+      const tiltSel = document.getElementById('exam-freq-tilt-select');
+      const sheetTiltSel = document.getElementById('sheet-exam-freq-tilt-select');
+      if (tiltSel) tiltSel.value = tiltVal;
+      if (sheetTiltSel) sheetTiltSel.value = tiltVal;
+
+      const examDateVal = (typeof AppState !== 'undefined' ? AppState.get('examDate') : '') || '';
+      const dateInput = document.getElementById('exam-date-input');
+      const sheetDateInput = document.getElementById('sheet-exam-date-input');
+      if (dateInput && dateInput.value !== examDateVal) dateInput.value = examDateVal;
+      if (sheetDateInput && sheetDateInput.value !== examDateVal) sheetDateInput.value = examDateVal;
+      if (typeof window.updateExamCountdownBadges === 'function') window.updateExamCountdownBadges();
+
       const themeSel = document.getElementById('theme-select');
       const sheetThemeSel = document.getElementById('sheet-theme-select');
       if (themeSel && sheetThemeSel) sheetThemeSel.value = themeSel.value;
@@ -23237,6 +24054,91 @@ const App = (function() {
       if (d1) d1.value = String(val);
       if (d2) d2.value = String(val);
       App.nextQuestion();
+    };
+
+    window.addDailyNewBonus = (delta = 10) => {
+      const add = Math.max(1, parseInt(delta, 10) || 10);
+      const d = new Date();
+      const todayKey = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      const prevDate = AppState.get('dailyNewBonusDate') || '';
+      const prevBonus = (prevDate === todayKey) ? (parseInt(AppState.get('dailyNewBonus') || 0, 10) || 0) : 0;
+      const nextBonus = prevBonus + add;
+      AppState.update('dailyNewBonusDate', todayKey);
+      AppState.update('dailyNewBonus', nextBonus);
+      if (typeof localStorage !== 'undefined') {
+        try {
+          localStorage.setItem('morpho_daily_new_bonus', JSON.stringify({ date: todayKey, bonus: nextBonus }));
+        } catch (_) {}
+      }
+      const btn = (typeof document !== 'undefined') ? document.getElementById('daily-new-bonus-btn') : null;
+      if (btn) btn.style.display = 'none';
+      if (typeof Services !== 'undefined' && Services.Sync && typeof Services.Sync.showToast === 'function') {
+        Services.Sync.showToast(`✨ 已追加今日新词额度 +${add} 词（今日加练累计 +${nextBonus}）`, 'success', 2200);
+      }
+      if (typeof App !== 'undefined' && typeof App.nextQuestion === 'function') {
+        App.nextQuestion();
+      }
+    };
+
+    window.updateExamCountdownBadges = () => {
+      if (typeof document === 'undefined' || typeof Algorithms === 'undefined' || !Algorithms.ExamPriority) return;
+      const tiltMode = AppState.get('examFreqTilt') || 'smart';
+      const examDate = AppState.get('examDate') || '';
+      const info = Algorithms.ExamPriority.getExamCountdownInfo(examDate);
+      let badgeText = '';
+      let tipText = '设置考试日期，考前30天内自动提升高频词倾斜 (最高 Δγ +0.40，γ_eff ≤ 2.6)';
+      if (info.valid) {
+        if (info.daysLeft >= 0 && info.daysLeft < 30) {
+          badgeText = `距考${info.daysLeft}天`;
+          tipText = tiltMode === 'balanced'
+            ? `距考试 ${info.daysLeft} 天（当前为「均衡」档，自动倾斜未启用）`
+            : `距考试 ${info.daysLeft} 天，考前自动倾斜 Δγ +${info.deltaGamma.toFixed(2)}`;
+        } else if (info.daysLeft >= 30) {
+          badgeText = `距考${info.daysLeft}天`;
+          tipText = `距考试 ${info.daysLeft} 天（剩余<30天时自动提升高频词倾斜）`;
+        } else {
+          badgeText = '已过考期';
+          tipText = `所设日期已过 ${Math.abs(info.daysLeft)} 天，未施加考前倾斜`;
+        }
+      }
+      ['exam-date-countdown-badge', 'sheet-exam-date-countdown-badge'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.innerText = badgeText;
+          el.style.display = badgeText ? 'inline-flex' : 'none';
+          el.title = tipText;
+        }
+      });
+      ['exam-date-input', 'sheet-exam-date-input'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.title = tipText;
+      });
+    };
+
+    window.changeExamFreqTilt = (v) => {
+      const valid = (v === 'balanced' || v === 'smart' || v === 'sprint') ? v : 'smart';
+      AppState.update('examFreqTilt', valid);
+      if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_exam_freq_tilt', valid);
+      const s1 = document.getElementById('exam-freq-tilt-select');
+      const s2 = document.getElementById('sheet-exam-freq-tilt-select');
+      if (s1) s1.value = valid;
+      if (s2) s2.value = valid;
+      if (typeof window.updateExamCountdownBadges === 'function') window.updateExamCountdownBadges();
+    };
+
+    window.changeExamDate = (v) => {
+      const raw = String(v || '').trim();
+      const valid = /^\d{4}-\d{2}-\d{2}$/.test(raw) ? raw : '';
+      AppState.update('examDate', valid);
+      if (typeof localStorage !== 'undefined') {
+        if (valid) localStorage.setItem('morpho_exam_date', valid);
+        else localStorage.removeItem('morpho_exam_date');
+      }
+      const d1 = document.getElementById('exam-date-input');
+      const d2 = document.getElementById('sheet-exam-date-input');
+      if (d1 && d1.value !== valid) d1.value = valid;
+      if (d2 && d2.value !== valid) d2.value = valid;
+      if (typeof window.updateExamCountdownBadges === 'function') window.updateExamCountdownBadges();
     };
 
     window.updatePfmHero = (wordObj, hideSpelling) => {
