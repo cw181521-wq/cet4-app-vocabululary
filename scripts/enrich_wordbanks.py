@@ -2100,6 +2100,40 @@ def main() -> int:
             _deboil_applied["cet6_fluff_stripped"] += 1
     print(f"[deboil] CET-6 applied: {dict(_deboil_applied)}")
 
+    # Apply etymology polish & English gloss Chinese translation patch (idempotent)
+    _etym_patch_path = WORKSPACE / "scripts" / "etym_polish_patch.json"
+    _etym_patch: dict[str, Any] = {}
+    _etym_applied = Counter()
+    if _etym_patch_path.exists():
+        _etym_patch = json.loads(_etym_patch_path.read_text(encoding="utf-8"))
+        for _hw, _mfix in (_etym_patch.get("meaning_fixes") or {}).items():
+            if _hw in by_word:
+                by_word[_hw]["meaning"] = _mfix
+                _etym_applied["meaning_fixes"] += 1
+        _eg_map = _etym_patch.get("eng_gloss_zh") or {}
+        if _eg_map:
+            _EG_RE = re.compile(r"[（(]原义[:：]\s*([^）)]+)[）)]")
+            def _eg_sub(m: re.Match[str]) -> str:
+                key = m.group(1).strip()
+                zh = _eg_map.get(key)
+                if zh:
+                    _etym_applied["eng_gloss_zh"] += 1
+                    return f"（原义：{zh}）"
+                return m.group(0)
+            for _entry in by_word.values():
+                _old_a = str(_entry.get("analysis") or "")
+                if "原义" in _old_a:
+                    _new_a = _EG_RE.sub(_eg_sub, _old_a)
+                    if _new_a != _old_a:
+                        _entry["analysis"] = _new_a
+        for _hw, _up in (_etym_patch.get("analysis_upgrades") or {}).items():
+            if _hw in by_word:
+                by_word[_hw]["analysis"] = _up["analysis"]
+                by_word[_hw]["analysis_type"] = _up["analysis_type"]
+                by_word[_hw]["mnemonic_type"] = _normalize_mnemonic_type(by_word[_hw])
+                _etym_applied["analysis_upgrades"] += 1
+        print(f"[etym-polish] CET-6 applied: {dict(_etym_applied)}")
+
     # Clean inline POS-tag leaks inside CET-6 meanings (e.g. "；adj；" / "；adv；" / "；a；" / "；n；")
     _POS_LEAK_RE = re.compile(
         r"\s+(?:adj|adv|ad|vt|vi|prep|conj|pron|num|art|int|pl|aux|n|v|a)\s*[；;：:](?=\s*[\u4e00-\u9fff（(])"
@@ -2448,6 +2482,11 @@ def main() -> int:
             _pfixes_c4 = (_db.get("phonetic_fixes") or {})
             if hw in _pfixes_c4 and hw in {"hoist", "nod"}:
                 w["phonetic"] = _pfixes_c4[hw]
+        _c4_aup = (_etym_patch.get("cet4_analysis_upgrades") or {}).get(hw)
+        if _c4_aup:
+            w["analysis"] = _c4_aup["analysis"]
+            w["analysis_type"] = _c4_aup["analysis_type"]
+            w["mnemonic_type"] = _normalize_mnemonic_type(w)
 
         # Selectively sync WordNet derivatives & verified confusables (never overwrite existing curated fields)
         wn_e = wn_relations.get(hw) or {}

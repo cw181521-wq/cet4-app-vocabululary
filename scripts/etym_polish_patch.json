@@ -1,0 +1,1735 @@
+{
+  "meaning_fixes": {
+    "baffle": "使困惑，难住；抑制，控制；挡板，隔板，反射板",
+    "rattle": "（使）咯咯作响；（车辆）嘎拉嘎拉地响；咯咯声，咔嗒声",
+    "dislike": "不喜爱；厌恶",
+    "likely": "可能的，大概的；很可能",
+    "likeness": "相似，相像；肖像",
+    "unlike": "不同的，不像的；与……不同",
+    "bunch": "束，串，捆；一群，一伙",
+    "defeat": "击败，战胜；使失败，挫败；失败，战败",
+    "despite": "不管，不顾，尽管",
+    "destiny": "命运，定数；天意",
+    "feat": "功绩，壮举；技艺，绝技",
+    "insure": "给……保险；确保，保证",
+    "manifest": "显示，表明；明显的；货单",
+    "obey": "顺从，服从；遵守",
+    "partner": "伙伴，搭档；合伙人；配偶",
+    "pause": "中止，暂停；停顿",
+    "perpendicular": "垂直的；直立的；垂线",
+    "rein": "缰绳；用缰绳勒（马）；约束，控制",
+    "rely": "依赖，依靠；信赖",
+    "remnant": "残余部分，残迹；残余的，剩余的",
+    "scenario": "设想，可能发生的情况；方案；剧本，情节梗概",
+    "secret": "秘密的，隐蔽的；秘密",
+    "secretary": "秘书；书记；大臣，部长",
+    "subdue": "使屈服，征服；克制，压抑",
+    "vacuity": "空虚，茫然；缺乏思考",
+    "vowel": "元音；元音字母",
+    "foremost": "最先的，最初的，最重要的；首要地",
+    "premier": "总理，首相；首要的，第一的",
+    "refuge": "庇护，避难；庇护所",
+    "voluntary": "自愿的，志愿的；故意的；志愿者",
+    "comply": "遵守，遵从；应允，顺从",
+    "ambitious": "有抱负的，雄心勃勃的；有野心的",
+    "analytic": "分析的，解析的；善于分析的",
+    "dilute": "稀释，冲淡；削弱，降低；稀释了的",
+    "eclipse": "日食，月食；黯然失色；使黯然失色",
+    "renown": "名誉，声望；使有声望",
+    "reproach": "责备，批评；责备的话语，谴责",
+    "sculpture": "雕像，雕塑作品；雕刻，雕塑",
+    "solo": "单独的，独自的；单人表演，独奏，独唱；单独地",
+    "viable": "可望成功的，切实可行的",
+    "gradient": "斜坡，倾斜度，梯度；倾斜的"
+  },
+  "eng_gloss_zh": {
+    "Bearer of the Heavens，托天巨人": "托天巨人阿特拉斯",
+    "Genoa": "热那亚（斜纹棉布产地）",
+    "I am": "我存在／我在",
+    "Mentor": "门托耳（荷马史诗中的导师）",
+    "a bag": "袋子，囊",
+    "a blood-vessel": "血管",
+    "a circle": "圆圈",
+    "a circular plate suited": "圆盘，碟片",
+    "a copy": "复制品，肖像",
+    "a dot": "小圆点",
+    "a flag or slab of stone": "石板裂片",
+    "a gust": "一阵狂风",
+    "a keeping": "看管，监护",
+    "a measure of length": "古希腊长度单位（兼指竞技场）",
+    "a measure of salt": "量杯／杯具",
+    "a mixing": "混合",
+    "a molecule": "小团块，微粒",
+    "a pillar": "支柱，柱子",
+    "a plate": "平板，高原面",
+    "a promise": "誓言，承诺",
+    "a ruler": "直条，横杆",
+    "a run": "猛冲，奔跑",
+    "a search": "搜查，细查",
+    "a sheet": "布单，薄片",
+    "a sign of victory": "胜利标志，战利品",
+    "a stock": "树干，主干",
+    "a windpipe": "气管（古人误认为动脉输气）",
+    "account book": "账簿",
+    "acknowledgement": "认知，承认",
+    "active": "积极的，剧烈的",
+    "actual": "实际的，真实的",
+    "an even chance": "势均力敌的机会（古法语jeu parti）",
+    "ape": "猿猴",
+    "attendant": "侍者，随从",
+    "back": "背部，脊背",
+    "balcony": "阳台",
+    "barley porridge": "面团，面糊",
+    "basket": "篮子，筐（后指棺木）",
+    "battle cry": "战斗口号，呐喊",
+    "be permitted": "被允许的空闲",
+    "beloved": "心爱的，珍爱的",
+    "bench": "长凳",
+    "bend": "弯曲，一轮",
+    "benefit": "利益，收益",
+    "bigger": "更大的，首长",
+    "bird": "飞禽，鸟类",
+    "bishop": "主教（监督者）",
+    "black mail": "勒索贡金（black 黑暗 + mail 贡税）",
+    "blow": "打击，灾祸",
+    "bog": "沼泽，泥炭地",
+    "bore": "钻孔，打洞",
+    "boy": "少年，侍从",
+    "bread": "面包",
+    "breadth": "宽度，广度",
+    "bridegroom": "配偶，新郎新娘",
+    "brood": "一窝雏鸟，孵化",
+    "brother": "兄弟，伙伴",
+    "bud": "嫩芽，圆凸起",
+    "buffalo": "水牛，野牛",
+    "burnt wine": "蒸馏烈酒（烧酒）",
+    "by oneself alone": "独自一人，孤僻",
+    "cavity": "洞穴，空腔",
+    "cheek": "脸颊，下颌",
+    "chestnut tree": "栗树",
+    "chick": "雏鸡，家禽",
+    "chief": "首领，最高统治者",
+    "clamp": "夹钳，紧扣",
+    "coiled object": "拧成束的火把",
+    "coin": "硬币，铸币处",
+    "comb": "梳子",
+    "combatant in a duel": "决斗者，沙场勇士",
+    "comment": "评论，注疏",
+    "common talk": "坊间传闻，谣言",
+    "concerning the day": "与白昼相关的（指日晷盘面）",
+    "condition of being held": "被扣留的担保状态",
+    "council of elders": "长老会议",
+    "country house": "乡间别墅",
+    "countryside": "乡野之人",
+    "crab": "螃蟹",
+    "crane": "鹤（引申指起重机）",
+    "crate": "柳条筐，板条箱",
+    "crease": "褶皱，皱纹",
+    "cross": "横穿，航行",
+    "crown": "王冠，花环",
+    "custom": "习俗，装束",
+    "dairy": "乳品坊",
+    "dark": "昏暗，暮色",
+    "decayed": "腐烂的，朽坏的",
+    "deceit": "欺诈，骗局",
+    "despot": "专制君主，暴君",
+    "deter": "震慑，阻吓",
+    "dew": "露水",
+    "diagonal": "斜的，古怪的",
+    "difference": "差异，多样",
+    "disserve": "撤走餐盘（餐后甜点由来）",
+    "disturb": "扰乱，使烦恼",
+    "drawing": "描画出的一笔，特征",
+    "drop": "水滴（排水槽由来）",
+    "dull": "迟钝的，粗鲁的",
+    "dwelling": "住所，邸宅",
+    "enemy": "敌人，仇敌",
+    "enter": "进入，闯入",
+    "envoy": "使者，特使",
+    "ever": "永远，始终",
+    "fat": "肥胖的（亦说源自威尔士语“白头”）",
+    "female witch，女巫": "女巫",
+    "field assistant": "随行助手，副官",
+    "fist": "拳头",
+    "flank": "侧腹，侧面",
+    "flint": "燧石，硅石",
+    "fly": "小飞虫，蚊子",
+    "flying，易飞散的": "飞翔的，易挥发的",
+    "food": "食物，饵料",
+    "formidable": "令人敬畏的，可怕的",
+    "fracture": "断裂，缺口",
+    "free": "自由的，坦率的",
+    "friendly": "友好的，和蔼的",
+    "frightful": "可怕的，骇人的",
+    "from": "离开，向后",
+    "full of fear": "充满恐惧的，胆怯的",
+    "funeral rites": "葬礼仪式",
+    "fungus": "海绵质湿地，沼泽",
+    "gardener": "园丁",
+    "garlic": "大蒜（古英语：矛状韭葱）",
+    "genuine": "纯粹的，真诚的",
+    "gleam": "微光，闪烁",
+    "gloaming": "暮色，阴暗",
+    "going": "行进者，移动粒子",
+    "going around": "环绕周围的",
+    "granite": "粒状石，花岗岩",
+    "gridiron": "烤架，铁栅",
+    "handbook": "手册，便览",
+    "handwriting": "书写笔迹，铁笔",
+    "happening by chance": "偶然发生的",
+    "hare": "野兔",
+    "harp": "竖琴",
+    "he-goat": "公山羊（引申指宰羊的屠夫）",
+    "heap": "堤岸，码头",
+    "hem": "衣边，布边",
+    "high": "高傲的，居高临下的",
+    "highest point": "最高点，总计",
+    "honour": "荣誉，体面",
+    "hook": "钩状弯腰，蹲伏",
+    "hose": "长筒袜，软管",
+    "house": "小屋，乡间游艺屋",
+    "hunger": "饥饿",
+    "in or of ivory": "象牙制的，象牙色的",
+    "ire": "怒气，盛怒",
+    "joy": "欢愉，珍玩",
+    "joyful": "欢快的，愉悦的",
+    "kind": "同族，亲属",
+    "lame": "跛脚的，有缺陷的",
+    "large": "宽大的，充裕的",
+    "large hall，大厅": "大厅，沙龙",
+    "lasso": "套索，粗绳缆",
+    "laughter": "笑声",
+    "leather": "皮革",
+    "leather garment": "长袍，外袍",
+    "length": "长度，经度",
+    "lentil": "小扁豆（因镜片形似扁豆）",
+    "lid": "覆盖物，衬里",
+    "limb": "肢体，大树枝",
+    "lime": "石灰",
+    "limestone": "小石灰石子（古人用来计数）",
+    "little cloak": "小斗篷（存放圣徒斗篷的小教堂）",
+    "log": "木段，开局",
+    "looking down on": "轻视，斜眼看",
+    "low": "低矮的，贴近地面的",
+    "mark of slavery or": "奴隶刺痕，烙印",
+    "mast": "桅杆",
+    "mat": "席子，垫子",
+    "maternal": "母亲的，母系的",
+    "medicine": "药材，干药草",
+    "menace": "威胁，威吓",
+    "metal": "金属，矿脉",
+    "moist": "潮湿的，湿润的",
+    "move convulsively": "痉挛抽动，四肢摊开",
+    "name": "名称，名词",
+    "napkin": "餐巾，围布",
+    "narrative": "叙事画，绘有故事的楼层",
+    "nerve": "神经，腱",
+    "net": "网，网眼",
+    "nonsense": "废话，小题大做",
+    "oath": "誓言",
+    "obstacle": "障碍，终点桩",
+    "of a god": "神性的，神的",
+    "of or relating to tragedy": "悲剧的，悲剧性的",
+    "of the": "第三的，三分之一的",
+    "of the age": "当世的，世俗的",
+    "of the empire or emperor": "帝国的，皇帝的",
+    "olive": "橄榄",
+    "on the inside": "在内部的，内在的",
+    "one-fourth": "四分之一（夸脱）",
+    "opinion": "见解，信条",
+    "opponent": "对手，敌对者",
+    "opposite": "相对的，相反的",
+    "ore": "矿石",
+    "ounce": "十二分之一（盎司）",
+    "outlawed": "被通缉的流寇",
+    "oven": "烤炉，烤箱",
+    "palate": "上颚，牙龈",
+    "parasitic animal": "寄生虫，蜱虫",
+    "path": "小路，路径",
+    "paw": "爪子（引申指踏行巡逻）",
+    "pebble-stone": "卵石，鹅卵石",
+    "peg": "木栓，插头",
+    "piglet": "小猪（亦指形似小猪的宝螺壳）",
+    "pile": "一堆，笨拙之人",
+    "pin": "大头针，销钉",
+    "pinecone": "松果（因凤梨外形似松果）",
+    "pit": "凹坑，沟槽",
+    "pitcher": "大水罐，壶",
+    "pleasure": "愉悦，精致享受",
+    "poet": "诗人，创作者",
+    "portico": "柱廊，门廊",
+    "portion": "一份，定量配给",
+    "possible": "可能的",
+    "pot": "罐，锅",
+    "potter's": "陶工的，陶土的",
+    "power": "力量，动力",
+    "press together": "紧压，蹲伏",
+    "priest": "牧师，祭司（原指长老）",
+    "profitable": "有利可图的",
+    "protector": "保护者，担保人",
+    "pure": "纯粹的，仅仅的",
+    "puts in motion": "使运动的，动力的",
+    "quarter of an as": "提示记号（一说源于拉丁语quando缩写Q）",
+    "rankness": "繁茂过度，奢靡",
+    "rash": "鲁莽的，轻率的",
+    "reliquary": "圣物匣，神龛",
+    "remains": "遗物，残迹",
+    "renounce one's faith": "违背誓言，公然抗命",
+    "reunion": "复位，补全（原指代数移项还原）",
+    "rib": "肋骨",
+    "roast": "烤肉，肉排",
+    "roll of paper": "纸卷，药筒",
+    "rough": "粗糙的，粗鲁的",
+    "sack": "麻袋，囊",
+    "sand": "沙子（罗马角斗场地面铺沙）",
+    "sausage": "香肠，布丁",
+    "scarlet cloth": "绯红色毛呢",
+    "sculpture": "雕刻，雕塑",
+    "seam": "接缝，煤层",
+    "seat": "栖居之地，泥土",
+    "seat pad": "坐垫，靠垫",
+    "secret slaying": "秘密谋杀",
+    "seed covering": "谷壳，外壳",
+    "seldom": "很少，罕见",
+    "shaded": "遮暗的，不透光的",
+    "shagginess": "粗毛，厚毛毯",
+    "shiny black": "黝黑色",
+    "shoot": "嫩芽，氏族分支",
+    "short dagger": "短匕首（后指短枪）",
+    "short dance": "短舞，芭蕾",
+    "shortened": "截短的，简略的",
+    "shoulder": "肩膀（轮轴承重处）",
+    "shrimp": "虾",
+    "shy": "害羞的，易受惊的",
+    "sign": "标记，信物",
+    "sin": "罪孽，过失",
+    "skirt or flap of a garment": "衣襟，膝部",
+    "slack": "松弛的，懈怠的",
+    "slave": "奴隶",
+    "sly": "狡黠的，偷偷摸摸的",
+    "small farm": "小农场，牧场",
+    "snake": "蛇",
+    "solid": "立体的，固体的",
+    "something baked": "一次烘烤出炉的一批",
+    "something operated by twisting": "扭绞刑具，折磨",
+    "song": "吟唱，咒语",
+    "soul": "灵魂",
+    "sound": "声音，音调",
+    "speech": "言辞，口头誓言",
+    "speed": "速度，敏捷",
+    "spicy sauce served with": "腌制佐料，泡菜",
+    "spider": "蜘蛛",
+    "square": "方阵，小队",
+    "stair": "台阶，阶梯",
+    "straightforward": "直白的，不押韵的",
+    "strand of spaghetti": "细绳状意大利面",
+    "string of gut": "肠线，琴弦",
+    "struck senseless": "吓傻的，发呆的",
+    "study of nature": "自然研究，物理学",
+    "stumbling block": "绊脚石，陷害",
+    "success": "顺利，成功（后指高速）",
+    "sudden": "突然的",
+    "suitable": "合适的，恰当的",
+    "swarm": "蜂群，大群",
+    "table companion": "同桌伙伴，伴侣",
+    "tangle": "缠绕，纠结",
+    "taper": "渐细的蜡烛",
+    "tearful": "令人落泪的，虚弱的",
+    "terrifying": "骇人的，极大的",
+    "the being or essence": "存在本身，本质",
+    "the dice": "骰子游戏，风险",
+    "the hopper of a mill": "搅动混乱（词源存疑）",
+    "the moon\"": "魔咒，魅力（源自苏格兰语语法变体）",
+    "thigh": "橡树皮鞣剂（后指晒黑的棕褐色）",
+    "thunderstorm": "雷暴，龙卷风",
+    "tile": "瓦片，瓷砖",
+    "time": "时间，节拍",
+    "title": "标题，铭文",
+    "to agitate": "搅动，劳作",
+    "to arrest": "扣留，禁运",
+    "to avoid": "避开，放弃",
+    "to be fluid or liquid": "呈液态，液体",
+    "to bewail": "哀叹，抱怨",
+    "to bleach": "漂白",
+    "to bow": "弯腰，俯身",
+    "to brag": "虚张声势，吹嘘",
+    "to bring home": "常带回，常去萦绕",
+    "to carry": "携带，运送",
+    "to change": "烧焦，焦炭",
+    "to choose": "选择",
+    "to clinch": "紧握，咬紧",
+    "to come forth": "即将到来，现身",
+    "to control": "掌控，挥舞",
+    "to cram": "塞满，硬填",
+    "to creep": "潜行，匍匐",
+    "to decide": "裁定，认为",
+    "to delude": "闪避，躲闪",
+    "to desire": "渴望，向往",
+    "to die": "死亡（后特指饿死）",
+    "to doze": "打瞌睡",
+    "to eat breakfast": "打破禁食（即进餐）",
+    "to fear": "畏惧，害怕",
+    "to gather": "聚集，收集",
+    "to go": "快步小跑",
+    "to grumble": "发牢骚，嘀咕",
+    "to grunt": "发咕噜声",
+    "to here": "到此为止，迄今",
+    "to hide": "隐藏",
+    "to hush": "使安静，嘘声",
+    "to indulge": "纵容，沉溺",
+    "to inflame": "点燃，生火",
+    "to invite": "车床（旧义存疑）",
+    "to leak": "渗漏，泄露",
+    "to lie down": "斜躺，闲荡",
+    "to listen": "倾听，侦察",
+    "to loot": "掠夺，抢劫",
+    "to make": "制作，仿制",
+    "to make firm": "使整洁稳固，修剪",
+    "to persuade": "劝说，说服",
+    "to pierce": "刺穿，震撼",
+    "to proclaim": "公开宣讲，布道",
+    "to push": "撞击，震动",
+    "to put in order": "整齐排列，部署",
+    "to reach": "伸及，到达",
+    "to rise into the air": "高飞，翱翔",
+    "to roar": "喧闹，骚乱",
+    "to row": "航行，顺流风行",
+    "to run into danger": "冒险，犯险",
+    "to scrape": "刮屑，恶棍",
+    "to see，经查验过的文书": "看，经查验过的文书",
+    "to seize": "抓取，捕捉",
+    "to shrivel up": "烤焦，枯萎",
+    "to smuggle": "走私，偷运",
+    "to sneeze": "打喷嚏",
+    "to snort": "嗤笑，冷笑",
+    "to spread": "铺开，传播",
+    "to sweep": "伪造，弄虚作假",
+    "to take heed": "留神，警告",
+    "to tease": "梳理，戏弄",
+    "to test": "检验，探测",
+    "to torment": "折拢，塞入",
+    "to tow": "拖，牵引",
+    "to twist": "扭转，扭矩",
+    "to wag": "摇摆，晃动",
+    "to walk heavily": "沉重踏步，长途跋涉",
+    "to wander": "漫游，偏离正轨",
+    "to wander beyond": "越出正道，迷失",
+    "to wave": "摇晃，动摇",
+    "to wrestle": "摔跤，搏斗",
+    "to wriggle": "细长柔韧",
+    "to wrinkle": "刮擦，刻膛线",
+    "town dweller": "城镇居民，资产阶级",
+    "track": "轨道，凹槽",
+    "tram": "矿车轨道，有轨电车",
+    "treasure": "财宝，国库",
+    "trench": "沟渠，战壕",
+    "tube": "管子，圆管",
+    "turned forward": "向前倾的，易于……的",
+    "type": "刻痕，印记",
+    "unlucky": "不吉利的（古人视左侧为凶）",
+    "unskilled": "无技能的，怠惰的",
+    "urine": "尿液",
+    "useful": "有用的，器具",
+    "valve": "活门，阀门",
+    "violet": "紫罗兰",
+    "walnut": "胡桃（古英语：外国坚果）",
+    "weary": "疲惫的，唉（叹词）",
+    "wedge": "楔子",
+    "weird": "奇异的，古怪的",
+    "whereby less that": "免得，以免",
+    "white": "白色（古罗马记事白板）",
+    "wholesaler": "批发商，杂货商",
+    "wholly": "完全地，整个地",
+    "wine": "变酸的葡萄酒（醋）",
+    "with two axes": "斜线的，偏向一侧的",
+    "woman": "助产的陪伴女性",
+    "wonder": "惊奇，奇迹",
+    "workshop": "工坊，锻铁炉",
+    "yacht": "轻快帆船，游艇",
+    "young ox": "小公牛（号角由牛角制成）"
+  },
+  "analysis_upgrades": {
+    "baffle": {
+      "analysis_type": "词源",
+      "analysis": "源自法语 bafouer（嘲弄/戏弄） -> 使人晕头转向无所适从 -> 使困惑，难住；挡板，隔板。"
+    },
+    "abreast": {
+      "analysis_type": "构词",
+      "analysis": "a-（处于/在…） + breast（胸部） -> 胸部齐平排成一线 -> 并排，并肩；与……并驾齐驱。"
+    },
+    "apt": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 aptus（合适的/贴合的），经古法语 apte 进入英语 -> 顺手贴合、易于引发 -> 易于……的，有……倾向的；恰当的。"
+    },
+    "allure": {
+      "analysis_type": "构词",
+      "analysis": "al-（朝向） + lure（诱饵，源自古法语 loirre 驯鹰诱饵） -> 用诱饵吸引靠近 -> 吸引力，魅力；引诱。"
+    },
+    "farther": {
+      "analysis_type": "派生",
+      "analysis": "far（遥远） + -ther（比较级后缀，受 further 类比拼入 -th-） -> 更远的，更远地（多指空间物理距离）。"
+    },
+    "further": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 furþra（向前/更推进，与 fore 同源） -> 更远的；进一步地，此外（多指抽象程度与推进）。"
+    },
+    "render": {
+      "analysis_type": "构词",
+      "analysis": "re-（回/返回） + dare（给予） -> 将成果或答复回交对方 -> 致使，使得；给予，提供；翻译转译；渲染呈现。"
+    },
+    "horn": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 horn（兽角，与拉丁 cornu 同源） -> 角，角质；喇叭，号角。"
+    },
+    "crab": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 crabba（原义：螃蟹），经中古英语 crabbe 进入英语 -> 蟹，蟹肉；捕蟹。"
+    },
+    "album": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 albus（白色，原指古罗马记事白板） -> 粘贴簿，相册，唱片套。"
+    },
+    "rattle": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 hrætele（咔嗒作响之物），经中古英语 ratelen 进入英语 -> （使）咯咯作响；咔嗒声。"
+    },
+    "counterfeit": {
+      "analysis_type": "构词",
+      "analysis": "counter-（对照/仿效） + feit（拉丁 facere “做”） -> 照样仿造 -> 伪造的，假冒的；赝品。"
+    },
+    "cunning": {
+      "analysis_type": "派生",
+      "analysis": "cun（古英语 cunnan “知道/熟知”，与 can 同源） + -ing（形容词） -> 过于熟稔世故的 -> 狡猾的，诡诈的。"
+    },
+    "dislike": {
+      "analysis_type": "构词",
+      "analysis": "dis-（否定/相反） + like（喜欢） -> 不喜爱，厌恶。"
+    },
+    "likely": {
+      "analysis_type": "派生",
+      "analysis": "like（相像/合适） + -ly（形容词/副词） -> 像会发生的事 -> 可能的，大概的；很可能。"
+    },
+    "likeness": {
+      "analysis_type": "派生",
+      "analysis": "like（相似） + -ness（名词） -> 相似，相像；肖像。"
+    },
+    "likelihood": {
+      "analysis_type": "派生",
+      "analysis": "likely（可能的） + -hood（名词，表示状态） -> 可能性，大概。"
+    },
+    "unlike": {
+      "analysis_type": "构词",
+      "analysis": "un-（否定/相反） + like（像） -> 不同的，不像的；与……不同。"
+    },
+    "unlikely": {
+      "analysis_type": "构词",
+      "analysis": "un-（否定） + likely（可能的） -> 未必的，不太可能的。"
+    },
+    "overvalue": {
+      "analysis_type": "构词",
+      "analysis": "over-（过度） + value（价值/评价） -> 对……评价过高，高估。"
+    },
+    "pear": {
+      "analysis_type": "词源",
+      "analysis": "源自通俗拉丁语 pira（梨），经古法语 peire、中古英语 pere 进入英语 -> 梨子，梨树。"
+    },
+    "tertiary": {
+      "analysis_type": "构词",
+      "analysis": "terti（第三，拉丁 tertius） + -ary（形容词） -> 第三的，第三级的。"
+    },
+    "stigma": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 stigma（刺痕/烙印，古时用于标记奴隶） -> 耻辱，污名，烙印。"
+    },
+    "pickle": {
+      "analysis_type": "词源",
+      "analysis": "源自中古荷兰语 pekel（盐水卤汁） -> 腌菜，泡菜；困境。"
+    },
+    "glamour": {
+      "analysis_type": "词源",
+      "analysis": "源自苏格兰语 glamour（源自 grammar “语法/咒语”） -> 魔咒般的气质 -> 魅力，吸引力。"
+    },
+    "bias": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 epikarsios（倾斜的），经古法语 biais 进入英语 -> 斜向一侧 -> 偏见，偏向。"
+    },
+    "lathe": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 læþ 或古诺尔斯语（支撑转轴的框架） -> 车床，旋床。"
+    },
+    "fake": {
+      "analysis_type": "词源",
+      "analysis": "源自19世纪英语俚语 feak（收拾/伪装，词源存疑） -> 伪造，假冒；赝品。"
+    },
+    "mug": {
+      "analysis_type": "词源",
+      "analysis": "源自北欧语源（大口杯具，16世纪进入英语） -> 大杯，马克杯。"
+    },
+    "tuck": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 tūcian（拉扯/折入） -> 折拢，塞入；褶皱。"
+    },
+    "cue": {
+      "analysis_type": "词源",
+      "analysis": "多认为源自拉丁语 quando（何时）缩写 Q 或 q -> 提示信号，暗示；球杆。"
+    },
+    "tan": {
+      "analysis_type": "词源",
+      "analysis": "源自凯尔特语/法语 tan（用于鞣革的橡树皮） -> 鞣革色 -> 晒黑，棕褐色。"
+    },
+    "penguin": {
+      "analysis_type": "词源",
+      "analysis": "多认为源自威尔士语 pen gwyn（白头）或拉丁 pinguis（肥厚） -> 企鹅。"
+    },
+    "charcoal": {
+      "analysis_type": "复合",
+      "analysis": "char（烧焦/焦炭） + coal（煤/炭） -> 木炭，炭笔。"
+    },
+    "dessert": {
+      "analysis_type": "构词",
+      "analysis": "des-（撤除） + sert（法语 servir “端上”） -> 撤下正餐后所上的甜点 -> 餐后甜点。"
+    },
+    "dine": {
+      "analysis_type": "构词",
+      "analysis": "dis-（取消/打破） + jun（拉丁 jejunare “禁食”，经古法语 disner） -> 打破禁食而进餐 -> 进餐，宴请。"
+    },
+    "porcelain": {
+      "analysis_type": "词源",
+      "analysis": "源自意大利语 porcellana（宝螺贝壳，因色泽光滑似瓷器） -> 瓷器，瓷。"
+    },
+    "butcher": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 bouchier（< boc 雄山羊，指宰杀羊只者） -> 屠夫，肉商；屠宰。"
+    },
+    "poultry": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 poulet（小鸡，衍生自拉丁 pullus） -> 家禽，禽肉。"
+    },
+    "artery": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 artēria（原指气管，古人误以为动脉输送空气） -> 动脉，干道。"
+    },
+    "flaw": {
+      "analysis_type": "词源",
+      "analysis": "源自古诺尔斯语 flaga（石板裂片/裂隙） -> 瑕疵，缺点；裂纹。"
+    },
+    "vogue": {
+      "analysis_type": "词源",
+      "analysis": "源自法语 vogue（航行/顺风流行，源自意大利语 voga） -> 时尚，流行，时髦。"
+    },
+    "starve": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 steorfan（死亡，与德语 sterben 同源） -> 后词义收窄 -> 饿死，挨饿。"
+    },
+    "rascal": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 rascaille（刮屑/乌合之众） -> 恶棍，顽童，淘气鬼。"
+    },
+    "visa": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 charta visa（经查验过的文书，vis- 看） -> 签证；签注。"
+    },
+    "hint": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 hentan（抓取/追逐） -> 轻触点到为止 -> 暗示，提示。"
+    },
+    "error": {
+      "analysis_type": "构词",
+      "analysis": "err（游荡/走偏，拉丁 errare） + -or（名词） -> 偏离正轨 -> 错误，差错。"
+    },
+    "astray": {
+      "analysis_type": "构词",
+      "analysis": "a-（离开/处于） + stray（古法语 estraier “偏离道路”） -> 偏离正途 -> 迷路的，误入歧途。"
+    },
+    "turmoil": {
+      "analysis_type": "词源",
+      "analysis": "16世纪英语词（或与法语 trémouille “磨坊漏斗”有关） -> 剧烈搅动 -> 混乱，动荡，骚乱。"
+    },
+    "lest": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 þȳ lǣs þe（以免那样）缩合演变 -> 惟恐，以免。"
+    },
+    "negro": {
+      "analysis_type": "词源",
+      "analysis": "源自西班牙语/葡萄牙语 negro（黑色，源自拉丁 niger） -> 黑色，旧称黑人。"
+    },
+    "queer": {
+      "analysis_type": "词源",
+      "analysis": "源自德语 quer（斜的/交叉的） -> 偏斜反常 -> 古怪的，奇异的。"
+    },
+    "fur": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 forrer（制作衬里，后指皮草内衬） -> 毛皮，软毛。"
+    },
+    "feeble": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 flēbilis（令人落泪/可悲的），经古法语 feble 进入英语 -> 虚弱的，无力的。"
+    },
+    "debut": {
+      "analysis_type": "构词",
+      "analysis": "dé-（离开/开始） + but（目标/起点，源自法语 début） -> 开局亮相 -> 初次登台，首秀。"
+    },
+    "wharf": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 hwearf（河岸堤坝，原义“转弯/堆土”） -> 码头，停泊处。"
+    },
+    "list": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 līste（布边/条带） -> 细长纸条上逐项书写 -> 清单，列表；倾斜。"
+    },
+    "random": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 randon（猛冲/失控奔跑） -> 无章法任意 -> 随机的，任意的。"
+    },
+    "trophy": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 tropaion（< tropē “击退/败逃”，指战场纪念碑） -> 战利品，奖杯。"
+    },
+    "bugle": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 bugle（野牛，古时号角由牛角制成） -> 军号，喇叭。"
+    },
+    "jean": {
+      "analysis_type": "词源",
+      "analysis": "源自法语 Gênes（意大利热那亚，出产结实斜纹棉布） -> 牛仔布，牛仔裤。"
+    },
+    "atlas": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊神话托天巨人 Atlas（早期地图集扉页多绘其托举地球像） -> 地图集，图册。"
+    },
+    "exist": {
+      "analysis_type": "构词",
+      "analysis": "ex-（出来） + sist（站立，拉丁 sistere） -> 站出来显现于世 -> 存在，生存。"
+    },
+    "toil": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 tooillier（搅动/混战） -> 苦苦折腾操劳 -> 苦干，劳累。"
+    },
+    "jeopardy": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 jeu parti（对半分开的棋局/势均力敌） -> 输赢难料 -> 危险，危难。"
+    },
+    "senate": {
+      "analysis_type": "构词",
+      "analysis": "sen（老/年长，拉丁 senex） + -ate（集体） -> 长老会议 -> 参议院，上议院。"
+    },
+    "sovereignty": {
+      "analysis_type": "构词",
+      "analysis": "sovereign（最高统治者，源自拉丁 super “上方”） + -ty（名词） -> 主权，最高权力。"
+    },
+    "honesty": {
+      "analysis_type": "派生",
+      "analysis": "honest（诚实的，源自拉丁 honor “荣誉”） + -y（名词） -> 诚实，正直。"
+    },
+    "sincere": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 sincērus（纯粹的/无杂质的，民间常联系 sine cera “无蜡”） -> 真诚的，诚挚的。"
+    },
+    "drastic": {
+      "analysis_type": "构词",
+      "analysis": "drast（行动/有效，希腊 drastikos） + -ic（形容词） -> 作用强烈的 -> 激烈的，严厉的。"
+    },
+    "kinetic": {
+      "analysis_type": "构词",
+      "analysis": "kinet（移动/运动，希腊 kīnētos） + -ic（形容词） -> 运动的，动力的。"
+    },
+    "intrinsic": {
+      "analysis_type": "构词",
+      "analysis": "intra-（在内部） + secus（沿/朝向，拉丁 intrinsecus） -> 内在固有的 -> 本质的，固有的。"
+    },
+    "secular": {
+      "analysis_type": "构词",
+      "analysis": "saecul（世代/百年，拉丁 saeculum） + -ar（形容词） -> 当世尘俗的 -> 世俗的，非宗教的。"
+    },
+    "tragic": {
+      "analysis_type": "构词",
+      "analysis": "trag（悲剧，希腊 tragōidia） + -ic（形容词） -> 悲剧的，惨痛的。"
+    },
+    "imperial": {
+      "analysis_type": "构词",
+      "analysis": "imper（命令/帝国，拉丁 imperium） + -ial（形容词） -> 帝国的，皇帝的。"
+    },
+    "ceramic": {
+      "analysis_type": "构词",
+      "analysis": "keram（陶土/陶工，希腊 keramos） + -ic（形容词） -> 陶瓷的，制陶的。"
+    },
+    "inertia": {
+      "analysis_type": "构词",
+      "analysis": "in-（否定/无） + ert（技艺/活动，拉丁 ars） + -ia（名词） -> 不动不作为 -> 惰性，惯性。"
+    },
+    "velocity": {
+      "analysis_type": "构词",
+      "analysis": "veloc（迅速，拉丁 velox） + -ity（名词） -> 速度，速率。"
+    },
+    "vector": {
+      "analysis_type": "构词",
+      "analysis": "vect（运载/传递，拉丁 vehere） + -or（施动者） -> 承载方向与大小之量 -> 矢量，媒介。"
+    },
+    "calcium": {
+      "analysis_type": "构词",
+      "analysis": "calc（石灰，拉丁 calx） + -ium（化学元素） -> 钙。"
+    },
+    "calculus": {
+      "analysis_type": "构词",
+      "analysis": "calc（石灰石） + -ulus（小，指算筹石子） -> 计数推理 -> 微积分学；结石。"
+    },
+    "silicon": {
+      "analysis_type": "构词",
+      "analysis": "silic（燧石，拉丁 silex） + -on（化学元素） -> 硅。"
+    },
+    "dynamo": {
+      "analysis_type": "构词",
+      "analysis": "dynam（力量/动力，希腊 dynamis） + -o -> 发电机。"
+    },
+    "molecule": {
+      "analysis_type": "构词",
+      "analysis": "mole（团块/质量，拉丁 moles） + -cule（小） -> 极微小团块 -> 分子。"
+    },
+    "neuron": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 neuron（神经/肌腱） -> 神经元，神经细胞。"
+    },
+    "opaque": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 opācus（遮阴的/昏暗的） -> 不透明的，晦涩的。"
+    },
+    "humid": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 hūmidus（湿润的） -> 潮湿的，湿热的。"
+    },
+    "torment": {
+      "analysis_type": "构词",
+      "analysis": "torqu（扭转，拉丁 torquere） + -ment（名词/工具） -> 扭绞刑具 -> 折磨，痛苦。"
+    },
+    "torque": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 torquēre（扭转/拧） -> 扭矩，转矩。"
+    },
+    "latitude": {
+      "analysis_type": "构词",
+      "analysis": "lat（宽阔，拉丁 latus） + -itude（名词） -> 纬度；自由度，余地。"
+    },
+    "longitude": {
+      "analysis_type": "构词",
+      "analysis": "long（长，拉丁 longus） + -itude（名词） -> 经度。"
+    },
+    "stereo": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 stereos（立体的/坚实的） -> 立体声，立体声设备。"
+    },
+    "scrutiny": {
+      "analysis_type": "构词",
+      "analysis": "scrut（搜查/翻检，拉丁 scrutari） + -iny（名词） -> 细细审视 -> 详细审查，监督。"
+    },
+    "custody": {
+      "analysis_type": "构词",
+      "analysis": "custod（看守/监护，拉丁 custos） + -y（名词） -> 拘留，监护，保管。"
+    },
+    "lucrative": {
+      "analysis_type": "构词",
+      "analysis": "lucr（收益/利润，拉丁 lucrum） + -ative（形容词） -> 有利可图的，赚钱的。"
+    },
+    "timid": {
+      "analysis_type": "构词",
+      "analysis": "tim（害怕，拉丁 timere） + -id（形容词） -> 胆怯的，羞怯的。"
+    },
+    "antagonism": {
+      "analysis_type": "构词",
+      "analysis": "ant-（反对） + agon（角力/争斗） + -ism（名词） -> 针锋相对 -> 敌对，对抗。"
+    },
+    "contrary": {
+      "analysis_type": "构词",
+      "analysis": "contra-（相反） + -ary（形容词/名词） -> 相反的，对立面。"
+    },
+    "leisure": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 licēre（被允许），经古法语 leisir 进入英语 -> 获准空闲 -> 闲暇，休闲。"
+    },
+    "terrible": {
+      "analysis_type": "构词",
+      "analysis": "terr（惊吓，拉丁 terrere） + -ible（可…的） -> 令人畏惧的 -> 可怕的，极坏的。"
+    },
+    "terrific": {
+      "analysis_type": "构词",
+      "analysis": "terr（惊吓） + -ific（使） -> 令人震撼（后转褒义） -> 极好的，了不起的。"
+    },
+    "terrify": {
+      "analysis_type": "构词",
+      "analysis": "terr（惊吓） + -ify（使） -> 使恐惧，恐吓。"
+    },
+    "possible": {
+      "analysis_type": "构词",
+      "analysis": "posse（能够，拉丁 potis “有力” + esse “是”） + -ible（可…的） -> 能够发生的 -> 可能的。"
+    },
+    "invade": {
+      "analysis_type": "构词",
+      "analysis": "in-（进入） + vade（走/迈步，拉丁 vadere） -> 强行闯入 -> 侵略，侵入，涌入。"
+    },
+    "persuade": {
+      "analysis_type": "构词",
+      "analysis": "per-（彻底） + suade（劝告/甜蜜，拉丁 suadere） -> 彻底劝服 -> 说服，劝说。"
+    },
+    "ambient": {
+      "analysis_type": "构词",
+      "analysis": "ambi-（周围/两旁） + i（走，拉丁 ire） + -ent（形容词） -> 环绕四周的 -> 周围的，环境的。"
+    },
+    "maternal": {
+      "analysis_type": "构词",
+      "analysis": "matern（母亲，拉丁 mater） + -al（形容词） -> 母亲的，母系的。"
+    },
+    "bourgeois": {
+      "analysis_type": "词源",
+      "analysis": "源自法语 bourgeois（< bourg 城镇/城堡，指城镇居民） -> 资产阶级的，中产阶级的。"
+    },
+    "embargo": {
+      "analysis_type": "构词",
+      "analysis": "em-（放入/加于） + barg（障碍/杠，西班牙语 embargar） + -o -> 扣留封锁 -> 禁运，封港令。"
+    },
+    "absorption": {
+      "analysis_type": "构词",
+      "analysis": "ab-（脱离/吸入） + sorpt（吸收，拉丁 sorbere） + -ion（名词） -> 吸纳并融入其中 -> 吸收，专心。"
+    },
+    "agitate": {
+      "analysis_type": "构词",
+      "analysis": "ag（驱动/行动） + -it + -ate（动词） -> 反复搅动驱动 -> 煽动，鼓动，使焦躁。"
+    },
+    "agony": {
+      "analysis_type": "词源",
+      "analysis": "源自古希腊语 agōnia（角逐/挣扎，与 act/ag 同源） -> 身心剧烈挣扎 -> 剧痛，极大痛苦。"
+    },
+    "align": {
+      "analysis_type": "构词",
+      "analysis": "a-（使/朝向） + line（线条） -> 排成一条直线 -> 排列，校正；结盟。"
+    },
+    "alloy": {
+      "analysis_type": "构词",
+      "analysis": "al-（向/结合） + loy（拉丁 ligare “捆绑/结合”，经古法语 aloi） -> 将金属熔合在一起 -> 合金，铸成合金。"
+    },
+    "ambitious": {
+      "analysis_type": "构词",
+      "analysis": "ambi-（四周/到处） + it（行走，原指古罗马竞选者四处拉票） + -ious（形容词） -> 有抱负的，雄心勃勃的。"
+    },
+    "analytic": {
+      "analysis_type": "构词",
+      "analysis": "ana-（向上/彻底拆开） + ly（松开/解开，希腊 lysis） + -tic（形容词） -> 逐层拆解剖析 -> 分析的，解析的。"
+    },
+    "anecdote": {
+      "analysis_type": "构词",
+      "analysis": "an-（不） + ec-（向外） + dot（给出，希腊 didonai） -> 未公开发布的秘闻 -> 奇闻轶事，短小趣闻。"
+    },
+    "anniversary": {
+      "analysis_type": "构词",
+      "analysis": "ann（年） + -i- + vers（转） + -ary（名词） -> 岁月一转又一年 -> 周年纪念。"
+    },
+    "ascertain": {
+      "analysis_type": "构词",
+      "analysis": "as-（加强） + cert（确信/弄清） + -ain（动词） -> 弄得确凿无疑 -> 查明，确定。"
+    },
+    "auxiliary": {
+      "analysis_type": "构词",
+      "analysis": "aux（增加/援助，拉丁 augere） + -il + -iary（形容词/名词） -> 添力相助的 -> 辅助的，备用的；助手。"
+    },
+    "birth": {
+      "analysis_type": "派生",
+      "analysis": "bir（古英语 gebyrd，与 bear/fer “承载/生育”同源） + -th（名词） -> 分娩，出生；出身。"
+    },
+    "bunch": {
+      "analysis_type": "词源",
+      "analysis": "源自中古英语 bunche（肿块/扎起的一团，词源存疑） -> 束，串，捆；一群，一伙。"
+    },
+    "cart": {
+      "analysis_type": "词源",
+      "analysis": "源自古诺尔斯语 kartr（轻便木车） -> 手推车，马车；用车运。"
+    },
+    "cartoon": {
+      "analysis_type": "派生",
+      "analysis": "cart（纸板/图，源自意大利语 cartone） + -oon（大） -> 大幅底稿画 -> 漫画，动画片，卡通片。"
+    },
+    "chapter": {
+      "analysis_type": "构词",
+      "analysis": "capit（头/标题，拉丁 capitulum） + -er -> 文中领起各段的小标题 -> 章，回，篇。"
+    },
+    "chronicle": {
+      "analysis_type": "构词",
+      "analysis": "chron（时间/年代） + -icle（小/物） -> 按时间先后记录 -> 编年史，年代记。"
+    },
+    "cite": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 citāre（唤起/传唤，经古法语 citer） -> 唤出佐证 -> 引用，引证；表彰。"
+    },
+    "companion": {
+      "analysis_type": "构词",
+      "analysis": "com-（共同） + pan（面包，拉丁 panis） + -ion（人） -> 同吃面包之人 -> 同伴，朋友，陪伴。"
+    },
+    "complaint": {
+      "analysis_type": "构词",
+      "analysis": "com-（加强） + plaint（哀叹/捶胸，源自拉丁 plangere） -> 诉苦，抱怨，控诉。"
+    },
+    "comply": {
+      "analysis_type": "构词",
+      "analysis": "com-（完全） + ply（填满/履行，源自拉丁 complere） -> 照要求履行到位 -> 遵守，遵从，顺从。"
+    },
+    "comprise": {
+      "analysis_type": "构词",
+      "analysis": "com-（共同） + pris（抓住/容纳，拉丁 prehendere） + -e -> 囊括其中 -> 包含，构成。"
+    },
+    "conceal": {
+      "analysis_type": "构词",
+      "analysis": "con-（完全） + ceal（隐藏，拉丁 celare） -> 严严实实藏起 -> 隐藏，掩盖，隐瞒。"
+    },
+    "conceit": {
+      "analysis_type": "构词",
+      "analysis": "con-（共同） + ceit（拿/构想，源自拉丁 conceptus） -> 自我感觉过佳 -> 自负，骄傲自大。"
+    },
+    "conspicuous": {
+      "analysis_type": "构词",
+      "analysis": "con-（完全） + spic（看） + -uous（形容词） -> 人人一眼就能看到 -> 显眼的，引人注目的。"
+    },
+    "contempt": {
+      "analysis_type": "构词",
+      "analysis": "con-（彻底） + tempt（蔑视，拉丁 temnere） -> 彻头彻尾看不起 -> 轻视，轻蔑。"
+    },
+    "convenient": {
+      "analysis_type": "构词",
+      "analysis": "con-（共同） + ven（来） + -ient（形容词） -> 凑到一块顺手合用 -> 便利的，近便的。"
+    },
+    "cord": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 khordē（肠线/绳索） -> 绳索，粗线，束缚。"
+    },
+    "cosmetic": {
+      "analysis_type": "构词",
+      "analysis": "cosm（秩序/修饰，希腊 kosmos） + -etic（形容词） -> 整饰仪容的 -> 化妆品；化妆用的。"
+    },
+    "deceit": {
+      "analysis_type": "构词",
+      "analysis": "de-（偏离/向下） + ceit（抓/拿，源自拉丁 decipere） -> 设局误导抓取 -> 欺骗，欺诈。"
+    },
+    "defeat": {
+      "analysis_type": "构词",
+      "analysis": "de-（解除/毁坏） + feat（做，源自拉丁 factum） -> 摧毁对方所成 -> 击败，战胜；挫败。"
+    },
+    "despise": {
+      "analysis_type": "构词",
+      "analysis": "de-（向下） + spis（看，拉丁 specere） + -e -> 低头蔑视 -> 鄙视，厌恶，看不起。"
+    },
+    "despite": {
+      "analysis_type": "构词",
+      "analysis": "de-（向下） + spite（看，与 despise 同源） -> 不放在眼里 -> 不顾，尽管。"
+    },
+    "destiny": {
+      "analysis_type": "构词",
+      "analysis": "de-（彻底） + stin（立定，拉丁 stare） + -y（名词） -> 早已注定之事 -> 命运，定数。"
+    },
+    "dilute": {
+      "analysis_type": "构词",
+      "analysis": "di-（分开） + lut（冲洗，拉丁 luere） + -e -> 兑水冲开 -> 稀释，冲淡；削弱。"
+    },
+    "discreet": {
+      "analysis_type": "构词",
+      "analysis": "dis-（分开） + creet（分辨，拉丁 cernere） -> 善于权衡区分 -> 谨慎的，周到的。"
+    },
+    "disguise": {
+      "analysis_type": "构词",
+      "analysis": "dis-（改换/取消） + guise（装束/外观） -> 改换本来面目 -> 伪装，假装；隐瞒。"
+    },
+    "dismay": {
+      "analysis_type": "构词",
+      "analysis": "dis-（失去） + may（力量/能力，与 might 同源） -> 瞬间泄气 -> 沮丧，担忧，失望。"
+    },
+    "dispatch": {
+      "analysis_type": "构词",
+      "analysis": "dis-（解除） + patch（阻碍，源自古法语 despeechier） -> 消除羁绊速办 -> 派遣，发送；迅速处理。"
+    },
+    "dissipate": {
+      "analysis_type": "构词",
+      "analysis": "dis-（四散） + sip（投掷，拉丁 supare） + -ate（动词） -> 四处抛散 -> 驱散，消散，浪费。"
+    },
+    "distil": {
+      "analysis_type": "构词",
+      "analysis": "di-（向下） + stil（滴，拉丁 stilla） -> 一滴滴析出 -> 蒸馏，提炼。"
+    },
+    "distinct": {
+      "analysis_type": "构词",
+      "analysis": "di-（分开） + stinct（刺/标记，拉丁 stinguere） -> 标出界限区分 -> 清楚的，显著的，不同的。"
+    },
+    "diverge": {
+      "analysis_type": "构词",
+      "analysis": "di-（分开） + verg（倾斜/转向） + -e -> 各自分向一侧 -> 分岔，分歧。"
+    },
+    "divorce": {
+      "analysis_type": "构词",
+      "analysis": "di-（分开） + vorc（转，拉丁 vertere） + -e -> 转身各奔东西 -> 离婚，分离。"
+    },
+    "domain": {
+      "analysis_type": "构词",
+      "analysis": "dom（家/统治，拉丁 dominus） + -ain（名词） -> 领主辖区 -> 领域，范围，领土。"
+    },
+    "dominate": {
+      "analysis_type": "构词",
+      "analysis": "dom（统治/主人） + -in + -ate（动词） -> 当家主导 -> 支配，占优势。"
+    },
+    "eclipse": {
+      "analysis_type": "构词",
+      "analysis": "ec-（向外/离开） + lips（离开/缺席，希腊 leipein） + -e -> 光辉隐退 -> 日食，月食；使黯然失色。"
+    },
+    "enlarge": {
+      "analysis_type": "构词",
+      "analysis": "en-（使） + large（大） -> 扩大，增大；详述。"
+    },
+    "enrich": {
+      "analysis_type": "构词",
+      "analysis": "en-（使） + rich（富裕/肥沃） -> 使富足，使肥沃。"
+    },
+    "erroneous": {
+      "analysis_type": "构词",
+      "analysis": "err（走偏/犯错） + -one + -ous（形容词） -> 错误的，不正确的。"
+    },
+    "evacuate": {
+      "analysis_type": "构词",
+      "analysis": "e-（向外） + vacu（空） + -ate（动词） -> 腾空撤离 -> 疏散，撤离。"
+    },
+    "exemplify": {
+      "analysis_type": "构词",
+      "analysis": "ex-（出来） + empl（拿取/样本，拉丁 exemplum） + -ify（使） -> 举出实例 -> 例证，例示。"
+    },
+    "exert": {
+      "analysis_type": "构词",
+      "analysis": "ex-（向外） + sert（连/推，拉丁 serere） -> 向外发力 -> 发挥，运用，施以影响。"
+    },
+    "experience": {
+      "analysis_type": "构词",
+      "analysis": "ex-（出来） + peri（尝试/冒险） + -ence（名词） -> 亲身试炼所得 -> 经历，经验，体验。"
+    },
+    "explain": {
+      "analysis_type": "构词",
+      "analysis": "ex-（向外） + plain（平/清楚） -> 摊平讲清 -> 解释，说明。"
+    },
+    "explore": {
+      "analysis_type": "构词",
+      "analysis": "ex-（向外） + plore（呼喊/搜寻，原指猎人搜林） -> 探险，探测，探究。"
+    },
+    "fabulous": {
+      "analysis_type": "构词",
+      "analysis": "fabul（寓言/神话，源自 fab 说） + -ous（形容词） -> 如神话般精彩 -> 极好的，绝妙的。"
+    },
+    "feat": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 factum（已做成之事，与 fact 同源），经古法语 fait 进入英语 -> 功绩，壮举，绝技。"
+    },
+    "fort": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 fortis（坚固的/强壮的），经古法语 fort 进入英语 -> 堡垒，要塞。"
+    },
+    "frail": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 fragilis（易碎的，与 fragile 同源），经古法语 frele 软化 -> 脆弱的，意志薄弱的。"
+    },
+    "fuse": {
+      "analysis_type": "构词",
+      "analysis": "fus（熔化/倾倒，拉丁 fundere） + -e -> 熔化衔接 -> 保险丝，熔合，结合。"
+    },
+    "gradient": {
+      "analysis_type": "构词",
+      "analysis": "grad（步/阶） + -ient（形容词/名词） -> 逐级上升的倾斜度 -> 斜坡，梯度；倾斜的。"
+    },
+    "humane": {
+      "analysis_type": "派生",
+      "analysis": "human（人） + -e（词义分化） -> 充满人性关怀的 -> 人道的，仁慈的。"
+    },
+    "imprison": {
+      "analysis_type": "构词",
+      "analysis": "im-（进入） + prison（监狱） -> 关押，监禁；束缚，限制。"
+    },
+    "improve": {
+      "analysis_type": "构词",
+      "analysis": "im-（使） + prov（古法语 prou “益处”，源自拉丁 prode） + -e -> 带来益处 -> 改善，改进，进步。"
+    },
+    "inherit": {
+      "analysis_type": "构词",
+      "analysis": "in-（进入） + herit（继承人，源自拉丁 heres） -> 接过遗产地位 -> 继承，遗传。"
+    },
+    "innumerable": {
+      "analysis_type": "构词",
+      "analysis": "in-（否定） + numer（数） + -able（可…的） -> 数也数不清 -> 无数的，数不清的。"
+    },
+    "insure": {
+      "analysis_type": "构词",
+      "analysis": "in-（使） + sure（确保/安全） -> 给……提供保障 -> 给……保险，确保。"
+    },
+    "jealousy": {
+      "analysis_type": "派生",
+      "analysis": "jealous（嫉妒的，源自希腊 zēlos “热忱/醋意”） + -y（名词） -> 妒忌，猜忌，羡慕。"
+    },
+    "legitimate": {
+      "analysis_type": "构词",
+      "analysis": "leg（法律，拉丁 lex） + -itim + -ate（形容词） -> 合乎法理的 -> 正当的，合理的，合法的。"
+    },
+    "majesty": {
+      "analysis_type": "构词",
+      "analysis": "maj（伟大/宏大） + -esty（名词） -> 宏伟庄严 -> 雄伟，壮丽，威严。"
+    },
+    "malignant": {
+      "analysis_type": "构词",
+      "analysis": "mal（恶/坏） + ign（生/本质，拉丁 genus） + -ant（形容词） -> 本性恶毒的 -> 恶性的，致命的。"
+    },
+    "manifest": {
+      "analysis_type": "构词",
+      "analysis": "mani（手） + fest（触及/抓住） -> 仿佛伸手可触 -> 显示，表明；明显的。"
+    },
+    "medieval": {
+      "analysis_type": "构词",
+      "analysis": "medi（中间） + ev（时代，拉丁 aevum） + -al（形容词） -> 居中时代的 -> 中世纪的，中古的。"
+    },
+    "messenger": {
+      "analysis_type": "派生",
+      "analysis": "mess（发送，源自 miss） + -eng + -er（人） -> 传信之人 -> 信使，送信者。"
+    },
+    "midst": {
+      "analysis_type": "派生",
+      "analysis": "mid（中间） + -st（名词/副词化） -> 正中位置 -> 中间，在……当中。"
+    },
+    "miniature": {
+      "analysis_type": "构词",
+      "analysis": "mini（微小） + -ature（名词） -> 精致微缩品 -> 微型的，微小的；缩影。"
+    },
+    "mitten": {
+      "analysis_type": "词源",
+      "analysis": "源自中古法语 mitaine（半指/连指手套，具体词源有争议） -> 连指手套，露指手套。"
+    },
+    "mode": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 modus（衡量/尺度/方式），经古法语 mode 进入英语 -> 模态，样式，文体。"
+    },
+    "moment": {
+      "analysis_type": "构词",
+      "analysis": "mo（移动，源自 mov） + -ment（名词） -> 带动刻度一动的瞬间 -> 片刻，瞬间，时刻。"
+    },
+    "negligent": {
+      "analysis_type": "构词",
+      "analysis": "neg-（不） + lig（挑选/重视，源自 leg） + -ent（形容词） -> 不加留心挑选 -> 疏忽的，失职的。"
+    },
+    "obey": {
+      "analysis_type": "构词",
+      "analysis": "ob-（朝向） + ey（听，源自拉丁 audire） -> 侧耳听从 -> 顺从，服从，遵守。"
+    },
+    "optimum": {
+      "analysis_type": "构词",
+      "analysis": "opt（最佳，拉丁 optimus） + -imum（最高级） -> 最优的，最适宜的；最佳条件。"
+    },
+    "origin": {
+      "analysis_type": "构词",
+      "analysis": "ori（升起/开始） + -gin（名词） -> 最初萌发之处 -> 起源，由来，出身。"
+    },
+    "outrage": {
+      "analysis_type": "构词",
+      "analysis": "out-（越界/超过，源自拉丁 ultra） + -rage（古法语名词后缀 -age） -> 越界过分之举 -> 暴行，侮辱，愤慨。"
+    },
+    "pacific": {
+      "analysis_type": "构词",
+      "analysis": "pac（和平） + -ific（使/产生） -> 带来和平的 -> 和平的，安静的；太平洋。"
+    },
+    "partner": {
+      "analysis_type": "构词",
+      "analysis": "part（部分/分担） + -ner（经古法语 parçoner 共同享有者） -> 共担一份之人 -> 伙伴，搭档，合伙人；配偶。"
+    },
+    "patriot": {
+      "analysis_type": "构词",
+      "analysis": "patri（祖国/父亲） + -ot（人） -> 守护祖国之人 -> 爱国者。"
+    },
+    "pause": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 pausis（停止/歇息），经拉丁语 pausa 进入英语 -> 中止，暂停；停顿。"
+    },
+    "perish": {
+      "analysis_type": "构词",
+      "analysis": "per-（彻底/穿过） + ish（走，源自拉丁 ire） -> 彻底走尽生命 -> 惨死，灭亡，毁灭。"
+    },
+    "perpendicular": {
+      "analysis_type": "构词",
+      "analysis": "per-（完全） + pend（悬挂） + -icular（形容词） -> 像铅锤般直直下垂 -> 垂直的；垂线。"
+    },
+    "phrase": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 phrasis（表达/措辞，与说相关） -> 短语，词组；警句名言。"
+    },
+    "plead": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 placitum（满意/裁定，经古法语 plaidier 法庭辩护） -> 恳求，乞求，抗辩。"
+    },
+    "postulate": {
+      "analysis_type": "构词",
+      "analysis": "postul（要求，拉丁 postulare） + -ate（动词/名词） -> 提出前提要求 -> 假定，基本条件。"
+    },
+    "pound": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 pund（< 拉丁语 pondo “重量/秤”，与 pend/pens 同源） -> 磅，英镑；重击。"
+    },
+    "precipitate": {
+      "analysis_type": "构词",
+      "analysis": "pre-（向前） + cipit（头，源自 capit） + -ate（动词） -> 头朝前栽坠 -> 促成，使陷入，使沉淀；沉淀物。"
+    },
+    "raise": {
+      "analysis_type": "词源",
+      "analysis": "源自古诺尔斯语 reisa（使升起，与 rise 为使动对词） -> 举起，抬高；筹集，抚养。"
+    },
+    "rectangle": {
+      "analysis_type": "构词",
+      "analysis": "rect（直/正） + angle（角） -> 四个直角的图形 -> 长方形，矩形。"
+    },
+    "redundant": {
+      "analysis_type": "构词",
+      "analysis": "red-（回/反复） + und（波浪/涌流） + -ant（形容词） -> 满溢多余出来的 -> 多余的，累赘的；被裁员的。"
+    },
+    "refrain": {
+      "analysis_type": "构词",
+      "analysis": "re-（向后） + frain（缰绳/马勒，源自拉丁 frenum） -> 拉住勒紧 -> 克制，避免；副歌，叠句。"
+    },
+    "rein": {
+      "analysis_type": "构词",
+      "analysis": "re-（向后） + in（拉丁 tenere “握住”，经古法语 resne） -> 向后拉住马的绳 -> 缰绳，控制。"
+    },
+    "rely": {
+      "analysis_type": "构词",
+      "analysis": "re-（加强） + ly（捆绑/系牢，源自拉丁 ligare） -> 牢牢系于其上 -> 依赖，依靠，信赖。"
+    },
+    "remain": {
+      "analysis_type": "构词",
+      "analysis": "re-（向后/留） + main（停留，源自拉丁 manere） -> 留在原地 -> 保持，逗留，剩余。"
+    },
+    "remainder": {
+      "analysis_type": "派生",
+      "analysis": "remain（剩余） + -der（名词） -> 剩余物，残余，余数。"
+    },
+    "reminiscent": {
+      "analysis_type": "构词",
+      "analysis": "re-（回） + minisc（记起，与 memor 同源） + -ent（形容词） -> 令人追忆起往事的 -> 怀旧的，使人联想的。"
+    },
+    "remnant": {
+      "analysis_type": "构词",
+      "analysis": "re-（留） + mn（停留，源自拉丁 manere） + -ant（名词） -> 留下来的部分 -> 残余部分，残迹。"
+    },
+    "requisite": {
+      "analysis_type": "构词",
+      "analysis": "re-（再三） + quisit（寻求） + -e -> 不可或缺之物 -> 必需品，要素；必要的。"
+    },
+    "result": {
+      "analysis_type": "构词",
+      "analysis": "re-（回） + sult（跳跃，源自拉丁 salire） -> 反弹回来的后果 -> 结果，成绩，致使。"
+    },
+    "retard": {
+      "analysis_type": "构词",
+      "analysis": "re-（向后） + tard（迟缓，拉丁 tardus） -> 往回拖慢 -> 延迟，妨碍，使减速。"
+    },
+    "riddle": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 rǣdels（猜解之物，与 read “解读”同源） -> 谜，谜语，难解之谜。"
+    },
+    "royal": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 rēgālis（国王的，reg 统治），经古法语 roial 进入英语 -> 王室的，皇家的。"
+    },
+    "royalty": {
+      "analysis_type": "派生",
+      "analysis": "royal（王室的） + -ty（名词） -> 皇室，王族成员，王权。"
+    },
+    "salvage": {
+      "analysis_type": "构词",
+      "analysis": "salv（拯救/安全，源自 sal/salut） + -age（名词/动词） -> 抢救，打捞，救援。"
+    },
+    "scenario": {
+      "analysis_type": "构词",
+      "analysis": "scen（场景/舞台，源自希腊 skēnē） + -ario（意大利语名词） -> 舞台分场设想 -> 设想，方案，剧本。"
+    },
+    "scope": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 skopos（看的目标/视野，经意大利语 scopo） -> 范围，机会，眼界。"
+    },
+    "secret": {
+      "analysis_type": "构词",
+      "analysis": "se-（分开） + cret（筛选/分辨，源自 cern） -> 分开单独收起 -> 秘密的，隐蔽的。"
+    },
+    "secretary": {
+      "analysis_type": "派生",
+      "analysis": "secret（秘密/机密） + -ary（人） -> 掌管机密文件之人 -> 秘书，书记；大臣。"
+    },
+    "set": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 settan（使坐下/安置，与 sit 互为使动对词） -> 放置，设定，调整；一套。"
+    },
+    "simultaneous": {
+      "analysis_type": "构词",
+      "analysis": "simul（同时/同一） + -taneous（形容词） -> 在同一时刻发生的 -> 同时的，同步的。"
+    },
+    "site": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 situs（位置/放置，与 pon/pos 同族义群），经古法语 site 进入英语 -> 位置，场所，遗址。"
+    },
+    "solid": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 solidus（坚实的/完整的） -> 坚硬的，稳固的，固体的。"
+    },
+    "solidarity": {
+      "analysis_type": "派生",
+      "analysis": "solid（坚实/整体） + -arity（名词） -> 凝聚成坚固整体 -> 团结一致。"
+    },
+    "solo": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 sōlus（单独的），经意大利语 solo 进入英语 -> 单独的；独奏，独唱。"
+    },
+    "soluble": {
+      "analysis_type": "构词",
+      "analysis": "solu（溶解/解开，源自 solv） + -ble（可…的） -> 可以溶化的 -> 可溶解的，可解决的。"
+    },
+    "spectacle": {
+      "analysis_type": "构词",
+      "analysis": "spect（看） + -acle（名词/物） -> 令人驻足观赏之景 -> 壮观场面，精彩表演。"
+    },
+    "stall": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 steall（站立之处/畜栏，与 sta 同源） -> 货摊；（使）熄火，拖延。"
+    },
+    "stead": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 stede（位置/站立之地，与 sta 同源） -> 代替某人/某物的位置。"
+    },
+    "stool": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 stōl（座椅，与 sta 同源） -> 凳子，高脚凳；大便。"
+    },
+    "subdue": {
+      "analysis_type": "构词",
+      "analysis": "sub-（向下） + due（引导，源自 duc） -> 向下压服引导 -> 使屈服，征服，克制。"
+    },
+    "system": {
+      "analysis_type": "构词",
+      "analysis": "sy-（syn- 共同） + ste（站立） + -m（名词） -> 并立组成的有机整体 -> 系统，体系，制度。"
+    },
+    "talent": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊语 talanton（天平/重量单位 -> 银币 -> 天赋才能，与 tolerate 同源） -> 天赋，天资，人才。"
+    },
+    "technical": {
+      "analysis_type": "构词",
+      "analysis": "techn（技艺，希腊 tekhnē） + -ical（形容词） -> 技术上的，专门的。"
+    },
+    "tend": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 tendere（伸展/倾向），经中古英语 tenden 进入英语 -> 往往会，趋向于；照料。"
+    },
+    "text": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 textus（编织成的织物 -> 篇章结构） -> 原文，本文，课文。"
+    },
+    "tolerant": {
+      "analysis_type": "构词",
+      "analysis": "toler（承受/忍耐） + -ant（形容词） -> 容忍的，有耐力的。"
+    },
+    "trace": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 tractus（拉出的线条，与 tract 同源），经古法语 trace 进入英语 -> 追踪，追溯；痕迹。"
+    },
+    "traffic": {
+      "analysis_type": "词源",
+      "analysis": "源自意大利语 trafficare（往来贸易，词源存疑） -> 交通，车流量；非法交易。"
+    },
+    "transcend": {
+      "analysis_type": "构词",
+      "analysis": "trans-（跨越） + scend（攀登） -> 翻越既有上限 -> 超出，超越，胜过。"
+    },
+    "transcribe": {
+      "analysis_type": "构词",
+      "analysis": "trans-（转/换） + scribe（写） -> 转移抄写 -> 抄写，誊写。"
+    },
+    "vacuity": {
+      "analysis_type": "构词",
+      "analysis": "vacu（空） + -ity（名词） -> 空虚，茫然，缺乏思考。"
+    },
+    "vague": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 vagus（漫游的/游移不定的），经中古法语 vague 进入英语 -> 含糊的，不清楚的。"
+    },
+    "versus": {
+      "analysis_type": "构词",
+      "analysis": "vers（转/面向） + -us -> 相对而立 -> 与……相对，对抗（vs.）。"
+    },
+    "viable": {
+      "analysis_type": "构词",
+      "analysis": "vi（生命，源自 vit） + -able（可…的） -> 能够存活的 -> 切实可行的，有望成功的。"
+    },
+    "void": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 vacivus（空缺的，与 vac 同源），经中古英语 voide 进入英语 -> 无效的，空的；空虚感。"
+    },
+    "voluntary": {
+      "analysis_type": "构词",
+      "analysis": "vol（意愿） + -unt + -ary（形容词） -> 出自本愿的 -> 自愿的，志愿的。"
+    },
+    "vowel": {
+      "analysis_type": "构词",
+      "analysis": "vo（声音，源自 voc） + -wel（拉丁 vocalis “发声的”） -> 发出响亮声音的字母 -> 元音，元音字母。"
+    },
+    "accustom": {
+      "analysis_type": "构词",
+      "analysis": "ac-（朝向/使） + custom（习惯） -> 使养成习惯 -> 使习惯于。"
+    },
+    "adolescent": {
+      "analysis_type": "构词",
+      "analysis": "ad-（向） + olesc（成长，与 adult 同源） + -ent（形容词/名词） -> 正在成长之人 -> 青春期的，青少年。"
+    },
+    "allot": {
+      "analysis_type": "构词",
+      "analysis": "al-（向/给） + lot（签/份额） -> 按份额分派 -> 分配，分派，划拨。"
+    },
+    "ample": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 amplus（宽大的/充裕的） -> 大量的，充足的，丰富的。"
+    },
+    "amplitude": {
+      "analysis_type": "构词",
+      "analysis": "ampl（宽大/充足） + -itude（名词） -> 广阔，充足，幅度。"
+    },
+    "cardinal": {
+      "analysis_type": "构词",
+      "analysis": "cardin（门轴/关键，拉丁 cardo） + -al（形容词/名词） -> 如门轴般关键的 -> 最主要的，基数的；红衣主教。"
+    },
+    "comic": {
+      "analysis_type": "构词",
+      "analysis": "com（喜剧/狂欢，希腊 kōmos） + -ic（形容词） -> 滑稽的，喜剧的；喜剧演员。"
+    },
+    "contrive": {
+      "analysis_type": "构词",
+      "analysis": "con-（共同） + trive（古法语 trover “发现/构想”） -> 绞尽脑汁想出 -> 谋划，设计，设法做到。"
+    },
+    "cynical": {
+      "analysis_type": "构词",
+      "analysis": "cyn（犬，希腊 kynikos “犬儒学派”） + -ical（形容词） -> 愤世嫉俗的，怀疑人皆自私的。"
+    },
+    "decent": {
+      "analysis_type": "构词",
+      "analysis": "dec（适宜/体面，拉丁 decēre） + -ent（形容词） -> 有分寸的，得体的，大方的。"
+    },
+    "detect": {
+      "analysis_type": "构词",
+      "analysis": "de-（揭去） + tect（覆盖，拉丁 tegere） -> 揭开盖子露出真相 -> 发现，察觉，探测。"
+    },
+    "dimension": {
+      "analysis_type": "构词",
+      "analysis": "di-（分开） + mens（测量，拉丁 metiri） + -ion（名词） -> 各向度量尺度 -> 尺寸，维度，面积。"
+    },
+    "dramatic": {
+      "analysis_type": "构词",
+      "analysis": "dramat（戏剧/行动，希腊 drama） + -ic（形容词） -> 戏剧性的，生动的，剧烈的。"
+    },
+    "dynamic": {
+      "analysis_type": "构词",
+      "analysis": "dynam（能量/力量，希腊 dynamis） + -ic（形容词） -> 动态的，有活力的，动力的。"
+    },
+    "embrace": {
+      "analysis_type": "构词",
+      "analysis": "em-（进入） + brace（双臂，源自拉丁 brachium） -> 纳入双臂之中 -> 拥抱；包含，采纳。"
+    },
+    "embroidery": {
+      "analysis_type": "构词",
+      "analysis": "em-（加于） + broid（饰边/绣花） + -ery（名词） -> 刺绣，刺绣品。"
+    },
+    "eternal": {
+      "analysis_type": "构词",
+      "analysis": "etern（时代/永恒，源自拉丁 aevum） + -al（形容词） -> 永恒的，永远的。"
+    },
+    "extreme": {
+      "analysis_type": "构词",
+      "analysis": "extr（向外，拉丁 extra） + -eme（最高级） -> 最外侧边缘 -> 极端的，极度的；末端。"
+    },
+    "foremost": {
+      "analysis_type": "复合",
+      "analysis": "fore（在前） + most（最） -> 最先的，最重要的；首要地。"
+    },
+    "forever": {
+      "analysis_type": "复合",
+      "analysis": "for（持续） + ever（永远） -> 永远，永久。"
+    },
+    "gigantic": {
+      "analysis_type": "构词",
+      "analysis": "gigant（巨人，希腊 gigas） + -ic（形容词） -> 巨人般的，巨大的。"
+    },
+    "incumbent": {
+      "analysis_type": "构词",
+      "analysis": "in-（在…上） + cumb（靠/卧，拉丁 cumbere） + -ent（形容词/名词） -> 肩负责任居于其位 -> 现任的，负有义务的；在职者。"
+    },
+    "indeed": {
+      "analysis_type": "复合",
+      "analysis": "in（在） + deed（行动/事实） -> 事实上 -> 的确，实在，真正地。"
+    },
+    "inflate": {
+      "analysis_type": "构词",
+      "analysis": "in-（向内） + flate（吹，拉丁 flare） -> 向内吹气 -> 使充气，使膨胀；通货膨胀。"
+    },
+    "instinct": {
+      "analysis_type": "构词",
+      "analysis": "in-（向内） + stinct（刺/驱使，拉丁 stinguere） -> 天生内在驱力 -> 本能，直觉。"
+    },
+    "intrigue": {
+      "analysis_type": "构词",
+      "analysis": "in-（进入） + trigue（纠缠/圈套，源自拉丁 tricae） -> 陷入复杂圈套 -> 阴谋，密谋；引起好奇。"
+    },
+    "material": {
+      "analysis_type": "构词",
+      "analysis": "materi（物质/木料，源自拉丁 mater “母体”） + -al（形容词/名词） -> 材料，物资；物质的。"
+    },
+    "mistress": {
+      "analysis_type": "派生",
+      "analysis": "mister/master（主人） + -ess（阴性） -> 女主人，主妇，情妇。"
+    },
+    "municipal": {
+      "analysis_type": "构词",
+      "analysis": "muni（职责/公共） + cip（承担，源自 cap） + -al（形容词） -> 承担市政自治的 -> 市政的，自治区的。"
+    },
+    "necessitate": {
+      "analysis_type": "构词",
+      "analysis": "necess（必需，拉丁 necesse） + -it + -ate（动词） -> 使成为必须 -> 迫使，需要。"
+    },
+    "nevertheless": {
+      "analysis_type": "复合",
+      "analysis": "never（从不） + the + less（更少） -> 丝毫不少于此 -> 然而，虽然如此。"
+    },
+    "obese": {
+      "analysis_type": "构词",
+      "analysis": "ob-（过度） + es（吃，拉丁 edere） + -e -> 吃得过度丰腴 -> 肥胖的。"
+    },
+    "official": {
+      "analysis_type": "构词",
+      "analysis": "offic（职责/办公，源自 op+fac 做事） + -ial（形容词/名词） -> 官方的，正式的；官员。"
+    },
+    "premier": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 prīmārius（第一的/首要的），经法语 premier 进入英语 -> 首要的；总理，首相。"
+    },
+    "propaganda": {
+      "analysis_type": "构词",
+      "analysis": "pro-（向前） + pag（插栽/繁衍，拉丁 pangere） + -anda（动形词） -> 广为播撒推广 -> 宣传，鼓吹。"
+    },
+    "propagate": {
+      "analysis_type": "构词",
+      "analysis": "pro-（向前） + pag（繁殖/栽插） + -ate（动词） -> 传播，繁殖，宣传。"
+    },
+    "protocol": {
+      "analysis_type": "构词",
+      "analysis": "proto-（最初/第一） + col（胶水，指粘贴在卷轴首部的摘要） -> 草案，礼仪，协议。"
+    },
+    "prudent": {
+      "analysis_type": "构词",
+      "analysis": "prud（< pro- 提前 + vid 看，缩合拉丁 providens） + -ent（形容词） -> 事先看清利害 -> 审慎的，精明的。"
+    },
+    "rapture": {
+      "analysis_type": "构词",
+      "analysis": "rapt（抓走/夺魂，拉丁 rapere） + -ure（名词） -> 魂被夺走般的陶醉 -> 狂喜，着迷。"
+    },
+    "refuge": {
+      "analysis_type": "构词",
+      "analysis": "re-（回/退） + fuge（逃，拉丁 fugere） -> 退避躲藏之所 -> 庇护，避难；避难所。"
+    },
+    "rehearse": {
+      "analysis_type": "构词",
+      "analysis": "re-（重新） + hearse（原指耙子，反复耙地般练习） -> 排练，排演，复述。"
+    },
+    "rejoice": {
+      "analysis_type": "构词",
+      "analysis": "re-（再次/加强） + joice（欢喜，源自拉丁 gaudere） -> 非常高兴，深感欣喜。"
+    },
+    "renown": {
+      "analysis_type": "构词",
+      "analysis": "re-（反复） + nown（名称，源自拉丁 nomen） -> 名字被反复传颂 -> 名誉，声望。"
+    },
+    "reproach": {
+      "analysis_type": "构词",
+      "analysis": "re-（回） + proach（靠近，源自拉丁 prope） -> 贴近当面指摘 -> 责备，批评，谴责。"
+    },
+    "ritual": {
+      "analysis_type": "构词",
+      "analysis": "rit（习俗/规程，拉丁 ritus） + -ual（形容词/名词） -> 仪式，典礼；仪式上的。"
+    },
+    "sanction": {
+      "analysis_type": "构词",
+      "analysis": "sanct（神圣/裁定，拉丁 sancire） + -ion（名词） -> 具有权威效力的裁定 -> 制裁，处罚；认可，准许。"
+    },
+    "sculpture": {
+      "analysis_type": "构词",
+      "analysis": "sculpt（雕刻，拉丁 sculpere） + -ure（名词） -> 雕像，雕塑作品。"
+    },
+    "senior": {
+      "analysis_type": "构词",
+      "analysis": "sen（老/年长，拉丁 senex） + -ior（比较级） -> 年长的，资深的；年长者。"
+    },
+    "serpent": {
+      "analysis_type": "构词",
+      "analysis": "serp（爬行，拉丁 serpere） + -ent（施动者） -> 爬行动物 -> 蛇，狡猾之人。"
+    },
+    "spatial": {
+      "analysis_type": "构词",
+      "analysis": "spat（空间，拉丁 spatium） + -ial（形容词） -> 空间的，占据空间的。"
+    },
+    "tournament": {
+      "analysis_type": "构词",
+      "analysis": "tourn（旋转/回旋，古法语 tornoier） + -ment（名词） -> 骑士策马回旋比武 -> 锦标赛，联赛。"
+    },
+    "unilateral": {
+      "analysis_type": "构词",
+      "analysis": "uni-（单一） + later（侧面/边） + -al（形容词） -> 只有一边的 -> 单方的，单边的。"
+    },
+    "unless": {
+      "analysis_type": "构词",
+      "analysis": "un-（源自 on 在） + less（更少/较低条件） -> 若非如此 -> 除非，除……之外。"
+    },
+    "warrant": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 warant（保护者/担保凭证，源自日耳曼语） -> 令状，授权令；使有必要。"
+    },
+    "warranty": {
+      "analysis_type": "派生",
+      "analysis": "warrant（担保） + -y（名词） -> （商品的）保修单，担保书。"
+    },
+    "decimal": {
+      "analysis_type": "构词",
+      "analysis": "decim（十，拉丁 decem） + -al（形容词/名词） -> 十进位的，小数的；小数。"
+    },
+    "finite": {
+      "analysis_type": "构词",
+      "analysis": "fin（界限/结束） + -ite（形容词） -> 有边界限制的 -> 有限的；有限之物。"
+    },
+    "imperative": {
+      "analysis_type": "构词",
+      "analysis": "im-（进入/施加） + per（命令/准备，拉丁 imperare） + -ative（形容词/名词） -> 极重要的，必要的；命令。"
+    },
+    "lavish": {
+      "analysis_type": "词源",
+      "analysis": "源自古法语 lavasse（倾盆大雨，与 lave 洗涤同源） -> 倾倒般挥霍 -> 奢侈的，盛大的；慷慨给予。"
+    },
+    "lesbian": {
+      "analysis_type": "词源",
+      "analysis": "源自希腊莱斯博斯岛 Lesbos（女诗人萨福故乡） -> 女同性恋的；女同性恋者。"
+    },
+    "militant": {
+      "analysis_type": "构词",
+      "analysis": "milit（战斗/军事） + -ant（形容词/名词） -> 好斗的，激进的；激进分子。"
+    },
+    "notwithstanding": {
+      "analysis_type": "复合",
+      "analysis": "not（不） + withstanding（阻挡/经受） -> 不受其阻挡 -> 虽然，尽管。"
+    },
+    "optic": {
+      "analysis_type": "构词",
+      "analysis": "opt（视觉/眼睛，希腊 opsis） + -ic（形容词） -> 眼睛的，视觉的；光学部件。"
+    },
+    "alert": {
+      "analysis_type": "词源",
+      "analysis": "源自意大利语 all'erta（在瞭望塔/高处守望） -> 警觉的，灵敏的；警报。"
+    }
+  },
+  "cet4_analysis_upgrades": {
+    "render": {
+      "analysis_type": "构词",
+      "analysis": "re-（回/返回） + dare（给予） -> 将成果或答复回交对方 -> 致使，使得；给予，提供；翻译转译；渲染呈现。"
+    }
+  }
+}
