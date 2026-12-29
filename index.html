@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.56_resume" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.56_resume'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.56_resume'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.57_choice" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.57_choice'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.57_choice'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
   <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发，自动降级尝试 phrases_data_1200_universal.js） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
-  <script src="syn_ant_gloss_map.js?v=4.56_resume" defer></script>
+  <script src="syn_ant_gloss_map.js?v=4.57_choice" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -11532,60 +11532,200 @@ Gist ID: ${gistId}
         if (analysisCard) analysisCard.style.display = 'none';
       },
 
-      pickIntelligentDistractors(pool, targetWordOrName, count = 3) {
-        if (!pool || pool.length === 0) return [];
-        const targetWord = (typeof targetWordOrName === 'string')
-          ? (pool.find(w => w.word === targetWordOrName) || { word: targetWordOrName })
-          : (targetWordOrName || {});
-        const targetWordName = targetWord.word || '';
-        const chosenNames = new Set([targetWordName]);
-        const result = [];
+      // Fisher-Yates 均匀洗牌（取代有偏的 .sort(() => 0.5 - Math.random())）
+      shuffleArray(arr) {
+        const out = Array.isArray(arr) ? arr.slice() : [];
+        for (let i = out.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = out[i];
+          out[i] = out[j];
+          out[j] = tmp;
+        }
+        return out;
+      },
 
-        const tryAdd = (w) => {
-          if (w && w.word && !chosenNames.has(w.word)) {
-            chosenNames.add(w.word);
-            result.push(w);
-            return true;
-          }
-          return false;
-        };
-
-        // 1. 第一梯队：同真实词根族词汇（排除「未归族」「场景专题」等伪词族）
-        const bayesianRoot = (typeof Algorithms !== 'undefined' && Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) ? Algorithms.AdaptiveEngine.BayesianRoot : null;
-        const isRealGroup = targetWord.group && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(targetWord.group));
-        if (isRealGroup) {
-          const sameGroupWords = pool.filter(w => w.group === targetWord.group && w.word !== targetWordName);
-          const shuffledSameGroup = sameGroupWords.sort(() => 0.5 - Math.random());
-          for (const w of shuffledSameGroup) {
-            if (result.length >= count) break;
-            tryAdd(w);
+      // 提取关系词表中的英文小写词头（兼容扁平 string[]、分义 [{sense, items}] 及 "word n. 释义" 派生格式）
+      extractRelationTokens(list) {
+        const tokens = new Set();
+        if (!Array.isArray(list)) return tokens;
+        for (const entry of list) {
+          if (typeof entry === 'string') {
+            const m = entry.trim().toLowerCase().match(/^[a-z][a-z\-']*/);
+            if (m) tokens.add(m[0]);
+          } else if (entry && typeof entry === 'object') {
+            if (Array.isArray(entry.items)) {
+              for (const item of entry.items) {
+                const raw = (typeof item === 'string') ? item : (item && item.word ? item.word : '');
+                const m = String(raw).trim().toLowerCase().match(/^[a-z][a-z\-']*/);
+                if (m) tokens.add(m[0]);
+              }
+            } else if (entry.word) {
+              const m = String(entry.word).trim().toLowerCase().match(/^[a-z][a-z\-']*/);
+              if (m) tokens.add(m[0]);
+            }
           }
         }
+        return tokens;
+      },
 
-        // 2. 第二梯队：反义词 / 同大单元主题专题词汇（高频易混）
-        if (result.length < count) {
-          if (Array.isArray(targetWord.antonyms)) {
-            for (const antGroup of targetWord.antonyms) {
-              if (Array.isArray(antGroup.items)) {
-                for (const item of antGroup.items) {
-                  if (result.length >= count) break;
-                  const matchInPool = pool.find(w => w.word === item.word);
-                  if (matchInPool) tryAdd(matchInPool);
+      // 提取中文核心义项集合（用于排除中文释义高度撞车的候选词，防止双正解争议）
+      extractCoreGlossSet(meaningStr) {
+        const set = new Set();
+        const cleaned = String(meaningStr || '').replace(/（[^）]*）|\([^)]*\)|[a-zA-Z\.]+/g, '');
+        const parts = cleaned.split(/[；;，,、。/／\s]+/);
+        for (const p of parts) {
+          const t = p.trim();
+          if (t.length >= 2) set.add(t);
+        }
+        return set;
+      },
+
+      // 判定候选词与目标词的干扰关系标签（仅在答后解析区展示）
+      classifyDistractor(targetWord, optWord) {
+        if (!targetWord || !optWord || optWord.word === targetWord.word) return '';
+        const optKey = String(optWord.word || '').trim().toLowerCase();
+        const tgtKey = String(targetWord.word || '').trim().toLowerCase();
+        const tConf = this.extractRelationTokens(targetWord.confusables);
+        const oConf = this.extractRelationTokens(optWord.confusables);
+        if (tConf.has(optKey) || oConf.has(tgtKey)) return 'confusable';
+        const bayesianRoot = (typeof Algorithms !== 'undefined' && Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) ? Algorithms.AdaptiveEngine.BayesianRoot : null;
+        const isRealGroup = targetWord.group && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(targetWord.group));
+        if (isRealGroup && optWord.group === targetWord.group) return 'same_root';
+        const tAnt = this.extractRelationTokens(targetWord.antonyms);
+        const oAnt = this.extractRelationTokens(optWord.antonyms);
+        if (tAnt.has(optKey) || oAnt.has(tgtKey)) return 'antonym';
+        return '';
+      },
+
+      pickIntelligentDistractors(pool, targetWordOrName, count = 3, opts = {}) {
+        if (!pool || pool.length === 0) return [];
+        const targetWord = (typeof targetWordOrName === 'string')
+          ? (pool.find(w => w && w.word === targetWordOrName) || { word: targetWordOrName })
+          : (targetWordOrName || {});
+        const targetWordName = targetWord.word || '';
+        const targetKey = targetWordName.trim().toLowerCase();
+        const isReverse = Boolean(opts && opts.isReverse);
+
+        // 读取五盒等级以动态调节辨析强度
+        let wordBox = (opts && typeof opts.box === 'number') ? opts.box : null;
+        if (wordBox === null && typeof AppState !== 'undefined') {
+          const curPack = AppState.get('currentPackId');
+          const stDict = (AppState.get('packStats') || {})[curPack] || {};
+          wordBox = stDict[targetWordName]?.box ?? 1;
+        }
+        const quota = (wordBox !== null && wordBox >= 4)
+          ? { confMax: 2, rootMax: 2, antMax: 1 }   // Box 4-5 冲刺：高辨析
+          : (wordBox !== null && wordBox <= 1)
+            ? { confMax: 1, rootMax: 1, antMax: 0 } // Box 1 初记：温和防打击
+            : { confMax: 1, rootMax: 1, antMax: 1 }; // Box 2-3 巩固：均衡混合
+
+        // 构建硬性黑名单：自身 ∪ 双向近义词 ∪ 双向派生词 ∪ 核心中文释义撞车
+        const targetSyn = this.extractRelationTokens(targetWord.synonyms);
+        const targetDeriv = this.extractRelationTokens(targetWord.derivatives);
+        const targetAnt = this.extractRelationTokens(targetWord.antonyms);
+        const targetConf = this.extractRelationTokens(targetWord.confusables);
+        const targetGloss = this.extractCoreGlossSet(targetWord.meaning);
+
+        const isBlocked = (w) => {
+          if (!w || !w.word) return true;
+          const wk = w.word.trim().toLowerCase();
+          if (wk === targetKey) return true;
+          if (targetSyn.has(wk) || targetDeriv.has(wk)) return true;
+          // 反向检查近义/派生冲突，确保无“双正解”
+          const wSyn = this.extractRelationTokens(w.synonyms);
+          if (wSyn.has(targetKey)) return true;
+          const wDeriv = this.extractRelationTokens(w.derivatives);
+          if (wDeriv.has(targetKey)) return true;
+          // 核心中文释义完全撞车（任一 >=2 字的核心释义词组相同）
+          if (targetGloss.size > 0) {
+            const wGloss = this.extractCoreGlossSet(w.meaning);
+            let shared = 0;
+            for (const g of wGloss) {
+              if (targetGloss.has(g)) {
+                shared++;
+                if (shared >= 1 && (targetGloss.size === 1 || wGloss.size === 1 || shared >= 2)) {
+                  return true;
                 }
               }
             }
           }
-          if (result.length < count && targetWord.part) {
-            const samePartWords = pool.filter(w => w.part === targetWord.part && !chosenNames.has(w.word))
-                                      .sort(() => 0.5 - Math.random());
-            for (const w of samePartWords) {
-              if (result.length >= count) break;
-              tryAdd(w);
+          return false;
+        };
+
+        const poolByKey = new Map();
+        for (const w of pool) {
+          if (w && w.word) poolByKey.set(w.word.trim().toLowerCase(), w);
+        }
+
+        const chosenNames = new Set([targetWordName]);
+        const result = [];
+        const tryAdd = (w, bypassBlacklist = false) => {
+          if (!w || !w.word || chosenNames.has(w.word)) return false;
+          if (!bypassBlacklist && isBlocked(w)) return false;
+          chosenNames.add(w.word);
+          result.push(w);
+          return true;
+        };
+
+        // 1. 第一梯队：易混词 (confusables，双向匹配，最多 confMax 个)
+        if (result.length < count && quota.confMax > 0) {
+          const confKeys = new Set(targetConf);
+          for (const w of pool) {
+            if (!w || !w.word || w.word === targetWordName) continue;
+            const wk = w.word.trim().toLowerCase();
+            if (!confKeys.has(wk) && this.extractRelationTokens(w.confusables).has(targetKey)) {
+              confKeys.add(wk);
+            }
+          }
+          const confCands = [];
+          for (const k of confKeys) {
+            const cand = poolByKey.get(k);
+            if (cand && cand.word !== targetWordName) confCands.push(cand);
+          }
+          let confAdded = 0;
+          for (const w of this.shuffleArray(confCands)) {
+            if (result.length >= count || confAdded >= quota.confMax) break;
+            if (tryAdd(w)) confAdded++;
+          }
+        }
+
+        // 2. 第二梯队：同真实词根族（排除「未归族」「场景专题」等伪词族，最多 rootMax 个）
+        if (result.length < count && quota.rootMax > 0) {
+          const bayesianRoot = (typeof Algorithms !== 'undefined' && Algorithms.AdaptiveEngine && Algorithms.AdaptiveEngine.BayesianRoot) ? Algorithms.AdaptiveEngine.BayesianRoot : null;
+          const isRealGroup = targetWord.group && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(targetWord.group));
+          if (isRealGroup) {
+            const sameGroupWords = pool.filter(w => w && w.group === targetWord.group && !chosenNames.has(w.word));
+            let rootAdded = 0;
+            for (const w of this.shuffleArray(sameGroupWords)) {
+              if (result.length >= count || rootAdded >= quota.rootMax) break;
+              if (tryAdd(w)) rootAdded++;
             }
           }
         }
 
-        // 3. 第三梯队：同词性（归一化主词性）+ 同/相邻考频档位 (S/A/B/C) 干扰项
+        // 3. 第三梯队：反义词（兼容扁平 string[] 与分义 [{sense, items}]，双向匹配，最多 antMax 个）
+        if (result.length < count && quota.antMax > 0) {
+          const antKeys = new Set(targetAnt);
+          for (const w of pool) {
+            if (!w || !w.word || w.word === targetWordName) continue;
+            const wk = w.word.trim().toLowerCase();
+            if (!antKeys.has(wk) && this.extractRelationTokens(w.antonyms).has(targetKey)) {
+              antKeys.add(wk);
+            }
+          }
+          const antCands = [];
+          for (const k of antKeys) {
+            const cand = poolByKey.get(k);
+            if (cand && cand.word !== targetWordName) antCands.push(cand);
+          }
+          let antAdded = 0;
+          for (const w of this.shuffleArray(antCands)) {
+            if (result.length >= count || antAdded >= quota.antMax) break;
+            if (tryAdd(w)) antAdded++;
+          }
+        }
+
+        // 4. 第四梯队：同主词性 + 相邻考频档位 (S/A/B/C) + 反向模式词长相近（优先于宽泛的 part 专题）
         if (result.length < count && targetWord.pos) {
           const normalizePos = (posStr) => String(posStr || '').split(/[/,;\s]/)[0].replace(/\.+$/, '').trim().toLowerCase();
           const cleanPos = normalizePos(targetWord.pos);
@@ -11594,21 +11734,44 @@ Gist ID: ${gistId}
             const TIER_ORDER = { S: 0, A: 1, B: 2, C: 3 };
             const pCtx = ep ? ep.buildPoolContext(pool, (typeof AppState !== 'undefined' ? (AppState.get('currentPackId') || '') : '')) : null;
             const targetTierIdx = ep ? (TIER_ORDER[ep.getTierMeta(ep.computeExamWeight(targetWord, pCtx)).code] ?? 1) : null;
-            const samePosWords = pool.filter(w => w && w.pos && !chosenNames.has(w.word) && normalizePos(w.pos) === cleanPos);
+            const targetLen = targetKey.length;
+            const samePosWordsRaw = pool.filter(w => w && w.pos && !chosenNames.has(w.word) && normalizePos(w.pos) === cleanPos);
+            const samePosNonAnt = (quota.antMax === 0)
+              ? samePosWordsRaw.filter(w => !targetAnt.has(String(w.word || '').trim().toLowerCase()))
+              : samePosWordsRaw;
+            const samePosPreferred = samePosNonAnt.length > 0 ? samePosNonAnt : samePosWordsRaw;
 
             if (ep && targetTierIdx !== null) {
-              const samePosAndTier = samePosWords.filter(w => {
+              const tierMatched = samePosPreferred.filter(w => {
                 const wTierIdx = TIER_ORDER[ep.getTierMeta(ep.computeExamWeight(w, pCtx)).code] ?? 1;
                 return Math.abs(wTierIdx - targetTierIdx) <= 1;
-              }).sort(() => 0.5 - Math.random());
-              for (const w of samePosAndTier) {
+              });
+              if (isReverse) {
+                const lenMatched = tierMatched.filter(w => Math.abs(String(w.word || '').length - targetLen) <= 3);
+                for (const w of this.shuffleArray(lenMatched)) {
+                  if (result.length >= count) break;
+                  tryAdd(w);
+                }
+              }
+              for (const w of this.shuffleArray(tierMatched)) {
+                if (result.length >= count) break;
+                tryAdd(w);
+              }
+            } else if (isReverse) {
+              const lenMatched = samePosPreferred.filter(w => Math.abs(String(w.word || '').length - targetLen) <= 3);
+              for (const w of this.shuffleArray(lenMatched)) {
                 if (result.length >= count) break;
                 tryAdd(w);
               }
             }
             if (result.length < count) {
-              const fallbackSamePos = samePosWords.filter(w => !chosenNames.has(w.word)).sort(() => 0.5 - Math.random());
-              for (const w of fallbackSamePos) {
+              for (const w of this.shuffleArray(samePosPreferred)) {
+                if (result.length >= count) break;
+                tryAdd(w);
+              }
+            }
+            if (result.length < count && samePosPreferred !== samePosWordsRaw) {
+              for (const w of this.shuffleArray(samePosWordsRaw)) {
                 if (result.length >= count) break;
                 tryAdd(w);
               }
@@ -11616,21 +11779,35 @@ Gist ID: ${gistId}
           }
         }
 
-        // 4. 第四梯队：全库随机兜底补齐（保证永不缺项）
-        if (result.length < count) {
-          const remainingWords = pool.filter(w => !chosenNames.has(w.word))
-                                     .sort(() => 0.5 - Math.random());
-          for (const w of remainingWords) {
+        // 5. 第五梯队：同主题大单元 (part) → 全包随机兜底（仍优先遵守黑名单）
+        if (result.length < count && targetWord.part) {
+          const samePartWords = pool.filter(w => w && w.part === targetWord.part && !chosenNames.has(w.word));
+          for (const w of this.shuffleArray(samePartWords)) {
             if (result.length >= count) break;
             tryAdd(w);
+          }
+        }
+        if (result.length < count) {
+          const remainingWords = pool.filter(w => w && !chosenNames.has(w.word));
+          for (const w of this.shuffleArray(remainingWords)) {
+            if (result.length >= count) break;
+            tryAdd(w);
+          }
+        }
+        // 极端兜底：仅当候选池极小导致黑名单过滤后不足 count 个时，放开黑名单保证永不缺项
+        if (result.length < count) {
+          const emergency = pool.filter(w => w && !chosenNames.has(w.word));
+          for (const w of this.shuffleArray(emergency)) {
+            if (result.length >= count) break;
+            tryAdd(w, true);
           }
         }
 
         return result.slice(0, count);
       },
 
-      pickQuickDistractors(pool, targetWordName, count = 3) {
-        return this.pickIntelligentDistractors(pool, targetWordName, count);
+      pickQuickDistractors(pool, targetWordName, count = 3, opts = {}) {
+        return this.pickIntelligentDistractors(pool, targetWordName, count, opts);
       },
 
       render(word, optionsOverride = null) {
@@ -11702,13 +11879,13 @@ Gist ID: ${gistId}
             if (chosenDistractors.length < 3) {
               const existingSet = new Set([word.word, ...chosenDistractors.map(d => d.word)]);
               const fillPool = currentPackWords.filter(w => !existingSet.has(w.word));
-              chosenDistractors.push(...this.pickQuickDistractors(fillPool, word.word, 3 - chosenDistractors.length));
+              chosenDistractors.push(...this.pickQuickDistractors(fillPool, word.word, 3 - chosenDistractors.length, { isReverse, box: 4 }));
             }
 
-            options = [word, ...chosenDistractors.slice(0, 3)].sort(() => 0.5 - Math.random());
+            options = this.shuffleArray([word, ...chosenDistractors.slice(0, 3)]);
           } else {
-            const distractors = this.pickIntelligentDistractors(currentPackWords, word, 3);
-            options = [word, ...distractors].sort(() => 0.5 - Math.random());
+            const distractors = this.pickIntelligentDistractors(currentPackWords, word, 3, { isReverse });
+            options = this.shuffleArray([word, ...distractors]);
           }
         }
 
@@ -11720,10 +11897,19 @@ Gist ID: ${gistId}
           btn.id = `opt-btn-${idx}`;
 
           const mainLabel = isReverse ? opt.word : `${opt.pos || ''} ${opt.meaning}`;
-          const isSameRoot = Boolean(opt.group && word.group && opt.group === word.group && opt.word !== word.word);
-          const sameRootBadge = isSameRoot
-            ? `<span class="opt-badge" style="background:rgba(245,158,11,0.15); color:#d97706; border:1px solid rgba(245,158,11,0.3); font-weight:700;">同根辨析</span>`
-            : '';
+          const distKind = this.classifyDistractor(word, opt);
+          let distBadge = '';
+          let distHeaderTag = '';
+          if (distKind === 'confusable') {
+            distBadge = `<span class="opt-badge" style="background:rgba(99,102,241,0.14); color:#4f46e5; border:1px solid rgba(99,102,241,0.3); font-weight:700;">易混辨析</span>`;
+            distHeaderTag = `<span style="color:#4f46e5; font-size:0.75rem; font-weight:700;">[易混干扰项]</span>`;
+          } else if (distKind === 'same_root') {
+            distBadge = `<span class="opt-badge" style="background:rgba(245,158,11,0.15); color:#d97706; border:1px solid rgba(245,158,11,0.3); font-weight:700;">同根辨析</span>`;
+            distHeaderTag = `<span style="color:#d97706; font-size:0.75rem; font-weight:700;">[同族易混项]</span>`;
+          } else if (distKind === 'antonym') {
+            distBadge = `<span class="opt-badge" style="background:rgba(244,63,94,0.13); color:#e11d48; border:1px solid rgba(244,63,94,0.28); font-weight:700;">反义干扰</span>`;
+            distHeaderTag = `<span style="color:#e11d48; font-size:0.75rem; font-weight:700;">[反义对照项]</span>`;
+          }
 
           let analysisBadge = '';
           let analysisText = '';
@@ -11751,9 +11937,9 @@ Gist ID: ${gistId}
             <div class="opt-detail-box" id="opt-detail-${idx}">
               <div class="opt-detail-head">
                 <span>${wordHeader}</span>
-                ${opt.word === word.word ? '<span style="color:var(--success); font-size:0.75rem; font-weight:800;">[正确选项]</span>' : (isSameRoot ? '<span style="color:#d97706; font-size:0.75rem; font-weight:700;">[同族易混项]</span>' : '')}
+                ${opt.word === word.word ? '<span style="color:var(--success); font-size:0.75rem; font-weight:800;">[正确选项]</span>' : distHeaderTag}
               </div>
-              <div>${analysisBadge} ${sameRootBadge} <span>${analysisText}</span></div>
+              <div>${analysisBadge} ${distBadge} <span>${analysisText}</span></div>
             </div>
           `;
 
@@ -15804,9 +15990,11 @@ Gist ID: ${gistId}
 
         const pool = AppState.get('activePool');
         const distractors = (typeof Choice !== 'undefined' && typeof Choice.pickIntelligentDistractors === 'function')
-          ? Choice.pickIntelligentDistractors(pool, qWord, 3)
+          ? Choice.pickIntelligentDistractors(pool, qWord, 3, { box: 4, isReverse: Boolean(ref) })
           : pool.filter(w => w.word !== qWord.word).sort(() => 0.5 - Math.random()).slice(0, 3);
-        const opts = [qWord, ...distractors].sort(() => 0.5 - Math.random());
+        const opts = (typeof Choice !== 'undefined' && typeof Choice.shuffleArray === 'function')
+          ? Choice.shuffleArray([qWord, ...distractors])
+          : [qWord, ...distractors].sort(() => 0.5 - Math.random());
 
         const container = document.getElementById('mock-options');
         if (!container) return;
@@ -17860,7 +18048,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        }, '4.56_resume');
+        }, '4.57_choice');
       });
       return _cet6LoadPromise;
     }

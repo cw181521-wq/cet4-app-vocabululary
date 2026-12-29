@@ -1,0 +1,1240 @@
+{
+  "aboard": [
+    "abroad",
+    "broad"
+  ],
+  "abroad": [
+    "aboard",
+    "broad"
+  ],
+  "abstract": [
+    "attract",
+    "contract",
+    "distract",
+    "extract"
+  ],
+  "accept": [
+    "except",
+    "expect"
+  ],
+  "access": [
+    "assess",
+    "excess"
+  ],
+  "acquire": [
+    "inquire",
+    "require"
+  ],
+  "adapt": [
+    "adept",
+    "adjust",
+    "adopt"
+  ],
+  "adept": [
+    "adapt",
+    "adjust",
+    "adopt"
+  ],
+  "adjust": [
+    "adapt",
+    "adept",
+    "adopt"
+  ],
+  "adopt": [
+    "adapt",
+    "adept",
+    "adjust"
+  ],
+  "affect": [
+    "defect",
+    "effect",
+    "infect"
+  ],
+  "arise": [
+    "arouse",
+    "raise",
+    "rise"
+  ],
+  "arouse": [
+    "arise",
+    "raise",
+    "rise"
+  ],
+  "assess": [
+    "access",
+    "excess"
+  ],
+  "assume": [
+    "presume",
+    "resume"
+  ],
+  "assure": [
+    "ensure",
+    "insure"
+  ],
+  "attract": [
+    "abstract",
+    "contract",
+    "distract",
+    "extract"
+  ],
+  "attribute": [
+    "contribute",
+    "distribute",
+    "tribute"
+  ],
+  "awake": [
+    "aware"
+  ],
+  "award": [
+    "reward"
+  ],
+  "aware": [
+    "awake"
+  ],
+  "bare": [
+    "bear"
+  ],
+  "bear": [
+    "bare"
+  ],
+  "brake": [
+    "break"
+  ],
+  "break": [
+    "brake"
+  ],
+  "broad": [
+    "aboard",
+    "abroad"
+  ],
+  "campus": [
+    "compass"
+  ],
+  "cause": [
+    "coarse",
+    "course"
+  ],
+  "cease": [
+    "seize"
+  ],
+  "censor": [
+    "sensor"
+  ],
+  "cereal": [
+    "serial"
+  ],
+  "choice": [
+    "voice"
+  ],
+  "chord": [
+    "cord"
+  ],
+  "cite": [
+    "sight",
+    "site"
+  ],
+  "coarse": [
+    "cause",
+    "course"
+  ],
+  "compass": [
+    "campus"
+  ],
+  "complement": [
+    "compliment"
+  ],
+  "compliment": [
+    "complement"
+  ],
+  "comprehensible": [
+    "comprehensive"
+  ],
+  "comprehensive": [
+    "comprehensible"
+  ],
+  "concede": [
+    "proceed",
+    "recede"
+  ],
+  "confer": [
+    "infer",
+    "prefer",
+    "transfer"
+  ],
+  "confirm": [
+    "conform"
+  ],
+  "conform": [
+    "confirm"
+  ],
+  "conscience": [
+    "conscious"
+  ],
+  "conscious": [
+    "conscience"
+  ],
+  "conserve": [
+    "deserve",
+    "observe",
+    "preserve",
+    "reserve"
+  ],
+  "constrict": [
+    "restrict",
+    "strict"
+  ],
+  "consume": [
+    "costume",
+    "custom"
+  ],
+  "continual": [
+    "continuous"
+  ],
+  "continuous": [
+    "continual"
+  ],
+  "contract": [
+    "abstract",
+    "attract",
+    "distract",
+    "extract"
+  ],
+  "contribute": [
+    "attribute",
+    "distribute",
+    "tribute"
+  ],
+  "cord": [
+    "chord"
+  ],
+  "corps": [
+    "corpse"
+  ],
+  "corpse": [
+    "corps"
+  ],
+  "correspond": [
+    "respond"
+  ],
+  "costume": [
+    "consume",
+    "custom"
+  ],
+  "council": [
+    "counsel"
+  ],
+  "counsel": [
+    "council"
+  ],
+  "course": [
+    "cause",
+    "coarse"
+  ],
+  "credible": [
+    "incredible"
+  ],
+  "curb": [
+    "curve"
+  ],
+  "curve": [
+    "curb"
+  ],
+  "custom": [
+    "consume",
+    "costume"
+  ],
+  "dairy": [
+    "diary"
+  ],
+  "decrease": [
+    "increase"
+  ],
+  "deduce": [
+    "induce",
+    "reduce",
+    "seduce"
+  ],
+  "defect": [
+    "affect",
+    "effect",
+    "infect"
+  ],
+  "defer": [
+    "deter",
+    "differ",
+    "refer"
+  ],
+  "defy": [
+    "deny"
+  ],
+  "deny": [
+    "defy"
+  ],
+  "describe": [
+    "inscribe",
+    "transcribe"
+  ],
+  "desert": [
+    "dessert"
+  ],
+  "deserve": [
+    "conserve",
+    "observe",
+    "preserve",
+    "reserve"
+  ],
+  "dessert": [
+    "desert"
+  ],
+  "detail": [
+    "retail"
+  ],
+  "deter": [
+    "defer",
+    "differ",
+    "refer"
+  ],
+  "device": [
+    "devise"
+  ],
+  "devise": [
+    "device"
+  ],
+  "diary": [
+    "dairy"
+  ],
+  "differ": [
+    "defer",
+    "deter",
+    "refer"
+  ],
+  "discreet": [
+    "discrete"
+  ],
+  "discrete": [
+    "discreet"
+  ],
+  "distract": [
+    "abstract",
+    "attract",
+    "contract",
+    "extract"
+  ],
+  "distribute": [
+    "attribute",
+    "contribute",
+    "tribute"
+  ],
+  "dose": [
+    "doze"
+  ],
+  "doze": [
+    "dose"
+  ],
+  "draft": [
+    "drought"
+  ],
+  "drought": [
+    "draft"
+  ],
+  "economic": [
+    "economical"
+  ],
+  "economical": [
+    "economic"
+  ],
+  "effect": [
+    "affect",
+    "defect",
+    "infect"
+  ],
+  "eject": [
+    "inject",
+    "object",
+    "project",
+    "reject",
+    "subject"
+  ],
+  "elevate": [
+    "evaluate"
+  ],
+  "elicit": [
+    "illicit"
+  ],
+  "emigrate": [
+    "immigrate",
+    "migrate"
+  ],
+  "eminent": [
+    "imminent",
+    "prominent"
+  ],
+  "endure": [
+    "ensure"
+  ],
+  "ensure": [
+    "assure",
+    "endure",
+    "insure"
+  ],
+  "evaluate": [
+    "elevate"
+  ],
+  "evoke": [
+    "provoke",
+    "revoke"
+  ],
+  "exceed": [
+    "precede",
+    "proceed"
+  ],
+  "except": [
+    "accept",
+    "expect"
+  ],
+  "excess": [
+    "access",
+    "assess"
+  ],
+  "expand": [
+    "expend"
+  ],
+  "expect": [
+    "accept",
+    "except"
+  ],
+  "expend": [
+    "expand"
+  ],
+  "export": [
+    "import"
+  ],
+  "extend": [
+    "extent",
+    "intend"
+  ],
+  "extent": [
+    "extend",
+    "intend"
+  ],
+  "extract": [
+    "abstract",
+    "attract",
+    "contract",
+    "distract"
+  ],
+  "fact": [
+    "pact",
+    "tact"
+  ],
+  "farther": [
+    "further"
+  ],
+  "fierce": [
+    "pierce"
+  ],
+  "flash": [
+    "flesh",
+    "flush"
+  ],
+  "flesh": [
+    "flash",
+    "flush"
+  ],
+  "flush": [
+    "flash",
+    "flesh"
+  ],
+  "formal": [
+    "former"
+  ],
+  "former": [
+    "formal"
+  ],
+  "foul": [
+    "fowl"
+  ],
+  "fowl": [
+    "foul"
+  ],
+  "further": [
+    "farther"
+  ],
+  "glance": [
+    "glimpse"
+  ],
+  "glimpse": [
+    "glance"
+  ],
+  "heal": [
+    "heel"
+  ],
+  "heel": [
+    "heal"
+  ],
+  "historic": [
+    "historical",
+    "hysterical"
+  ],
+  "historical": [
+    "historic"
+  ],
+  "hole": [
+    "whole"
+  ],
+  "hysterical": [
+    "historic"
+  ],
+  "ideal": [
+    "idle",
+    "idol"
+  ],
+  "idle": [
+    "ideal",
+    "idol"
+  ],
+  "idol": [
+    "ideal",
+    "idle"
+  ],
+  "illicit": [
+    "elicit"
+  ],
+  "immigrate": [
+    "emigrate",
+    "migrate"
+  ],
+  "imminent": [
+    "eminent",
+    "prominent"
+  ],
+  "import": [
+    "export"
+  ],
+  "increase": [
+    "decrease"
+  ],
+  "incredible": [
+    "credible"
+  ],
+  "induce": [
+    "deduce",
+    "reduce",
+    "seduce"
+  ],
+  "infect": [
+    "affect",
+    "defect",
+    "effect"
+  ],
+  "infer": [
+    "confer",
+    "prefer",
+    "transfer"
+  ],
+  "inject": [
+    "eject",
+    "object",
+    "project",
+    "reject",
+    "subject"
+  ],
+  "inquire": [
+    "acquire",
+    "require"
+  ],
+  "inscribe": [
+    "describe",
+    "transcribe"
+  ],
+  "insure": [
+    "assure",
+    "ensure"
+  ],
+  "intend": [
+    "extend",
+    "extent"
+  ],
+  "intense": [
+    "intensive"
+  ],
+  "intensive": [
+    "intense"
+  ],
+  "later": [
+    "latter"
+  ],
+  "latter": [
+    "later"
+  ],
+  "lead": [
+    "read"
+  ],
+  "lean": [
+    "mean"
+  ],
+  "less": [
+    "lest"
+  ],
+  "lest": [
+    "less"
+  ],
+  "literal": [
+    "literary"
+  ],
+  "literary": [
+    "literal"
+  ],
+  "local": [
+    "vocal"
+  ],
+  "loose": [
+    "lose",
+    "loss"
+  ],
+  "lose": [
+    "loose",
+    "loss"
+  ],
+  "loss": [
+    "loose",
+    "lose"
+  ],
+  "mean": [
+    "lean"
+  ],
+  "medal": [
+    "metal"
+  ],
+  "metal": [
+    "medal"
+  ],
+  "migrate": [
+    "emigrate",
+    "immigrate"
+  ],
+  "miner": [
+    "minor",
+    "minus",
+    "minute"
+  ],
+  "minor": [
+    "miner",
+    "minus",
+    "minute"
+  ],
+  "minus": [
+    "miner",
+    "minor",
+    "minute"
+  ],
+  "minute": [
+    "miner",
+    "minor",
+    "minus"
+  ],
+  "mode": [
+    "mood"
+  ],
+  "mood": [
+    "mode"
+  ],
+  "moral": [
+    "morale",
+    "mortal"
+  ],
+  "morale": [
+    "moral",
+    "mortal"
+  ],
+  "mortal": [
+    "moral",
+    "morale"
+  ],
+  "naval": [
+    "novel"
+  ],
+  "neglect": [
+    "negligent",
+    "negligible"
+  ],
+  "negligent": [
+    "neglect",
+    "negligible"
+  ],
+  "negligible": [
+    "neglect",
+    "negligent"
+  ],
+  "novel": [
+    "naval"
+  ],
+  "object": [
+    "eject",
+    "inject",
+    "project",
+    "reject",
+    "subject"
+  ],
+  "observe": [
+    "conserve",
+    "deserve",
+    "preserve",
+    "reserve"
+  ],
+  "offer": [
+    "suffer"
+  ],
+  "pact": [
+    "fact",
+    "tact"
+  ],
+  "patrol": [
+    "petrol"
+  ],
+  "pedal": [
+    "peddle"
+  ],
+  "peddle": [
+    "pedal"
+  ],
+  "persecute": [
+    "prosecute"
+  ],
+  "personal": [
+    "personnel"
+  ],
+  "personnel": [
+    "personal"
+  ],
+  "perspective": [
+    "prospective"
+  ],
+  "petrol": [
+    "patrol"
+  ],
+  "phase": [
+    "phrase"
+  ],
+  "phrase": [
+    "phase"
+  ],
+  "pierce": [
+    "fierce"
+  ],
+  "pore": [
+    "pour"
+  ],
+  "pour": [
+    "pore"
+  ],
+  "pray": [
+    "prey"
+  ],
+  "precede": [
+    "exceed",
+    "proceed"
+  ],
+  "prefer": [
+    "confer",
+    "infer",
+    "transfer"
+  ],
+  "premise": [
+    "promise"
+  ],
+  "prescribe": [
+    "subscribe"
+  ],
+  "preserve": [
+    "conserve",
+    "deserve",
+    "observe",
+    "reserve"
+  ],
+  "presume": [
+    "assume",
+    "resume"
+  ],
+  "prey": [
+    "pray"
+  ],
+  "principal": [
+    "principle"
+  ],
+  "principle": [
+    "principal"
+  ],
+  "proceed": [
+    "concede",
+    "exceed",
+    "precede",
+    "recede"
+  ],
+  "project": [
+    "eject",
+    "inject",
+    "object",
+    "reject",
+    "subject"
+  ],
+  "prominent": [
+    "eminent",
+    "imminent"
+  ],
+  "promise": [
+    "premise"
+  ],
+  "prosecute": [
+    "persecute"
+  ],
+  "prospective": [
+    "perspective"
+  ],
+  "provoke": [
+    "evoke",
+    "revoke"
+  ],
+  "qualify": [
+    "quantify"
+  ],
+  "quantify": [
+    "qualify"
+  ],
+  "raise": [
+    "arise",
+    "arouse",
+    "rise"
+  ],
+  "read": [
+    "lead"
+  ],
+  "real": [
+    "reel"
+  ],
+  "recede": [
+    "concede",
+    "proceed"
+  ],
+  "recent": [
+    "resent"
+  ],
+  "reduce": [
+    "deduce",
+    "induce",
+    "seduce"
+  ],
+  "reel": [
+    "real"
+  ],
+  "refer": [
+    "defer",
+    "deter",
+    "differ"
+  ],
+  "reign": [
+    "rein"
+  ],
+  "rein": [
+    "reign"
+  ],
+  "reject": [
+    "eject",
+    "inject",
+    "object",
+    "project",
+    "subject"
+  ],
+  "require": [
+    "acquire",
+    "inquire"
+  ],
+  "research": [
+    "search"
+  ],
+  "resent": [
+    "recent"
+  ],
+  "reserve": [
+    "conserve",
+    "deserve",
+    "observe",
+    "preserve"
+  ],
+  "respectable": [
+    "respectful",
+    "respective"
+  ],
+  "respectful": [
+    "respectable",
+    "respective"
+  ],
+  "respective": [
+    "respectable",
+    "respectful"
+  ],
+  "respond": [
+    "correspond"
+  ],
+  "restrict": [
+    "constrict",
+    "strict"
+  ],
+  "resume": [
+    "assume",
+    "presume"
+  ],
+  "retail": [
+    "detail"
+  ],
+  "reveal": [
+    "revise",
+    "revive"
+  ],
+  "revise": [
+    "reveal",
+    "revive"
+  ],
+  "revive": [
+    "reveal",
+    "revise"
+  ],
+  "revoke": [
+    "evoke",
+    "provoke"
+  ],
+  "reward": [
+    "award"
+  ],
+  "rise": [
+    "arise",
+    "arouse",
+    "raise"
+  ],
+  "root": [
+    "route"
+  ],
+  "route": [
+    "root"
+  ],
+  "sail": [
+    "sale"
+  ],
+  "sale": [
+    "sail"
+  ],
+  "search": [
+    "research"
+  ],
+  "seduce": [
+    "deduce",
+    "induce",
+    "reduce"
+  ],
+  "seize": [
+    "cease"
+  ],
+  "sensible": [
+    "sensitive"
+  ],
+  "sensitive": [
+    "sensible"
+  ],
+  "sensor": [
+    "censor"
+  ],
+  "serial": [
+    "cereal"
+  ],
+  "set": [
+    "sit"
+  ],
+  "sew": [
+    "sow"
+  ],
+  "shade": [
+    "shadow"
+  ],
+  "shadow": [
+    "shade"
+  ],
+  "share": [
+    "shear",
+    "sheer"
+  ],
+  "shear": [
+    "share",
+    "sheer"
+  ],
+  "sheer": [
+    "share",
+    "shear"
+  ],
+  "sigh": [
+    "sign"
+  ],
+  "sight": [
+    "cite",
+    "site"
+  ],
+  "sign": [
+    "sigh"
+  ],
+  "simulate": [
+    "stimulate"
+  ],
+  "sit": [
+    "set"
+  ],
+  "site": [
+    "cite",
+    "sight"
+  ],
+  "soar": [
+    "sore",
+    "sour"
+  ],
+  "sole": [
+    "soul"
+  ],
+  "sore": [
+    "soar",
+    "sour"
+  ],
+  "soul": [
+    "sole"
+  ],
+  "sour": [
+    "soar",
+    "sore"
+  ],
+  "sow": [
+    "sew"
+  ],
+  "spatial": [
+    "special",
+    "specific"
+  ],
+  "special": [
+    "spatial",
+    "specific"
+  ],
+  "specific": [
+    "spatial",
+    "special"
+  ],
+  "stair": [
+    "stare"
+  ],
+  "stake": [
+    "steak"
+  ],
+  "stare": [
+    "stair"
+  ],
+  "stationary": [
+    "stationery"
+  ],
+  "stationery": [
+    "stationary"
+  ],
+  "statue": [
+    "status",
+    "statute"
+  ],
+  "status": [
+    "statue",
+    "statute"
+  ],
+  "statute": [
+    "statue",
+    "status"
+  ],
+  "steak": [
+    "stake"
+  ],
+  "steal": [
+    "steel"
+  ],
+  "steam": [
+    "stream"
+  ],
+  "steel": [
+    "steal"
+  ],
+  "stimulate": [
+    "simulate"
+  ],
+  "store": [
+    "storm"
+  ],
+  "storm": [
+    "store"
+  ],
+  "stream": [
+    "steam"
+  ],
+  "strict": [
+    "constrict",
+    "restrict"
+  ],
+  "strive": [
+    "thrive"
+  ],
+  "subject": [
+    "eject",
+    "inject",
+    "object",
+    "project",
+    "reject"
+  ],
+  "subscribe": [
+    "prescribe"
+  ],
+  "succeed": [
+    "successful",
+    "successive"
+  ],
+  "successful": [
+    "succeed",
+    "successive"
+  ],
+  "successive": [
+    "succeed",
+    "successful"
+  ],
+  "suffer": [
+    "offer"
+  ],
+  "tact": [
+    "fact",
+    "pact"
+  ],
+  "tail": [
+    "tale"
+  ],
+  "tale": [
+    "tail"
+  ],
+  "thorough": [
+    "thought",
+    "tough"
+  ],
+  "thought": [
+    "thorough",
+    "tough"
+  ],
+  "thread": [
+    "threat",
+    "treat"
+  ],
+  "threat": [
+    "thread",
+    "treat"
+  ],
+  "thrive": [
+    "strive"
+  ],
+  "tough": [
+    "thorough",
+    "thought"
+  ],
+  "trail": [
+    "train",
+    "trait"
+  ],
+  "train": [
+    "trail",
+    "trait"
+  ],
+  "trait": [
+    "trail",
+    "train"
+  ],
+  "transcribe": [
+    "describe",
+    "inscribe"
+  ],
+  "transfer": [
+    "confer",
+    "infer",
+    "prefer"
+  ],
+  "treat": [
+    "thread",
+    "threat"
+  ],
+  "tribute": [
+    "attribute",
+    "contribute",
+    "distribute"
+  ],
+  "vacant": [
+    "vague"
+  ],
+  "vague": [
+    "vacant"
+  ],
+  "vain": [
+    "veil",
+    "vein"
+  ],
+  "veil": [
+    "vain"
+  ],
+  "vein": [
+    "vain"
+  ],
+  "verse": [
+    "version",
+    "versus"
+  ],
+  "version": [
+    "verse",
+    "versus"
+  ],
+  "versus": [
+    "verse",
+    "version"
+  ],
+  "visible": [
+    "visual"
+  ],
+  "visual": [
+    "visible"
+  ],
+  "vocal": [
+    "local"
+  ],
+  "voice": [
+    "choice"
+  ],
+  "waist": [
+    "waste"
+  ],
+  "waive": [
+    "wave"
+  ],
+  "wander": [
+    "wonder"
+  ],
+  "waste": [
+    "waist"
+  ],
+  "wave": [
+    "waive"
+  ],
+  "whole": [
+    "hole"
+  ],
+  "wonder": [
+    "wander"
+  ],
+  "yoke": [
+    "yolk"
+  ],
+  "yolk": [
+    "yoke"
+  ]
+}

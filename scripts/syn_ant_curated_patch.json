@@ -1,6 +1,10 @@
 {
   "deadline": {
-    "synonyms": ["cutoff", "limit", "expiration"],
+    "synonyms": [
+      "cutoff",
+      "limit",
+      "expiration"
+    ],
     "antonyms": []
   },
   "oxygen": {
@@ -8,171 +12,1923 @@
     "antonyms": []
   },
   "university": {
-    "synonyms": ["college", "academy", "institution"],
+    "synonyms": [
+      "college",
+      "academy",
+      "institution",
+      "institute"
+    ],
     "antonyms": []
   },
   "college": {
-    "synonyms": ["university", "institute", "academy"],
+    "synonyms": [
+      "university",
+      "institute",
+      "academy"
+    ],
     "antonyms": []
   },
   "community": {
-    "synonyms": ["society", "neighborhood", "public"],
+    "synonyms": [
+      "society",
+      "neighborhood",
+      "public"
+    ],
     "antonyms": []
   },
   "disease": {
-    "synonyms": ["illness", "sickness", "disorder", "ailment"],
-    "antonyms": ["health"]
+    "synonyms": [
+      "illness",
+      "sickness",
+      "disorder",
+      "ailment"
+    ],
+    "antonyms": [
+      "health"
+    ]
   },
   "sale": {
-    "synonyms": ["auction", "transaction", "deal"],
-    "antonyms": ["purchase"]
+    "synonyms": [
+      "auction",
+      "transaction",
+      "deal"
+    ],
+    "antonyms": [
+      "purchase"
+    ]
   },
   "method": {
-    "synonyms": ["approach", "way", "means", "technique"],
+    "synonyms": [
+      "approach",
+      "way",
+      "means",
+      "technique"
+    ],
     "antonyms": []
   },
   "crime": {
-    "synonyms": ["offense", "violation", "felony"],
-    "antonyms": ["virtue"]
+    "synonyms": [
+      "offense",
+      "violation",
+      "felony"
+    ],
+    "antonyms": [
+      "virtue"
+    ]
   },
   "advice": {
-    "synonyms": ["counsel", "suggestion", "recommendation", "guidance"],
+    "synonyms": [
+      "counsel",
+      "suggestion",
+      "recommendation",
+      "guidance"
+    ],
     "antonyms": []
   },
   "throughout": {
-    "synonyms": ["across", "everywhere"],
+    "synonyms": [
+      "across",
+      "everywhere"
+    ],
     "antonyms": []
   },
   "indeed": {
-    "synonyms": ["certainly", "truly", "actually", "undoubtedly"],
+    "synonyms": [
+      "certainly",
+      "truly",
+      "actually",
+      "undoubtedly"
+    ],
     "antonyms": []
   },
   "emotion": {
-    "synonyms": ["feeling", "sentiment", "passion", "mood"],
-    "antonyms": ["reason"]
+    "synonyms": [
+      "feeling",
+      "sentiment",
+      "passion",
+      "mood"
+    ],
+    "antonyms": [
+      "reason"
+    ]
   },
   "temperature": {
-    "synonyms": ["heat", "warmth"],
+    "synonyms": [
+      "heat",
+      "warmth"
+    ],
     "antonyms": []
   },
   "diet": {
-    "synonyms": ["nutrition", "fare", "regimen"],
+    "synonyms": [
+      "nutrition",
+      "fare",
+      "regimen"
+    ],
     "antonyms": []
   },
   "vehicle": {
-    "synonyms": ["transport", "carrier", "conveyance", "medium"],
+    "synonyms": [
+      "transport",
+      "carrier",
+      "conveyance",
+      "medium"
+    ],
     "antonyms": []
   },
   "inform": {
-    "synonyms": ["notify", "tell", "advise", "apprise"],
-    "antonyms": ["conceal"]
+    "synonyms": [
+      "notify",
+      "tell",
+      "advise",
+      "apprise"
+    ],
+    "antonyms": [
+      "conceal"
+    ]
   },
   "symbol": {
-    "synonyms": ["sign", "emblem", "token", "representation"],
+    "synonyms": [
+      "sign",
+      "emblem",
+      "token",
+      "representation"
+    ],
     "antonyms": []
   },
   "phenomenon": {
-    "synonyms": ["occurrence", "event", "manifestation"],
+    "synonyms": [
+      "occurrence",
+      "event",
+      "manifestation"
+    ],
     "antonyms": []
   },
   "solar": {
-    "synonyms": ["sunny"],
-    "antonyms": ["lunar"]
+    "synonyms": [
+      "sunny"
+    ],
+    "antonyms": [
+      "lunar"
+    ]
   },
   "cognitive": {
-    "synonyms": ["mental", "intellectual"],
-    "antonyms": ["physical"]
+    "synonyms": [
+      "mental",
+      "intellectual"
+    ],
+    "antonyms": [
+      "physical"
+    ]
   },
   "symptom": {
-    "synonyms": ["sign", "indication", "manifestation"],
+    "synonyms": [
+      "sign",
+      "indication",
+      "manifestation"
+    ],
     "antonyms": []
   },
   "depth": {
-    "synonyms": ["deepness", "profundity", "intensity"],
-    "antonyms": ["shallowness", "surface"]
+    "synonyms": [
+      "deepness",
+      "profundity",
+      "intensity"
+    ],
+    "antonyms": [
+      "shallowness",
+      "surface"
+    ]
   },
   "chapter": {
-    "synonyms": ["section", "division", "phase"],
+    "synonyms": [
+      "section",
+      "division",
+      "phase"
+    ],
     "antonyms": []
   },
   "highway": {
-    "synonyms": ["freeway", "expressway", "motorway"],
+    "synonyms": [
+      "freeway",
+      "expressway",
+      "motorway"
+    ],
     "antonyms": []
   },
   "council": {
-    "synonyms": ["committee", "board", "assembly", "panel"],
+    "synonyms": [
+      "committee",
+      "board",
+      "assembly",
+      "panel"
+    ],
     "antonyms": []
   },
   "leisure": {
-    "synonyms": ["relaxation", "recreation", "pastime"],
-    "antonyms": ["work", "labor"]
+    "synonyms": [
+      "relaxation",
+      "recreation",
+      "pastime"
+    ],
+    "antonyms": [
+      "work",
+      "labor"
+    ]
   },
   "elsewhere": {
-    "synonyms": ["otherwise"],
-    "antonyms": ["here"]
+    "synonyms": [
+      "otherwise"
+    ],
+    "antonyms": [
+      "here"
+    ]
   },
   "interact": {
-    "synonyms": ["communicate", "collaborate", "cooperate"],
-    "antonyms": ["isolate"]
+    "synonyms": [
+      "communicate",
+      "collaborate",
+      "cooperate"
+    ],
+    "antonyms": [
+      "isolate"
+    ]
   },
   "guideline": {
-    "synonyms": ["principle", "standard", "rule", "criterion"],
+    "synonyms": [
+      "principle",
+      "standard",
+      "rule",
+      "criterion"
+    ],
     "antonyms": []
   },
   "whereas": {
-    "synonyms": ["while", "although"],
+    "synonyms": [
+      "while",
+      "although"
+    ],
     "antonyms": []
   },
   "prison": {
-    "synonyms": ["jail", "penitentiary"],
-    "antonyms": ["freedom"]
+    "synonyms": [
+      "jail",
+      "penitentiary"
+    ],
+    "antonyms": [
+      "freedom"
+    ]
   },
   "slave": {
-    "synonyms": ["servant", "captive", "serf"],
-    "antonyms": ["master"]
+    "synonyms": [
+      "servant",
+      "captive",
+      "serf"
+    ],
+    "antonyms": [
+      "master"
+    ]
   },
   "absence": {
-    "synonyms": ["lack", "shortage", "deficiency"],
-    "antonyms": ["presence", "attendance"]
+    "synonyms": [
+      "lack",
+      "shortage",
+      "deficiency"
+    ],
+    "antonyms": [
+      "presence",
+      "attendance"
+    ]
   },
   "academy": {
-    "synonyms": ["institute", "college", "school"],
+    "synonyms": [
+      "institute",
+      "college",
+      "school"
+    ],
     "antonyms": []
   },
   "amid": {
-    "synonyms": ["among", "amidst"],
+    "synonyms": [
+      "among",
+      "amidst"
+    ],
     "antonyms": []
   },
   "abbreviation": {
-    "synonyms": ["acronym", "shortening", "contraction"],
-    "antonyms": ["expansion"]
+    "synonyms": [
+      "acronym",
+      "shortening",
+      "contraction"
+    ],
+    "antonyms": [
+      "expansion"
+    ]
   },
   "ambassador": {
-    "synonyms": ["envoy", "diplomat", "representative"],
+    "synonyms": [
+      "envoy",
+      "diplomat",
+      "representative"
+    ],
     "antonyms": []
   },
   "allusion": {
-    "synonyms": ["reference", "hint", "implication"],
+    "synonyms": [
+      "reference",
+      "hint",
+      "implication"
+    ],
     "antonyms": []
   },
   "aloft": {
-    "synonyms": ["overhead", "above", "upward"],
-    "antonyms": ["below"]
+    "synonyms": [
+      "overhead",
+      "above",
+      "upward"
+    ],
+    "antonyms": [
+      "below"
+    ]
   },
   "alternately": {
-    "synonyms": ["sequentially"],
-    "antonyms": ["simultaneously"]
+    "synonyms": [
+      "sequentially"
+    ],
+    "antonyms": [
+      "simultaneously"
+    ]
   },
   "aerospace": {
-    "synonyms": ["aviation"],
+    "synonyms": [
+      "aviation"
+    ],
     "antonyms": []
   },
   "acupuncture": {
-    "synonyms": ["therapy"],
+    "synonyms": [
+      "therapy"
+    ],
     "antonyms": []
   },
   "ankle": {
-    "synonyms": ["joint"],
+    "synonyms": [
+      "joint"
+    ],
     "antonyms": []
+  },
+  "paragraph": {
+    "synonyms": [
+      "passage",
+      "section",
+      "clause"
+    ]
+  },
+  "least": {
+    "synonyms": [
+      "minimum"
+    ],
+    "antonyms": [
+      "most"
+    ]
+  },
+  "enable": {
+    "synonyms": [
+      "allow",
+      "permit",
+      "empower"
+    ],
+    "antonyms": [
+      "disable"
+    ]
+  },
+  "unless": {
+    "synonyms": [
+      "except"
+    ]
+  },
+  "carbon": {
+    "synonyms": [
+      "charcoal",
+      "graphite"
+    ]
+  },
+  "campus": {
+    "synonyms": [
+      "ground",
+      "yard"
+    ]
+  },
+  "citizen": {
+    "synonyms": [
+      "resident",
+      "inhabitant",
+      "native"
+    ]
+  },
+  "psychology": {
+    "synonyms": [
+      "mind",
+      "mentality"
+    ]
+  },
+  "retail": {
+    "synonyms": [
+      "sell",
+      "market"
+    ],
+    "antonyms": [
+      "wholesale"
+    ]
+  },
+  "export": {
+    "synonyms": [
+      "ship",
+      "send"
+    ],
+    "antonyms": [
+      "import"
+    ]
+  },
+  "landscape": {
+    "synonyms": [
+      "scenery",
+      "view",
+      "outlook"
+    ]
+  },
+  "trait": {
+    "synonyms": [
+      "characteristic",
+      "feature",
+      "quality"
+    ]
+  },
+  "latter": {
+    "synonyms": [
+      "later",
+      "second",
+      "recent"
+    ],
+    "antonyms": [
+      "former"
+    ]
+  },
+  "owe": {
+    "synonyms": [
+      "indebted"
+    ]
+  },
+  "feedback": {
+    "synonyms": [
+      "response",
+      "reaction",
+      "comment"
+    ]
+  },
+  "drought": {
+    "synonyms": [
+      "shortage",
+      "scarcity"
+    ]
+  },
+  "protein": {
+    "synonyms": [
+      "nutrient"
+    ]
+  },
+  "vitamin": {
+    "synonyms": [
+      "nutrient"
+    ]
+  },
+  "database": {
+    "synonyms": [
+      "archive",
+      "catalog"
+    ]
+  },
+  "time": {
+    "synonyms": [
+      "period",
+      "era",
+      "moment"
+    ]
+  },
+  "state": {
+    "synonyms": [
+      "condition",
+      "status",
+      "declare",
+      "express"
+    ]
+  },
+  "science": {
+    "synonyms": [
+      "discipline",
+      "knowledge"
+    ]
+  },
+  "work": {
+    "synonyms": [
+      "labor",
+      "job",
+      "operate",
+      "function"
+    ]
+  },
+  "choice": {
+    "synonyms": [
+      "option",
+      "selection",
+      "alternative"
+    ]
+  },
+  "minute": {
+    "synonyms": [
+      "tiny",
+      "moment",
+      "instant"
+    ]
+  },
+  "author": {
+    "synonyms": [
+      "writer",
+      "creator"
+    ]
+  },
+  "business": {
+    "synonyms": [
+      "commerce",
+      "trade",
+      "enterprise"
+    ]
+  },
+  "research": {
+    "synonyms": [
+      "study",
+      "investigate",
+      "explore"
+    ]
+  },
+  "system": {
+    "synonyms": [
+      "structure",
+      "framework",
+      "network"
+    ]
+  },
+  "society": {
+    "synonyms": [
+      "community",
+      "association",
+      "public"
+    ]
+  },
+  "technology": {
+    "synonyms": [
+      "technique",
+      "engineering"
+    ]
+  },
+  "sentence": {
+    "synonyms": [
+      "verdict",
+      "condemn",
+      "penalty"
+    ]
+  },
+  "course": {
+    "synonyms": [
+      "process",
+      "path",
+      "route"
+    ]
+  },
+  "offer": {
+    "synonyms": [
+      "provide",
+      "present",
+      "propose"
+    ],
+    "antonyms": [
+      "refuse"
+    ]
+  },
+  "product": {
+    "synonyms": [
+      "item",
+      "output",
+      "goods"
+    ]
+  },
+  "line": {
+    "synonyms": [
+      "row",
+      "boundary",
+      "queue"
+    ]
+  },
+  "section": {
+    "synonyms": [
+      "part",
+      "segment",
+      "division"
+    ]
+  },
+  "sheet": {
+    "synonyms": [
+      "layer",
+      "blanket"
+    ]
+  },
+  "point": {
+    "synonyms": [
+      "detail",
+      "aspect",
+      "indicate"
+    ]
+  },
+  "text": {
+    "synonyms": [
+      "passage",
+      "content",
+      "script"
+    ]
+  },
+  "result": {
+    "synonyms": [
+      "outcome",
+      "consequence",
+      "effect"
+    ]
+  },
+  "require": {
+    "synonyms": [
+      "need",
+      "demand",
+      "oblige"
+    ]
+  },
+  "cause": {
+    "synonyms": [
+      "reason",
+      "trigger",
+      "bring"
+    ],
+    "antonyms": [
+      "effect"
+    ]
+  },
+  "important": {
+    "synonyms": [
+      "vital",
+      "crucial",
+      "significant"
+    ]
+  },
+  "lead": {
+    "synonyms": [
+      "guide",
+      "direct",
+      "result"
+    ],
+    "antonyms": [
+      "follow"
+    ]
+  },
+  "less": {
+    "synonyms": [
+      "fewer"
+    ],
+    "antonyms": [
+      "more"
+    ]
+  },
+  "mean": {
+    "synonyms": [
+      "signify",
+      "imply",
+      "intend"
+    ]
+  },
+  "import": {
+    "antonyms": [
+      "export"
+    ]
+  },
+  "wholesale": {
+    "antonyms": [
+      "retail"
+    ]
+  },
+  "former": {
+    "antonyms": [
+      "latter"
+    ]
+  },
+  "disable": {
+    "antonyms": [
+      "enable"
+    ]
+  },
+  "increase": {
+    "antonyms": [
+      "decrease"
+    ]
+  },
+  "decrease": {
+    "antonyms": [
+      "increase"
+    ]
+  },
+  "tight": {
+    "antonyms": [
+      "loose"
+    ]
+  },
+  "loose": {
+    "antonyms": [
+      "tight"
+    ]
+  },
+  "maximum": {
+    "antonyms": [
+      "minimum"
+    ]
+  },
+  "minimum": {
+    "antonyms": [
+      "maximum"
+    ]
+  },
+  "optimistic": {
+    "antonyms": [
+      "pessimistic"
+    ]
+  },
+  "pessimistic": {
+    "antonyms": [
+      "optimistic"
+    ]
+  },
+  "vertical": {
+    "antonyms": [
+      "horizontal"
+    ]
+  },
+  "horizontal": {
+    "antonyms": [
+      "vertical"
+    ]
+  },
+  "subjective": {
+    "antonyms": [
+      "objective"
+    ]
+  },
+  "objective": {
+    "antonyms": [
+      "subjective"
+    ]
+  },
+  "explicit": {
+    "antonyms": [
+      "implicit"
+    ]
+  },
+  "implicit": {
+    "antonyms": [
+      "explicit"
+    ]
+  },
+  "internal": {
+    "antonyms": [
+      "external"
+    ]
+  },
+  "external": {
+    "antonyms": [
+      "internal"
+    ]
+  },
+  "major": {
+    "antonyms": [
+      "minor"
+    ]
+  },
+  "minor": {
+    "antonyms": [
+      "major"
+    ]
+  },
+  "temporary": {
+    "antonyms": [
+      "permanent"
+    ]
+  },
+  "permanent": {
+    "antonyms": [
+      "temporary",
+      "transient"
+    ]
+  },
+  "rural": {
+    "antonyms": [
+      "urban"
+    ]
+  },
+  "urban": {
+    "antonyms": [
+      "rural"
+    ]
+  },
+  "ancient": {
+    "antonyms": [
+      "modern"
+    ]
+  },
+  "modern": {
+    "antonyms": [
+      "ancient"
+    ]
+  },
+  "abstract": {
+    "antonyms": [
+      "concrete"
+    ]
+  },
+  "concrete": {
+    "antonyms": [
+      "abstract"
+    ]
+  },
+  "voluntary": {
+    "antonyms": [
+      "mandatory"
+    ]
+  },
+  "mandatory": {
+    "antonyms": [
+      "voluntary"
+    ]
+  },
+  "conscious": {
+    "antonyms": [
+      "unconscious"
+    ]
+  },
+  "unconscious": {
+    "antonyms": [
+      "conscious"
+    ]
+  },
+  "artificial": {
+    "antonyms": [
+      "natural"
+    ]
+  },
+  "natural": {
+    "antonyms": [
+      "artificial"
+    ]
+  },
+  "flexible": {
+    "antonyms": [
+      "rigid"
+    ]
+  },
+  "rigid": {
+    "antonyms": [
+      "flexible"
+    ]
+  },
+  "positive": {
+    "antonyms": [
+      "negative"
+    ]
+  },
+  "negative": {
+    "antonyms": [
+      "positive"
+    ]
+  },
+  "active": {
+    "antonyms": [
+      "passive"
+    ]
+  },
+  "passive": {
+    "antonyms": [
+      "active"
+    ]
+  },
+  "public": {
+    "antonyms": [
+      "private"
+    ]
+  },
+  "private": {
+    "antonyms": [
+      "public"
+    ]
+  },
+  "simple": {
+    "antonyms": [
+      "complex"
+    ]
+  },
+  "complex": {
+    "antonyms": [
+      "simple"
+    ]
+  },
+  "frequent": {
+    "antonyms": [
+      "rare"
+    ]
+  },
+  "rare": {
+    "antonyms": [
+      "frequent"
+    ]
+  },
+  "domestic": {
+    "antonyms": [
+      "foreign"
+    ]
+  },
+  "direct": {
+    "antonyms": [
+      "indirect"
+    ]
+  },
+  "indirect": {
+    "antonyms": [
+      "direct"
+    ]
+  },
+  "formal": {
+    "antonyms": [
+      "informal"
+    ]
+  },
+  "informal": {
+    "antonyms": [
+      "formal"
+    ]
+  },
+  "legal": {
+    "antonyms": [
+      "illegal"
+    ]
+  },
+  "illegal": {
+    "antonyms": [
+      "legal"
+    ]
+  },
+  "logical": {
+    "antonyms": [
+      "illogical"
+    ]
+  },
+  "illogical": {
+    "antonyms": [
+      "logical"
+    ]
+  },
+  "visible": {
+    "antonyms": [
+      "invisible"
+    ]
+  },
+  "invisible": {
+    "antonyms": [
+      "visible"
+    ]
+  },
+  "accurate": {
+    "antonyms": [
+      "inaccurate"
+    ]
+  },
+  "inaccurate": {
+    "antonyms": [
+      "accurate"
+    ]
+  },
+  "adequate": {
+    "antonyms": [
+      "inadequate"
+    ]
+  },
+  "inadequate": {
+    "antonyms": [
+      "adequate"
+    ]
+  },
+  "valid": {
+    "antonyms": [
+      "invalid"
+    ]
+  },
+  "invalid": {
+    "antonyms": [
+      "valid"
+    ]
+  },
+  "sufficient": {
+    "antonyms": [
+      "insufficient"
+    ]
+  },
+  "insufficient": {
+    "antonyms": [
+      "sufficient",
+      "ample"
+    ]
+  },
+  "rational": {
+    "antonyms": [
+      "irrational"
+    ]
+  },
+  "irrational": {
+    "antonyms": [
+      "rational"
+    ]
+  },
+  "relevant": {
+    "antonyms": [
+      "irrelevant"
+    ]
+  },
+  "responsible": {
+    "antonyms": [
+      "irresponsible"
+    ]
+  },
+  "tolerant": {
+    "antonyms": [
+      "intolerant"
+    ]
+  },
+  "stable": {
+    "antonyms": [
+      "unstable"
+    ]
+  },
+  "unstable": {
+    "antonyms": [
+      "stable"
+    ]
+  },
+  "certain": {
+    "antonyms": [
+      "uncertain"
+    ]
+  },
+  "uncertain": {
+    "antonyms": [
+      "certain"
+    ]
+  },
+  "likely": {
+    "antonyms": [
+      "unlikely"
+    ]
+  },
+  "unlikely": {
+    "antonyms": [
+      "likely"
+    ]
+  },
+  "common": {
+    "antonyms": [
+      "uncommon"
+    ]
+  },
+  "fair": {
+    "antonyms": [
+      "unfair"
+    ]
+  },
+  "unfair": {
+    "antonyms": [
+      "fair"
+    ]
+  },
+  "similar": {
+    "antonyms": [
+      "different"
+    ]
+  },
+  "different": {
+    "antonyms": [
+      "similar"
+    ]
+  },
+  "senior": {
+    "antonyms": [
+      "junior"
+    ]
+  },
+  "junior": {
+    "antonyms": [
+      "senior"
+    ]
+  },
+  "superior": {
+    "antonyms": [
+      "inferior"
+    ]
+  },
+  "inferior": {
+    "antonyms": [
+      "superior"
+    ]
+  },
+  "prior": {
+    "antonyms": [
+      "subsequent"
+    ]
+  },
+  "subsequent": {
+    "antonyms": [
+      "prior"
+    ]
+  },
+  "succeed": {
+    "antonyms": [
+      "fail"
+    ]
+  },
+  "win": {
+    "antonyms": [
+      "lose"
+    ]
+  },
+  "lose": {
+    "antonyms": [
+      "win",
+      "gain"
+    ]
+  },
+  "accept": {
+    "antonyms": [
+      "reject"
+    ]
+  },
+  "reject": {
+    "antonyms": [
+      "accept"
+    ]
+  },
+  "agree": {
+    "antonyms": [
+      "disagree"
+    ]
+  },
+  "disagree": {
+    "antonyms": [
+      "agree"
+    ]
+  },
+  "allow": {
+    "antonyms": [
+      "forbid"
+    ]
+  },
+  "forbid": {
+    "antonyms": [
+      "allow"
+    ]
+  },
+  "approve": {
+    "antonyms": [
+      "disapprove"
+    ]
+  },
+  "arrive": {
+    "antonyms": [
+      "depart"
+    ]
+  },
+  "depart": {
+    "antonyms": [
+      "arrive"
+    ]
+  },
+  "ascend": {
+    "antonyms": [
+      "descend"
+    ]
+  },
+  "descend": {
+    "antonyms": [
+      "ascend"
+    ]
+  },
+  "attack": {
+    "antonyms": [
+      "defend"
+    ]
+  },
+  "defend": {
+    "antonyms": [
+      "attack"
+    ]
+  },
+  "borrow": {
+    "antonyms": [
+      "lend"
+    ]
+  },
+  "lend": {
+    "antonyms": [
+      "borrow"
+    ]
+  },
+  "combine": {
+    "antonyms": [
+      "separate"
+    ]
+  },
+  "separate": {
+    "antonyms": [
+      "combine"
+    ]
+  },
+  "connect": {
+    "antonyms": [
+      "disconnect"
+    ]
+  },
+  "construct": {
+    "antonyms": [
+      "destroy"
+    ]
+  },
+  "destroy": {
+    "antonyms": [
+      "construct",
+      "create"
+    ]
+  },
+  "continue": {
+    "antonyms": [
+      "stop"
+    ]
+  },
+  "create": {
+    "antonyms": [
+      "destroy"
+    ]
+  },
+  "encourage": {
+    "antonyms": [
+      "discourage"
+    ]
+  },
+  "discourage": {
+    "antonyms": [
+      "encourage"
+    ]
+  },
+  "enter": {
+    "antonyms": [
+      "exit"
+    ]
+  },
+  "exit": {
+    "antonyms": [
+      "enter"
+    ]
+  },
+  "expand": {
+    "antonyms": [
+      "contract"
+    ]
+  },
+  "contract": {
+    "antonyms": [
+      "expand"
+    ]
+  },
+  "float": {
+    "antonyms": [
+      "sink"
+    ]
+  },
+  "sink": {
+    "antonyms": [
+      "float"
+    ]
+  },
+  "follow": {
+    "antonyms": [
+      "lead"
+    ]
+  },
+  "gain": {
+    "antonyms": [
+      "lose"
+    ]
+  },
+  "hide": {
+    "antonyms": [
+      "reveal"
+    ]
+  },
+  "reveal": {
+    "antonyms": [
+      "hide"
+    ]
+  },
+  "include": {
+    "antonyms": [
+      "exclude"
+    ]
+  },
+  "exclude": {
+    "antonyms": [
+      "include"
+    ]
+  },
+  "lock": {
+    "antonyms": [
+      "unlock"
+    ]
+  },
+  "unlock": {
+    "antonyms": [
+      "lock"
+    ]
+  },
+  "obey": {
+    "antonyms": [
+      "disobey"
+    ]
+  },
+  "praise": {
+    "antonyms": [
+      "criticize"
+    ]
+  },
+  "criticize": {
+    "antonyms": [
+      "praise"
+    ]
+  },
+  "promote": {
+    "antonyms": [
+      "demote"
+    ]
+  },
+  "protect": {
+    "antonyms": [
+      "endanger"
+    ]
+  },
+  "endanger": {
+    "antonyms": [
+      "protect"
+    ]
+  },
+  "punish": {
+    "antonyms": [
+      "reward"
+    ]
+  },
+  "reward": {
+    "antonyms": [
+      "punish"
+    ]
+  },
+  "raise": {
+    "antonyms": [
+      "lower"
+    ]
+  },
+  "lower": {
+    "antonyms": [
+      "raise"
+    ]
+  },
+  "save": {
+    "antonyms": [
+      "spend"
+    ]
+  },
+  "spend": {
+    "antonyms": [
+      "save"
+    ]
+  },
+  "finish": {
+    "antonyms": [
+      "start"
+    ]
+  },
+  "strengthen": {
+    "antonyms": [
+      "weaken"
+    ]
+  },
+  "weaken": {
+    "antonyms": [
+      "strengthen"
+    ]
+  },
+  "supply": {
+    "antonyms": [
+      "demand"
+    ]
+  },
+  "demand": {
+    "antonyms": [
+      "supply"
+    ]
+  },
+  "support": {
+    "antonyms": [
+      "oppose"
+    ]
+  },
+  "oppose": {
+    "antonyms": [
+      "support"
+    ]
+  },
+  "unite": {
+    "antonyms": [
+      "divide"
+    ]
+  },
+  "divide": {
+    "antonyms": [
+      "unite"
+    ]
+  },
+  "appear": {
+    "antonyms": [
+      "disappear"
+    ]
+  },
+  "disappear": {
+    "antonyms": [
+      "appear"
+    ]
+  },
+  "refuse": {
+    "antonyms": [
+      "offer"
+    ]
+  },
+  "effect": {
+    "antonyms": [
+      "cause"
+    ]
+  },
+  "debt": {
+    "antonyms": [
+      "credit"
+    ]
+  },
+  "credit": {
+    "antonyms": [
+      "debt"
+    ]
+  },
+  "profit": {
+    "antonyms": [
+      "loss"
+    ]
+  },
+  "loss": {
+    "antonyms": [
+      "profit"
+    ]
+  },
+  "prosperity": {
+    "antonyms": [
+      "depression"
+    ]
+  },
+  "depression": {
+    "antonyms": [
+      "prosperity"
+    ]
+  },
+  "inflation": {
+    "antonyms": [
+      "deflation"
+    ]
+  },
+  "deflation": {
+    "antonyms": [
+      "inflation"
+    ]
+  },
+  "abundant": {
+    "antonyms": [
+      "scarce"
+    ]
+  },
+  "scarce": {
+    "antonyms": [
+      "abundant"
+    ]
+  },
+  "transient": {
+    "antonyms": [
+      "permanent"
+    ]
+  },
+  "shallow": {
+    "antonyms": [
+      "deep"
+    ]
+  },
+  "narrow": {
+    "antonyms": [
+      "broad"
+    ]
+  },
+  "broad": {
+    "antonyms": [
+      "narrow"
+    ]
+  },
+  "rough": {
+    "antonyms": [
+      "smooth"
+    ]
+  },
+  "smooth": {
+    "antonyms": [
+      "rough"
+    ]
+  },
+  "sharp": {
+    "antonyms": [
+      "dull"
+    ]
+  },
+  "dull": {
+    "antonyms": [
+      "sharp"
+    ]
+  },
+  "thick": {
+    "antonyms": [
+      "thin"
+    ]
+  },
+  "thin": {
+    "antonyms": [
+      "thick"
+    ]
+  },
+  "bright": {
+    "antonyms": [
+      "dim"
+    ]
+  },
+  "dim": {
+    "antonyms": [
+      "bright"
+    ]
+  },
+  "wealthy": {
+    "antonyms": [
+      "poor"
+    ]
+  },
+  "innocent": {
+    "antonyms": [
+      "guilty"
+    ]
+  },
+  "guilty": {
+    "antonyms": [
+      "innocent"
+    ]
+  },
+  "humble": {
+    "antonyms": [
+      "arrogant"
+    ]
+  },
+  "arrogant": {
+    "antonyms": [
+      "humble"
+    ]
+  },
+  "rude": {
+    "antonyms": [
+      "polite"
+    ]
+  },
+  "brave": {
+    "antonyms": [
+      "cowardly"
+    ]
+  },
+  "patient": {
+    "antonyms": [
+      "impatient"
+    ]
+  },
+  "impatient": {
+    "antonyms": [
+      "patient"
+    ]
+  },
+  "loyal": {
+    "antonyms": [
+      "disloyal"
+    ]
+  },
+  "capable": {
+    "antonyms": [
+      "incapable"
+    ]
+  },
+  "incapable": {
+    "antonyms": [
+      "capable"
+    ]
+  },
+  "willing": {
+    "antonyms": [
+      "reluctant"
+    ]
+  },
+  "reluctant": {
+    "antonyms": [
+      "willing"
+    ]
+  },
+  "eager": {
+    "antonyms": [
+      "indifferent"
+    ]
+  },
+  "indifferent": {
+    "antonyms": [
+      "eager"
+    ]
+  },
+  "mild": {
+    "antonyms": [
+      "severe"
+    ]
+  },
+  "severe": {
+    "antonyms": [
+      "mild"
+    ]
+  },
+  "calm": {
+    "antonyms": [
+      "anxious"
+    ]
+  },
+  "anxious": {
+    "antonyms": [
+      "calm"
+    ]
+  },
+  "peaceful": {
+    "antonyms": [
+      "violent"
+    ]
+  },
+  "violent": {
+    "antonyms": [
+      "peaceful"
+    ]
+  },
+  "pure": {
+    "antonyms": [
+      "impure"
+    ]
+  },
+  "fresh": {
+    "antonyms": [
+      "stale"
+    ]
+  },
+  "stale": {
+    "antonyms": [
+      "fresh"
+    ]
+  },
+  "initial": {
+    "antonyms": [
+      "final"
+    ]
+  },
+  "final": {
+    "antonyms": [
+      "initial"
+    ]
+  },
+  "absolute": {
+    "antonyms": [
+      "relative"
+    ]
+  },
+  "relative": {
+    "antonyms": [
+      "absolute"
+    ]
+  },
+  "exact": {
+    "antonyms": [
+      "approximate"
+    ]
+  },
+  "approximate": {
+    "antonyms": [
+      "exact"
+    ]
+  },
+  "particular": {
+    "antonyms": [
+      "general"
+    ]
+  },
+  "general": {
+    "antonyms": [
+      "particular"
+    ]
+  },
+  "specific": {
+    "antonyms": [
+      "vague"
+    ]
+  },
+  "vague": {
+    "antonyms": [
+      "specific"
+    ]
+  },
+  "constant": {
+    "antonyms": [
+      "variable"
+    ]
+  },
+  "variable": {
+    "antonyms": [
+      "constant"
+    ]
+  },
+  "ordinary": {
+    "antonyms": [
+      "extraordinary"
+    ]
+  },
+  "extraordinary": {
+    "antonyms": [
+      "ordinary"
+    ]
+  },
+  "efficient": {
+    "antonyms": [
+      "inefficient"
+    ]
+  },
+  "inefficient": {
+    "antonyms": [
+      "efficient"
+    ]
+  },
+  "effective": {
+    "antonyms": [
+      "ineffective"
+    ]
+  },
+  "definite": {
+    "antonyms": [
+      "indefinite"
+    ]
+  },
+  "indefinite": {
+    "antonyms": [
+      "definite"
+    ]
+  },
+  "regular": {
+    "antonyms": [
+      "irregular"
+    ]
+  },
+  "irregular": {
+    "antonyms": [
+      "regular"
+    ]
+  },
+  "coherent": {
+    "antonyms": [
+      "incoherent"
+    ]
+  },
+  "incoherent": {
+    "antonyms": [
+      "coherent"
+    ]
+  },
+  "compatible": {
+    "antonyms": [
+      "incompatible"
+    ]
+  },
+  "incompatible": {
+    "antonyms": [
+      "compatible"
+    ]
+  },
+  "consistent": {
+    "antonyms": [
+      "inconsistent"
+    ]
+  },
+  "convenient": {
+    "antonyms": [
+      "inconvenient"
+    ]
+  },
+  "decisive": {
+    "antonyms": [
+      "indecisive"
+    ]
+  },
+  "dependent": {
+    "antonyms": [
+      "independent"
+    ]
+  },
+  "independent": {
+    "antonyms": [
+      "dependent"
+    ]
+  },
+  "reversible": {
+    "antonyms": [
+      "irreversible"
+    ]
+  },
+  "irreversible": {
+    "antonyms": [
+      "reversible"
+    ]
+  },
+  "moderate": {
+    "antonyms": [
+      "extreme"
+    ]
+  },
+  "extreme": {
+    "antonyms": [
+      "moderate"
+    ]
+  },
+  "subtle": {
+    "antonyms": [
+      "obvious"
+    ]
+  },
+  "obvious": {
+    "antonyms": [
+      "subtle"
+    ]
+  },
+  "deliberate": {
+    "antonyms": [
+      "accidental"
+    ]
+  },
+  "accidental": {
+    "antonyms": [
+      "deliberate"
+    ]
+  },
+  "genuine": {
+    "antonyms": [
+      "fake"
+    ]
+  },
+  "fake": {
+    "antonyms": [
+      "genuine"
+    ]
+  },
+  "ample": {
+    "antonyms": [
+      "insufficient"
+    ]
   }
 }

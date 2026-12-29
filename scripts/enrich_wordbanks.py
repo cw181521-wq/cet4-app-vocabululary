@@ -2283,11 +2283,11 @@ def main() -> int:
     for _hw in sorted(by_word):
         _e = by_word[_hw]
         _cur_s = _e.get("synonyms") or []
-        if _flat_str_list(_cur_s) and len(_cur_s) < 5 and _hw in _rev_syn:
+        if _flat_str_list(_cur_s) and len(_cur_s) < 6 and _hw in _rev_syn:
             _existing_s = {x.strip().lower() for x in _cur_s} | {_hw}
             _new_s = list(_cur_s)
             for _src in sorted(_rev_syn[_hw]):
-                if len(_new_s) >= 5:
+                if len(_new_s) >= 6:
                     break
                 if _src in _existing_s:
                     continue
@@ -2297,11 +2297,11 @@ def main() -> int:
             if _new_s != _cur_s:
                 _e["synonyms"] = _new_s
         _cur_a = _e.get("antonyms") or []
-        if _flat_str_list(_cur_a) and len(_cur_a) < 4 and _hw in _rev_ant:
+        if _flat_str_list(_cur_a) and len(_cur_a) < 5 and _hw in _rev_ant:
             _existing_a = {x.strip().lower() for x in _cur_a} | {_hw}
             _new_a = list(_cur_a)
             for _src in sorted(_rev_ant[_hw]):
-                if len(_new_a) >= 4:
+                if len(_new_a) >= 5:
                     break
                 if _src in _existing_a:
                     continue
@@ -2312,6 +2312,57 @@ def main() -> int:
                 _e["antonyms"] = _new_a
     if _sa_cur_syn or _sa_cur_ant or _sym_syn_added or _sym_ant_added:
         print(f"[synant-sym] curated(syn=+{_sa_cur_syn}, ant=+{_sa_cur_ant}) | sym_added(syn=+{_sym_syn_added}, ant=+{_sym_ant_added})")
+
+    # Curated CET-4/6 confusables patch + bidirectional symmetry closure (in-bank, deterministic)
+    _conf_patch_path = WORKSPACE / "scripts" / "confusables_curated_patch.json"
+    _conf_patch: dict[str, list[str]] = {}
+    _c6_conf_cur = 0
+    _c6_conf_sym = 0
+    if _conf_patch_path.exists():
+        _conf_patch = json.loads(_conf_patch_path.read_text(encoding="utf-8"))
+        for _hw in sorted(_conf_patch):
+            if _hw not in by_word:
+                continue
+            _e = by_word[_hw]
+            _cur_c = [str(x).strip().lower() for x in (_e.get("confusables") or []) if str(x).strip()]
+            _seen_c = set(_cur_c) | {_hw}
+            _new_c = list(_cur_c)
+            for _t in sorted(_conf_patch[_hw]):
+                if len(_new_c) >= 6:
+                    break
+                _tl = _t.strip().lower()
+                if _tl in by_word and _tl not in _seen_c:
+                    _new_c.append(_tl)
+                    _seen_c.add(_tl)
+                    _c6_conf_cur += 1
+            if _new_c != _cur_c:
+                _e["confusables"] = _new_c
+    _rev_conf6: dict[str, set[str]] = {}
+    for _hw in sorted(by_word):
+        for _t in (by_word[_hw].get("confusables") or []):
+            _tl = str(_t).strip().lower()
+            if _tl in by_word and _tl != _hw:
+                _rev_conf6.setdefault(_tl, set()).add(_hw)
+    for _hw in sorted(by_word):
+        if _hw not in _rev_conf6:
+            continue
+        _e = by_word[_hw]
+        _cur_c = [str(x).strip().lower() for x in (_e.get("confusables") or []) if str(x).strip()]
+        if len(_cur_c) >= 6:
+            continue
+        _seen_c = set(_cur_c) | {_hw}
+        _new_c = list(_cur_c)
+        for _src in sorted(_rev_conf6[_hw]):
+            if len(_new_c) >= 6:
+                break
+            if _src not in _seen_c:
+                _new_c.append(_src)
+                _seen_c.add(_src)
+                _c6_conf_sym += 1
+        if _new_c != _cur_c:
+            _e["confusables"] = _new_c
+    if _c6_conf_cur or _c6_conf_sym:
+        print(f"[conf-sym] CET-6 curated=+{_c6_conf_cur}, sym_added=+{_c6_conf_sym}")
 
     # Ensure curated CET-6 words also populate synonyms/antonyms in standardized array form compatible with UI wings
     # (note: existing UI renderSideWings supports both string[] and [{sense, items}]!)
@@ -2533,6 +2584,104 @@ def main() -> int:
                 w["isAdvanced"] = True
             if _em4.get("inRefTxt"):
                 w["inRefTxt"] = True
+
+    # CET-4 curated empty-slot syn/ant + confusables + bidirectional flat-list symmetry closure
+    _c4_map = {str(w["word"]).strip().lower(): w for w in cet4_words}
+    _c4_cur_syn = 0
+    _c4_cur_ant = 0
+    _c4_conf_cur = 0
+    _c4_conf_sym = 0
+    _c4_syn_sym = 0
+    _c4_ant_sym = 0
+    if _sa_patch_path.exists():
+        _sa_p4 = json.loads(_sa_patch_path.read_text(encoding="utf-8"))
+        for _hw, _val in sorted(_sa_p4.items()):
+            if _hw not in _c4_map:
+                continue
+            _w4 = _c4_map[_hw]
+            if not _w4.get("synonyms") and _val.get("synonyms"):
+                _w4["synonyms"] = [x for x in _val["synonyms"] if x.lower() != _hw][:5]
+                _c4_cur_syn += 1
+            if not _w4.get("antonyms") and _val.get("antonyms"):
+                _w4["antonyms"] = [x for x in _val["antonyms"] if x.lower() != _hw][:4]
+                _c4_cur_ant += 1
+    if _conf_patch:
+        for _hw in sorted(_conf_patch):
+            if _hw not in _c4_map:
+                continue
+            _w4 = _c4_map[_hw]
+            _cur_c = [str(x).strip().lower() for x in (_w4.get("confusables") or []) if str(x).strip()]
+            _seen_c = set(_cur_c) | {_hw}
+            _new_c = list(_cur_c)
+            for _t in sorted(_conf_patch[_hw]):
+                if len(_new_c) >= 6:
+                    break
+                _tl = _t.strip().lower()
+                if _tl in _c4_map and _tl not in _seen_c:
+                    _new_c.append(_tl)
+                    _seen_c.add(_tl)
+                    _c4_conf_cur += 1
+            if _new_c != _cur_c:
+                _w4["confusables"] = _new_c
+    _rev_c4_conf: dict[str, set[str]] = {}
+    _rev_c4_syn: dict[str, set[str]] = {}
+    _rev_c4_ant: dict[str, set[str]] = {}
+    for _hw in sorted(_c4_map):
+        _w4 = _c4_map[_hw]
+        for _t in (_w4.get("confusables") or []):
+            _tl = str(_t).strip().lower()
+            if _tl in _c4_map and _tl != _hw:
+                _rev_c4_conf.setdefault(_tl, set()).add(_hw)
+        for _t in _extract_rel_words(_w4.get("synonyms")):
+            if _t in _c4_map and _t != _hw:
+                _rev_c4_syn.setdefault(_t, set()).add(_hw)
+        for _t in _extract_rel_words(_w4.get("antonyms")):
+            if _t in _c4_map and _t != _hw:
+                _rev_c4_ant.setdefault(_t, set()).add(_hw)
+    for _hw in sorted(_c4_map):
+        _w4 = _c4_map[_hw]
+        if _hw in _rev_c4_conf:
+            _cur_c = [str(x).strip().lower() for x in (_w4.get("confusables") or []) if str(x).strip()]
+            if len(_cur_c) < 6:
+                _seen_c = set(_cur_c) | {_hw}
+                _new_c = list(_cur_c)
+                for _src in sorted(_rev_c4_conf[_hw]):
+                    if len(_new_c) >= 6:
+                        break
+                    if _src not in _seen_c:
+                        _new_c.append(_src)
+                        _seen_c.add(_src)
+                        _c4_conf_sym += 1
+                if _new_c != _cur_c:
+                    _w4["confusables"] = _new_c
+        _cur_s = _w4.get("synonyms") or []
+        if _flat_str_list(_cur_s) and len(_cur_s) < 6 and _hw in _rev_c4_syn:
+            _seen_s = {x.strip().lower() for x in _cur_s} | {_hw}
+            _new_s = list(_cur_s)
+            for _src in sorted(_rev_c4_syn[_hw]):
+                if len(_new_s) >= 6:
+                    break
+                if _src not in _seen_s:
+                    _new_s.append(_src)
+                    _seen_s.add(_src)
+                    _c4_syn_sym += 1
+            if _new_s != _cur_s:
+                _w4["synonyms"] = _new_s
+        _cur_a = _w4.get("antonyms") or []
+        if _flat_str_list(_cur_a) and len(_cur_a) < 5 and _hw in _rev_c4_ant:
+            _seen_a = {x.strip().lower() for x in _cur_a} | {_hw}
+            _new_a = list(_cur_a)
+            for _src in sorted(_rev_c4_ant[_hw]):
+                if len(_new_a) >= 5:
+                    break
+                if _src not in _seen_a:
+                    _new_a.append(_src)
+                    _seen_a.add(_src)
+                    _c4_ant_sym += 1
+            if _new_a != _cur_a:
+                _w4["antonyms"] = _new_a
+    if any((_c4_cur_syn, _c4_cur_ant, _c4_conf_cur, _c4_conf_sym, _c4_syn_sym, _c4_ant_sym)):
+        print(f"[rel-sym] CET-4 curated(syn=+{_c4_cur_syn}, ant=+{_c4_cur_ant}, conf=+{_c4_conf_cur}) | sym(syn=+{_c4_syn_sym}, ant=+{_c4_ant_sym}, conf=+{_c4_conf_sym})")
 
     # Write compact words_data.js
     WORDS_JS.write_text(_build_cet4_js_compact(c4_prefix, cet4_words), encoding="utf-8")

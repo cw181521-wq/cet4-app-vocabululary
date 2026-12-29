@@ -127,7 +127,10 @@
     "turbulence": "骚乱，动荡；湍流，紊流",
     "unbearable": "难堪的，无法忍受的，承受不了的",
     "unpleasant": "令人不愉快的，讨厌的",
-    "vow": "誓约，誓言，诺言；发誓，起誓"
+    "vow": "誓约，誓言，诺言；发誓，起誓",
+    "time": "时间，时期；次数，倍；乘",
+    "state": "状态，状况；国家，州；陈述，说明，阐明",
+    "science": "科学；科学研究，学科"
   },
   "eng_gloss_zh": {
     "Bearer of the Heavens，托天巨人": "托天巨人阿特拉斯",
@@ -2147,6 +2150,18 @@
     "vow": {
       "analysis_type": "词源",
       "analysis": "源自拉丁语 vōtum（誓言，承诺），经中古英语 vowe 进入英语 -> 誓约，诺言；发誓。"
+    },
+    "time": {
+      "analysis_type": "词源",
+      "analysis": "源自古英语 tīma（时间/时期，与 tide 同源） -> 时间，时期；次数，倍。"
+    },
+    "state": {
+      "analysis_type": "词源",
+      "analysis": "源自拉丁语 status（站立/状况，与 sta 同源），经古法语 estat 进入英语 -> 状态，国家；陈述，阐明。"
+    },
+    "science": {
+      "analysis_type": "构词",
+      "analysis": "sci（知晓，拉丁 scire） + -ence（名词） -> 系统化求知所得 -> 科学，科学研究。"
     }
   },
   "cet4_analysis_upgrades": {
