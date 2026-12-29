@@ -1,4 +1,4 @@
-const APP_CACHE = 'morpho-app-v4.55';
+const APP_CACHE = 'morpho-app-v4.56';
 const DATA_CACHE = 'morpho-data-v4';
 const KEEP_CACHES = new Set([APP_CACHE, DATA_CACHE]);
 const ASSETS = [
@@ -70,26 +70,46 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // 2. ★ 核心破除“更新不生效”：主文档采用 Network-First（网络优先，APP_CACHE）
-  // 保证只要在线访问，必定从 GitHub Pages 获取最新部署的代码；离线时才使用缓存回退
+  // 2. ★ 核心破除“更新不生效”与后台唤醒白屏：主文档采用带超时保护的 Network-First
+  // 在线且网络正常时获取最新部署代码；弱网/手机刚从后台切回时 2.2s 超时立即回退缓存秒开，后台继续静默更新缓存
   if (e.request.mode === 'navigate' || e.request.destination === 'document' || url.pathname.endsWith('.html') || url.pathname.endsWith('/')) {
     let bgPromise = null;
-    const responsePromise = caches.open(APP_CACHE).then((cache) =>
-      fetch(e.request)
-        .then((networkResp) => {
-          if (networkResp && networkResp.status === 200) {
-            const respClone = networkResp.clone();
-            bgPromise = cache.put(e.request, respClone).catch(() => {});
-          }
-          return networkResp;
-        })
-        .catch(async () =>
-          (await cache.match(e.request)) ||
-          (await cache.match('./index.html')) ||
-          (await cache.match('./')) ||
-          Response.error()
-        )
-    );
+    const responsePromise = caches.open(APP_CACHE).then((cache) => {
+      const fetchAndCache = fetch(e.request).then((networkResp) => {
+        if (networkResp && networkResp.status === 200) {
+          const respClone = networkResp.clone();
+          bgPromise = cache.put(e.request, respClone).catch(() => {});
+        }
+        return networkResp;
+      });
+      const matchCached = async () =>
+        (await cache.match(e.request)) ||
+        (await cache.match('./index.html')) ||
+        (await cache.match('./')) ||
+        Response.error();
+
+      let timer = null;
+      const timeoutFallback = new Promise((resolve) => {
+        timer = setTimeout(() => {
+          timer = null;
+          matchCached().then((cached) => {
+            if (cached && cached.type !== 'error') {
+              resolve(cached);
+            } else {
+              fetchAndCache.then(resolve).catch(() => resolve(cached));
+            }
+          });
+        }, 2200);
+      });
+
+      return Promise.race([
+        fetchAndCache.finally(() => { if (timer) { clearTimeout(timer); timer = null; } }).catch(() => matchCached()),
+        timeoutFallback
+      ]).then((resp) => {
+        if (!bgPromise) bgPromise = fetchAndCache.catch(() => {});
+        return resp;
+      });
+    });
     e.respondWith(responsePromise);
     e.waitUntil(responsePromise.then(() => bgPromise).catch(() => {}));
     return;

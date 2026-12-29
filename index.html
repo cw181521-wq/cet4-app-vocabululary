@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.55_ocrfix" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.55_ocrfix'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.55_ocrfix'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.56_resume" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.56_resume'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.56_resume'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
   <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发，自动降级尝试 phrases_data_1200_universal.js） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
-  <script src="syn_ant_gloss_map.js?v=4.55_ocrfix" defer></script>
+  <script src="syn_ant_gloss_map.js?v=4.56_resume" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -11422,6 +11422,9 @@ Gist ID: ${gistId}
         let targetPack = defaultPack;
         let targetMode = defaultMode;
         let needReplace = false;
+        const resumeSnap = (typeof App !== 'undefined' && typeof App.loadResumeSnapshot === 'function')
+          ? App.loadResumeSnapshot()
+          : null;
 
         if (match) {
           const requestedPack = decodeURIComponent(match[1]);
@@ -11431,7 +11434,7 @@ Gist ID: ${gistId}
             targetPack = requestedPack;
           } else if (String(requestedPack).startsWith('cet6') && typeof switchExamTrack === 'function') {
             targetPack = requestedPack;
-            switchExamTrack('cet6', { targetPackId: requestedPack, skipHistoryPush: true });
+            switchExamTrack('cet6', { targetPackId: requestedPack, skipHistoryPush: true, restoreResume: true });
           } else {
             needReplace = true;
           }
@@ -11441,6 +11444,19 @@ Gist ID: ${gistId}
           } else {
             needReplace = true;
           }
+        } else if (resumeSnap) {
+          // 手机 PWA 桌面图标启动或系统回收重载无 Hash 时，优先恢复上次学习现场
+          if (resumeSnap.track === 'cet6' && !allPacks[resumeSnap.packId] && typeof switchExamTrack === 'function') {
+            targetPack = resumeSnap.packId || defaultPack;
+            if (resumeSnap.mode && VALID_MODES.has(resumeSnap.mode)) targetMode = resumeSnap.mode;
+            switchExamTrack('cet6', { targetPackId: targetPack, skipHistoryPush: true, restoreResume: true });
+          } else if (resumeSnap.packId && allPacks[resumeSnap.packId]) {
+            targetPack = resumeSnap.packId;
+          }
+          if (resumeSnap.mode && VALID_MODES.has(resumeSnap.mode)) {
+            targetMode = resumeSnap.mode;
+          }
+          needReplace = true;
         } else {
           needReplace = true;
         }
@@ -11449,11 +11465,16 @@ Gist ID: ${gistId}
           HistoryRouter.replace(targetPack, targetMode);
         }
 
-        if (AppState.get('currentPackId') !== targetPack) {
+        if (allPacks[targetPack] && AppState.get('currentPackId') !== targetPack) {
           App.switchWordPack(targetPack, { skipHistoryPush: true });
         }
         if (AppState.get('currentMode') !== targetMode) {
           App.switchMode(targetMode, { skipHistoryPush: true });
+        }
+        if (resumeSnap && typeof App !== 'undefined' && typeof App.tryRestoreResumeWord === 'function') {
+          if (allPacks[targetPack]) {
+            App.tryRestoreResumeWord(resumeSnap);
+          }
         }
       },
 
@@ -17839,7 +17860,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        }, '4.55_ocrfix');
+        }, '4.56_resume');
       });
       return _cet6LoadPromise;
     }
@@ -19617,7 +19638,9 @@ const App = (function() {
         const hbChk = document.getElementById('hide-basic-chk');
         if (hbChk) hbChk.checked = AppState.get('hideBasicWords') !== false;
         if (savedTrack === 'cet6' && typeof switchExamTrack === 'function') {
-          switchExamTrack('cet6', { silentToast: true, skipHistoryPush: true });
+          const _initSnap = (typeof this.loadResumeSnapshot === 'function') ? this.loadResumeSnapshot() : null;
+          const _initPack = (_initSnap && _initSnap.track === 'cet6' && _initSnap.packId) ? _initSnap.packId : undefined;
+          switchExamTrack('cet6', { targetPackId: _initPack, silentToast: true, skipHistoryPush: true, restoreResume: true });
         }
 
         if (this.isStandaloneMode()) {
@@ -21850,6 +21873,97 @@ const App = (function() {
         Services.Sync.showToast('已处于历史最前一题', 'info', 1000);
       },
 
+      _resumeSaveTimer: null,
+      _resumeRestoredOnce: false,
+
+      saveResumeSnapshot(immediate = false) {
+        if (typeof localStorage === 'undefined') return;
+        const doSave = () => {
+          try {
+            const curWordObj = AppState.get('currentWord');
+            const snap = {
+              v: 1,
+              ts: Date.now(),
+              track: (typeof getActiveTrack === 'function') ? getActiveTrack() : (AppState.get('activeTrack') || 'cet4'),
+              packId: AppState.get('currentPackId') || '',
+              mode: AppState.get('currentMode') || 'choice',
+              orderMode: AppState.get('orderMode') || 'adaptive',
+              word: (curWordObj && curWordObj.word) ? String(curWordObj.word) : '',
+              seqIdx: (typeof AppState.get('sequentialIndex') === 'number') ? AppState.get('sequentialIndex') : -1,
+              flipped: Boolean(AppState.get('isCardFlipped')),
+              scrollY: Math.round((typeof window !== 'undefined' && window.scrollY) ? window.scrollY : 0)
+            };
+            localStorage.setItem('morpho_resume_snapshot', JSON.stringify(snap));
+          } catch (_) {}
+        };
+        if (immediate) {
+          if (this._resumeSaveTimer) {
+            clearTimeout(this._resumeSaveTimer);
+            this._resumeSaveTimer = null;
+          }
+          doSave();
+          return;
+        }
+        if (this._resumeSaveTimer) clearTimeout(this._resumeSaveTimer);
+        this._resumeSaveTimer = setTimeout(() => {
+          this._resumeSaveTimer = null;
+          doSave();
+        }, 250);
+      },
+
+      loadResumeSnapshot() {
+        if (typeof localStorage === 'undefined') return null;
+        try {
+          const raw = localStorage.getItem('morpho_resume_snapshot');
+          if (!raw) return null;
+          const snap = JSON.parse(raw);
+          if (!snap || snap.v !== 1 || !snap.ts) return null;
+          // 仅恢复 24 小时内的学习现场
+          if (Date.now() - snap.ts > 24 * 60 * 60 * 1000) return null;
+          return snap;
+        } catch (_) {
+          return null;
+        }
+      },
+
+      tryRestoreResumeWord(snap) {
+        if (this._resumeRestoredOnce) return false;
+        const target = snap || this.loadResumeSnapshot();
+        if (!target || !target.word) return false;
+        const mode = AppState.get('currentMode');
+        if (!['choice', 'typing', 'spell', 'flashcard', 'confusables'].includes(mode)) return false;
+        const pool = AppState.get('activePool') || [];
+        const curPack = AppState.get('currentPackId');
+        const packWords = (AppState.get('allPacks') || {})[curPack]?.words || [];
+        const want = String(target.word).toLowerCase();
+        const found = pool.find((w) => w && String(w.word).toLowerCase() === want) ||
+          packWords.find((w) => w && String(w.word).toLowerCase() === want);
+        if (!found) return false;
+
+        this._resumeRestoredOnce = true;
+        if (target.orderMode && AppState.get('orderMode') !== target.orderMode) {
+          AppState.update('orderMode', target.orderMode);
+        }
+        if (typeof target.seqIdx === 'number' && target.seqIdx >= 0) {
+          AppState.update('sequentialIndex', target.seqIdx);
+        }
+        AppState.update('currentWord', found);
+        this.renderCurrentView({ silent: true });
+        if (mode === 'flashcard' && target.flipped && typeof Views !== 'undefined' && Views.Flashcard && typeof Views.Flashcard.flip === 'function') {
+          setTimeout(() => {
+            if (AppState.get('currentMode') === 'flashcard' && !AppState.get('isCardFlipped')) {
+              try { Views.Flashcard.flip(); } catch (_) {}
+            }
+          }, 80);
+        }
+        if (typeof target.scrollY === 'number' && target.scrollY > 40 && typeof window !== 'undefined') {
+          requestAnimationFrame(() => {
+            try { window.scrollTo(0, target.scrollY); } catch (_) {}
+          });
+        }
+        return true;
+      },
+
       renderCurrentView(options = { silent: false }) {
         const mode = AppState.get('currentMode');
         const isQuestionMode = ['choice', 'typing', 'spell', 'flashcard', 'confusables'].includes(mode);
@@ -21857,6 +21971,7 @@ const App = (function() {
 
         const word = AppState.get('currentWord');
         if (!word) return;
+        this.saveResumeSnapshot(false);
 
         const mainCard = typeof document !== 'undefined' ? document.getElementById('main-card') : null;
         if (mainCard) mainCard.classList.remove('card-correct-feedback', 'card-wrong-feedback');
@@ -23591,6 +23706,17 @@ const App = (function() {
 
     document.addEventListener('visibilitychange', () => {
       if (document.visibilityState === 'hidden') {
+        try { Services.Audio.stopAll(); } catch (_) {}
+        try {
+          if (typeof window !== 'undefined' && window.__morphoGlobalAudioCtx && window.__morphoGlobalAudioCtx.state === 'running') {
+            window.__morphoGlobalAudioCtx.suspend().catch(() => {});
+          }
+        } catch (_) {}
+        try {
+          if (typeof App !== 'undefined' && typeof App.saveResumeSnapshot === 'function') {
+            App.saveResumeSnapshot(true);
+          }
+        } catch (_) {}
         Services.Storage.flushAll();
         if (Services.Sync.hasUnsyncedChanges()) {
           localStorage.setItem('morpho_sync_dirty', '1');
@@ -23599,17 +23725,29 @@ const App = (function() {
       }
     });
 
-    window.addEventListener('beforeunload', () => {
+    // 注意：刻意不监听 beforeunload，以保留手机端浏览器/WebView 的 BFCache（往返缓存）避免切后台后强制重载
+    window.addEventListener('pagehide', () => {
+      try { Services.Audio.stopAll(); } catch (_) {}
+      try {
+        if (typeof window !== 'undefined' && window.__morphoGlobalAudioCtx && window.__morphoGlobalAudioCtx.state === 'running') {
+          window.__morphoGlobalAudioCtx.suspend().catch(() => {});
+        }
+      } catch (_) {}
+      try {
+        if (typeof App !== 'undefined' && typeof App.saveResumeSnapshot === 'function') {
+          App.saveResumeSnapshot(true);
+        }
+      } catch (_) {}
       Services.Storage.flushAll();
       if (Services.Sync.hasUnsyncedChanges()) {
         localStorage.setItem('morpho_sync_dirty', '1');
       }
     });
 
-    window.addEventListener('pagehide', () => {
-      Services.Storage.flushAll();
-      if (Services.Sync.hasUnsyncedChanges()) {
-        localStorage.setItem('morpho_sync_dirty', '1');
+    window.addEventListener('pageshow', (e) => {
+      if (e && e.persisted) {
+        // BFCache 无损恢复：仅清理遗留音频状态，绝不重置题库或重渲染
+        try { Services.Audio.stopAll(); } catch (_) {}
       }
     });
 
@@ -24315,7 +24453,9 @@ const App = (function() {
       }
     };
 
+    let _trackSwitchSeq = 0;
     window.switchExamTrack = async (track, options = {}) => {
+      const seq = ++_trackSwitchSeq;
       const t = (track === 'cet6') ? 'cet6' : 'cet4';
       AppState.update('activeTrack', t);
       if (typeof localStorage !== 'undefined') localStorage.setItem('morpho_active_track', t);
@@ -24327,6 +24467,7 @@ const App = (function() {
             Services.Sync.showToast('⏳ 正在按需加载 CET-6 六级核心词库...', 'info', 1800);
           }
           const ok = await ensureCet6DataLoaded();
+          if (seq !== _trackSwitchSeq) return false;
           if (!ok || !window.CET6_VOCABULARY_PACKS) {
             if (typeof Services !== 'undefined' && Services.Sync) {
               Services.Sync.showToast('⚠️ 未检测到 cet6_words_data.js，已保持当前考纲。', 'error', 2800);
@@ -24339,6 +24480,7 @@ const App = (function() {
         }
         App.hydrateExternalPacks(window.CET6_VOCABULARY_PACKS, 'cet6_words_data.js', { merge: true, track: 'cet6', skipAutoSwitch: true });
       }
+      if (seq !== _trackSwitchSeq) return false;
 
       App.refreshPackDropdown(t);
       const defaultTrackPack = (EXAM_TRACK_CONFIG[t] && EXAM_TRACK_CONFIG[t].defaultPackId) || getTrackTotalPack(t);
@@ -24347,6 +24489,15 @@ const App = (function() {
       const finalPack = allPacks[desiredPack] ? desiredPack : getTrackTotalPack(t);
       if (allPacks[finalPack]) {
         App.switchWordPack(finalPack, { skipHistoryPush: Boolean(options.skipHistoryPush) });
+      }
+      if (options.restoreResume && typeof App !== 'undefined' && typeof App.tryRestoreResumeWord === 'function') {
+        const snap = App.loadResumeSnapshot();
+        if (snap && snap.track === t) {
+          if (snap.mode && RouteDispatcher.getValidModes().has(snap.mode) && AppState.get('currentMode') !== snap.mode) {
+            App.switchMode(snap.mode, { skipHistoryPush: true });
+          }
+          App.tryRestoreResumeWord(snap);
+        }
       }
       if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
         Views.PhrasesDrill.loadPhrasesFromGlobal();
