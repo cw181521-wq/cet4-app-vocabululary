@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.57_choice" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data (1).js'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s.onerror=function(){var s2=document.createElement('script'); s2.src='words_data.js?v=4.57_choice'; s2.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; s2.onerror=function(){var s3=document.createElement('script'); s3.src='words.js?v=4.57_choice'; s3.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s3);}; document.head.appendChild(s2);}; document.head.appendChild(s);"></script>
-  <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发，自动降级尝试 phrases_data_1200_universal.js） -->
+  <script src="words_data.js?v=4.58_clean" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.58_clean'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
+  <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
-  <script src="syn_ant_gloss_map.js?v=4.57_choice" defer></script>
+  <script src="syn_ant_gloss_map.js?v=4.58_clean" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -3941,9 +3941,7 @@
       </div>
       <select id="pack-dropdown" class="pack-selector" onchange="switchWordPack(this.value)"></select>
       <input type="file" id="local-words-file-input" accept=".js,.json" style="display:none;" onchange="handleLocalWordsFile(event)">
-      <button class="utility-toggle-btn" style="cursor:pointer; font-size:0.75rem; padding:4px 8px;" onclick="document.getElementById('local-words-file-input').click()" title="选取本地 words_data.js 或 JSON 文件">📁 载入本地词库</button>
       <input type="file" id="local-phrases-file-input" accept=".js,.json" style="display:none;" onchange="handleLocalPhrasesFile(event)">
-      <button class="utility-toggle-btn" style="cursor:pointer; font-size:0.75rem; padding:4px 8px;" onclick="document.getElementById('local-phrases-file-input').click()" title="选取本地 phrases_data.js 或 phrases_data_1200_universal.js">📚 载入词组库</button>
     </div>
 
     <div class="top-actions">
@@ -4258,14 +4256,6 @@
               <label style="font-size:0.72rem; color:var(--muted); display:block; margin-bottom:4px;">专注沉浸</label>
               <button class="utility-toggle-btn" id="sheet-focus-btn" style="width:100%; height:28px; font-size:0.78rem; justify-content:center;" onclick="toggleFocusMode(); syncSheetControls();">🎯 专注模式</button>
             </div>
-          </div>
-        </div>
-
-        <div style="background:var(--card-subtle); border:1px solid var(--border); border-radius:12px; padding:12px 14px;">
-          <div style="font-size:0.78rem; font-weight:700; color:var(--text); margin-bottom:8px;">💾 数据管理与同步</div>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
-            <button class="btn" style="font-size:0.78rem; padding:8px 6px; background:var(--card-bg); border:1px solid var(--border); color:var(--text);" onclick="toggleMobileToolsSheet(false); document.getElementById('local-words-file-input').click();">📁 载入词汇库</button>
-            <button class="btn" style="font-size:0.78rem; padding:8px 6px; background:var(--card-bg); border:1px solid var(--border); color:var(--text);" onclick="toggleMobileToolsSheet(false); document.getElementById('local-phrases-file-input').click();">📚 载入词组库</button>
           </div>
         </div>
       </div>
@@ -4761,7 +4751,7 @@
             <option value="低频">低频</option>
           </select>
         </label>
-        <button class="btn" style="padding:6px 10px; font-size:0.82rem; background:var(--card-bg); border:1px solid var(--border); color:var(--text); border-radius:6px; cursor:pointer;" onclick="document.getElementById('local-phrases-file-input').click()" title="选取本地 phrases_data.js 或 phrases_data_1200_universal.js">📁 载入词组库</button>
+        <button class="btn" style="padding:6px 10px; font-size:0.82rem; background:var(--card-bg); border:1px solid var(--border); color:var(--text); border-radius:6px; cursor:pointer;" onclick="document.getElementById('local-phrases-file-input').click()" title="选取本地 phrases_data.js 或 JSON 文件">📁 载入词组库</button>
       </div>
     </div>
 
@@ -8710,7 +8700,7 @@
               k === 'morpho_previous_cloud_backup'
             );
             keysToRemove.forEach(k => localStorage.removeItem(k));
-            console.log(`[Storage] 成功从 localStorage 清除 ${keysToRemove.length} 个历史冗余 key，存储空间完全释放！`);
+      
           } catch (_) {}
         },
 
@@ -8728,7 +8718,7 @@
           const hasIdbStats = idbStats && Object.keys(idbStats).length > 0;
           if (hasIdbStats) {
             Object.assign(memoryStatsCache, idbStats);
-            console.log('[Storage] 已从 IndexedDB 成功预热加载词包统计，总词包数:', Object.keys(idbStats).length);
+
 
             // 跨词包深度融合五盒统计：按考纲各自独立聚合母包，避免跨考纲分母污染
             const totalCandidateKeys = ['all_2257', 'all_3000', 'all_2800', 'all_3137', 'all_3271', 'all_3535', 'all_3720', 'all_4061'];
@@ -8791,14 +8781,14 @@
               if (db && didChange) {
                 if (didChange2257) await this.saveStatsToDB('all_2257', memoryStatsCache['all_2257']);
                 if (didChange3000) await this.saveStatsToDB('all_3000', memoryStatsCache['all_3000']);
-                console.log(`[Storage] 成功跨词包融合 ${mergedCount} 个单词历史五盒学习进度！`);
+    
               }
             }
             if (idbStats['cet6_all']) {
               memoryStatsCache['cet6_all'] = { ...idbStats['cet6_all'] };
             }
           } else {
-            console.log('[Storage] IndexedDB 为空，正在检查并从 localStorage 平滑迁移...');
+
             const localStats = this.fallbackLoadFromLocalStorage();
             if (Object.keys(localStats).length > 0) {
               for (const [pId, dict] of Object.entries(localStats)) {
@@ -8809,7 +8799,7 @@
               }
               if (db) {
                 this.purgeLegacyStatsFromLocalStorage();
-                console.log('[Storage] 平滑迁移完毕，旧版 localStorage 存储空间已彻底释放！');
+    
               }
             }
           }
@@ -15062,10 +15052,10 @@ Gist ID: ${gistId}
         }
         if (curTrack === 'cet6' && cet6List.length > 0) {
           this.phrasesData = [...cet6List, ...baseList];
-          console.log('[PhrasesDrill] 已挂载 CET-6 专属词组 + 基础词组库，词条数:', this.phrasesData.length);
+
         } else if (baseList.length > 0) {
           this.phrasesData = baseList;
-          console.log('[PhrasesDrill] 成功装载词组全量数据库，词条数:', this.phrasesData.length);
+
         } else if (cet6List.length > 0) {
           this.phrasesData = cet6List;
         }
@@ -18048,7 +18038,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        }, '4.57_choice');
+        }, '4.58_clean');
       });
       return _cet6LoadPromise;
     }
@@ -18098,16 +18088,14 @@ Gist ID: ${curId}
           finish(true);
         };
         appendScript('phrases_data.js', onLoaded, () => {
-          appendScript('phrases_data_1200_universal.js', onLoaded, () => {
-            if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
-              Views.PhrasesDrill._isLoadingPhrases = false;
-              Views.PhrasesDrill.applyFilters();
-              if (typeof Views.PhrasesDrill.showBrowse === 'function') {
-                Views.PhrasesDrill.showBrowse();
-              }
+          if (typeof Views !== 'undefined' && Views.PhrasesDrill) {
+            Views.PhrasesDrill._isLoadingPhrases = false;
+            Views.PhrasesDrill.applyFilters();
+            if (typeof Views.PhrasesDrill.showBrowse === 'function') {
+              Views.PhrasesDrill.showBrowse();
             }
-            finish(false);
-          });
+          }
+          finish(false);
         });
       });
       return _phrasesLoadPromise;
@@ -19671,7 +19659,7 @@ const App = (function() {
               const sampleWord = cachedPacks.all_2257?.words?.[0] || cachedPacks.all_2800?.words?.[0];
               const isStaleCache = sampleWord && !('synonyms' in sampleWord);
               if (isStaleCache) {
-                console.log('[Storage] 检测到本地 IndexedDB 词库缺少近反义词扩展字段，自动清除旧缓存并等待加载最新 words_data.js...');
+    
                 try {
                   const tx = dbInstance.transaction(['vocab_cache'], 'readwrite');
                   tx.objectStore('vocab_cache').delete('primary_packs');
@@ -19730,7 +19718,7 @@ const App = (function() {
               Views.PhrasesDrill.loadPhrasesFromGlobal();
               Views.PhrasesDrill.applyFilters();
             }
-            console.log("✅ 词组库 phrasesLoaded 事件捕获成功，当前收录: " + Views.PhrasesDrill.phrasesData.length + " 条");
+  
           }
         });
 
@@ -25478,7 +25466,7 @@ const App = (function() {
       const register = () => {
         navigator.serviceWorker.register('./sw.js', { scope: './' })
           .then((registration) => {
-            console.log('[PWA] Service Worker 注册就绪，Scope:', registration.scope);
+
             try { registration.update(); } catch (_) {}
             registration.onupdatefound = () => {
               const installingWorker = registration.installing;

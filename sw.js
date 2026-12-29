@@ -1,4 +1,4 @@
-const APP_CACHE = 'morpho-app-v4.57';
+const APP_CACHE = 'morpho-app-v4.58';
 const DATA_CACHE = 'morpho-data-v4';
 const KEEP_CACHES = new Set([APP_CACHE, DATA_CACHE]);
 const ASSETS = [
