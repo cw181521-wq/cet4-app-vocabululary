@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.63_brain" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.63_brain'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.64_fix" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.64_fix'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
   <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
-  <script src="syn_ant_gloss_map.js?v=4.63_brain" defer></script>
+  <script src="syn_ant_gloss_map.js?v=4.64_fix" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -5316,6 +5316,18 @@
         </div>
       </div>
       <div id="weak-roots-list" class="weak-roots-grid"></div>
+    </div>
+
+    <div id="suspended-words-card" class="weak-roots-card" style="display:none; border-color:rgba(148,163,184,0.5);">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="font-weight:800; font-size:0.9rem; color:var(--text);">⏸️ 已暂缓词汇</span>
+          <span class="badge-mini" id="suspended-count-badge">0 词</span>
+          <span style="font-size:0.74rem; color:var(--muted);">自适应出题已跳过，可随时一键恢复</span>
+        </div>
+        <button class="btn-mini" type="button" onclick="App.unsuspendAllWords()">▶️ 全部恢复学习</button>
+      </div>
+      <div id="suspended-words-list" style="display:flex; flex-wrap:wrap; gap:6px;"></div>
     </div>
 
     <table class="mistakes-table">
@@ -16888,6 +16900,7 @@ Gist ID: ${gistId}
 
         this.isDirty = false;
         this.renderWeakRoots();
+        if (typeof this.renderSuspendedWords === 'function') this.renderSuspendedWords();
 
         const tbody = document.getElementById('mistakes-tbody');
         if (!tbody) return;
@@ -16929,6 +16942,28 @@ Gist ID: ${gistId}
 
         this.renderedCount = 40;
         this.renderRowsBatch();
+      },
+
+      renderSuspendedWords() {
+        const card = document.getElementById('suspended-words-card');
+        const list = document.getElementById('suspended-words-list');
+        const badge = document.getElementById('suspended-count-badge');
+        if (!card || !list) return;
+        const curPack = AppState.get('currentPackId');
+        const activePool = AppState.get('activePool') || [];
+        const stDict = AppState.get('packStats')?.[curPack] || {};
+        const suspended = activePool.filter(w => Boolean(stDict[w.word]?.isSuspended));
+        if (suspended.length === 0) {
+          card.style.display = 'none';
+          list.innerHTML = '';
+          return;
+        }
+        card.style.display = 'block';
+        if (badge) badge.innerText = `${suspended.length} 词`;
+        list.innerHTML = suspended.map(w => {
+          const ew = Utils.escapeHTML(w.word);
+          return `<span style="display:inline-flex; align-items:center; gap:5px; background:var(--card-bg); border:1px solid var(--border); border-radius:999px; padding:3px 9px; font-size:0.78rem;"><strong>${ew}</strong><button type="button" class="btn-mini" style="padding:1px 6px; font-size:0.7rem;" onclick="App.unsuspendWord('${ew.replace(/'/g, "\\'")}')">恢复</button></span>`;
+        }).join('');
       },
 
       loadMore() {
@@ -18717,7 +18752,7 @@ Gist ID: ${curId}
       if (_examplesLoadPromise) return _examplesLoadPromise;
       _examplesLoadPromise = new Promise((resolve) => {
         const s = document.createElement('script');
-        s.src = 'examples_data.js?v=4.63_brain';
+        s.src = 'examples_data.js?v=4.64_fix';
         s.async = true;
         s.onload = () => {
           const ok = Boolean(window.MORPHO_EXAMPLES_MAP);
@@ -18742,7 +18777,7 @@ Gist ID: ${curId}
       if (_paraphraseLoadPromise) return _paraphraseLoadPromise;
       _paraphraseLoadPromise = new Promise((resolve) => {
         const s = document.createElement('script');
-        s.src = 'paraphrase_clusters.js?v=4.63_brain';
+        s.src = 'paraphrase_clusters.js?v=4.64_fix';
         s.async = true;
         s.onload = () => {
           const ok = Boolean(window.MORPHO_PARAPHRASE_CLUSTERS);
@@ -18823,7 +18858,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        }, '4.63_brain');
+        }, '4.64_fix');
       });
       return _cet6LoadPromise;
     }
@@ -19242,8 +19277,18 @@ const App = (function() {
           }
         }
 
+        const stabVal = (typeof st.stability === 'number' && st.stability > 0)
+          ? st.stability
+          : Algorithms.AdaptiveEngine.CRSE.boxStabilityFloor(boxId);
+        const suspendedBanner = st.isSuspended
+          ? `<div style="background:rgba(245,158,11,0.14); border:1px solid rgba(245,158,11,0.45); border-radius:10px; padding:8px 12px; display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:0.8rem;">
+              <span>⏸️ 该词已暂缓到考后（自适应出题跳过）</span>
+              <button type="button" class="btn-mini" style="border-color:var(--primary); color:var(--primary);" onclick="App.unsuspendWord('${Utils.escapeHTML(word.word).replace(/'/g, "\\'")}'); UIModal.close();">▶️ 恢复学习</button>
+            </div>`
+          : '';
         const html = `
           <div style="display:flex; flex-direction:column; gap:12px;">
+            ${suspendedBanner}
             <div style="background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:12px 14px; display:flex; justify-content:space-between; align-items:center;">
               <div>
                 <div style="font-size:1.3rem; font-weight:900; color:var(--text);">${Utils.escapeHTML(word.word)}</div>
@@ -19280,7 +19325,7 @@ const App = (function() {
             </div>
 
             <div style="background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:10px 12px; font-size:0.8rem; line-height:1.6; display:flex; flex-direction:column; gap:4px;">
-              <div>📦 <b>所属盒位:</b> ${Utils.escapeHTML(cfg.name)} (复习周期: ${cfg.days} 天)</div>
+              <div>📦 <b>所属盒位:</b> ${Utils.escapeHTML(cfg.name)} (标准周期: ${cfg.days} 天 · 稳定性 s=${stabVal.toFixed(1)} 天)</div>
               <div>🗓️ <b>首次学习:</b> ${firstLearnDate}</div>
               <div>🕒 <b>最近作答:</b> ${lastReviewDate}</div>
               <div>⏰ <b>到期状态:</b> ${dueStatus}</div>
@@ -22030,12 +22075,26 @@ const App = (function() {
 
             if (ep && gammaEff > 0) {
               const dueScores = new Map();
+              const dueBoosts = new Map();
               for (let i = 0; i < allDueCandidates.length; i++) {
                 const w = allDueCandidates[i];
-                dueScores.set(w, ep.scoreDueCandidate(w, stDict[w.word] || {}, now, getEw(w), gammaEff));
+                const stW = stDict[w.word] || {};
+                let baseDue = ep.scoreDueCandidate(w, stW, now, getEw(w), gammaEff);
+                let rootBoost = 0;
+                if (bayesianRoot && typeof bayesianRoot.isRealRootGroup === 'function' && bayesianRoot.isRealRootGroup(w.group)) {
+                  const fam = bayesianRoot.computeFamilyStats(w.group, pool, stDict, curPack || '');
+                  rootBoost = bayesianRoot.calculatePercolationBoost(w.group, stW.tested || 0, fam.posteriorRate);
+                  const focusItem = weakFocusMap.get(w.group);
+                  const rootMult = (1.0 + Math.min(0.28, rootBoost / 120)) * (focusItem ? 1.15 : 1.0);
+                  baseDue *= rootMult;
+                  dueBoosts.set(w, { boost: rootBoost, rate: fam.posteriorRate });
+                }
+                dueScores.set(w, baseDue);
               }
               allDueCandidates.sort((a, b) => dueScores.get(b) - dueScores.get(a));
+              this._lastDueBoosts = dueBoosts;
             } else {
+              this._lastDueBoosts = null;
               allDueCandidates.sort((a, b) => {
                 const dueA = stDict[a.word]?.nextReviewDate || 0;
                 const dueB = stDict[b.word]?.nextReviewDate || 0;
@@ -22054,8 +22113,10 @@ const App = (function() {
             if (progEl) {
               const tierTag = (ep && gammaEff > 0) ? ` · ${ep.getTierMeta(getEw(chosenWord)).code}` : '';
               const quotaPrefix = isNewQuotaReached ? `今日新词已达标 ${todayNewCount}/${effectiveDailyLimit} · ` : '';
+              const dbInfo = this._lastDueBoosts ? this._lastDueBoosts.get(chosenWord) : null;
+              const rootTipLine = (dbInfo && dbInfo.boost > 0) ? `\n· 词根加成: +${dbInfo.boost} (族错率 ${Math.round(dbInfo.rate * 100)}%)` : '';
               progEl.innerText = `🎯 [${chosenType}${tierTag}] ${quotaPrefix}${targetIndex + 1} / ${pool.length}`;
-              progEl.title = `【当前状态: 到期消灭中】\n· 策略: 优先消灭全库临界到期词\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 剩余到期词: ${allDueCandidates.length} 词${quotaNote}${buildExamTooltipLine(chosenWord, gammaEff > 0 ? '核心到期救急' : '到期顺序')}`;
+              progEl.title = `【当前状态: 到期消灭中】\n· 策略: 优先消灭全库临界到期词\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 剩余到期词: ${allDueCandidates.length} 词${rootTipLine}${quotaNote}${buildExamTooltipLine(chosenWord, gammaEff > 0 ? '核心到期救急' : '到期顺序')}`;
             }
             AppState.update('hadDueWordsInRun', true);
             return chosenWord;
@@ -22876,7 +22937,7 @@ const App = (function() {
                 Services.Storage.savePendingEvents(filteredPending);
               }
 
-              // 撤销作答时，精准回滚当堂复测池状态
+              // 撤销作答时，精准回滚当堂复测池与同日短时重学队列，并失效贝叶斯词根与考频缓存
               if (top.sessionRetestSnapshot) {
                 AppState.update('sessionRetestPool', top.sessionRetestSnapshot);
               } else {
@@ -22886,6 +22947,13 @@ const App = (function() {
                   sRetestPool.splice(rIdx, 1);
                   AppState.update('sessionRetestPool', sRetestPool);
                 }
+              }
+              if (Array.isArray(top.sessionLapseSnapshot)) {
+                this.sessionLapseQueue = Utils.deepClone(top.sessionLapseSnapshot);
+              }
+              if (typeof Algorithms !== 'undefined') {
+                Algorithms.AdaptiveEngine?.BayesianRoot?.markCacheDirty?.();
+                Algorithms.ExamPriority?.bumpStatsVersion?.();
               }
 
               if (typeof localStorage !== 'undefined') {
@@ -23345,8 +23413,40 @@ const App = (function() {
         this.broadcastWordStatUpdate(curPack, wordName, (st) => {
           st.isSuspended = true;
         });
-        Services.Sync.showToast(`⏸️ 已暂缓【${wordName}】到考后，将优先攻克高频核心词`, 'info', 2400);
+        Views.MistakesCenter.markDirty();
+        Services.Sync.showToast(`⏸️ 已暂缓【${wordName}】到考后（可在错题中心或单词档案随时恢复）`, 'info', 2600);
         this.nextQuestion();
+      },
+
+      unsuspendWord(wordName) {
+        if (!wordName) return;
+        const curPack = AppState.get('currentPackId');
+        this.broadcastWordStatUpdate(curPack, wordName, (st) => {
+          st.isSuspended = false;
+        });
+        Views.MistakesCenter.markDirty();
+        if (AppState.get('currentMode') === 'mistakes_center' && typeof Views.MistakesCenter.renderSuspendedWords === 'function') {
+          Views.MistakesCenter.renderSuspendedWords();
+        }
+        Services.Sync.showToast(`▶️ 已恢复【${wordName}】进入自适应学习`, 'success', 2000);
+      },
+
+      unsuspendAllWords() {
+        const curPack = AppState.get('currentPackId');
+        const activePool = AppState.get('activePool') || [];
+        const stDict = AppState.get('packStats')?.[curPack] || {};
+        const suspended = activePool.filter(w => Boolean(stDict[w.word]?.isSuspended));
+        if (suspended.length === 0) return;
+        suspended.forEach(w => {
+          this.broadcastWordStatUpdate(curPack, w.word, (st) => {
+            st.isSuspended = false;
+          });
+        });
+        Views.MistakesCenter.markDirty();
+        if (typeof Views.MistakesCenter.renderSuspendedWords === 'function') {
+          Views.MistakesCenter.renderSuspendedWords();
+        }
+        Services.Sync.showToast(`▶️ 已全部恢复 ${suspended.length} 个暂缓词汇`, 'success', 2200);
       },
 
       renderLeechBanner(word) {
@@ -23495,6 +23595,7 @@ const App = (function() {
           mode: mode,
           previousStatsMap: previousStatsMap,
           sessionRetestSnapshot: Utils.deepClone(AppState.get('sessionRetestPool') || []),
+          sessionLapseSnapshot: Utils.deepClone(this.sessionLapseQueue || []),
           isCorrect: isCorrect,
           roundTotalDelta: 1,
           roundCorrectDelta: isCorrect ? 1 : 0,
