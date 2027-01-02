@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.58_clean" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.58_clean'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.63_brain" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.63_brain'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
   <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
-  <script src="syn_ant_gloss_map.js?v=4.58_clean" defer></script>
+  <script src="syn_ant_gloss_map.js?v=4.63_brain" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -377,7 +377,7 @@
 
     .flashcard-actions {
       display: flex;
-      gap: 12px;
+      gap: 10px;
       margin-top: 16px;
       opacity: 0;
       transform: translate3d(0, 8px, 0);
@@ -390,6 +390,60 @@
       transform: translate3d(0, 0, 0) !important;
       pointer-events: auto !important;
     }
+    .fc-rate-btn {
+      flex: 1 1 0;
+      min-width: 0;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 10px 8px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      line-height: 1.2;
+      cursor: pointer;
+      white-space: nowrap;
+      border: 1.5px solid transparent;
+      transition: transform 0.14s ease, filter 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+    }
+    .fc-rate-btn:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .fc-rate-btn:active { transform: scale(0.97); }
+    .fc-rate-interval {
+      font-size: 0.72rem;
+      font-weight: 600;
+      opacity: 0.88;
+      white-space: nowrap;
+    }
+    .fc-rate-again {
+      background: rgba(239, 68, 68, 0.10);
+      border-color: rgba(239, 68, 68, 0.35);
+      color: #dc2626;
+    }
+    .fc-rate-hard {
+      background: rgba(245, 158, 11, 0.12);
+      border-color: rgba(245, 158, 11, 0.38);
+      color: #b45309;
+    }
+    .fc-rate-good {
+      background: rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.38);
+      color: #047857;
+    }
+    .fc-rate-easy {
+      background: rgba(14, 165, 233, 0.12);
+      border-color: rgba(14, 165, 233, 0.38);
+      color: #0369a1;
+    }
+    :root[data-theme="dark"] .fc-rate-again { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border-color: rgba(248, 113, 113, 0.4); }
+    :root[data-theme="dark"] .fc-rate-hard { background: rgba(245, 158, 11, 0.18); color: #fcd34d; border-color: rgba(251, 191, 36, 0.4); }
+    :root[data-theme="dark"] .fc-rate-good { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.4); }
+    :root[data-theme="dark"] .fc-rate-easy { background: rgba(14, 165, 233, 0.18); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.4); }
+    :root[data-theme="sepia"] .fc-rate-again { background: rgba(220, 38, 38, 0.10); color: #991b1b; }
+    :root[data-theme="sepia"] .fc-rate-hard { background: rgba(217, 119, 6, 0.12); color: #92400e; }
+    :root[data-theme="sepia"] .fc-rate-good { background: rgba(5, 150, 105, 0.12); color: #065f46; }
+    :root[data-theme="sepia"] .fc-rate-easy { background: rgba(2, 132, 199, 0.12); color: #075985; }
 
     .flashcard-swipe-hint-mobile {
       display: none;
@@ -432,20 +486,32 @@
     }
     .tap-ribbon-item {
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 9px 10px;
+      gap: 3px;
+      padding: 10px 8px;
       border-radius: 10px;
       font-weight: 700;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
+      min-width: 0;
       cursor: pointer;
       transition: background-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.16s cubic-bezier(0.16, 1, 0.3, 1), color 0.16s cubic-bezier(0.16, 1, 0.3, 1), transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.16s ease, box-shadow 0.16s ease;
       position: relative;
       touch-action: manipulation;
     }
+    .tap-ribbon-main {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      white-space: nowrap;
+      font-size: 0.86rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
     .tap-ribbon-left {
-      flex: 38;
+      flex: 1 1 0;
       background: rgba(239, 68, 68, 0.06);
       border: 1.5px solid rgba(239, 68, 68, 0.22);
       color: var(--error);
@@ -462,7 +528,7 @@
       opacity: 0.7;
     }
     .tap-ribbon-right {
-      flex: 54;
+      flex: 1 1 0;
       background: rgba(16, 185, 129, 0.08);
       border: 1.5px solid rgba(16, 185, 129, 0.26);
       color: var(--success);
@@ -472,15 +538,176 @@
       border-color: var(--success);
       transform: scale(0.97);
     }
+    .flashcard-tap-ribbon-mobile.is-four-way {
+      gap: 5px;
+      padding: 4px;
+    }
+    .flashcard-tap-ribbon-mobile.is-four-way .tap-ribbon-item {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 9px 4px;
+      gap: 2px;
+      border-width: 1px;
+    }
+    .flashcard-tap-ribbon-mobile.is-four-way .tap-ribbon-main {
+      font-size: 0.82rem;
+      gap: 0;
+      white-space: nowrap;
+    }
+    .flashcard-tap-ribbon-mobile.is-four-way .tap-ribbon-sub {
+      font-size: 0.65rem;
+      white-space: nowrap;
+      opacity: 0.82;
+    }
+    .tap-ribbon-again {
+      background: rgba(239, 68, 68, 0.08);
+      border: 1px solid rgba(239, 68, 68, 0.28);
+      color: #dc2626;
+    }
+    .tap-ribbon-hard {
+      background: rgba(245, 158, 11, 0.10);
+      border: 1px solid rgba(245, 158, 11, 0.30);
+      color: #b45309;
+    }
+    .tap-ribbon-good {
+      background: rgba(16, 185, 129, 0.10);
+      border: 1px solid rgba(16, 185, 129, 0.30);
+      color: #047857;
+    }
+    .tap-ribbon-easy {
+      background: rgba(14, 165, 233, 0.10);
+      border: 1px solid rgba(14, 165, 233, 0.30);
+      color: #0369a1;
+    }
+    :root[data-theme="dark"] .tap-ribbon-again { background: rgba(239, 68, 68, 0.18); color: #fca5a5; }
+    :root[data-theme="dark"] .tap-ribbon-hard { background: rgba(245, 158, 11, 0.18); color: #fcd34d; }
+    :root[data-theme="dark"] .tap-ribbon-good { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
+    :root[data-theme="dark"] .tap-ribbon-easy { background: rgba(14, 165, 233, 0.18); color: #7dd3fc; }
+    .tap-ribbon-again:active, .tap-ribbon-hard:active, .tap-ribbon-good:active, .tap-ribbon-easy:active {
+      transform: scale(0.96);
+    }
+    .fc-extra-meanings {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 3px;
+      line-height: 1.35;
+    }
+    .paraphrase-cluster-row {
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      text-align: left;
+    }
+    .paraphrase-cluster-label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+    }
+    .paraphrase-cluster-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .paraphrase-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+    }
+    .paraphrase-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+    .paraphrase-pill.is-self {
+      background: var(--primary-light);
+      color: var(--primary);
+      border-color: var(--primary-border);
+      cursor: default;
+    }
+    .leech-scaffold-banner {
+      margin-top: 10px;
+      background: rgba(245, 158, 11, 0.09);
+      border: 1.5px solid rgba(245, 158, 11, 0.38);
+      border-radius: 12px;
+      padding: 9px 12px;
+      text-align: left;
+      font-size: 0.82rem;
+      color: var(--text);
+    }
+    :root[data-theme="dark"] .leech-scaffold-banner {
+      background: rgba(245, 158, 11, 0.14);
+      border-color: rgba(251, 191, 36, 0.42);
+    }
+    :root[data-theme="sepia"] .leech-scaffold-banner {
+      background: rgba(217, 119, 6, 0.10);
+      border-color: rgba(217, 119, 6, 0.36);
+    }
+    .leech-scaffold-summary {
+      cursor: pointer;
+      font-weight: 800;
+      color: #b45309;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      list-style: none;
+    }
+    :root[data-theme="dark"] .leech-scaffold-summary { color: #fcd34d; }
+    .leech-scaffold-body {
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed rgba(245, 158, 11, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      line-height: 1.45;
+    }
+    .leech-scaffold-actions {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .leech-act-btn {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      background: var(--card-bg);
+      color: var(--text);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .leech-act-btn:hover { border-color: var(--primary); color: var(--primary); }
     .tap-ribbon-icon {
       font-size: 0.92rem;
       line-height: 1;
+      flex-shrink: 0;
+    }
+    .tap-ribbon-label {
+      white-space: nowrap;
     }
     .tap-ribbon-sub {
       font-size: 0.68rem;
+      line-height: 1.15;
       opacity: 0.82;
       font-weight: 600;
-      margin-left: 2px;
+      margin-left: 0;
+      white-space: nowrap;
     }
     .card-tap-ripple {
       position: absolute;
@@ -785,6 +1012,7 @@
       background: var(--bg);
       color: var(--muted);
       font-weight: 700;
+      font-size: 0.76rem;
       position: sticky;
       top: 0;
       z-index: 2;
@@ -828,10 +1056,16 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 4px 10px;
       margin-bottom: 8px;
       font-size: 0.78rem;
       font-weight: 800;
       color: var(--muted);
+    }
+    .typing-history-header #typing-history-count {
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .typing-history-track {
       display: flex;
@@ -1081,7 +1315,7 @@
     }
 
     .view-typing-panel { display: none; width: 100%; animation: fadeIn 0.18s ease; }
-    .typing-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 350px; gap: 24px; align-items: start; width: 100%; }
+    .typing-workspace { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 24px; align-items: start; width: 100%; }
     .typing-main-column { display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; gap: 16px; }
     .typing-card {
       background: var(--card-bg);
@@ -1152,7 +1386,47 @@
     @keyframes revealPulse { 0%, 100% { transform: translate3d(0, -2px, 0) scale(1); box-shadow: 0 4px 14px rgba(245, 158, 11, 0.28); } 50% { transform: translate3d(0, -3px, 0) scale(1.03); box-shadow: 0 6px 18px rgba(245, 158, 11, 0.45); } }
     .typing-hint-text.revealed-hint { color: #b45309; background: #fef3c7; border: 1px solid #fde68a; border-radius: 8px; padding: 8px 12px; font-weight: 700; font-size: 0.85rem; animation: hintGlow 1.8s infinite ease-in-out; }
     @keyframes hintGlow { 0%, 100% { opacity: 0.92; } 50% { opacity: 1; } }
-    .typing-hint-text { font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
+    .typing-hint-text { font-size: 0.78rem; color: var(--muted); line-height: 1.45; }
+    .typing-hint-mobile { display: none; }
+    .typing-mobile-kbd-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin: 2px auto 0;
+      padding: 7px 16px;
+      border-radius: 999px;
+      border: 1.5px solid var(--primary);
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    @media (max-width: 768px) {
+      .typing-mobile-kbd-btn {
+        display: inline-flex !important;
+      }
+      .typing-card {
+        padding: 18px 14px 16px;
+        max-height: none;
+        overflow: visible;
+        gap: 11px;
+      }
+      .typing-root-tip {
+        max-width: 100%;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+        line-height: 1.4;
+        border-radius: 12px;
+        padding: 6px 12px;
+        text-align: center;
+      }
+      .typing-hint-desktop { display: none; }
+      .typing-hint-mobile { display: block; text-align: center; }
+    }
     .typing-kbd { background: var(--bg); border: 1px solid var(--border); padding: 2px 6px; border-radius: 4px; font-weight: 700; font-family: monospace; color: var(--text); }
     .typing-sfx-bar { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
     .typing-stats-row { display: flex; gap: 20px; font-size: 0.86rem; color: var(--muted); font-weight: 600; flex-wrap: wrap; justify-content: center; border-top: 1px dashed var(--border); padding-top: 12px; width: 100%; }
@@ -1298,8 +1572,8 @@
         width: 100% !important;
         justify-content: space-between !important;
         align-items: center !important;
-        gap: 6px !important;
-        flex-wrap: nowrap !important;
+        gap: 8px !important;
+        flex-wrap: wrap !important;
         margin-top: 2px !important;
       }
       .header .top-actions #top-due-btn,
@@ -1311,24 +1585,26 @@
       }
 
       .header .top-actions .daily-target-box {
-        flex: 1 1 auto !important;
+        order: 3 !important;
+        flex: 1 1 100% !important;
+        width: 100% !important;
         min-width: 0 !important;
         display: flex !important;
         justify-content: space-between !important;
         align-items: center !important;
-        padding: 5px 10px !important;
-        font-size: 0.74rem !important;
-        height: 32px !important;
+        padding: 5px 12px !important;
+        font-size: 0.76rem !important;
+        height: 30px !important;
         border-radius: 999px !important;
         box-sizing: border-box !important;
+        gap: 10px !important;
       }
       .header .top-actions .daily-target-box span {
         white-space: nowrap !important;
-        overflow: hidden !important;
-        text-overflow: ellipsis !important;
+        overflow: visible !important;
       }
       .header .top-actions .daily-bar-wrap {
-        width: 42px !important;
+        width: 84px !important;
         height: 6px !important;
         flex-shrink: 0 !important;
       }
@@ -1364,10 +1640,10 @@
       .stage-card {
         padding: 16px 14px !important;
         border-radius: 14px !important;
-        max-height: calc(var(--dynamic-viewport-h, 100vh) * 0.75) !important;
-        overflow-y: auto !important;
-        overscroll-behavior: contain !important;
-        -webkit-overflow-scrolling: touch !important;
+        max-height: none !important;
+        overflow-y: visible !important;
+        overflow-x: clip !important;
+        height: auto !important;
       }
       .word-main {
         font-size: 1.85rem !important;
@@ -1427,7 +1703,7 @@
         transition: padding-bottom 0.18s ease;
       }
       #stage-area.has-active-bottom-bar {
-        padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important;
+        padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)) !important;
       }
       .stage-nav-bar {
         display: none !important;
@@ -1482,13 +1758,13 @@
     .audio-btn.loading-pulse { transform: scale(1.15) !important; border-color: var(--primary) !important; box-shadow: 0 0 14px rgba(15, 118, 110, 0.4) !important; transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease !important; }
     .audio-btn.playing { border-color: var(--primary) !important; box-shadow: 0 0 16px rgba(15, 118, 110, 0.45) !important; animation: audioPulseWave 0.9s infinite alternate ease-in-out !important; }
     @keyframes audioPulseWave { from { transform: scale(1); filter: brightness(1); } to { transform: scale(1.12); filter: brightness(1.15); } }
-    .mobile-mode-bar { display: none; align-items: center; justify-content: space-between; gap: 8px; background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 7px 10px; margin-bottom: 8px; position: sticky; top: 0; z-index: 40; backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
-    .mobile-mode-main-btn { display: flex; align-items: center; gap: 6px; background: var(--card-bg); border: 1.5px solid var(--primary); border-radius: 8px; padding: 5px 9px; font-size: 0.82rem; font-weight: 800; color: var(--primary); cursor: pointer; flex-shrink: 0; transition: background-color 0.15s ease, transform 0.15s ease; }
+    .mobile-mode-bar { display: none; align-items: center; justify-content: space-between; gap: 6px; background: var(--card-bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 6px 8px; margin-bottom: 8px; position: sticky; top: 0; z-index: 40; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08); box-sizing: border-box; }
+    .mobile-mode-main-btn { display: flex; align-items: center; gap: 4px; background: var(--card-bg); border: 1.5px solid var(--primary); border-radius: 8px; padding: 5px 8px; font-size: 0.78rem; font-weight: 800; color: var(--primary); cursor: pointer; flex-shrink: 0; white-space: nowrap; transition: background-color 0.15s ease, transform 0.15s ease; }
     .mobile-mode-main-btn:active { background: var(--primary-light); transform: scale(0.98); }
-    .mobile-mode-badge { font-size: 0.68rem; background: var(--primary-light); padding: 2px 5px; border-radius: 4px; }
-    .mobile-mode-pills { display: flex; align-items: center; gap: 5px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .mobile-mode-badge { font-size: 0.68rem; background: var(--primary-light); padding: 1px 4px; border-radius: 4px; line-height: 1.25; }
+    .mobile-mode-pills { display: flex; align-items: center; gap: 4px; flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-right: 14px; -webkit-mask-image: linear-gradient(to right, #000 88%, transparent 100%); mask-image: linear-gradient(to right, #000 88%, transparent 100%); }
     .mobile-mode-pills::-webkit-scrollbar { display: none; }
-    .mobile-pill-btn { padding: 5px 9px; font-size: 0.76rem; font-weight: 700; border-radius: 7px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; }
+    .mobile-pill-btn { padding: 5px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 7px; border: 1px solid var(--border); background: var(--card-bg); color: var(--text); cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease; }
     .mobile-pill-btn.active { background: var(--primary); color: #ffffff; border-color: var(--primary); box-shadow: 0 2px 8px rgba(15,118,110,0.25); }
     .mobile-pill-btn.more-btn { background: var(--primary-light); color: var(--primary); border-color: rgba(15, 118, 110, 0.25); }
     @media (min-width: 769px) {
@@ -1610,7 +1886,23 @@
     @keyframes syncBadgePulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.03); opacity: 0.65; } }
     .sync-toast { position: fixed; bottom: 24px; right: 24px; background: var(--card-bg); color: var(--text); border: 1.5px solid var(--primary); box-shadow: 0 10px 30px rgba(0,0,0,0.12); border-radius: 30px; padding: 9px 18px; font-size: 0.84rem; font-weight: 700; z-index: 10000; display: flex; align-items: center; gap: 8px; opacity: 0; transform: translate3d(0, 12px, 0); transition: opacity 0.18s cubic-bezier(0.16, 1, 0.3, 1), transform 0.18s cubic-bezier(0.16, 1, 0.3, 1); pointer-events: none; will-change: transform, opacity; }
     .sync-toast.show { opacity: 1; transform: translate3d(0, 0, 0); }
-    @media (max-width: 768px) { .sync-toast { bottom: 84px; right: 12px; left: 12px; justify-content: center; } }
+    @media (max-width: 768px) {
+      html { scroll-padding-top: 64px; }
+      .sync-toast {
+        top: calc(12px + env(safe-area-inset-top, 0px));
+        bottom: auto;
+        right: 12px;
+        left: 12px;
+        justify-content: center;
+        padding: 8px 14px;
+        font-size: 0.78rem;
+        box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+        transform: translate3d(0, -12px, 0);
+      }
+      .sync-toast.show {
+        transform: translate3d(0, 0, 0);
+      }
+    }
     .weak-roots-card { background: var(--bg); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; display: flex; flex-direction: column; gap: 10px; }
     .weak-roots-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; border-bottom: 1px dashed var(--border); padding-bottom: 8px; }
     .weak-roots-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; max-height: 290px; overflow-y: auto; padding-right: 4px; }
@@ -1932,6 +2224,14 @@
       display: none !important;
     }
 
+    body.focus-mode-active .workspace-layout,
+    body.focus-mode .workspace-layout {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) !important;
+      justify-items: center !important;
+      width: 100% !important;
+    }
+
     body.focus-mode-active #stage-area,
     body.focus-mode #stage-area {
       width: 100% !important;
@@ -1940,7 +2240,7 @@
       flex-direction: column !important;
       justify-content: center !important;
       align-items: center !important;
-      margin: auto 0 !important;
+      margin: auto !important;
     }
 
     body.focus-mode-active .stage-card,
@@ -2504,8 +2804,12 @@
       }
 
       .stage-card {
-        min-height: clamp(340px, 58vh, 520px) !important;
+        min-height: auto !important;
         margin-top: 4px !important;
+      }
+      body.flashcard-mode-active .stage-card,
+      body[data-active-mode="flashcard"] .stage-card {
+        min-height: clamp(300px, 44vh, 420px) !important;
       }
 
       .card-meta-header {
@@ -3359,10 +3663,12 @@
     }
     .flashcard-wing-head .syn-ant-col-header {
       margin-bottom: 0;
-      font-size: 0.9rem;
-      padding: 5px 12px;
+      font-size: 0.84rem;
+      padding: 4px 10px;
       border-radius: 9px;
-      gap: 7px;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
     .wing-count-badge {
       display: inline-flex;
@@ -3537,18 +3843,22 @@
       @media (min-width: 1360px) {
         body.flashcard-mode-active:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell,
         body[data-active-mode="flashcard"]:not(.focus-mode-active):not(.focus-mode) .workspace-layout:not(.companion-collapsed) #flashcard-stage-shell {
-          grid-template-columns: minmax(220px, 1fr) minmax(420px, 560px) minmax(220px, 1fr);
-          gap: 18px;
+          grid-template-columns: minmax(215px, 1fr) minmax(410px, 540px) minmax(215px, 1fr);
+          gap: 16px;
         }
       }
       body.focus-mode-active.flashcard-mode-active #stage-area,
       body.focus-mode.flashcard-mode-active #stage-area {
-        max-width: min(1440px, 96vw) !important;
+        max-width: min(1400px, 94vw) !important;
+        width: 100% !important;
+        margin: auto !important;
       }
       body.focus-mode-active.flashcard-mode-active #flashcard-stage-shell,
       body.focus-mode.flashcard-mode-active #flashcard-stage-shell {
-        grid-template-columns: minmax(240px, 1fr) minmax(460px, 600px) minmax(240px, 1fr);
-        gap: 22px;
+        grid-template-columns: minmax(220px, 1fr) minmax(440px, 580px) minmax(220px, 1fr);
+        gap: 20px;
+        width: 100%;
+        box-sizing: border-box;
       }
       body.flashcard-mode-active #flashcard-stage-shell > #main-card,
       body[data-active-mode="flashcard"] #flashcard-stage-shell > #main-card {
@@ -3912,6 +4222,9 @@
         width: 100% !important;
         max-width: 100% !important;
         flex: 1 1 100% !important;
+        min-height: 36px !important;
+        line-height: 1.35 !important;
+        color: var(--primary) !important;
       }
       .typing-slots-wrap.is-long-word {
         gap: 3px !important;
@@ -4142,7 +4455,7 @@
     <button class="mobile-mode-main-btn" onclick="openMobileModeSheet()" title="点击切换学习与训练模式">
       <span id="mobile-cur-icon">🎯</span>
       <span id="mobile-cur-name">四选一辨析</span>
-      <span class="mobile-mode-badge">切换 ▾</span>
+      <span class="mobile-mode-badge">▾</span>
     </button>
     <div class="mobile-mode-pills">
       <button class="mobile-pill-btn active" id="mpill-choice" onclick="switchMode('choice')">辨析</button>
@@ -4150,7 +4463,7 @@
       <button class="mobile-pill-btn" id="mpill-typing" onclick="switchMode('typing')">盲打</button>
       <button class="mobile-pill-btn" id="mpill-phrases_drill" onclick="switchMode('phrases_drill')">词组</button>
       <button class="mobile-pill-btn" id="mpill-mistakes_center" onclick="switchMode('mistakes_center')">错题</button>
-      <button class="mobile-pill-btn more-btn" onclick="openMobileModeSheet()">全部模式 ☰</button>
+      <button class="mobile-pill-btn more-btn" onclick="openMobileModeSheet()">更多 ☰</button>
     </div>
   </div>
 
@@ -4514,6 +4827,8 @@
             <span class="speech-micro-tip" id="speech-micro-tip">🎧 连读音变提示: /kənˈsɪs.təv/ (辅元连读)</span>
           </div>
 
+          <div id="leech-scaffold-banner" class="leech-scaffold-banner" style="display:none;"></div>
+
 
 
           <div class="flashcard-back" id="flashcard-back" style="display:none;">
@@ -4525,17 +4840,22 @@
                 <div class="flashcard-analysis-text" id="flashcard-analysis-text"></div>
                 <div class="flashcard-collocation-text" id="flashcard-collocation-text" style="display:none;"></div>
               </div>
-              <div class="flashcard-tap-ribbon-mobile" id="flashcard-tap-ribbon-mobile" role="group" aria-label="单手极速点按决策栏">
-                <div class="tap-ribbon-item tap-ribbon-left" data-action="fail">
-                  <span class="tap-ribbon-icon">⚠️</span>
-                  <span class="tap-ribbon-label">生疏重背</span>
-                  <span class="tap-ribbon-sub">‹ 左点/左滑</span>
+              <div class="flashcard-tap-ribbon-mobile is-four-way" id="flashcard-tap-ribbon-mobile" role="group" aria-label="四档回忆评分栏">
+                <div class="tap-ribbon-item tap-ribbon-again" data-action="rate-1" data-rating="1">
+                  <span class="tap-ribbon-main"><span class="tap-ribbon-label">重来</span></span>
+                  <span class="tap-ribbon-sub">10分后</span>
                 </div>
-                <div class="tap-ribbon-separator"></div>
-                <div class="tap-ribbon-item tap-ribbon-right" data-action="pass">
-                  <span class="tap-ribbon-label">掌握通过</span>
-                  <span class="tap-ribbon-icon">✓</span>
-                  <span class="tap-ribbon-sub">右点/右滑 ›</span>
+                <div class="tap-ribbon-item tap-ribbon-hard" data-action="rate-2" data-rating="2">
+                  <span class="tap-ribbon-main"><span class="tap-ribbon-label">模糊</span></span>
+                  <span class="tap-ribbon-sub">1天</span>
+                </div>
+                <div class="tap-ribbon-item tap-ribbon-good" data-action="rate-3" data-rating="3">
+                  <span class="tap-ribbon-main"><span class="tap-ribbon-label">掌握</span></span>
+                  <span class="tap-ribbon-sub">2天</span>
+                </div>
+                <div class="tap-ribbon-item tap-ribbon-easy" data-action="rate-4" data-rating="4">
+                  <span class="tap-ribbon-main"><span class="tap-ribbon-label">秒回</span></span>
+                  <span class="tap-ribbon-sub">4天</span>
                 </div>
               </div>
               <div class="flashcard-swipe-hint-mobile">‹ 左滑生疏 · 右滑掌握 ›</div>
@@ -4589,8 +4909,10 @@
         </div>
 
         <div class="flashcard-actions" id="flashcard-actions">
-          <button class="btn btn-warning" type="button" tabindex="-1" onclick="Views.Flashcard.handleSwipeDecision(false)">← 不熟悉 (K)</button>
-          <button class="btn btn-success" type="button" tabindex="-1" onclick="Views.Flashcard.handleSwipeDecision(true)">已掌握 (J) →</button>
+          <button class="fc-rate-btn fc-rate-again" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(1)"><span>1 重来 (F/←)</span><span class="fc-rate-interval">10分后</span></button>
+          <button class="fc-rate-btn fc-rate-hard" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(2)"><span>2 模糊 (H)</span><span class="fc-rate-interval">1天</span></button>
+          <button class="fc-rate-btn fc-rate-good" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(3)"><span>3 掌握 (J/→)</span><span class="fc-rate-interval">2天</span></button>
+          <button class="fc-rate-btn fc-rate-easy" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(4)"><span>4 秒回 (K)</span><span class="fc-rate-interval">4天</span></button>
         </div>
 
         <div class="analysis-card" id="analysis-card">
@@ -5218,6 +5540,8 @@
           <div class="typing-slots-wrap" id="typing-slots-wrap" tabindex="-1" aria-label="盲打字母输入区"></div>
 
           <input id="typing-input" class="typing-capture" aria-label="盲打输入捕获" autocomplete="off" autocapitalize="none" spellcheck="false">
+
+          <button type="button" class="typing-mobile-kbd-btn" id="typing-mobile-kbd-btn" onclick="event.stopPropagation(); Views.Typing.focusInput();">⌨️ 点此唤起键盘输入</button>
           
           <div class="typing-hint-text">
             直接在键盘敲击英文字母进行盲打，按 <kbd class="typing-kbd">Backspace</kbd> 回退修正；点击卡片任意位置可恢复输入焦点
@@ -5338,9 +5662,9 @@
             <table class="typing-mistakes-table">
               <thead>
                 <tr>
-                  <th style="width:32%;">单词 / 发音</th>
-                  <th style="width:45%;">释义与母词族</th>
-                  <th style="width:23%; text-align:center; white-space:nowrap;">TVI 认知指数 ▾</th>
+                  <th style="width:28%;">单词 / 发音</th>
+                  <th style="width:40%;">释义与母词族</th>
+                  <th style="width:32%; text-align:center; white-space:nowrap;">TVI 认知指数 ▾</th>
                 </tr>
               </thead>
               <tbody id="typing-mistakes-tbody"></tbody>
@@ -5835,6 +6159,50 @@
           .replace(/>/g, '&gt;')
           .replace(/"/g, '&quot;')
           .replace(/'/g, '&#39;');
+      },
+
+      splitCoreMeaning(pos, meaning, wordObj = null) {
+        const cleanPos = String(pos || '').trim();
+        const fullRaw = String(meaning || '').trim();
+        const overrideCore = (wordObj && typeof wordObj.coreMeaning === 'string') ? wordObj.coreMeaning.trim() : '';
+        if (!fullRaw && !overrideCore) return { core: '', extra: '', full: '', pos: cleanPos };
+
+        const stripParen = (s) => s.replace(/[\(\[（【][^)\]）】]*[\)\]）】]/g, '').trim();
+        const stripPosPrefix = (s) => s.replace(/^(?:(?:vt|vi|adj|adv|prep|conj|pron|num|art|int|aux|n|v|a)\.\s*(?:[&\/+]\s*)?)+/i, '').trim();
+
+        const rawParts = fullRaw
+          .split(/[；;]+/)
+          .map(p => stripPosPrefix(stripParen(p)))
+          .filter(Boolean);
+
+        const subParts = [];
+        for (const p of rawParts) {
+          p.split(/[，,]+/).map(x => x.trim()).filter(Boolean).forEach(x => subParts.push(x));
+        }
+
+        let core = overrideCore || (subParts[0] || stripPosPrefix(stripParen(fullRaw)) || fullRaw);
+        if (!overrideCore && core.length > 10) {
+          const shortMatch = core.split(/[／\/、\s]+/).find(seg => seg && seg.length <= 10);
+          core = shortMatch || core.slice(0, 10);
+        }
+
+        const norm = (s) => String(s || '').replace(/[\s·，,；;\/]/g, '').toLowerCase();
+        const coreNorm = norm(core);
+        const extraList = [];
+        const seen = new Set(coreNorm ? [coreNorm] : []);
+        for (const p of subParts) {
+          const pn = norm(p);
+          if (!pn || seen.has(pn)) continue;
+          if (coreNorm && (pn === coreNorm || (p.length <= core.length && coreNorm.includes(pn)))) continue;
+          seen.add(pn);
+          extraList.push(p);
+        }
+        return {
+          core,
+          extra: extraList.join('；'),
+          full: fullRaw,
+          pos: cleanPos
+        };
       },
 
       getAnalysisMeta(type) {
@@ -6472,7 +6840,7 @@
                 Views.Flashcard.flip();
               }
             } else {
-              Views.Flashcard.handleSwipeDecision(isRight);
+              Views.Flashcard.handleRatingDecision(isRight ? 3 : 1);
             }
             return;
           }
@@ -6591,29 +6959,38 @@
             Views.Spell.giveHint();
           }
         } else if (curMode === 'flashcard') {
+          const isReinforcingFC = Boolean(AppState.get('boxReinforceSession')?.isActive);
+          const isFlippedFC = AppState.get('isCardFlipped');
+          const keyLow = e.key.toLowerCase();
           if (e.key === ' ' || e.key === 'Enter') {
             e.preventDefault();
             if (document.activeElement?.blur) document.activeElement.blur();
             if (Views.Flashcard.isTransitioning || Views.Flashcard.isSwiping) return;
 
-            if (!AppState.get('isCardFlipped')) {
+            if (!isFlippedFC) {
               Views.Flashcard.flip();
             } else {
-              Views.Flashcard.handleSwipeDecision(true);
+              Views.Flashcard.handleRatingDecision(3);
             }
             return;
-          } else if (e.key.toLowerCase() === 'j' && AppState.get('isCardFlipped')) {
-            e.preventDefault();
-            if (document.activeElement?.blur) document.activeElement.blur();
-            if (Views.Flashcard.isTransitioning || Views.Flashcard.isSwiping) return;
-            Views.Flashcard.handleSwipeDecision(true);
-            return;
-          } else if (e.key.toLowerCase() === 'k' && AppState.get('isCardFlipped')) {
-            e.preventDefault();
-            if (document.activeElement?.blur) document.activeElement.blur();
-            if (Views.Flashcard.isTransitioning || Views.Flashcard.isSwiping) return;
-            Views.Flashcard.handleSwipeDecision(false);
-            return;
+          } else if (isFlippedFC) {
+            let targetRating = 0;
+            if (isReinforcingFC) {
+              if (keyLow === 'j' || keyLow === '3') targetRating = 3;
+              else if (keyLow === 'k' || keyLow === 'f' || keyLow === '1') targetRating = 1;
+            } else {
+              if (keyLow === '1' || keyLow === 'f') targetRating = 1;
+              else if (keyLow === '2' || keyLow === 'h') targetRating = 2;
+              else if (keyLow === '3' || keyLow === 'j') targetRating = 3;
+              else if (keyLow === '4' || keyLow === 'k') targetRating = 4;
+            }
+            if (targetRating > 0) {
+              e.preventDefault();
+              if (document.activeElement?.blur) document.activeElement.blur();
+              if (Views.Flashcard.isTransitioning || Views.Flashcard.isSwiping) return;
+              Views.Flashcard.handleRatingDecision(targetRating);
+              return;
+            }
           }
         }
 
@@ -7234,7 +7611,7 @@
       { id: 2, name: "盒 2 · 隔日复习", icon: "📦", days: 2, ms: 2 * 86400000, desc: "初见成效，阻断早期快速遗忘", color: "#f97316" },
       { id: 3, name: "盒 3 · 中期强化", icon: "🗃️", days: 4, ms: 4 * 86400000, desc: "进阶巩固，形成中长程记忆", color: "#eab308" },
       { id: 4, name: "盒 4 · 周度稳固", icon: "🗄️", days: 7, ms: 7 * 86400000, desc: "深度内化，构建长效语境反射", color: "#3b82f6" },
-      { id: 5, name: "盒 5 · 终极毕业", icon: "🏆", days: 15, ms: 15 * 86400000, desc: "永久记忆，形成直觉级条件反射", color: "#10b981" }
+      { id: 5, name: "盒 5 · 长效精通", icon: "🏆", days: 15, ms: 15 * 86400000, desc: "15–180 天自适应间隔，长期稳定记忆", color: "#10b981" }
     ];
 
     const AdaptiveEngine = {
@@ -7332,6 +7709,8 @@
       BayesianRoot: {
         PRIOR: { alpha: 2.0, beta: 8.0 },
         posteriorCache: new Map(),
+        familyStatsCache: new Map(),
+        weakFocusCache: new Map(),
         isCacheDirty: true,
         _lastPackWordsRef: null,
 
@@ -7348,39 +7727,91 @@
         markCacheDirty() {
           this.isCacheDirty = true;
           this.posteriorCache.clear();
+          this.familyStatsCache.clear();
+          this.weakFocusCache.clear();
           this._lastPackWordsRef = null;
+        },
+
+        _ensurePackStatsIndex(packWords, packStats, packId = '') {
+          if (this._lastPackWordsRef && packWords && this._lastPackWordsRef !== packWords) {
+            this.posteriorCache.clear();
+            this.familyStatsCache.clear();
+            this.weakFocusCache.clear();
+          }
+          const idxKey = packId || '__default__';
+          if (!this.isCacheDirty && this.familyStatsCache.has(idxKey)) {
+            return this.familyStatsCache.get(idxKey);
+          }
+          const map = new Map();
+          if (Array.isArray(packWords)) {
+            for (let i = 0; i < packWords.length; i++) {
+              const w = packWords[i];
+              if (!w || !w.group || !this.isRealRootGroup(w.group)) continue;
+              let bucket = map.get(w.group);
+              if (!bucket) {
+                bucket = { totalTested: 0, totalMistakes: 0, posteriorRate: 0.20, count: 0 };
+                map.set(w.group, bucket);
+              }
+              bucket.count += 1;
+              const st = packStats?.[w.word];
+              if (st) {
+                bucket.totalTested += (st.tested || 0);
+                bucket.totalMistakes += (typeof st.totalMistakes === 'number' ? st.totalMistakes : (st.mistakes || 0));
+              }
+            }
+            map.forEach((bucket) => {
+              bucket.posteriorRate = (bucket.totalMistakes + this.PRIOR.alpha) / (bucket.totalTested + this.PRIOR.alpha + this.PRIOR.beta);
+            });
+          }
+          this._lastPackWordsRef = packWords || null;
+          this.isCacheDirty = false;
+          this.familyStatsCache.set(idxKey, map);
+          return map;
+        },
+
+        computeFamilyStats(group, packWords, packStats, packId = '') {
+          if (!this.isRealRootGroup(group)) {
+            return { totalTested: 0, totalMistakes: 0, posteriorRate: 0.20, count: 0 };
+          }
+          const idx = this._ensurePackStatsIndex(packWords, packStats, packId);
+          return idx.get(group) || { totalTested: 0, totalMistakes: 0, posteriorRate: 0.20, count: 0 };
         },
 
         computeFamilyPosterior(group, packWords, packStats, packId = '') {
           if (!this.isRealRootGroup(group)) return 0.20;
-          if (this._lastPackWordsRef && packWords && this._lastPackWordsRef !== packWords) {
-            this.posteriorCache.clear();
-          }
           const cacheKey = `${packId || ''}::${group}`;
           if (!this.isCacheDirty && this.posteriorCache.has(cacheKey)) {
             return this.posteriorCache.get(cacheKey);
           }
-          let totalTested = 0;
-          let totalMistakes = 0;
-
-          if (Array.isArray(packWords)) {
-            for (let i = 0; i < packWords.length; i++) {
-              const w = packWords[i];
-              if (w && w.group === group) {
-                const st = packStats?.[w.word];
-                if (st) {
-                  totalTested += (st.tested || 0);
-                  totalMistakes += (st.mistakes || 0);
-                }
-              }
-            }
-          }
-
-          const res = (totalMistakes + this.PRIOR.alpha) / (totalTested + this.PRIOR.alpha + this.PRIOR.beta);
-          this._lastPackWordsRef = packWords || null;
-          this.isCacheDirty = false;
+          const res = this.computeFamilyStats(group, packWords, packStats, packId).posteriorRate;
           this.posteriorCache.set(cacheKey, res);
           return res;
+        },
+
+        getWeakRootFocusGroups(packWords, packStats, packId = '', maxGroups = 2) {
+          const idxKey = packId || '__default__';
+          if (!this.isCacheDirty && this.weakFocusCache.has(idxKey)) {
+            return this.weakFocusCache.get(idxKey);
+          }
+          const idx = this._ensurePackStatsIndex(packWords, packStats, packId);
+          const ranked = [];
+          idx.forEach((bucket, group) => {
+            if (bucket.totalTested >= 4 && bucket.posteriorRate >= 0.35) {
+              const sev = Math.min(1, Math.max(0, (bucket.posteriorRate - 0.35) / 0.50));
+              const multiplier = Math.round((1.4 + sev * 0.4) * 100) / 100; // 1.4x ~ 1.8x
+              ranked.push({
+                group,
+                totalTested: bucket.totalTested,
+                totalMistakes: bucket.totalMistakes,
+                posteriorRate: bucket.posteriorRate,
+                multiplier
+              });
+            }
+          });
+          ranked.sort((a, b) => b.posteriorRate - a.posteriorRate);
+          const focus = ranked.slice(0, maxGroups);
+          this.weakFocusCache.set(idxKey, focus);
+          return focus;
         },
 
         calculatePercolationBoost(group, wordTested, posteriorRate) {
@@ -7394,7 +7825,85 @@
       },
 
       CRSE: {
+        // 盒 5 基准 15 天，高阶稳定性可自适应突破至 180 天
         BOX_STABILITY_MAP: [0.8, 2.0, 4.5, 8.0, 16.0],
+        MAX_INTERVAL_DAYS: 180,
+        MODE_GAIN_FACTOR: {
+          choice: 0.72,
+          choice_reverse: 0.85,
+          flashcard: 1.00,
+          typing: 1.35,
+          spell: 1.35,
+          phrases_drill: 0.90,
+          confusables: 0.80,
+          mock: 0.75
+        },
+
+        getModeGainFactor(mode, context = {}) {
+          const m = String(mode || 'choice').toLowerCase();
+          let factor = 1.00;
+          if (m === 'choice' && context.isReverse) {
+            factor = this.MODE_GAIN_FACTOR.choice_reverse;
+          } else if (Object.prototype.hasOwnProperty.call(this.MODE_GAIN_FACTOR, m)) {
+            factor = this.MODE_GAIN_FACTOR[m];
+          }
+          if (context.usedHint) {
+            factor *= 0.55;
+          }
+          return factor;
+        },
+
+        getTrueMistakes(wordStat) {
+          if (!wordStat) return 0;
+          return (typeof wordStat.totalMistakes === 'number')
+            ? Math.max(0, wordStat.totalMistakes)
+            : Math.max(0, wordStat.mistakes || 0);
+        },
+
+        formatIntervalLabel(days, isLapseQueue = false) {
+          if (isLapseQueue) return '10分后';
+          const d = Number(days) || 1;
+          if (d < 1) {
+            const hrs = Math.max(1, Math.round(d * 24));
+            return `${hrs}小时`;
+          }
+          if (d >= 30) {
+            const rounded = Math.round(d);
+            if (rounded >= 60 && rounded % 30 <= 4) {
+              return `${Math.round(rounded / 30)}月`;
+            }
+            return `${rounded}天`;
+          }
+          return `${Math.max(1, Math.round(d))}天`;
+        },
+
+        previewIntervals(wordStat, context = {}) {
+          const st = wordStat || {};
+          const mode = context.mode || 'flashcard';
+          const curBox = Math.max(1, Math.min(5, st.box || 1));
+          const result = {};
+          [1, 2, 3, 4].forEach((rating) => {
+            const tr = this.applyRecallTransition(st, rating >= 2, context.rawRtMs || 1800, {
+              ...context,
+              mode,
+              rating,
+              deterministic: true
+            });
+            const isLapse = (rating === 1 && curBox <= 2 && !context.isSpecialSession);
+            let pDays = tr.intervalDays;
+            let pBox = tr.box;
+            if (rating === 4 && mode === 'flashcard' && !st.tested && !context.isSpecialSession && !context.usedHint && (context.leitnerMode || 'instant') === 'instant') {
+              pBox = 3;
+              pDays = Math.max(4, Math.round(0.4 * 4 + 0.6 * Math.max(4.0, tr.stability || 4.0)));
+            }
+            result[rating] = {
+              days: pDays,
+              box: pBox,
+              label: this.formatIntervalLabel(pDays, isLapse)
+            };
+          });
+          return result;
+        },
 
         boxStabilityFloor(boxId) {
           const safe = Math.max(1, Math.min(5, parseInt(boxId, 10) || 1));
@@ -7437,76 +7946,133 @@
           const isTouch = Boolean(context.isTouch);
           const sessionCount = context.sessionCount || 0;
           const leitnerMode = context.leitnerMode || 'instant';
-          const now = Date.now();
+          const deterministic = Boolean(context.deterministic);
+          const now = (typeof context.now === 'number' && context.now > 0) ? context.now : Date.now();
+          const rating = (context.rating === 1 || context.rating === 2 || context.rating === 3 || context.rating === 4)
+            ? context.rating
+            : (isCorrect ? 3 : 1);
+          const effectiveCorrect = (rating >= 2) && Boolean(isCorrect);
 
           // 消除闪卡潜伏期二次打折：直接采用纯净提取时间 rawRtMs (保留 200ms 下限)
-          let effectiveRt = Math.max(200, rawRtMs);
+          let effectiveRt = Math.max(200, rawRtMs || 1800);
 
           const cogTime = AdaptiveEngine.MotorProfiling.extractCognitiveTime(effectiveRt, mode, wordLen, isTouch);
           const fluency = AdaptiveEngine.MotorProfiling.calculateFluencyFactor(cogTime, mode, isTouch, sessionCount);
-          AdaptiveEngine.MotorProfiling.updateProfile(cogTime, mode, isTouch);
+          if (!deterministic) {
+            AdaptiveEngine.MotorProfiling.updateProfile(cogTime, mode, isTouch);
+          }
 
           const currentBox = Math.max(1, Math.min(5, wordStat.box || 1));
           const baseS = this.boxStabilityFloor(currentBox);
-          let s = (typeof wordStat.stability === 'number' && wordStat.stability > 0) ? wordStat.stability : baseS;
-          let d = wordStat.difficulty || (5.0 + Math.min(5.0, (wordStat.mistakes || 0) * 0.4));
+          const oldS = (typeof wordStat.stability === 'number' && wordStat.stability > 0) ? wordStat.stability : baseS;
+          let s = oldS;
+          const trueMistakes = this.getTrueMistakes(wordStat);
+          let d = wordStat.difficulty || (5.0 + Math.min(5.0, trueMistakes * 0.4));
           let streak = wordStat.streak || 0;
-          let mistakes = wordStat.mistakes || 0;
+          let totalMistakes = trueMistakes;
+          let errorDebt = (typeof wordStat.errorDebt === 'number')
+            ? Math.max(0, wordStat.errorDebt)
+            : Math.max(0, wordStat.mistakes || 0);
           let tested = wordStat.tested || 0;
 
-          const memState = this.evaluateMemoryState(wordStat, s);
+          const memState = this.evaluateMemoryState(wordStat, s, now);
           const r = memState.recall / 100.0;
+          const modeFactor = this.getModeGainFactor(mode, context);
 
           let isPromoted = false;
           let targetBox = currentBox;
+          let customIntervalDays = null;
 
-          if (isCorrect) {
-            streak += 1;
-            d = Math.max(1.0, d - 0.15 * fluency.factor);
-
-            const desirableDifficulty = Math.max(1.2, Math.exp(1.0 - r));
-            const streakBonus = 1.0 + Math.log(1.0 + 0.35 * streak);
-            const difficultyDamping = (11.0 - d) / 10.0;
-
-            const growth = 0.50 * desirableDifficulty * streakBonus * difficultyDamping * Math.max(0.7, fluency.factor);
-            s = Math.max(s * 1.30, s * (1.0 + growth));
-
-            const isDue = (!wordStat.lastReviewed || wordStat.lastReviewed <= 0 || now >= (wordStat.nextReviewDate || 0));
-            const allowAdvance = (leitnerMode !== 'strict') || isDue;
-
-            if (allowAdvance) {
-              targetBox = Math.min(5, currentBox + 1);
-              isPromoted = (targetBox > currentBox);
-              s = Math.max(s, this.boxStabilityFloor(targetBox));
-            } else {
+          if (effectiveCorrect) {
+            if (rating === 2) {
+              // 模糊 (Hard=2)：慢增长、微增难度、不升盒、0.5~0.8 * boxDays (最短1天) 复查
+              d = Math.min(10.0, d + 0.15);
+              s = Math.max(s * 1.05, s * 1.12);
               targetBox = currentBox;
               isPromoted = false;
+              const boxCfgH = (typeof Algorithms !== 'undefined' && Algorithms.Leitner) ? Algorithms.Leitner.getConfig(targetBox) : null;
+              const boxDaysH = boxCfgH ? (boxCfgH.ms / 86400000) : s;
+              const hardRatio = deterministic ? 0.65 : (0.50 + Math.random() * 0.30);
+              customIntervalDays = Math.min(this.MAX_INTERVAL_DAYS, Math.max(1.0, boxDaysH * hardRatio));
+            } else {
+              streak += 1;
+              if (errorDebt > 0) errorDebt -= 1;
+              const dDelta = (rating === 4) ? 0.30 : (0.10 * Math.max(0.7, fluency.factor));
+              d = Math.max(1.0, d - dDelta);
+
+              const desirableDifficulty = Math.max(1.2, Math.exp(1.0 - r));
+              const streakBonus = 1.0 + Math.log(1.0 + 0.35 * streak);
+              const difficultyDamping = (11.0 - d) / 10.0;
+              const easyBoost = (rating === 4) ? 1.30 : 1.00;
+
+              const growth = 0.50 * desirableDifficulty * streakBonus * difficultyDamping * Math.max(0.7, fluency.factor) * modeFactor * easyBoost;
+              const minMult = 1.0 + 0.30 * modeFactor * easyBoost;
+              s = Math.max(s * minMult, s * (1.0 + growth));
+
+              const isDue = (!wordStat.lastReviewed || wordStat.lastReviewed <= 0 || now >= (wordStat.nextReviewDate || 0));
+              const allowAdvance = (leitnerMode !== 'strict') || isDue;
+
+              if (allowAdvance) {
+                targetBox = Math.min(5, currentBox + 1);
+                isPromoted = (targetBox > currentBox);
+                // 仅在无提示主动回忆/拼写 (modeFactor >= 1.0) 时才兜底到目标盒下限；
+                // 四选一/提示作答严格保留真实折算后的稳定性增速，避免被盒下限抹平差异
+                if (modeFactor >= 1.0 && !context.usedHint) {
+                  s = Math.max(s, this.boxStabilityFloor(targetBox));
+                }
+              } else {
+                targetBox = currentBox;
+                isPromoted = false;
+              }
             }
           } else {
             streak = 0;
-            mistakes += 1;
+            totalMistakes += 1;
+            errorDebt += 1;
             d = Math.min(10.0, d + 0.6);
-
-            s = Math.max(0.5, s * 0.50);
             isPromoted = false;
 
-            // 方案A：3盒黄金中枢守底准则 (盒3/4/5错题统一锁定3盒稳固，绝不跌入2盒；低阶生词退回1盒)
-            targetBox = (currentBox >= 3) ? 3 : 1;
-            s = Math.min(s, Math.max(this.boxStabilityFloor(targetBox), 0.5));
+            // 方案A升级：保留 3 盒黄金中枢守底，按衰减后稳定性差异化排期（避免盒 4/5 手滑次日重背）
+            if (currentBox === 5) {
+              targetBox = 3;
+              s = Math.max(3.0, Math.min(9.0, oldS * 0.45));
+              customIntervalDays = Math.max(2, Math.min(5, Math.round(s * 0.6)));
+            } else if (currentBox === 4) {
+              targetBox = 3;
+              s = Math.max(2.0, Math.min(6.0, oldS * 0.50));
+              customIntervalDays = 2.0;
+            } else if (currentBox === 3) {
+              targetBox = 3;
+              s = Math.max(1.5, Math.min(4.0, oldS * 0.50));
+              customIntervalDays = 1.0;
+            } else {
+              targetBox = 1;
+              s = Math.max(0.5, Math.min(1.4, oldS * 0.50));
+              customIntervalDays = 1.0;
+            }
           }
 
-          const boxCfg = Algorithms.Leitner.getConfig(targetBox);
+          const boxCfg = (typeof Algorithms !== 'undefined' && Algorithms.Leitner) ? Algorithms.Leitner.getConfig(targetBox) : null;
           const boxDays = boxCfg ? (boxCfg.ms / 86400000) : s;
-          // 认知科学混合模型：40% 莱特纳阶梯基线 + 60% CRSE 连续记忆稳定性
-          const hybridIntervalDays = Math.max(0.5, 0.4 * boxDays + 0.6 * s);
+          let hybridIntervalDays;
+          if (customIntervalDays !== null) {
+            hybridIntervalDays = customIntervalDays;
+          } else if (targetBox === 5) {
+            // 盒 5 解封 15 天硬天花板：采用纯连续 CRSE 稳定性间隔，上限 180 天
+            hybridIntervalDays = Math.min(this.MAX_INTERVAL_DAYS, Math.max(15, s));
+          } else {
+            // 盒 1–4 维持混合模型：40% 莱特纳阶梯基线 + 60% CRSE 连续记忆稳定性
+            hybridIntervalDays = Math.max(0.5, 0.4 * boxDays + 0.6 * s);
+          }
           // 引入 ±8% 离散抖动，防止同一批单词在同一天/同一小时共振扎堆
-          const jitter = 0.92 + Math.random() * 0.16;
+          const jitter = deterministic ? 1.0 : (0.92 + Math.random() * 0.16);
           // 考频目标保持率间隔缩放：仅缩放 intervalMs，绝不篡改记忆稳定性 s 或 masteryScore
           const tiltMode = context.examFreqTilt || (typeof AppState !== 'undefined' ? (AppState.get('examFreqTilt') || 'smart') : 'balanced');
           const intervalScale = (typeof context.examWeight === 'number' && typeof Algorithms !== 'undefined' && Algorithms.ExamPriority)
             ? Algorithms.ExamPriority.getIntervalScale(context.examWeight, tiltMode, wordStat, fluency)
             : 1.0;
-          const intervalMs = Math.round(hybridIntervalDays * 86400000 * jitter * intervalScale);
+          const rawIntervalDays = Math.min(this.MAX_INTERVAL_DAYS, Math.max(0.5, hybridIntervalDays * jitter * intervalScale));
+          const intervalMs = Math.round(rawIntervalDays * 86400000);
           let nextReviewDate = now + intervalMs;
           if (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) {
             const examDateStr = (typeof context.examDate === 'string')
@@ -7515,23 +8081,29 @@
             if (typeof context.examWeight === 'number' && examDateStr) {
               nextReviewDate = Algorithms.ExamPriority.applyExamHorizonClamp(nextReviewDate, context.examWeight, examDateStr, now);
             }
-            if (context.stDict && typeof context.stDict === 'object') {
+            if (!deterministic && context.stDict && typeof context.stDict === 'object') {
               nextReviewDate = Algorithms.ExamPriority.applyLoadBalancer(nextReviewDate, context.stDict, now);
             }
           }
 
+          const effectiveIntervalDays = Math.max(0.5, Math.round(((nextReviewDate - now) / 86400000) * 10) / 10);
           const masteryScore = Math.min(100, Math.max(10, Math.round((Math.atan(s / 3.5) / (Math.PI / 2)) * 100)));
 
           return {
             stability: Math.round(s * 100) / 100,
             difficulty: Math.round(d * 10) / 10,
             streak,
-            mistakes,
+            mistakes: errorDebt,
+            errorDebt,
+            totalMistakes,
+            rating,
+            modeFactor: Math.round(modeFactor * 1000) / 1000,
             box: targetBox,
             tested: tested + 1,
             lastReviewed: now,
             lastResponseTime: rawRtMs,
             nextReviewDate,
+            intervalDays: effectiveIntervalDays,
             masteryScore,
             isPromoted,
             fluency
@@ -7574,7 +8146,7 @@
         }
 
         const basePriority = (risk * 0.50) +
-                             (Math.min(st.mistakes || 0, 6) * 12.0) +
+                             (Math.min(this.CRSE.getTrueMistakes(st), 6) * 12.0) +
                              ((100 - (st.masteryScore || 35)) * 0.25) +
                              rootBoost;
 
@@ -9988,6 +10560,19 @@
           const key = sanitizeWord(word);
           if (sentenceCache[key]) return sentenceCache[key];
 
+          // 优先命中独立懒加载例句包 examples_data.js (离线秒开)
+          if (typeof window !== 'undefined' && window.MORPHO_EXAMPLES_MAP) {
+            const exEntry = window.MORPHO_EXAMPLES_MAP[key];
+            if (Array.isArray(exEntry) && exEntry[0]) {
+              sentenceCache[key] = {
+                en: String(exEntry[0]),
+                cn: exEntry[1] ? String(exEntry[1]) : '',
+                source: exEntry[2] ? String(exEntry[2]) : '精选例句'
+              };
+              return sentenceCache[key];
+            }
+          }
+
           if (wordObj && (wordObj.sentenceEn || wordObj.example)) {
             const refYear = (Array.isArray(wordObj.examRefs) && wordObj.examRefs[0]?.year) ? wordObj.examRefs[0].year : '';
             const srcLabel = refYear
@@ -10740,6 +11325,8 @@
                   level: 2,
                   masteryScore: 35,
                   mistakes: 0,
+                  errorDebt: 0,
+                  totalMistakes: 0,
                   tested: 0,
                   streak: 0,
                   lastReviewed: 0,
@@ -10753,10 +11340,13 @@
 
               if (ev.type === 'ANSWER' || ev.type === 'TYPING_RECORD') {
                 st.tested = (st.tested || 0) + 1;
+                if (typeof st.totalMistakes !== 'number') st.totalMistakes = st.mistakes || 0;
+                if (typeof st.errorDebt !== 'number') st.errorDebt = st.mistakes || 0;
                 if (ev.d?.ok) {
                   st.box = Math.max(st.box || 1, ev.d.box || 1);
                   st.streak = (st.streak || 0) + 1;
-                  if (st.mistakes > 0) st.mistakes--;
+                  if (ev.d?.rating !== 2 && st.errorDebt > 0) st.errorDebt--;
+                  st.mistakes = st.errorDebt;
                 } else {
                   if (ev.d?.box) {
                     st.box = ev.d.box;
@@ -10765,7 +11355,9 @@
                     st.box = ((st.box || 1) >= 3) ? 3 : 1;
                   }
                   st.streak = 0;
-                  st.mistakes = (st.mistakes || 0) + 1;
+                  st.totalMistakes = (st.totalMistakes || 0) + 1;
+                  st.errorDebt = (st.errorDebt || 0) + 1;
+                  st.mistakes = st.errorDebt;
                 }
                 if (ev.d?.lvl) st.level = ev.d.lvl;
                 if (ev.d?.typingMistakes !== undefined) {
@@ -10785,6 +11377,7 @@
               } else if (ev.type === 'NOTE') {
                 if (ev.d?.note !== undefined) targetNotes[w] = ev.d.note;
               } else if (ev.type === 'MISTAKE_CLEAR') {
+                st.errorDebt = 0;
                 st.mistakes = 0;
                 st.isFlagged = false;
                 st.level = 3;
@@ -10842,19 +11435,28 @@
                   const localTestedDelta = Math.max(0, (lStat.tested || 0) - baseTested);
                   const cloudTestedDelta = Math.max(0, (cStat.tested || 0) - baseTested);
 
-                  const baseMistakes = Math.min(lStat.mistakes || 0, cStat.mistakes || 0);
-                  const localMistakesDelta = Math.max(0, (lStat.mistakes || 0) - baseMistakes);
-                  const cloudMistakesDelta = Math.max(0, (cStat.mistakes || 0) - baseMistakes);
+                  const lTotalMistakes = (typeof lStat.totalMistakes === 'number') ? lStat.totalMistakes : (lStat.mistakes || 0);
+                  const cTotalMistakes = (typeof cStat.totalMistakes === 'number') ? cStat.totalMistakes : (cStat.mistakes || 0);
+                  const mergedTotalMistakes = Math.max(lTotalMistakes, cTotalMistakes);
+
+                  const lErrorDebt = (typeof lStat.errorDebt === 'number') ? lStat.errorDebt : (lStat.mistakes || 0);
+                  const cErrorDebt = (typeof cStat.errorDebt === 'number') ? cStat.errorDebt : (cStat.mistakes || 0);
+                  const mergedErrorDebt = useCloudLatest ? cErrorDebt : lErrorDebt;
 
                   localPack[word] = {
                     box: activeBox,
                     level: activeLevel,
-                    mistakes: baseMistakes + localMistakesDelta + cloudMistakesDelta,
+                    mistakes: mergedErrorDebt,
+                    errorDebt: mergedErrorDebt,
+                    totalMistakes: mergedTotalMistakes,
                     tested: baseTested + localTestedDelta + cloudTestedDelta,
                     streak: activeStreak,
                     lastReviewed: Math.max(lTime, cTime),
                     nextReviewDate: activeNextReview,
                     masteryScore: activeMastery,
+                    stability: useCloudLatest ? (cStat.stability ?? lStat.stability) : (lStat.stability ?? cStat.stability),
+                    difficulty: useCloudLatest ? (cStat.difficulty ?? lStat.difficulty) : (lStat.difficulty ?? cStat.difficulty),
+                    isSuspended: useCloudLatest ? Boolean(cStat.isSuspended) : Boolean(lStat.isSuspended),
                     isFlagged: Boolean(lStat.isFlagged || cStat.isFlagged),
                     typingMistakes: Math.max(lStat.typingMistakes || 0, cStat.typingMistakes || 0),
                     typingKeyErrors: Math.max(lStat.typingKeyErrors || 0, cStat.typingKeyErrors || 0),
@@ -11886,7 +12488,11 @@ Gist ID: ${gistId}
           btn.className = 'opt-btn';
           btn.id = `opt-btn-${idx}`;
 
-          const mainLabel = isReverse ? opt.word : `${opt.pos || ''} ${opt.meaning}`;
+          const splitOpt = (!isReverse && Utils.splitCoreMeaning) ? Utils.splitCoreMeaning(opt.pos, opt.meaning, opt) : null;
+          const mainLabel = isReverse
+            ? opt.word
+            : (splitOpt && splitOpt.core ? `${splitOpt.pos ? splitOpt.pos + ' ' : ''}${splitOpt.core}` : `${opt.pos || ''} ${opt.meaning}`);
+          const mainTitleAttr = (!isReverse && opt.meaning) ? ` title="${Utils.escapeHTML((opt.pos ? opt.pos + ' ' : '') + opt.meaning)}"` : '';
           const distKind = this.classifyDistractor(word, opt);
           let distBadge = '';
           let distHeaderTag = '';
@@ -11920,7 +12526,7 @@ Gist ID: ${gistId}
             <div class="opt-header">
               <div class="opt-header-left">
                 <span class="opt-key">${idx + 1}</span>
-                <span class="opt-text">${Utils.escapeHTML(mainLabel)}</span>
+                <span class="opt-text"${mainTitleAttr}>${Utils.escapeHTML(mainLabel)}</span>
               </div>
               <span class="opt-toggle-badge" id="opt-toggle-badge-${idx}" style="display:none;">解析 ▾</span>
             </div>
@@ -12010,7 +12616,7 @@ Gist ID: ${gistId}
               App.recordBoxReinforceAnswer(word.word, isCorrect, rtMs);
 
             } else {
-              App.recordAnswer(isCorrect);
+              App.recordAnswer(isCorrect, { isReverse });
               if (word && (word._isOverlearningRetest || word._isDueRetest)) {
                 if (isCorrect) {
                   const stage = word._retestStage || 1;
@@ -12125,8 +12731,100 @@ Gist ID: ${gistId}
         setTimeout(() => { if (ripple && ripple.parentNode) ripple.remove(); }, 340);
       },
 
-      triggerTapDecision(card, known, clientX, clientY) {
+      getRatingPreviewMap(word) {
+        const fallback = {
+          1: { label: '10分后', days: 0 },
+          2: { label: '1天', days: 1 },
+          3: { label: '2天', days: 2 },
+          4: { label: '4天', days: 4 }
+        };
+        if (!word || !word.word || typeof Algorithms === 'undefined' || !Algorithms.AdaptiveEngine?.CRSE?.previewIntervals) {
+          return fallback;
+        }
+        try {
+          const curPack = AppState.get('currentPackId');
+          const pStats = AppState.get('packStats') || {};
+          const st = pStats[curPack]?.[word.word] || {};
+          const rawRt = (this.cardRecallLatency && this.cardRecallLatency > 0) ? this.cardRecallLatency : 1800;
+          const dueS = AppState.get('dueReviewSession');
+          const overS = AppState.get('overlearningSession');
+          const isSpecialSession = Boolean(dueS?.isActive || overS?.isActive);
+          return Algorithms.AdaptiveEngine.CRSE.previewIntervals(st, {
+            mode: 'flashcard',
+            wordLen: word.word.length,
+            isTouch: this.isTouchDevice(),
+            leitnerMode: AppState.get('leitnerMode') || 'instant',
+            examFreqTilt: AppState.get('examFreqTilt') || 'smart',
+            examDate: AppState.get('examDate') || '',
+            rawRtMs: rawRt,
+            isSpecialSession
+          });
+        } catch (_) {
+          return fallback;
+        }
+      },
+
+      buildMobileRibbonHtml(word, isReinforcing = false) {
+        if (isReinforcing) {
+          return `
+            <div class="flashcard-tap-ribbon-mobile" id="flashcard-tap-ribbon-mobile" role="group" aria-label="单手极速点按决策栏">
+              <div class="tap-ribbon-item tap-ribbon-left" data-action="fail" data-rating="1">
+                <span class="tap-ribbon-main"><span class="tap-ribbon-icon">⚠️</span><span class="tap-ribbon-label">未记住</span></span>
+                <span class="tap-ribbon-sub">‹ 左点/左滑</span>
+              </div>
+              <div class="tap-ribbon-separator"></div>
+              <div class="tap-ribbon-item tap-ribbon-right" data-action="pass" data-rating="3">
+                <span class="tap-ribbon-main"><span class="tap-ribbon-label">已记住</span><span class="tap-ribbon-icon">✓</span></span>
+                <span class="tap-ribbon-sub">右点/右滑 ›</span>
+              </div>
+            </div>
+          `;
+        }
+        const p = this.getRatingPreviewMap(word);
+        return `
+          <div class="flashcard-tap-ribbon-mobile is-four-way" id="flashcard-tap-ribbon-mobile" role="group" aria-label="四档回忆评分栏">
+            <div class="tap-ribbon-item tap-ribbon-again" data-action="rate-1" data-rating="1">
+              <span class="tap-ribbon-main"><span class="tap-ribbon-label">重来</span></span>
+              <span class="tap-ribbon-sub">${Utils.escapeHTML(p[1].label)}</span>
+            </div>
+            <div class="tap-ribbon-item tap-ribbon-hard" data-action="rate-2" data-rating="2">
+              <span class="tap-ribbon-main"><span class="tap-ribbon-label">模糊</span></span>
+              <span class="tap-ribbon-sub">${Utils.escapeHTML(p[2].label)}</span>
+            </div>
+            <div class="tap-ribbon-item tap-ribbon-good" data-action="rate-3" data-rating="3">
+              <span class="tap-ribbon-main"><span class="tap-ribbon-label">掌握</span></span>
+              <span class="tap-ribbon-sub">${Utils.escapeHTML(p[3].label)}</span>
+            </div>
+            <div class="tap-ribbon-item tap-ribbon-easy" data-action="rate-4" data-rating="4">
+              <span class="tap-ribbon-main"><span class="tap-ribbon-label">秒回</span></span>
+              <span class="tap-ribbon-sub">${Utils.escapeHTML(p[4].label)}</span>
+            </div>
+          </div>
+        `;
+      },
+
+      buildDesktopActionsHtml(word, isReinforcing = false) {
+        if (isReinforcing) {
+          return `
+            <button class="btn btn-warning" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(1)">← 未记住 (K)</button>
+            <button class="btn btn-success" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(3)">已记住 (J) →</button>
+          `;
+        }
+        const p = this.getRatingPreviewMap(word);
+        return `
+          <button class="fc-rate-btn fc-rate-again" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(1)"><span>1 重来 (F/←)</span><span class="fc-rate-interval">${Utils.escapeHTML(p[1].label)}</span></button>
+          <button class="fc-rate-btn fc-rate-hard" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(2)"><span>2 模糊 (H)</span><span class="fc-rate-interval">${Utils.escapeHTML(p[2].label)}</span></button>
+          <button class="fc-rate-btn fc-rate-good" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(3)"><span>3 掌握 (J/→)</span><span class="fc-rate-interval">${Utils.escapeHTML(p[3].label)}</span></button>
+          <button class="fc-rate-btn fc-rate-easy" type="button" tabindex="-1" onclick="Views.Flashcard.handleRatingDecision(4)"><span>4 秒回 (K)</span><span class="fc-rate-interval">${Utils.escapeHTML(p[4].label)}</span></button>
+        `;
+      },
+
+      triggerTapDecision(card, ratingOrKnown, clientX, clientY) {
         if (this.isTransitioning) return;
+        const rating = (typeof ratingOrKnown === 'number')
+          ? Math.max(1, Math.min(4, ratingOrKnown))
+          : (ratingOrKnown ? 3 : 1);
+        const known = (rating >= 2);
         const rect = card.getBoundingClientRect();
         const rx = (clientX !== undefined && clientX !== null) ? (clientX - rect.left) : (known ? rect.width * 0.72 : rect.width * 0.28);
         const ry = (clientY !== undefined && clientY !== null) ? (clientY - rect.top) : (rect.height * 0.78);
@@ -12139,7 +12837,7 @@ Gist ID: ${gistId}
           setTimeout(() => { if (badge) badge.style.opacity = '0'; }, 160);
         }
 
-        this.handleSwipeDecision(known, false);
+        this.handleRatingDecision(rating, false);
       },
 
       isTouchDevice() {
@@ -12353,7 +13051,8 @@ Gist ID: ${gistId}
 
         if (backEl) {
           let embeddedInitHtml = '';
-          if (word && (word.analysis || word.collocation || word.mnemonicAlt || (Array.isArray(word.derivatives) && word.derivatives.length > 0))) {
+          const paraInitHtml = (typeof buildParaphraseClusterHtml === 'function') ? buildParaphraseClusterHtml(word) : '';
+          if (word && (word.analysis || word.collocation || word.mnemonicAlt || paraInitHtml || (Array.isArray(word.derivatives) && word.derivatives.length > 0))) {
             const meta = Utils.getAnalysisMeta(word.analysis_type);
             const tagClass = meta.cls;
             const tagTitle = meta.title;
@@ -12365,31 +13064,28 @@ Gist ID: ${gistId}
                 ${word.collocation ? `<div class="flashcard-collocation-text">【核心搭配】: ${Utils.escapeHTML(word.collocation)}</div>` : ''}
                 ${altHtml}
                 ${derivHtml}
+                ${paraInitHtml}
               </div>
             `;
           }
+
+          const _curPackFC = AppState.get('currentPackId');
+          const _stFC = AppState.get('packStats')?.[_curPackFC]?.[word.word] || {};
+          const _isInitialLearnFC = ((_stFC.box || 1) === 1 && (_stFC.tested || 0) <= 1 && !word.isUnexpected);
+          const _splitFC = (_isInitialLearnFC && Utils.splitCoreMeaning) ? Utils.splitCoreMeaning(word.pos, word.meaning, word) : null;
+          const _meaningInitHtml = (_splitFC && _splitFC.core && _splitFC.extra)
+            ? `<div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(_splitFC.pos)} ${Utils.escapeHTML(_splitFC.core)}<div class="fc-extra-meanings">兼义: ${Utils.escapeHTML(_splitFC.extra)}</div></div>`
+            : `<div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(word.pos || '')} ${Utils.escapeHTML(word.meaning || '')}</div>`;
 
           backEl.style.display = 'grid';
           backEl.classList.remove('is-revealed');
           backEl.innerHTML = `
             <div class="flashcard-back-inner">
-              <div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(word.pos || '')} ${Utils.escapeHTML(word.meaning || '')}</div>
+              ${_meaningInitHtml}
               <div class="flashcard-mobile-wing-bar" id="flashcard-mobile-wing-bar" data-visible="false"></div>
               ${embeddedInitHtml}
-              <div class="flashcard-tap-ribbon-mobile" id="flashcard-tap-ribbon-mobile" role="group" aria-label="单手极速点按决策栏">
-                <div class="tap-ribbon-item tap-ribbon-left" data-action="fail">
-                  <span class="tap-ribbon-icon">⚠️</span>
-                  <span class="tap-ribbon-label">生疏重背</span>
-                  <span class="tap-ribbon-sub">‹ 左点/左滑</span>
-                </div>
-                <div class="tap-ribbon-separator"></div>
-                <div class="tap-ribbon-item tap-ribbon-right" data-action="pass">
-                  <span class="tap-ribbon-label">掌握通过</span>
-                  <span class="tap-ribbon-icon">✓</span>
-                  <span class="tap-ribbon-sub">右点/右滑 ›</span>
-                </div>
-              </div>
-              <div class="flashcard-swipe-hint-mobile">‹ 左滑生疏 · 右滑掌握 ›</div>
+              ${this.buildMobileRibbonHtml(word, isReinforcing)}
+              <div class="flashcard-swipe-hint-mobile">‹ 左滑重来 · 右滑掌握 ›</div>
             </div>
           `;
         }
@@ -12420,24 +13116,21 @@ Gist ID: ${gistId}
 
             hintEl.innerHTML = `
               <div style="display:inline-flex; flex-direction:column; gap:3px; align-items:center;">
-                <span>${isMobile ? '轻触展开释义 ｜ 左右分区点按或滑动' : 'Space / Enter / 点击展开释义 ｜ J 掌握 / K 不熟悉'}</span>
+                <span>${isMobile ? '轻触展开释义 ｜ 左右分区点按或滑动' : 'Space / Enter / 点击展开释义 ｜ J 已记住 / K 未记住'}</span>
                 ${subHintHtml}
               </div>
             `;
           } else {
             hintEl.innerText = isMobile
-              ? '轻触卡片展开释义 ｜ 左右分区点按/滑动极速掌握'
-              : 'Space / Enter / 点击卡片展开释义 ｜ J 掌握 / K 不熟悉';
+              ? '轻触卡片展开释义 ｜ 4档评分或左滑重来/右滑掌握'
+              : 'Space / 点击展卡 ｜ 1重来(F/←) · 2模糊(H) · 3掌握(J/→) · 4秒回(K)';
           }
         }
 
         if (actionsEl) {
           actionsEl.style.display = 'flex';
           actionsEl.classList.remove('is-revealed');
-          actionsEl.innerHTML = `
-            <button class="btn btn-warning" type="button" tabindex="-1" onclick="Views.Flashcard.handleSwipeDecision(false)">← 不熟悉 (K)</button>
-            <button class="btn btn-success" type="button" tabindex="-1" onclick="Views.Flashcard.handleSwipeDecision(true)">已掌握 (J) →</button>
-          `;
+          actionsEl.innerHTML = this.buildDesktopActionsHtml(word, isReinforcing);
         }
 
         const nextBtn = document.getElementById('next-btn');
@@ -12591,7 +13284,8 @@ Gist ID: ${gistId}
           revealPfmSpelling();
         }
         let embeddedAnalysisHtml = '';
-        if (word && (word.analysis || word.collocation || word.mnemonicAlt || (Array.isArray(word.derivatives) && word.derivatives.length > 0))) {
+        const paraFlipHtml = (typeof buildParaphraseClusterHtml === 'function') ? buildParaphraseClusterHtml(word) : '';
+        if (word && (word.analysis || word.collocation || word.mnemonicAlt || paraFlipHtml || (Array.isArray(word.derivatives) && word.derivatives.length > 0))) {
           const meta = Utils.getAnalysisMeta(word.analysis_type);
           const tagClass = meta.cls;
           const tagTitle = meta.title;
@@ -12604,31 +13298,27 @@ Gist ID: ${gistId}
               ${word.collocation ? `<div class="flashcard-collocation-text">【核心搭配】: ${Utils.escapeHTML(word.collocation)}</div>` : ''}
               ${altHtml}
               ${derivHtml}
+              ${paraFlipHtml}
             </div>
           `;
         }
 
         if (backEl) {
+          const _curPackFlip = AppState.get('currentPackId');
+          const _stFlip = (word && word.word) ? (AppState.get('packStats')?.[_curPackFlip]?.[word.word] || {}) : {};
+          const _splitFlip = (word && Utils.splitCoreMeaning && word.meaning) ? Utils.splitCoreMeaning(word.pos, word.meaning, word) : null;
+          const _isInitFlip = Boolean(word && (_stFlip.box || 1) === 1 && (_stFlip.tested || 0) <= 1 && !word.isUnexpected && _splitFlip && _splitFlip.core && _splitFlip.extra);
+          const _meaningFlipHtml = _isInitFlip
+            ? `<div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(_splitFlip.pos)} ${Utils.escapeHTML(_splitFlip.core)}<div class="fc-extra-meanings">兼义: ${Utils.escapeHTML(_splitFlip.extra)}</div></div>`
+            : `<div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(word ? (word.pos || '') : '')} ${Utils.escapeHTML(word ? (word.meaning || '') : '')}</div>`;
           backEl.innerHTML = `
             <div class="flashcard-back-inner">
               ${reinforceChipHtml}
-              <div class="flashcard-meaning" id="flash-meaning">${Utils.escapeHTML(word ? (word.pos || '') : '')} ${Utils.escapeHTML(word ? (word.meaning || '') : '')}</div>
+              ${_meaningFlipHtml}
               <div class="flashcard-mobile-wing-bar" id="flashcard-mobile-wing-bar" data-visible="false"></div>
               ${embeddedAnalysisHtml}
-              <div class="flashcard-tap-ribbon-mobile" id="flashcard-tap-ribbon-mobile" role="group" aria-label="单手极速点按决策栏">
-                <div class="tap-ribbon-item tap-ribbon-left" data-action="fail">
-                  <span class="tap-ribbon-icon">⚠️</span>
-                  <span class="tap-ribbon-label">生疏重背</span>
-                  <span class="tap-ribbon-sub">‹ 左点/左滑</span>
-                </div>
-                <div class="tap-ribbon-separator"></div>
-                <div class="tap-ribbon-item tap-ribbon-right" data-action="pass">
-                  <span class="tap-ribbon-label">掌握通过</span>
-                  <span class="tap-ribbon-icon">✓</span>
-                  <span class="tap-ribbon-sub">右点/右滑 ›</span>
-                </div>
-              </div>
-              <div class="flashcard-swipe-hint-mobile">‹ 左滑生疏 · 右滑掌握 ›</div>
+              ${this.buildMobileRibbonHtml(word, isReinforcing)}
+              <div class="flashcard-swipe-hint-mobile">‹ 左滑重来 · 右滑掌握 ›</div>
             </div>
           `;
 
@@ -12639,10 +13329,13 @@ Gist ID: ${gistId}
 
         this.updateSideWings(word, true);
 
-        if (actionsEl && !this.isTouchDevice()) {
-          requestAnimationFrame(() => {
-            actionsEl.classList.add('is-revealed');
-          });
+        if (actionsEl) {
+          actionsEl.innerHTML = this.buildDesktopActionsHtml(word, isReinforcing);
+          if (!this.isTouchDevice()) {
+            requestAnimationFrame(() => {
+              actionsEl.classList.add('is-revealed');
+            });
+          }
         }
 
         if (mainCard) {
@@ -12663,8 +13356,17 @@ Gist ID: ${gistId}
         }
       },
 
-      handleSwipeDecision(known, isTouchExit = false) {
+      handleRatingDecision(rating, isTouchExit = false) {
+        const safeRating = (rating === 1 || rating === 2 || rating === 3 || rating === 4) ? rating : 3;
+        return this.handleSwipeDecision(safeRating >= 2, isTouchExit, safeRating);
+      },
+
+      handleSwipeDecision(known, isTouchExit = false, explicitRating = null) {
         if (this.isTransitioning) return;
+        const rating = (explicitRating === 1 || explicitRating === 2 || explicitRating === 3 || explicitRating === 4)
+          ? explicitRating
+          : (known ? 3 : 1);
+        known = (rating >= 2);
         if (AppState.get('isReinforceReadOnly')) {
           Services.Sync.showToast('当前处于历史只读态，请点击下方按钮操作', 'info', 1000);
           return;
@@ -12740,7 +13442,7 @@ Gist ID: ${gistId}
           }
         } else {
           try {
-            App.recordAnswer(known);
+            App.recordAnswer(known, { rating });
           } catch (e) {
             console.error('[Flashcard] recordAnswer error:', e);
           }
@@ -13470,8 +14172,10 @@ Gist ID: ${gistId}
 
           const boxPill = document.getElementById('typing-box-pill');
           if (boxPill) {
-            boxPill.innerHTML = `<span class="pill-desktop">📦 盒 ${boxId} · ${boxCfg.name}</span><span class="pill-mobile">盒 ${boxId}</span>`;
-            boxPill.title = `【艾宾浩斯五盒】当前掌握处于 盒 ${boxId} (${boxCfg.name})\n点击打开五盒看板`;
+            const boxName = String(boxCfg.name || `盒 ${boxId}`);
+            const boxLabel = boxName.startsWith('盒') ? boxName : `盒 ${boxId} · ${boxName}`;
+            boxPill.innerHTML = `<span class="pill-desktop">📦 ${boxLabel}</span><span class="pill-mobile">盒 ${boxId}</span>`;
+            boxPill.title = `【艾宾浩斯五盒】当前掌握处于 ${boxLabel}\n点击打开五盒看板`;
           }
 
           const masteryPill = document.getElementById('typing-mastery-pill');
@@ -13954,7 +14658,7 @@ Gist ID: ${gistId}
                 item.lastLatency = latency;
               });
 
-              App.recordAnswer(true);
+              App.recordAnswer(true, { cleanTyping: errors === 0 });
               this.pushHistory(word, errors, letterCount, 0);
 
               if (AppState.get('isTypingDrillActive')) {
@@ -14530,7 +15234,7 @@ Gist ID: ${gistId}
         const feedbackEl = document.getElementById('feedback');
 
         if (dist === 0) {
-          App.recordAnswer(true);
+          App.recordAnswer(true, { cleanTyping: true });
           if (feedbackEl) {
             feedbackEl.innerText = '✓ 拼写完全准确！';
             feedbackEl.style.color = 'var(--success)';
@@ -16566,7 +17270,8 @@ Gist ID: ${gistId}
           const st = stDict[w.word];
           if (st) {
             const tested = Math.max(0, st.tested || 0);
-            const mistakes = Math.max(0, (st.mistakes || 0) + (st.typingMistakes || 0));
+            const trueM = (typeof st.totalMistakes === 'number') ? st.totalMistakes : (st.mistakes || 0);
+            const mistakes = Math.max(0, trueM + (st.typingMistakes || 0));
             totalTested += tested;
             totalMistakes += mistakes;
             if (tested > 0) {
@@ -16628,7 +17333,8 @@ Gist ID: ${gistId}
         allWords.forEach(w => {
           const st = stDict[w.word];
           if (st) {
-            const m = Math.max(0, (st.mistakes || 0) + (st.typingMistakes || 0));
+            const trueM = (typeof st.totalMistakes === 'number') ? st.totalMistakes : (st.mistakes || 0);
+            const m = Math.max(0, trueM + (st.typingMistakes || 0));
             if (m > 0) {
               const t = Math.max(m, st.tested || 0);
               const errRate = t > 0 ? (m / t) : 0;
@@ -18002,6 +18708,85 @@ Gist ID: ${curId}
       `;
     }
 
+    let _examplesLoadPromise = null;
+    function ensureExamplesDataLoaded() {
+      if (typeof window === 'undefined') return Promise.resolve(false);
+      if (window.MORPHO_EXAMPLES_MAP && typeof window.MORPHO_EXAMPLES_MAP === 'object') {
+        return Promise.resolve(true);
+      }
+      if (_examplesLoadPromise) return _examplesLoadPromise;
+      _examplesLoadPromise = new Promise((resolve) => {
+        const s = document.createElement('script');
+        s.src = 'examples_data.js?v=4.63_brain';
+        s.async = true;
+        s.onload = () => {
+          const ok = Boolean(window.MORPHO_EXAMPLES_MAP);
+          if (ok && typeof App !== 'undefined' && typeof App.renderSentence === 'function') {
+            const cw = AppState.get('currentWord');
+            if (cw) App.renderSentence(cw);
+          }
+          resolve(ok);
+        };
+        s.onerror = () => resolve(false);
+        document.head.appendChild(s);
+      });
+      return _examplesLoadPromise;
+    }
+
+    let _paraphraseLoadPromise = null;
+    function ensureParaphraseClustersLoaded() {
+      if (typeof window === 'undefined') return Promise.resolve(false);
+      if (window.MORPHO_PARAPHRASE_CLUSTERS && Array.isArray(window.MORPHO_PARAPHRASE_CLUSTERS.clusters)) {
+        return Promise.resolve(true);
+      }
+      if (_paraphraseLoadPromise) return _paraphraseLoadPromise;
+      _paraphraseLoadPromise = new Promise((resolve) => {
+        const s = document.createElement('script');
+        s.src = 'paraphrase_clusters.js?v=4.63_brain';
+        s.async = true;
+        s.onload = () => {
+          const ok = Boolean(window.MORPHO_PARAPHRASE_CLUSTERS);
+          if (ok) {
+            window.dispatchEvent(new CustomEvent('morphoParaphraseLoaded'));
+            if (typeof App !== 'undefined' && typeof AppState !== 'undefined') {
+              const cw = AppState.get('currentWord');
+              if (cw && AppState.get('currentMode') !== 'flashcard' && typeof App.showWordDetails === 'function' && AppState.get('hasAnsweredChoice')) {
+                App.showWordDetails(cw);
+              }
+            }
+          }
+          resolve(ok);
+        };
+        s.onerror = () => resolve(false);
+        document.head.appendChild(s);
+      });
+      return _paraphraseLoadPromise;
+    }
+
+    function buildParaphraseClusterHtml(wordObj) {
+      if (!wordObj || !wordObj.word || typeof window === 'undefined') return '';
+      const data = window.MORPHO_PARAPHRASE_CLUSTERS;
+      if (!data || !Array.isArray(data.clusters) || !data.wordToClusters) return '';
+      const key = String(wordObj.word).trim().toLowerCase();
+      const ids = data.wordToClusters[key];
+      if (!Array.isArray(ids) || ids.length === 0) return '';
+      const rows = [];
+      for (const id of ids.slice(0, 2)) {
+        const cl = data.clusters.find(c => c && c.id === id);
+        if (!cl || !Array.isArray(cl.words) || cl.words.length < 2) continue;
+        const pills = cl.words.map(w => {
+          const wl = String(w || '').trim();
+          const isSelf = wl.toLowerCase() === key;
+          if (isSelf) {
+            return `<span class="paraphrase-pill is-self">${Utils.escapeHTML(wl)}</span>`;
+          }
+          return `<button type="button" class="paraphrase-pill" onclick="event.stopPropagation(); App.openWordMorphologyModal('${Utils.escapeHTML(wl)}', 'syn', '${Utils.escapeHTML(wordObj.word)}', '${Utils.escapeHTML(cl.label || '')}')" title="查看近义替换词 ${Utils.escapeHTML(wl)}">${Utils.escapeHTML(wl)}</button>`;
+        }).join('');
+        rows.push(`<div class="paraphrase-cluster-row"><span class="paraphrase-cluster-label">🔗 阅读同义替换簇${cl.label ? ' · ' + Utils.escapeHTML(cl.label) : ''}</span><div class="paraphrase-cluster-pills">${pills}</div></div>`);
+      }
+      return rows.join('');
+    }
+
     let _cet6LoadPromise = null;
     function ensureCet6DataLoaded() {
       if (typeof window === 'undefined') return Promise.resolve(false);
@@ -18038,7 +18823,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        }, '4.58_clean');
+        }, '4.63_brain');
       });
       return _cet6LoadPromise;
     }
@@ -18375,10 +19160,19 @@ const App = (function() {
               if (subTime > curTime) {
                 aggregated[word] = {
                   ...subStat,
+                  totalMistakes: Math.max(
+                    (typeof cur.totalMistakes === 'number') ? cur.totalMistakes : (cur.mistakes || 0),
+                    (typeof subStat.totalMistakes === 'number') ? subStat.totalMistakes : (subStat.mistakes || 0)
+                  ),
                   tested: Math.max(cur.tested || 0, subStat.tested || 0)
                 };
               } else if (subTime === curTime) {
                 cur.mistakes = Math.max(cur.mistakes || 0, subStat.mistakes || 0);
+                cur.errorDebt = Math.max(cur.errorDebt ?? cur.mistakes ?? 0, subStat.errorDebt ?? subStat.mistakes ?? 0);
+                cur.totalMistakes = Math.max(
+                  (typeof cur.totalMistakes === 'number') ? cur.totalMistakes : (cur.mistakes || 0),
+                  (typeof subStat.totalMistakes === 'number') ? subStat.totalMistakes : (subStat.mistakes || 0)
+                );
                 cur.isFlagged = Boolean(cur.isFlagged || subStat.isFlagged);
                 cur.typingMistakes = Math.max(cur.typingMistakes || 0, subStat.typingMistakes || 0);
                 cur.typingKeyErrors = Math.max(cur.typingKeyErrors || 0, subStat.typingKeyErrors || 0);
@@ -18388,6 +19182,10 @@ const App = (function() {
                 cur.masteryScore = Math.max(cur.masteryScore ?? 35, subStat.masteryScore ?? 35);
                 cur.level = Algorithms.Scoring.getMasteryLevel(cur.masteryScore);
               } else {
+                cur.totalMistakes = Math.max(
+                  (typeof cur.totalMistakes === 'number') ? cur.totalMistakes : (cur.mistakes || 0),
+                  (typeof subStat.totalMistakes === 'number') ? subStat.totalMistakes : (subStat.mistakes || 0)
+                );
                 cur.tested = Math.max(cur.tested || 0, subStat.tested || 0);
               }
             }
@@ -19294,7 +20092,8 @@ const App = (function() {
           const oldMastery = oldStat.masteryScore ?? 35;
           const oldStreak = oldStat.streak || 0;
           const oldTested = oldStat.tested || 0;
-          const oldMistakes = oldStat.mistakes || 0;
+          const oldMistakes = (typeof oldStat.errorDebt === 'number') ? oldStat.errorDebt : (oldStat.mistakes || 0);
+          const oldTotalMistakes = (typeof oldStat.totalMistakes === 'number') ? oldStat.totalMistakes : (oldStat.mistakes || 0);
 
           if (p.verificationStatus === 'NEEDS_VERIFY' && p.currentBox === p.initialBox) {
             p.currentStability = Math.max(
@@ -19326,6 +20125,8 @@ const App = (function() {
               st.stability = Math.max(p.currentStability || 0.2, Algorithms.AdaptiveEngine.CRSE.boxStabilityFloor(p.currentBox) * 0.5);
               st.tested = oldTested + p.sessionSuccesses + p.sessionMistakes;
               st.mistakes = oldMistakes + p.sessionMistakes;
+              st.errorDebt = oldMistakes + p.sessionMistakes;
+              st.totalMistakes = oldTotalMistakes + p.sessionMistakes;
               st.streak = 0;
               st.masteryScore = Math.max(10, oldMastery - 15);
               st.level = Algorithms.Scoring.getMasteryLevel(st.masteryScore);
@@ -19339,6 +20140,8 @@ const App = (function() {
               st.stability = Math.max(p.currentStability || 0, Algorithms.AdaptiveEngine.CRSE.boxStabilityFloor(p.initialBox) * 0.6);
               st.tested = oldTested + p.sessionSuccesses + p.sessionMistakes;
               st.mistakes = oldMistakes + p.sessionMistakes;
+              st.errorDebt = oldMistakes + p.sessionMistakes;
+              st.totalMistakes = oldTotalMistakes + p.sessionMistakes;
               st.masteryScore = Math.min(100, oldMastery + (p.sessionMistakes === 0 ? 4 : 0));
               st.level = Algorithms.Scoring.getMasteryLevel(st.masteryScore);
               st.lastReviewed = now;
@@ -19551,8 +20354,14 @@ const App = (function() {
           packDropdown.appendChild(groupEl);
         }
         const curPack = AppState.get('currentPackId');
+        const defaultTrackPack = (typeof EXAM_TRACK_CONFIG !== 'undefined' && EXAM_TRACK_CONFIG[activeTrack]?.defaultPackId) || getTrackTotalPack(activeTrack);
         if (curPack && allPacks[curPack] && getTrackForPack(curPack) === activeTrack) {
           packDropdown.value = curPack;
+        } else if (defaultTrackPack && allPacks[defaultTrackPack] && getTrackForPack(defaultTrackPack) === activeTrack) {
+          packDropdown.value = defaultTrackPack;
+        }
+        if (packDropdown.selectedIndex === -1 && packDropdown.options.length > 0) {
+          packDropdown.selectedIndex = 0;
         }
       },
 
@@ -20071,7 +20880,13 @@ const App = (function() {
           Algorithms.ExamPriority.bumpStatsVersion();
         }
         const packDropdown = typeof document !== 'undefined' ? document.getElementById('pack-dropdown') : null;
-        if (packDropdown) packDropdown.value = packId;
+        if (packDropdown) {
+          packDropdown.value = packId;
+          if (packDropdown.value !== packId || packDropdown.selectedIndex === -1) {
+            this.refreshPackDropdown(getTrackForPack(packId));
+            packDropdown.value = packId;
+          }
+        }
 
         const pack = AppState.get('allPacks')[packId];
         if (!pack) return;
@@ -20204,10 +21019,31 @@ const App = (function() {
         return base + bonus;
       },
 
+      isWordPendingRetest(wordName) {
+        if (!wordName) return false;
+        const inLapse = Array.isArray(this.sessionLapseQueue) && this.sessionLapseQueue.some(item => item && item.word === wordName);
+        const retestPool = (typeof AppState !== 'undefined' && Array.isArray(AppState.get('sessionRetestPool'))) ? AppState.get('sessionRetestPool') : [];
+        const inRetest = retestPool.some(item => item && (item.wordObj?.word === wordName || item.word === wordName));
+        return Boolean(inLapse || inRetest);
+      },
+
       enqueueLapseWord(wordObj, wordName) {
         if (!wordName) return false;
         if (!Array.isArray(this.sessionLapseQueue)) this.sessionLapseQueue = [];
         const step = (this.adaptiveStepCounter || 0) + 4 + Math.floor(Math.random() * 3); // 4~6 题后回流
+
+        // 统一去重守卫：若已在 sessionRetestPool 中，仅升级其优先级/冷却，绝不双队列重复入队
+        const retestPool = (typeof AppState !== 'undefined' && Array.isArray(AppState.get('sessionRetestPool'))) ? AppState.get('sessionRetestPool') : [];
+        const retestItem = retestPool.find(item => item && item.wordObj?.word === wordName);
+        if (retestItem) {
+          retestItem.stage = 1;
+          retestItem.failCount = (retestItem.failCount || 1) + 1;
+          const curMainQ = (typeof AppState !== 'undefined' ? (AppState.get('mainQuestionIndex') || 1) : 1);
+          retestItem.eligibleIndex = Math.min(retestItem.eligibleIndex || (curMainQ + 3), curMainQ + 3);
+          if (typeof AppState !== 'undefined') AppState.update('sessionRetestPool', retestPool);
+          return true;
+        }
+
         const existing = this.sessionLapseQueue.find(item => item && item.word === wordName);
         if (existing) {
           if (existing.attempts >= 2) return false;
@@ -21044,11 +21880,38 @@ const App = (function() {
           if (bonusBtn) bonusBtn.style.display = (isNewQuotaReached && !mistakeOnly) ? 'inline-flex' : 'none';
 
           const lastGroup = this.lastPickedWordGroup || '';
-          const shouldAvoidCluster = Boolean(lastGroup && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(lastGroup)));
+          const isRealLastGroup = Boolean(lastGroup && (!bayesianRoot || typeof bayesianRoot.isRealRootGroup !== 'function' || bayesianRoot.isRealRootGroup(lastGroup)));
+          const weakFocusList = (bayesianRoot && typeof bayesianRoot.getWeakRootFocusGroups === 'function')
+            ? bayesianRoot.getWeakRootFocusGroups(pool, stDict, curPack || '', 2)
+            : [];
+          const weakFocusMap = new Map(weakFocusList.map(item => [item.group, item]));
+          this._weakRootFocusGroups = weakFocusList;
+          const consecutiveSameGroup = this._consecutiveSameGroupCount || 0;
+          const mustAvoidLastGroup = isRealLastGroup && (
+            !weakFocusMap.has(lastGroup) || consecutiveSameGroup >= 2
+          );
           const applyAntiCluster = (list) => {
-            if (!shouldAvoidCluster || !Array.isArray(list) || list.length <= 1) return list;
+            if (!mustAvoidLastGroup || !Array.isArray(list) || list.length <= 1) return list;
             const filtered = list.filter(w => w && w.group !== lastGroup);
             return filtered.length > 0 ? filtered : list;
+          };
+          const recordPickedGroup = (w) => {
+            const g = (w && w.group) ? w.group : '';
+            if (g && g === this.lastPickedWordGroup) {
+              this._consecutiveSameGroupCount = (this._consecutiveSameGroupCount || 1) + 1;
+            } else {
+              this._consecutiveSameGroupCount = g ? 1 : 0;
+            }
+            this.lastPickedWordGroup = g;
+          };
+          const buildRootTooltipLine = (w) => {
+            if (!w || !w.group || !bayesianRoot || !bayesianRoot.isRealRootGroup(w.group)) return '';
+            const fStats = bayesianRoot.computeFamilyStats(w.group, pool, stDict, curPack || '');
+            const stW = stDict[w.word] || {};
+            const boost = bayesianRoot.calculatePercolationBoost(w.group, stW.tested || 0, fStats.posteriorRate);
+            const focusInfo = weakFocusMap.get(w.group);
+            const focusTag = focusInfo ? ` [薄弱词根焦点 ×${focusInfo.multiplier}]` : '';
+            return `\n· 词根加成: +${boost} (族错率 ${Math.round(fStats.posteriorRate * 100)}%)${focusTag}`;
           };
 
           // ★ 同日短时重学队列 (Session Lapse Queue)：遵守 4 题硬冷却锁，间隔 4~6 题自然回流
@@ -21096,6 +21959,8 @@ const App = (function() {
           for (let i = 0; i < pool.length; i++) {
             const w = pool[i];
             const st = stDict[w.word];
+            // 暂缓到考后的低频词跳过自适应主调度
+            if (st && st.isSuspended && !mistakeOnly) continue;
             const isUnlearned = (!st || !st.lastReviewed || st.lastReviewed === 0 || (st.tested || 0) === 0);
             const box = (st && typeof st.box === 'number' && st.box >= 1 && st.box <= 5) ? st.box : 1;
 
@@ -21142,12 +22007,12 @@ const App = (function() {
             return picked;
           };
 
-          // ★ 优化1：到期词抢救机制 (≤40 词 100% 到期优先；>40 积压时每 8 道到期穿插 1 个 S/A 新词)
+          // ★ 优化1：到期词柔性穿插机制 (≤15 词 100% 到期优先；>15 积压时每 6 道到期穿插 1 个 S/A 新词)
           if (allDueCandidates.length > 0) {
             const availUnlearnedForInterleave = (!isNewQuotaReached && !mistakeOnly && unlearnedInBox1.length > 0)
               ? unlearnedInBox1.filter(w => !recentLocked.includes(w.word))
               : [];
-            if (allDueCandidates.length > 40 && availUnlearnedForInterleave.length > 0 && (this.dueInterleaveCounter || 0) >= 8) {
+            if (allDueCandidates.length > 15 && availUnlearnedForInterleave.length > 0 && (this.dueInterleaveCounter || 0) >= 6) {
               const interleaved = pickNewWord(availUnlearnedForInterleave, true);
               if (interleaved) {
                 this.dueInterleaveCounter = 0;
@@ -21157,7 +22022,7 @@ const App = (function() {
                 if (progEl) {
                   const tierCode = ep ? ep.getTierMeta(getEw(interleaved)).code : 'S';
                   progEl.innerText = `⚡ [积压穿插 · ${tierCode}] ${targetIndex + 1} / ${pool.length}`;
-                  progEl.title = `【积压柔性缓冲】\n· 到期积压 ${allDueCandidates.length} 词 (>40)，每8道到期穿插1个 S/A 新词\n· 进度: ${targetIndex + 1} / ${pool.length}${quotaNote}${buildExamTooltipLine(interleaved, '积压穿插新词')}`;
+                  progEl.title = `【积压柔性缓冲】\n· 到期积压 ${allDueCandidates.length} 词 (>15)，每6道到期穿插1个 S/A 新词\n· 进度: ${targetIndex + 1} / ${pool.length}${quotaNote}${buildExamTooltipLine(interleaved, '积压穿插新词')}`;
                 }
                 return interleaved;
               }
@@ -21300,42 +22165,50 @@ const App = (function() {
               (availableLearned.length === 0 || Math.random() < 0.50);
 
             if (shouldExploreNew) {
-              const picked = pickNewWord(availableUnlearned, false);
+              // 若存在薄弱词根焦点族，优先以 45% 概率同族拉起未学词（仍受 ≤2 连出节流控制）
+              let explorePool = availableUnlearned;
+              if (weakFocusList.length > 0 && Math.random() < 0.45) {
+                const focusUnlearned = applyAntiCluster(availableUnlearned).filter(w => w && weakFocusMap.has(w.group));
+                if (focusUnlearned.length > 0) explorePool = focusUnlearned;
+              }
+              const picked = pickNewWord(explorePool, false);
               if (picked) {
                 chosenWord = picked;
-                chosenReason = (ep && gammaEff > 0) ? '高频开荒' : '顺序开荒';
+                const isFocusHit = Boolean(weakFocusMap.has(picked.group));
+                chosenReason = isFocusHit ? '薄弱词根组块拉起' : ((ep && gammaEff > 0) ? '高频开荒' : '顺序开荒');
               }
-              chosenType = '全新开荒';
+              chosenType = weakFocusMap.has(chosenWord?.group) ? '词根拉起' : '全新开荒';
               chosenP = 90;
               chosenGap = 80;
               chosenRisk = 100;
               chosenProb = BASE_BOX_WEIGHTS[1] * 0.50;
             } else if (availableLearned.length > 0) {
-              if (ep && gammaEff > 0) {
-                availableLearned.sort((a, b) => {
-                  const stA = stDict[a.word] || {};
-                  const stB = stDict[b.word] || {};
-                  const scoreA = (stA.mistakes || 0) * 20 + (100 - (stA.masteryScore ?? 35)) * 0.5 + getEw(a) * 18;
-                  const scoreB = (stB.mistakes || 0) * 20 + (100 - (stB.masteryScore ?? 35)) * 0.5 + getEw(b) * 18;
-                  return scoreB - scoreA;
+              // 接入 Algorithms.AdaptiveEngine.calculatePriority()（读取真实 totalMistakes + BayesianRoot 连带渗透加成）
+              const prioScores = new Map();
+              for (let i = 0; i < availableLearned.length; i++) {
+                const w = availableLearned[i];
+                const stW = stDict[w.word] || {};
+                const pr = Algorithms.AdaptiveEngine.calculatePriority(w, stW, {
+                  packId: curPack || '',
+                  packWords: pool,
+                  packStats: stDict,
+                  recentBuffer: recentBuf
                 });
-              } else {
-                availableLearned.sort((a, b) => {
-                  const stA = stDict[a.word] || {};
-                  const stB = stDict[b.word] || {};
-                  const mistA = stA.mistakes || 0;
-                  const mistB = stB.mistakes || 0;
-                  if (mistA !== mistB) return mistB - mistA;
-                  return (stA.masteryScore || 35) - (stB.masteryScore || 35);
-                });
+                const focusItem = weakFocusMap.get(w.group);
+                const focusMult = (focusItem && (stW.box || 1) <= 2) ? focusItem.multiplier : 1.0;
+                const ewFactor = (ep && gammaEff > 0) ? (0.85 + 0.30 * getEw(w)) : 1.0;
+                prioScores.set(w, { total: pr.score * focusMult * ewFactor, rootBoost: pr.rootBoost, risk: pr.risk });
               }
+              availableLearned.sort((a, b) => prioScores.get(b).total - prioScores.get(a).total);
               chosenWord = applyAntiCluster(availableLearned)[0];
               const stC = stDict[chosenWord.word] || {};
-              chosenType = (stC.mistakes > 0) ? '盒1错题' : '盒1巩固';
-              chosenReason = (stC.mistakes > 0) ? '错题优先' : '盒1巩固';
+              const prC = prioScores.get(chosenWord) || { total: 50, rootBoost: 0, risk: 85 };
+              const trueMistC = (typeof stC.totalMistakes === 'number') ? stC.totalMistakes : (stC.mistakes || 0);
+              chosenType = (trueMistC > 0) ? '盒1错题' : '盒1巩固';
+              chosenReason = (prC.rootBoost > 5) ? '词根薄弱拉起' : ((trueMistC > 0) ? '错题优先' : '盒1巩固');
               chosenGap = Math.round(100 - (stC.masteryScore ?? 35));
-              chosenRisk = 85;
-              chosenP = Math.round(chosenGap * 0.5 + chosenRisk * 0.5 + Math.min(4, stC.mistakes || 0) * 8);
+              chosenRisk = prC.risk;
+              chosenP = Math.round(prC.total);
               chosenProb = BASE_BOX_WEIGHTS[1] * 0.50;
             }
           } else if (targetBox === 5) {
@@ -21442,7 +22315,7 @@ const App = (function() {
             chosenReason = (stDict[chosenWord.word]?.mistakes > 0) ? '错题优先' : '自适应温故';
           }
 
-          this.lastPickedWordGroup = chosenWord?.group || '';
+          recordPickedGroup(chosenWord);
 
           // 4. 更新顶部 HUD：极简高雅呈现，精细调试指标收拢至 Hover Tooltip
           const targetIndex = pool.indexOf(chosenWord);
@@ -21451,7 +22324,7 @@ const App = (function() {
             const tierTag = (ep && gammaEff > 0) ? ` · ${ep.getTierMeta(getEw(chosenWord)).code}` : '';
             const quotaPrefix = isNewQuotaReached ? `今日新词已达标 ${todayNewCount}/${effectiveDailyLimit} · ` : '';
             progEl.innerText = `🎯 [${chosenType}${tierTag}] ${quotaPrefix}${targetIndex + 1} / ${pool.length}`;
-            progEl.title = `【智能自适应出题详情】\n· 策略: ${chosenType}\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 心流模式: ${flowStateTitle} (${flowDetailTip})\n· 记忆缺口: ${chosenGap}% | 遗忘风险: ${chosenRisk}% | 综合权重 P: ${chosenP}${quotaNote}${buildExamTooltipLine(chosenWord, chosenReason)}`;
+            progEl.title = `【智能自适应出题详情】\n· 策略: ${chosenType}\n· 进度: ${targetIndex + 1} / ${pool.length}\n· 心流模式: ${flowStateTitle} (${flowDetailTip})\n· 记忆缺口: ${chosenGap}% | 遗忘风险: ${chosenRisk}% | 综合权重 P: ${chosenP}${buildRootTooltipLine(chosenWord)}${quotaNote}${buildExamTooltipLine(chosenWord, chosenReason)}`;
           }
 
           return chosenWord;
@@ -22264,6 +23137,7 @@ const App = (function() {
 
         try { this.loadCurrentWordNote(word); } catch (e) { console.warn(e); }
         try { this.renderSentence(word); } catch (e) { console.warn(e); }
+        try { this.renderLeechBanner(word); } catch (e) { console.warn(e); }
         try { Views.Compass.render(word); } catch (e) { console.warn(e); }
         try { Views.Companion.render(word); } catch (e) { console.warn(e); }
         try { this.updateDueBadge(); } catch (e) { console.warn(e); }
@@ -22364,7 +23238,8 @@ const App = (function() {
             const baseHtml = word.analysis ? `<div>${Utils.escapeHTML(word.analysis)}</div>` : '';
             const altHtml = (typeof buildMnemonicAltHtml === 'function') ? buildMnemonicAltHtml(word) : '';
             const derivHtml = (typeof buildDerivedFamilyHtml === 'function') ? buildDerivedFamilyHtml(word) : '';
-            contentEl.innerHTML = baseHtml + altHtml + derivHtml;
+            const paraHtml = (typeof buildParaphraseClusterHtml === 'function') ? buildParaphraseClusterHtml(word) : '';
+            contentEl.innerHTML = baseHtml + altHtml + derivHtml + paraHtml;
           }
           const cardEl = document.getElementById('analysis-card');
           if (cardEl) cardEl.style.display = 'block';
@@ -22426,6 +23301,102 @@ const App = (function() {
         Views.MistakesCenter.render();
       },
 
+      isLeechWord(wordObj, st) {
+        if (!wordObj || !st || st.isSuspended) return false;
+        const trueMistakes = (typeof st.totalMistakes === 'number') ? st.totalMistakes : (st.mistakes || 0);
+        const box = st.box || 1;
+        const tested = st.tested || 0;
+        const recentFailStreak = st.recentFailStreak || 0;
+        return (
+          trueMistakes >= 4 &&
+          box <= 2 &&
+          (recentFailStreak >= 2 || (tested >= 5 && (trueMistakes / tested) >= 0.6))
+        );
+      },
+
+      switchToTypingForWord(wordName) {
+        if (!wordName) return;
+        const pool = this.getEffectivePool();
+        const found = pool.find(w => w && w.word === wordName) || AppState.get('currentWord');
+        if (found) AppState.update('currentWord', found);
+        this.switchMode('typing');
+        if (found && typeof Views !== 'undefined' && Views.Typing && typeof Views.Typing.render === 'function') {
+          setTimeout(() => { try { Views.Typing.render(found); } catch (_) {} }, 60);
+        }
+      },
+
+      focusNoteForLeech() {
+        const content = document.getElementById('note-box-content');
+        const hint = document.getElementById('note-expand-hint');
+        const noteArea = document.getElementById('word-user-note');
+        const noteBox = document.getElementById('user-note-box');
+        if (noteBox) noteBox.style.display = 'block';
+        if (content) content.style.display = 'block';
+        if (hint) hint.innerText = '(收起 ▴)';
+        if (noteArea) {
+          noteArea.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(() => noteArea.focus(), 120);
+        }
+      },
+
+      suspendLeechWord(wordName) {
+        if (!wordName) return;
+        const curPack = AppState.get('currentPackId');
+        this.broadcastWordStatUpdate(curPack, wordName, (st) => {
+          st.isSuspended = true;
+        });
+        Services.Sync.showToast(`⏸️ 已暂缓【${wordName}】到考后，将优先攻克高频核心词`, 'info', 2400);
+        this.nextQuestion();
+      },
+
+      renderLeechBanner(word) {
+        if (typeof document === 'undefined') return;
+        const banner = document.getElementById('leech-scaffold-banner');
+        if (!banner) return;
+        const curPack = AppState.get('currentPackId');
+        const st = word ? (AppState.get('packStats')?.[curPack]?.[word.word] || null) : null;
+        if (!this.isLeechWord(word, st)) {
+          banner.style.display = 'none';
+          banner.innerHTML = '';
+          return;
+        }
+        let ew = 0.65;
+        try {
+          if (typeof Algorithms !== 'undefined' && Algorithms.ExamPriority) {
+            const pCtx = Algorithms.ExamPriority.buildPoolContext(this.getEffectivePool(), curPack || '');
+            ew = Algorithms.ExamPriority.computeExamWeight(word, pCtx);
+          }
+        } catch (_) {}
+        const trueM = (typeof st.totalMistakes === 'number') ? st.totalMistakes : (st.mistakes || 0);
+        const ex = (typeof Services !== 'undefined' && Services.Audio?.preloadSentence)
+          ? Services.Audio.preloadSentence(word.word, word)
+          : null;
+        const confList = Array.isArray(word.confusables) ? word.confusables.slice(0, 4).join(' / ') : '';
+        const suspendBtn = (ew < 0.45)
+          ? `<button type="button" class="leech-act-btn" onclick="event.stopPropagation(); App.suspendLeechWord('${Utils.escapeHTML(word.word)}')">⏸️ 暂缓到考后</button>`
+          : '';
+        banner.innerHTML = `
+          <details open onclick="event.stopPropagation()">
+            <summary class="leech-scaffold-summary">
+              <span>🧠 硬骨头提示 · 试试换个方式记</span>
+              <span style="font-size:0.72rem; opacity:0.85;">累计错 ${trueM} 次</span>
+            </summary>
+            <div class="leech-scaffold-body">
+              ${word.analysis ? `<div><strong>词根拆解：</strong>${Utils.escapeHTML(word.analysis)}</div>` : ''}
+              ${word.collocation ? `<div><strong>高频搭配：</strong>${Utils.escapeHTML(word.collocation)}</div>` : ''}
+              ${ex && ex.en ? `<div><strong>语境例句：</strong>${Utils.escapeHTML(ex.en)}${ex.cn ? ` <span style="color:var(--muted);">(${Utils.escapeHTML(ex.cn)})</span>` : ''}</div>` : ''}
+              ${confList ? `<div><strong>易混对比：</strong>${Utils.escapeHTML(confList)}</div>` : ''}
+              <div class="leech-scaffold-actions">
+                <button type="button" class="leech-act-btn" onclick="event.stopPropagation(); App.switchToTypingForWord('${Utils.escapeHTML(word.word)}')">⌨️ 切到拼写强化</button>
+                <button type="button" class="leech-act-btn" onclick="event.stopPropagation(); App.focusNoteForLeech()">📝 写一句口诀</button>
+                ${suspendBtn}
+              </div>
+            </div>
+          </details>
+        `;
+        banner.style.display = 'block';
+      },
+
       renderSentence(word) {
         if (typeof document === 'undefined') return;
         const box = document.getElementById('preloaded-sentence-box');
@@ -22434,6 +23405,9 @@ const App = (function() {
         const badgeEl = document.getElementById('sentence-badge');
         if (!box || !enEl || !cnEl) return;
 
+        if (typeof ensureExamplesDataLoaded === 'function' && (!window.MORPHO_EXAMPLES_MAP)) {
+          ensureExamplesDataLoaded();
+        }
         const item = Services.Audio.preloadSentence(word.word, word);
         if (item && item.en) {
           const highlighted = item.en.replace(new RegExp(`\b(${word.word}|${word.word}s|${word.word}ed|${word.word}ing)\b`, 'gi'), '<b style="color:var(--primary); font-weight:800;">$1</b>');
@@ -22463,23 +23437,32 @@ const App = (function() {
         }
       },
 
-      recordAnswer(isCorrect) {
+      recordAnswer(isCorrect, meta = {}) {
         const word = AppState.get('currentWord');
         if (!word) return;
+        const safeMeta = (meta && typeof meta === 'object') ? meta : {};
         const now = performance.now();
         const curMode = AppState.get('currentMode');
         let responseTimeMs = 2000;
-        // ★ 闪卡模式神经提纯：优先使用翻卡时刻的纯提取潜伏期 (剔除背面看解析与例句的驻留时间)
-        if (curMode === 'flashcard' && typeof Views !== 'undefined' && Views.Flashcard && Views.Flashcard.cardRecallLatency > 0) {
+        if (typeof safeMeta.responseTimeMs === 'number' && safeMeta.responseTimeMs > 0) {
+          responseTimeMs = Math.max(100, Math.round(safeMeta.responseTimeMs));
+        } else if (curMode === 'flashcard' && typeof Views !== 'undefined' && Views.Flashcard && Views.Flashcard.cardRecallLatency > 0) {
+          // ★ 闪卡模式神经提纯：优先使用翻卡时刻的纯提取潜伏期 (剔除背面看解析与例句的驻留时间)
           responseTimeMs = Views.Flashcard.cardRecallLatency;
         } else {
           const renderTime = AppState.get('currentQuestionRenderTime') || now;
           responseTimeMs = Math.max(100, Math.round(now - renderTime));
         }
-        this.recordAnswerForWord(word.word, isCorrect, responseTimeMs, curMode);
+        const effectiveCorrect = (safeMeta.rating === 1) ? false : ((safeMeta.rating >= 2) ? true : Boolean(isCorrect));
+        this.recordAnswerForWord(word.word, effectiveCorrect, responseTimeMs, curMode, safeMeta);
       },
 
-      recordAnswerForWord(wordName, isCorrect, responseTimeMs = 2000, mode = 'choice') {
+      recordAnswerForWord(wordName, isCorrect, responseTimeMs = 2000, mode = 'choice', meta = {}) {
+        const safeMeta = (meta && typeof meta === 'object') ? meta : {};
+        const rating = (safeMeta.rating === 1 || safeMeta.rating === 2 || safeMeta.rating === 3 || safeMeta.rating === 4)
+          ? safeMeta.rating
+          : (isCorrect ? 3 : 1);
+        isCorrect = (rating >= 2) && Boolean(isCorrect);
         const currentPackId = AppState.get('currentPackId');
         const now = Date.now();
         const pStats = AppState.get('packStats') || {};
@@ -22790,24 +23773,40 @@ const App = (function() {
               }
             }
           } else if (!isCorrect && retestEnabled) {
-            // 常规主线题目首次答错或选择不熟悉 -> 阶段 1 动态冷却 3~5 题排入当堂复测池！
+            // 常规主线题目首次答错或选择不熟悉 -> 阶段 1 动态冷却 3~5 题排入当堂复测池（双队列统一去重守卫）
             const dynamicGap = 3 + Math.floor(Math.random() * 3);
             const existIdx = retestPool.findIndex(item => item.wordObj?.word === wordName);
+            const lapseExisting = Array.isArray(this.sessionLapseQueue)
+              ? this.sessionLapseQueue.find(item => item && item.word === wordName)
+              : null;
             if (existIdx !== -1) {
-              retestPool.splice(existIdx, 1);
+              // 已在复测池：原地升级优先级与冷却窗口，绝不重复插入
+              retestPool[existIdx].stage = 1;
+              retestPool[existIdx].failCount = (retestPool[existIdx].failCount || 1) + 1;
+              retestPool[existIdx].enterIndex = curMainQ;
+              retestPool[existIdx].eligibleIndex = Math.min(retestPool[existIdx].eligibleIndex || (curMainQ + dynamicGap), curMainQ + dynamicGap);
+              retestPool[existIdx].sourceMode = mode;
+              AppState.update('sessionRetestPool', retestPool);
+              Services.Sync.showToast(`⚠️ 已提升该词双阶复测优先级 (${dynamicGap} 题后巩固)`, 'warning', 2000);
+            } else if (lapseExisting) {
+              // 已在同日重学队列：原地提前回流时间，避免同时存在于双队列
+              lapseExisting.attempts = Math.min(3, (lapseExisting.attempts || 1) + 1);
+              lapseExisting.eligibleAtStep = Math.min(lapseExisting.eligibleAtStep, (this.adaptiveStepCounter || 0) + 3);
+              Services.Sync.showToast(`⚠️ 该词已在同日重学队列中，已提前排期巩固`, 'warning', 2000);
+            } else {
+              retestPool.push({
+                wordObj: currentWordObj || { word: wordName },
+                stage: 1,
+                failCount: 1,
+                enterIndex: curMainQ,
+                eligibleIndex: curMainQ + dynamicGap,
+                sourceMode: mode
+              });
+              AppState.update('sessionRetestPool', retestPool);
+              Services.Sync.showToast(`⚠️ 已排入双阶严格复测 (阶段1初测将在 ${dynamicGap} 题后出题)`, 'warning', 2200);
             }
-            retestPool.push({
-              wordObj: currentWordObj || { word: wordName },
-              stage: 1,
-              failCount: 1,
-              enterIndex: curMainQ,
-              eligibleIndex: curMainQ + dynamicGap,
-              sourceMode: mode
-            });
-            AppState.update('sessionRetestPool', retestPool);
-            Services.Sync.showToast(`⚠️ 已排入双阶严格复测 (阶段1初测将在 ${dynamicGap} 题后出题)`, 'warning', 2200);
-          } else if (isCorrect) {
-            // 常规题目答对：若此前池中已处于该词，顺手清理
+          } else if (isCorrect && rating >= 3) {
+            // 常规题目掌握/秒回答对：若此前池中已处于该词，顺手清理
             const poolIdx = retestPool.findIndex(item => item.wordObj?.word === wordName);
             if (poolIdx !== -1) {
               retestPool.splice(poolIdx, 1);
@@ -22822,15 +23821,20 @@ const App = (function() {
         if (isCorrect) AppState.update('sessionCorrect', s => s + 1);
 
         const oldBox = baseStat ? (baseStat.box || 1) : 1;
-        const oldMistakes = baseStat ? (baseStat.mistakes || 0) : 0;
+        const oldTotalMistakes = baseStat ? ((typeof baseStat.totalMistakes === 'number') ? baseStat.totalMistakes : (baseStat.mistakes || 0)) : 0;
+        const oldErrorDebt = baseStat ? ((typeof baseStat.errorDebt === 'number') ? baseStat.errorDebt : (baseStat.mistakes || 0)) : 0;
         const oldTested = baseStat ? (baseStat.tested || 0) : 0;
         const oldStreak = baseStat ? (baseStat.streak || 0) : 0;
         const oldMastery = baseStat ? (baseStat.masteryScore ?? 35) : 35;
+        const oldRecentFailStreak = baseStat ? (baseStat.recentFailStreak || 0) : 0;
         const daysSinceLastReview = (baseStat && baseStat.lastReviewed) ? Math.max(0, (now - baseStat.lastReviewed) / 86400000) : 0;
 
         const newTested = oldTested + 1;
-        let newStreak = isCorrect ? (oldStreak + 1) : 0;
-        let newMistakes = isCorrect ? Math.max(0, oldMistakes - 1) : (oldMistakes + 1);
+        let newStreak = (rating >= 3) ? (oldStreak + 1) : (rating === 2 ? oldStreak : 0);
+        let newTotalMistakes = isCorrect ? oldTotalMistakes : (oldTotalMistakes + 1);
+        let newErrorDebt = (rating === 1) ? (oldErrorDebt + 1) : (rating >= 3 ? Math.max(0, oldErrorDebt - 1) : oldErrorDebt);
+        let newMistakes = newErrorDebt; // 向后兼容 st.mistakes 同步为 errorDebt
+        const newRecentFailStreak = isCorrect ? 0 : (oldRecentFailStreak + 1);
 
         const isTouch = (typeof Views !== 'undefined' && Views.Flashcard && typeof Views.Flashcard.isTouchDevice === 'function')
           ? Views.Flashcard.isTouchDevice()
@@ -22870,7 +23874,10 @@ const App = (function() {
             examFreqTilt: curTiltMode,
             examWeight: curExamWeight,
             examDate: curExamDate,
-            stDict: curPackStatsForBalance
+            stDict: curPackStatsForBalance,
+            rating,
+            usedHint: Boolean(safeMeta.usedHint),
+            isReverse: Boolean(safeMeta.isReverse)
           }
         );
 
@@ -22880,7 +23887,9 @@ const App = (function() {
         let newLevel = Algorithms.Scoring.getMasteryLevel(newMastery);
 
         const todayDateStr = new Date().toDateString();
-        const wasLockedInBox3Today = (baseStat?.demotedToBox3Date === todayDateStr) || Boolean(baseStat?.lockedInBox3Today);
+        const prevSameDayFails = (baseStat?.sameDayFailDate === todayDateStr) ? (baseStat.sameDayFailCount || 0) : 0;
+        const newSameDayFails = isCorrect ? prevSameDayFails : (prevSameDayFails + 1);
+        const wasLockedInBox3Today = (baseStat?.demotedToBox3Date === todayDateStr) || Boolean(baseStat?.lockedInBox3Today && baseStat?.sameDayFailDate === todayDateStr);
         const isLapseCheck = (this.activeLapseWord === wordName);
         if (isLapseCheck) this.activeLapseWord = null;
 
@@ -22891,14 +23900,31 @@ const App = (function() {
         const oldS = (baseStat && typeof baseStat.stability === 'number' && baseStat.stability > 0)
           ? baseStat.stability
           : Algorithms.AdaptiveEngine.CRSE.boxStabilityFloor(oldBox);
+        const lapseJitter = 0.92 + Math.random() * 0.16;
 
-        // ★ 核心规则 1：方案A（3盒黄金中枢守底准则）— 改用连续稳定性衰减 + 日间分散排期
+        // ★ 核心规则 1：方案A升级（3盒黄金中枢守底 + 按旧盒阶梯差异化排期，不再一刀切次日重背）
         if (!isCorrect && (overSession?.isActive || dueSession?.isActive || oldBox >= 3)) {
           newBox = 3;
-          newNextReviewDate = spreadTomorrow;
-          transition.stability = Math.max(2.6, Math.min(4.4, Math.round(oldS * 0.50 * 100) / 100));
+          if (oldBox === 5) {
+            const decayedS5 = Math.max(3.0, Math.min(9.0, Math.round(oldS * 0.45 * 100) / 100));
+            const days5 = Math.max(2, Math.min(5, Math.round(decayedS5 * 0.6)));
+            transition.stability = decayedS5;
+            newNextReviewDate = now + Math.round(days5 * 86400000 * lapseJitter);
+          } else if (oldBox === 4) {
+            const decayedS4 = Math.max(2.0, Math.min(6.0, Math.round(oldS * 0.50 * 100) / 100));
+            transition.stability = decayedS4;
+            newNextReviewDate = now + Math.round(2.0 * 86400000 * lapseJitter);
+          } else {
+            const decayedS3 = Math.max(1.5, Math.min(4.0, Math.round(oldS * 0.50 * 100) / 100));
+            transition.stability = decayedS3;
+            newNextReviewDate = spreadTomorrow;
+          }
+          // 仅在同日连续错 ≥2 次时才触发短时锁定
+          if (newSameDayFails >= 2) {
+            newNextReviewDate = spreadTomorrow;
+          }
         } else if (!isCorrect && oldBox <= 2) {
-          // 盒 1、盒 2 错题：统一退回 1 盒强化开荒（连续衰减 + 同日短时重学队列）
+          // 盒 1、盒 2 错题：统一退回 1 盒强化开荒（连续衰减 + 同日短时重学队列去重）
           newBox = 1;
           newNextReviewDate = spreadTomorrow;
           transition.stability = Math.max(0.5, Math.min(1.4, Math.round(oldS * 0.50 * 100) / 100));
@@ -22912,29 +23938,46 @@ const App = (function() {
           this.sessionLapseQueue = this.sessionLapseQueue.filter(item => item.word !== wordName);
         }
 
-        // ★ 核心规则 2：未掌握词今日进入三盒中不再考虑升级，只进行复测加强记忆！
+        // ★ 核心规则 2：复测巩固或同日 ≥2 次失误锁定的词留在 3 盒巩固，不当日再升盒
         const isRetestQuestion = Boolean(isOverlearningRetest || isDueRetest || isMainRetestQuestion);
-        if ((isRetestQuestion || wasLockedInBox3Today) && !isLapseCheck) {
+        if ((isRetestQuestion || wasLockedInBox3Today) && !isLapseCheck && rating !== 2) {
           newBox = 3;
           newNextReviewDate = spreadTomorrow;
           transition.stability = Math.min(transition.stability || 4.0, 4.5);
         }
 
-        // ★ 快通识别（Fast-Track）：仅在 instant 模式、非复测/非保送/非锁定情况下生效
+        // ★ 快通识别（Fast-Track）收紧：
+        // - 禁止 choice 首见直跳盒 3（最高盒 2，stability <= 2.2）
+        // - 仅允许 flashcard 秒回 (rating===4) 或干净无误拼写 (typing/spell clean pass) 首见直通盒 3
         const manualOverride = AppState.get('currentManualBoxOverride');
         const fluencyFactor = transition.fluency ? (transition.fluency.factor || 0) : 0;
         const canFastTrack = (
           leitnerModeNow === 'instant' &&
           isCorrect &&
+          rating >= 3 &&
+          !safeMeta.usedHint &&
           !manualOverride &&
           !isRetestQuestion &&
           !wasLockedInBox3Today &&
           !isSpecialSessionActive &&
           !isLapseCheck
         );
-        const fastFirstPass = canFastTrack && oldTested === 0 && (responseTimeMs <= 1800 || fluencyFactor >= 1.25);
-        const fastSecondPass = canFastTrack && oldTested === 1 && oldBox <= 2 && newStreak >= 2 && (responseTimeMs <= 2200 || fluencyFactor >= 1.15);
-        if (fastFirstPass || fastSecondPass) {
+        const isCleanTyping = (mode === 'typing' || mode === 'spell') && (safeMeta.cleanTyping !== false);
+        const isChoiceMode = (mode === 'choice');
+        const isFlashcardEasy = (mode === 'flashcard' && rating === 4);
+
+        const fastFirstPass = canFastTrack && oldTested === 0 && (isFlashcardEasy || isCleanTyping);
+        const fastSecondPass = canFastTrack && !isChoiceMode && oldTested === 1 && oldBox <= 2 && newStreak >= 2 && (rating === 4 || responseTimeMs <= 2200 || fluencyFactor >= 1.15);
+
+        if (isChoiceMode && oldTested === 0 && newBox > 2) {
+          newBox = 2;
+          transition.stability = Math.min(transition.stability || 2.2, 2.2);
+          const box2Cfg = Algorithms.Leitner.getConfig(2);
+          const box2Days = box2Cfg ? (box2Cfg.ms / 86400000) : 2.0;
+          newNextReviewDate = now + Math.round(Math.max(1.0, 0.4 * box2Days + 0.6 * transition.stability) * 86400000 * lapseJitter);
+          newMastery = Math.min(100, Math.max(10, Math.round((Math.atan(transition.stability / 3.5) / (Math.PI / 2)) * 100)));
+          newLevel = Algorithms.Scoring.getMasteryLevel(newMastery);
+        } else if (fastFirstPass || fastSecondPass) {
           newBox = 3;
           transition.stability = Math.max(transition.stability || 0, 4.0);
           newMastery = Math.min(100, Math.max(10, Math.round((Math.atan(transition.stability / 3.5) / (Math.PI / 2)) * 100)));
@@ -22977,6 +24020,9 @@ const App = (function() {
         this.broadcastWordStatUpdate(currentPackId, wordName, (st) => {
           st.tested = newTested;
           st.mistakes = newMistakes;
+          st.errorDebt = newErrorDebt;
+          st.totalMistakes = newTotalMistakes;
+          st.recentFailStreak = newRecentFailStreak;
           st.streak = newStreak;
           st.box = newBox;
           st.level = newLevel;
@@ -22986,6 +24032,8 @@ const App = (function() {
           st.lastReviewed = now;
           st.lastResponseTime = responseTimeMs;
           st.nextReviewDate = newNextReviewDate;
+          st.sameDayFailDate = todayDateStr;
+          st.sameDayFailCount = newSameDayFails;
           if (isFirstLearnEver && !st.firstLearnedAt) {
             st.firstLearnedAt = now;
           }
@@ -22993,8 +24041,8 @@ const App = (function() {
             st.exemptUntilDue = false;
             st.isGraduated = false;
           }
-          // 今日降入三盒免升锁定标记 (方案A：顺推模式错题、到期冲刺错题 或 3 盒及以上错题，今日全量锁定 3 盒免升)
-          if (!isCorrect && (overSession?.isActive || dueSession?.isActive || oldBox >= 3)) {
+          // 仅在同日连续/累计答错 ≥2 次时才触发今日盒 3 免升锁定（避免盒 4/5 首次手滑被强锁次日）
+          if (!isCorrect && newSameDayFails >= 2 && (overSession?.isActive || dueSession?.isActive || oldBox >= 3)) {
             st.lockedInBox3Today = true;
             st.demotedToBox3Date = todayDateStr;
           }
@@ -23028,10 +24076,12 @@ const App = (function() {
 
         const loggedEv = Services.Storage.logEvent('ANSWER', wordName, currentPackId, {
           ok: isCorrect ? 1 : 0,
+          rating,
           box: newBox,
           lvl: newLevel,
           streak: newStreak,
           mistakes: newMistakes,
+          totalMistakes: newTotalMistakes,
           mode: mode,
           respMs: responseTimeMs,
           t: now
@@ -23745,6 +24795,7 @@ const App = (function() {
 
             <!-- 形态学构词精解主体 -->
             ${analysisSectionHtml}
+            ${(typeof buildParaphraseClusterHtml === 'function' && found) ? buildParaphraseClusterHtml(found) : ''}
 
             <!-- 底部操作按钮 -->
             <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:10px; padding-top:10px; border-top:1px dashed var(--border);">
@@ -25598,14 +26649,18 @@ const App = (function() {
             Views.Typing.focusInput();
           }
         } else if (AppState.get('currentMode') === 'flashcard') {
-          const ribbonBtn = e.target.closest('.tap-ribbon-item[data-action]');
+          const ribbonBtn = e.target.closest('.tap-ribbon-item[data-action], .tap-ribbon-item[data-rating]');
           if (ribbonBtn) {
             if (AppState.get('isCardFlipped') && !Views.Flashcard.isTransitioning &&
                 performance.now() - (Views.Flashcard.flipTimestamp || 0) >= (Views.Flashcard.zoneCooldownMs || 260)) {
               const mainCard = document.getElementById('main-card');
+              const rawRating = parseInt(ribbonBtn.getAttribute('data-rating') || '', 10);
               const action = ribbonBtn.getAttribute('data-action');
+              const targetRating = (rawRating >= 1 && rawRating <= 4)
+                ? rawRating
+                : (action === 'pass' ? 3 : 1);
               if (mainCard) {
-                Views.Flashcard.triggerTapDecision(mainCard, action === 'pass', e.clientX, e.clientY);
+                Views.Flashcard.triggerTapDecision(mainCard, targetRating, e.clientX, e.clientY);
               }
             }
             return;
@@ -25620,6 +26675,17 @@ const App = (function() {
       });
       try { Views.Typing.initHistoryWheel(); } catch (e) { console.warn(e); }
       try { Services.Storage.initDB(); } catch (e) { console.warn(e); }
+      try {
+        const prefetchAuxData = () => {
+          if (typeof ensureExamplesDataLoaded === 'function') ensureExamplesDataLoaded();
+          if (typeof ensureParaphraseClustersLoaded === 'function') ensureParaphraseClustersLoaded();
+        };
+        if (typeof requestIdleCallback === 'function') {
+          requestIdleCallback(prefetchAuxData, { timeout: 1800 });
+        } else {
+          setTimeout(prefetchAuxData, 450);
+        }
+      } catch (_) {}
       try { registerOfflineServiceWorker(); } catch (e) { console.warn(e); }
       try { initTouchSwipe(); } catch (e) { console.warn(e); }
       try {

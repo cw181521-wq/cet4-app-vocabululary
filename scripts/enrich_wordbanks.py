@@ -742,6 +742,7 @@ DEFAULT_ENTRY_VALUES: dict[str, Any] = {
     "isAdvanced": False,
     "inRefTxt": False,
     "variants": [],
+    "coreMeaning": "",
 }
 
 
@@ -1081,7 +1082,8 @@ def _build_js_compact(rules_data: dict[str, Any], new_packs: dict[str, dict[str,
         "      isAcademic: Boolean(src.isAcademic),\n"
         "      isAdvanced: Boolean(src.isAdvanced),\n"
         "      inRefTxt: Boolean(src.inRefTxt),\n"
-        "      variants: src.variants || []\n"
+        "      variants: src.variants || [],\n"
+        "      coreMeaning: src.coreMeaning || d.coreMeaning\n"
         "    };\n"
         "  }\n"
         "  var packs = {};\n"
@@ -1181,6 +1183,8 @@ def _build_cet4_js_compact(prefix: str, cet4_words: list[dict[str, Any]]) -> str
             s["isAdvanced"] = True
         if w.get("inRefTxt"):
             s["inRefTxt"] = True
+        if w.get("coreMeaning"):
+            s["coreMeaning"] = w["coreMeaning"]
         sparse_words.append(s)
 
     payload = {
@@ -1229,6 +1233,7 @@ def _build_cet4_js_compact(prefix: str, cet4_words: list[dict[str, Any]]) -> str
         '    if(s.isAcademic!==undefined)o.isAcademic=s.isAcademic;\n'
         '    if(s.isAdvanced!==undefined)o.isAdvanced=s.isAdvanced;\n'
         '    if(s.inRefTxt!==undefined)o.inRefTxt=s.inRefTxt;\n'
+        '    if(s.coreMeaning!==undefined)o.coreMeaning=s.coreMeaning;\n'
         '    out[i]=o;\n'
         '  }\n'
         '  root.WORDS_DATA=out;\n'
@@ -2224,6 +2229,48 @@ def main() -> int:
             _ext_stats["cet6_meta_tagged"] += 1
         print(f"[ext-refs] CET-6 applied: {dict(_ext_stats)}")
 
+    # High-ROI collocations, 118 island words patch, surgical meaning fixes & coreMeaning overrides (idempotent)
+    _hrc_path = WORKSPACE / "scripts" / "high_roi_colloc_patch.json"
+    _hrc_data: dict[str, Any] = {}
+    _hrc_stats = Counter()
+    _COMPOUND_ANCHOR_WORDS = {"honeymoon", "blacksmith", "limestone", "pineapple", "shipbuilding", "windmill", "woodpecker"}
+    if _hrc_path.exists():
+        _hrc_data = json.loads(_hrc_path.read_text(encoding="utf-8"))
+        for _hw, _col in sorted((_hrc_data.get("collocations") or {}).items()):
+            if _hw in by_word and not str(by_word[_hw].get("collocation") or "").strip():
+                by_word[_hw]["collocation"] = str(_col).strip()
+                _hrc_stats["collocations"] += 1
+        for _hw, _rel in sorted((_hrc_data.get("island_relations") or {}).items()):
+            if _hw not in by_word:
+                continue
+            _e = by_word[_hw]
+            for _fld, _cap in (("synonyms", 5), ("antonyms", 4), ("confusables", 4), ("derivatives", 5)):
+                _vals = [str(x).strip() for x in (_rel.get(_fld) or []) if str(x).strip() and str(x).strip().lower() != _hw]
+                if not _vals:
+                    continue
+                _cur = list(_e.get(_fld) or [])
+                if _fld in ("synonyms", "antonyms") and _cur:
+                    continue
+                _merged = _merge_unique_str_list(_cur, _vals, _hw, _cap)
+                if _merged != _cur:
+                    _e[_fld] = _merged
+                    _hrc_stats[f"rel_{_fld}"] += 1
+        for _hw, _anc in sorted((_hrc_data.get("analysis_anchors") or {}).items()):
+            if _hw in by_word:
+                by_word[_hw]["analysis"] = str(_anc).strip()
+                by_word[_hw]["analysis_type"] = "构词" if _hw in _COMPOUND_ANCHOR_WORDS else "词源"
+                by_word[_hw]["mnemonic_type"] = _normalize_mnemonic_type(by_word[_hw])
+                _hrc_stats["analysis_anchors"] += 1
+        for _hw, _mfix in sorted((_hrc_data.get("meaning_fixes") or {}).items()):
+            if _hw in by_word:
+                by_word[_hw]["meaning"] = str(_mfix).strip()
+                _hrc_stats["meaning_fixes"] += 1
+        for _hw, _cm in sorted((_hrc_data.get("core_meanings") or {}).items()):
+            if _hw in by_word:
+                by_word[_hw]["coreMeaning"] = str(_cm).strip()
+                _hrc_stats["core_meanings"] += 1
+        print(f"[high-roi] CET-6 applied: {dict(_hrc_stats)}")
+
     # Curated empty-slot syn/ant patch + safe flat-list bidirectional symmetry pass (strictly deterministic)
     _sa_patch_path = WORKSPACE / "scripts" / "syn_ant_curated_patch.json"
     _sa_cur_syn = 0
@@ -2584,6 +2631,9 @@ def main() -> int:
                 w["isAdvanced"] = True
             if _em4.get("inRefTxt"):
                 w["inRefTxt"] = True
+        _hrc_cm4 = (_hrc_data.get("core_meanings") or {}).get(hw)
+        if _hrc_cm4:
+            w["coreMeaning"] = str(_hrc_cm4).strip()
 
     # CET-4 curated empty-slot syn/ant + confusables + bidirectional flat-list symmetry closure
     _c4_map = {str(w["word"]).strip().lower(): w for w in cet4_words}

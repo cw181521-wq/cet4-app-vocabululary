@@ -1,4 +1,4 @@
-const APP_CACHE = 'morpho-app-v4.58';
+const APP_CACHE = 'morpho-app-v4.63';
 const DATA_CACHE = 'morpho-data-v4';
 const KEEP_CACHES = new Set([APP_CACHE, DATA_CACHE]);
 const ASSETS = [
@@ -10,7 +10,9 @@ const DATA_FILES = [
   'phrases_data.js',
   'cet6_words_data.js',
   'cet6_phrases_data.js',
-  'syn_ant_gloss_map.js'
+  'syn_ant_gloss_map.js',
+  'examples_data.js',
+  'paraphrase_clusters.js'
 ];
 
 function isDataAsset(pathname) {
