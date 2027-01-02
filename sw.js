@@ -1,4 +1,4 @@
-const APP_CACHE = 'morpho-app-v4.64';
+const APP_CACHE = 'morpho-app-v4.65';
 const DATA_CACHE = 'morpho-data-v4';
 const KEEP_CACHES = new Set([APP_CACHE, DATA_CACHE]);
 const ASSETS = [
@@ -67,8 +67,8 @@ self.addEventListener('fetch', (e) => {
 
   const url = new URL(e.request.url);
 
-  // 1. 严格放行跨域外部请求：绝不拦截 api.github.com、在线词典音频等
-  if (url.origin !== self.location.origin) {
+  // 1. 严格放行跨域外部请求与同源同步 API：绝不拦截 /api/*、在线词典音频等
+  if (url.origin !== self.location.origin || url.pathname.startsWith('/api/')) {
     return;
   }
 

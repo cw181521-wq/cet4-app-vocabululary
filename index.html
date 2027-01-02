@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
 
   <title>CET-4 科学词根与句法全能终端 (终极全功能版) - MorphoSyntax Pro</title>
-  <script src="words_data.js?v=4.64_fix" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.64_fix'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
+  <script src="words_data.js?v=4.65_d1sync" defer onload="window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))" onerror="this.onerror=null; var s=document.createElement('script'); s.src='words_data.js?v=4.65_d1sync'; s.onload=function(){window.dispatchEvent(new CustomEvent('morphoWordsLoaded'))}; document.head.appendChild(s);"></script>
   <!-- 词组库已改为按需懒加载（进入词组专练时由 ensurePhrasesDataLoaded() 触发） -->
   <!-- 仅用于近/反义词侧翼与易混词展示的只读外部简释表（绝不混入学习词库） -->
-  <script src="syn_ant_gloss_map.js?v=4.64_fix" defer></script>
+  <script src="syn_ant_gloss_map.js?v=4.65_d1sync" defer></script>
   <style>
     :root {
       --dynamic-viewport-h: 100vh;
@@ -4269,7 +4269,7 @@
       </button>
 
       <button class="btn" id="pwa-install-btn" style="display:none; padding:5px 10px; font-size:0.8rem; background:linear-gradient(135deg, #0f766e, #14b8a6); color:#fff; border:none; border-radius:8px; font-weight:700; cursor:pointer;" onclick="triggerPwaInstall()">📲 安装桌面版</button>
-      <div id="auto-sync-badge" class="sync-badge" onclick="switchMode('manage')" style="cursor:pointer;" title="GitHub Gist 自动云同步状态 (点击进入配置与日志)">
+      <div id="auto-sync-badge" class="sync-badge" onclick="switchMode('manage')" style="cursor:pointer;" title="Cloudflare Workers + D1 自动增量同步状态 (点击进入配置)">
         ☁️ 自动同步就绪
       </div>
 
@@ -4656,7 +4656,7 @@
           </div>
           <div class="sheet-item" id="sheet-item-manage" onclick="selectModeFromSheet('manage')">
             <span class="sheet-item-icon">☁️</span>
-            <div class="sheet-item-text"><strong>打卡与跨端同步</strong><span>Gist备份与Anki导出</span></div>
+            <div class="sheet-item-text"><strong>打卡与跨端同步</strong><span>D1云同步与Anki导出</span></div>
           </div>
         </div>
       </div>
@@ -5465,32 +5465,29 @@
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
         <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
           <h3 style="color:var(--text); margin:0;">☁️ 跨设备多端云同步 (电脑/手机/iPad 错题互通)</h3>
-          <span id="app-version-badge" class="badge-mini" style="background:var(--primary-light); color:var(--primary); font-size:0.72rem; padding:2px 7px; border-radius:6px;" title="当前网页构建代码版本号">v3.0-BuildSyncOk</span>
+          <span id="app-version-badge" class="badge-mini" style="background:var(--primary-light); color:var(--primary); font-size:0.72rem; padding:2px 7px; border-radius:6px;" title="当前网页构建代码版本号">v4.65-D1Sync</span>
         </div>
         <div style="display:flex; align-items:center; gap:8px;">
           <span id="manage-sync-time" style="font-size:0.75rem; color:var(--muted);">上次同步: 从未同步</span>
           <button class="btn btn-mini" style="background:var(--bg); border:1px solid var(--border); color:var(--text); font-size:0.72rem; padding:2px 8px; cursor:pointer;" onclick="clearPwaCacheAndReload()" title="如线上代码已更新但手机仍显示旧版，点击此按钮强制注销 Service Worker 并重载">🧹 清除旧缓存并强刷</button>
         </div>
       </div>
-      <p style="color:var(--muted); font-size:0.85rem; margin-bottom:12px;">支持通过 GitHub Gist 进行私密云端存档，在手机或另一台电脑上输入相同凭据即可随时双向同步进度：</p>
+      <p style="color:var(--muted); font-size:0.85rem; margin-bottom:12px;">同源 Cloudflare Workers + D1 按词增量同步：刷词时仅上传变动单词，断网照常使用，联网后自动合并。填写与服务端 Secret <code>SYNC_PASSCODE</code> 一致的同步口令即可跨端互通（数据库已预留 <code>user_id</code> 多用户扩展）：</p>
 
-      <div class="sync-grid-inputs" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:10px; margin-bottom:10px;">
+      <div class="sync-grid-inputs" style="display:grid; grid-template-columns:1fr; gap:10px; margin-bottom:10px;">
         <div>
-          <label style="font-size:0.78rem; font-weight:700; color:var(--muted); display:block; margin-bottom:3px;">GitHub Personal Access Token:</label>
-          <input type="password" id="gist-token" style="width:100%;" placeholder="ghp_..." oninput="saveCloudSyncConfig(true)" onchange="saveCloudSyncConfig()">
-        </div>
-        <div>
-          <label style="font-size:0.78rem; font-weight:700; color:var(--muted); display:block; margin-bottom:3px;">Gist ID (首次上传自动生成):</label>
-          <input type="text" id="gist-id" style="width:100%;" placeholder="自动生成或粘贴已有 Gist ID" oninput="saveCloudSyncConfig(true)" onchange="saveCloudSyncConfig()">
+          <label style="font-size:0.78rem; font-weight:700; color:var(--muted); display:block; margin-bottom:3px;">同步口令 (X-Sync-Key，仅存于本机浏览器):</label>
+          <input type="password" id="sync-passcode" style="width:100%;" placeholder="输入与 Worker Secret SYNC_PASSCODE 一致的口令" oninput="saveCloudSyncConfig(true)" onchange="saveCloudSyncConfig()">
         </div>
       </div>
 
-      <div style="display:flex; gap:10px; margin-bottom:8px;">
-        <button class="btn btn-primary" style="flex:1;" onclick="uploadToGitHubGist()">⬆️ 一键备份并上传至云端</button>
-        <button class="btn" style="flex:1; background:var(--card-bg); border:1.5px solid var(--primary); color:var(--primary);" onclick="pullFromGitHubGist()">⬇️ 从云端拉取并合并进度</button>
+      <div style="display:flex; gap:10px; margin-bottom:8px; flex-wrap:wrap;">
+        <button class="btn btn-primary" style="flex:1; min-width:170px;" onclick="syncPushNow()">⬆️ 一键全量推送至 D1</button>
+        <button class="btn" style="flex:1; min-width:170px; background:var(--card-bg); border:1.5px solid var(--primary); color:var(--primary);" onclick="syncPullNow()">⬇️ 从 D1 拉取并合并</button>
       </div>
-      <div style="display:flex; justify-content:flex-end;">
-        <button class="btn" style="padding:4px 10px; font-size:0.75rem; background:transparent; border:1px solid var(--border); color:var(--muted); cursor:pointer;" onclick="rollbackToPreviousGistBackup()">↺ 从上一版本云端镜像回滚 (应急恢复)</button>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <button class="btn" style="padding:4px 10px; font-size:0.75rem; background:transparent; border:1px solid var(--border); color:var(--muted); cursor:pointer;" onclick="Services.Sync.showSyncDiagnosisModal()">🌐 连通性检测 / 诊断</button>
+        <button class="btn" style="padding:4px 10px; font-size:0.75rem; background:transparent; border:1px solid var(--border); color:var(--muted); cursor:pointer;" onclick="syncForceFullPull()">🔁 忽略游标全量重拉 (修复同步)</button>
       </div>
     </div>
 
@@ -6156,13 +6153,6 @@
 
   const Utils = (function() {
     return {
-      extractGistId(input) {
-        if (!input) return '';
-        const clean = String(input).trim();
-        const match = clean.match(/([a-f0-9]{20,32})/i);
-        return match ? match[1] : clean.replace(/[^a-zA-Z0-9_-]/g, '');
-      },
-
       escapeHTML(str) {
         if (str === null || str === undefined) return '';
         return String(str)
@@ -10931,16 +10921,118 @@
     })();
 
     const Sync = (function() {
-      const SCHEMA = 4;
-      const SYNC_FILE = 'morpho_sync_data.json';
-      const MAX_LOG_EVENTS = 150;
+      const ENDPOINT = '/api/state';
+      const HEALTH_ENDPOINT = '/api/health';
+      const SYNC_KEY_STORAGE = 'morpho_sync_key_v1';
+      const SYNC_META_STORAGE = 'morpho_sync_meta_v1';
+      const SYNC_BACKUP_STORAGE = 'morpho_sync_backup_v1';
+      const DEBOUNCE_MS = 2000;
+      const MAX_WAIT_MS = 8000;
+      const FOREGROUND_MIN_GAP_MS = 5000;
+      const KEEPALIVE_LIMIT_BYTES = 60 * 1024;
+      const GZIP_THRESHOLD_BYTES = 8 * 1024;
+      const CHUNK_WORD_LIMIT = 400;
+      const MAX_CONFLICT_RETRIES = 2;
 
-      let inFlightEventIds = new Set();
-      let syncDebounceTimer = null;
-      let isSyncing = false;
+      const hasNativeCompression = (typeof CompressionStream !== 'undefined') && (typeof DecompressionStream !== 'undefined');
+      const tabId = 'tab_' + Math.random().toString(36).slice(2, 10);
+
+      let debounceTimer = null;
+      let maxWaitTimer = null;
+      let isPulling = false;
+      let isPushing = false;
+      let isResolvingConflict = false;
+      let isApplyingRemote = false;
+      let localEditSeq = 0;
+      let lastPullAttemptAt = 0;
       let lastErrorMessage = '';
       let lastDiagnosis = null;
-      const hasNativeCompression = (typeof CompressionStream !== 'undefined') && (typeof DecompressionStream !== 'undefined');
+      let bc = null;
+
+      let dirtyWords = new Set();
+      let metaDirty = false;
+
+      function readStoredMeta() {
+        if (typeof localStorage === 'undefined') {
+          return { version: 0, updatedAt: 0, lastSyncAt: 0, dirty: false, dirtyWords: [], metaDirty: false };
+        }
+        try {
+          const parsed = JSON.parse(localStorage.getItem(SYNC_META_STORAGE) || '{}');
+          return {
+            version: Number.isInteger(parsed.version) && parsed.version >= 0 ? parsed.version : 0,
+            updatedAt: Number(parsed.updatedAt) || 0,
+            lastSyncAt: Number(parsed.lastSyncAt) || 0,
+            dirty: Boolean(parsed.dirty),
+            dirtyWords: Array.isArray(parsed.dirtyWords) ? parsed.dirtyWords.filter(Boolean) : [],
+            metaDirty: Boolean(parsed.metaDirty)
+          };
+        } catch (_) {
+          return { version: 0, updatedAt: 0, lastSyncAt: 0, dirty: false, dirtyWords: [], metaDirty: false };
+        }
+      }
+
+      function writeStoredMeta(patch = {}) {
+        if (typeof localStorage === 'undefined') return;
+        const cur = readStoredMeta();
+        const next = {
+          ...cur,
+          ...patch,
+          dirtyWords: Array.from(dirtyWords).slice(-2000),
+          metaDirty: Boolean(metaDirty)
+        };
+        try {
+          localStorage.setItem(SYNC_META_STORAGE, JSON.stringify(next));
+        } catch (_) {}
+      }
+
+      // Hydrate persisted dirty queue on boot
+      (function hydrateDirtyQueue() {
+        const meta = readStoredMeta();
+        if (meta.dirtyWords.length > 0) {
+          meta.dirtyWords.forEach(w => dirtyWords.add(String(w).trim().toLowerCase()));
+        }
+        metaDirty = Boolean(meta.metaDirty);
+      })();
+
+      function isHttpOrigin() {
+        if (typeof window === 'undefined' || !window.location) return false;
+        const proto = window.location.protocol;
+        return proto === 'http:' || proto === 'https:';
+      }
+
+      function normalizeEtagValue(raw) {
+        if (!raw || typeof raw !== 'string') return '';
+        return raw.trim().replace(/^W\//i, '').trim();
+      }
+
+      function stableStringify(val) {
+        if (val === null || typeof val !== 'object') return JSON.stringify(val);
+        if (Array.isArray(val)) return '[' + val.map(stableStringify).join(',') + ']';
+        const keys = Object.keys(val).sort();
+        return '{' + keys.map(k => JSON.stringify(k) + ':' + stableStringify(val[k])).join(',') + '}';
+      }
+
+      function clearTimers() {
+        if (debounceTimer) { clearTimeout(debounceTimer); debounceTimer = null; }
+        if (maxWaitTimer) { clearTimeout(maxWaitTimer); maxWaitTimer = null; }
+      }
+
+      function getUtf8Length(str) {
+        if (typeof TextEncoder !== 'undefined') {
+          return new TextEncoder().encode(str).byteLength;
+        }
+        return unescape(encodeURIComponent(str)).length;
+      }
+
+      async function gzipBytes(str) {
+        if (!hasNativeCompression) return null;
+        try {
+          const stream = new Blob([str]).stream().pipeThrough(new CompressionStream('gzip'));
+          return new Uint8Array(await new Response(stream).arrayBuffer());
+        } catch (_) {
+          return null;
+        }
+      }
 
       function diagnoseSyncError(err, context = {}) {
         const rawMsg = (err && (err.message || String(err))) || '未知通信异常';
@@ -10951,66 +11043,58 @@
         let title = '❌ 云端同步异常';
         let shortBadge = '❌ 同步失败';
         let message = rawMsg;
-        let suggestion = '请检查网络连接及 GitHub Token 设置。';
+        let suggestion = '请检查网络连接及同步口令设置。';
 
         const lowMsg = rawMsg.toLowerCase();
 
-        if (status === 401 || lowMsg.includes('bad credentials') || lowMsg.includes('401')) {
+        if (status === 401 || lowMsg.includes('missing x-sync-key')) {
+          type = 'auth_missing';
+          title = '🔑 尚未填写同步口令';
+          shortBadge = '🔑 缺同步口令';
+          message = '请求未携带有效的 X-Sync-Key 同步口令。';
+          suggestion = '请前往「数据管理」输入与 Cloudflare Worker Secret (SYNC_PASSCODE) 一致的同步口令。';
+        } else if (status === 403 || lowMsg.includes('invalid sync passcode')) {
           type = 'auth_error';
-          title = '❌ 鉴权失败：Token 无效或已过期';
-          shortBadge = '❌ 鉴权失败(401)';
-          message = 'GitHub 拒绝了请求：提供的 Token 不正确、已被撤销或已过期。';
-          suggestion = '请前往 GitHub Settings -> Developer settings -> Personal access tokens 重新生成 Token 并填入。';
-        } else if (status === 403 || lowMsg.includes('403') || lowMsg.includes('rate limit') || lowMsg.includes('scope')) {
-          if (lowMsg.includes('rate limit') || lowMsg.includes('secondary rate limit') || lowMsg.includes('api rate limit exceeded')) {
-            type = 'rate_limit';
-            title = '⏳ 触发限流：GitHub API 调用频次超限';
-            shortBadge = '⏳ 频次限流(403)';
-            message = '已达到 GitHub API 的访问频率限制。';
-            suggestion = 'GitHub 对个人 API 设有每小时请求限额，请稍候 5~15 分钟后系统将自动恢复同步。';
-          } else {
-            type = 'scope_error';
-            title = '❌ 权限不足：Token 缺少 gist 权限';
-            shortBadge = '❌ 缺gist权限(403)';
-            message = '当前 Token 存在但缺少写入权限，通常是生成 Token 时未勾选 [x] gist 选项。';
-            suggestion = '创建 Classic Token 时必须勾选 "gist" 权限；若使用 Fine-grained Token，需确保赋予 "Gists" 的 Read and Write 权限。';
-          }
-        } else if (status === 404 || lowMsg.includes('not found') || lowMsg.includes('404')) {
-          type = 'not_found';
-          title = '❌ 目标 Gist 不存在或无访问权限';
-          shortBadge = '❌ Gist不存在(404)';
-          message = '未在 GitHub 上找到对应的 Gist 仓库，可能是 Gist ID 填写有误，或该 Gist 已被删除，或属于他人账号。';
-          suggestion = '建议点击下方的【🆕 清空 ID 自动新建】，系统将自动为您创建一个属于您自己账号的全新云端存档！';
-        } else if (status === 415 || lowMsg.includes('415') || lowMsg.includes('unsupported media type')) {
-          type = 'media_type_error';
-          title = '❌ 数据格式不受支持 (415 Unsupported Media Type)';
-          shortBadge = '❌ 格式不支持(415)';
-          message = 'GitHub API 拒绝了请求头或载荷格式：通常由于请求缺少正确的 Content-Type: application/json，或 GET 请求误传了实体内容。';
-          suggestion = '底层已内置过滤自愈机制，建议重新点击重试或【清空 ID 自动新建】。';
-        } else if (status === 422 || lowMsg.includes('422') || lowMsg.includes('unprocessable')) {
-          type = 'payload_error';
-          title = '📦 数据格式或超限校验异常';
-          shortBadge = '📦 数据校验(422)';
-          message = 'GitHub API 拒绝了存档数据载荷，可能是单个文件过大或结构验证不符。';
-          suggestion = '建议先在管理面板导出一次本地 JSON 备份，然后点击【清空 ID 自动新建】进行全新存盘。';
-        } else if (lowMsg.includes('failed to fetch') || lowMsg.includes('networkerror') || lowMsg.includes('load failed') || lowMsg.includes('connection refused')) {
-          type = 'network_blocked';
-          title = '🌐 通信受阻：无法连接到 api.github.com';
-          shortBadge = '🌐 网络受阻';
-          message = '浏览器无法连接到 GitHub API 服务器。通常由网络不稳定、防火墙或代理/VPN 节点未放行 api.github.com 引起。';
-          suggestion = '1. 检查电脑或手机的网络连接；\n2. 若开启了代理/科学上网工具，请开启 TUN/全局代理模式，或确保将 api.github.com 加入白名单规则；\n3. 尝试在浏览器直接打开 https://api.github.com 测试连通性。';
-        } else if (err.name === 'AbortError' || lowMsg.includes('超时') || lowMsg.includes('timeout')) {
-          type = 'timeout';
-          title = '⏱️ 同步超时：连接超过 16 秒未响应';
-          shortBadge = '⏱️ 连接超时';
-          message = '连接 GitHub API 超时，网络往返延迟过大或当前路由丢包严重。';
-          suggestion = '请检查网络带宽或切换至更通畅的网络节点后重试。';
-        } else if (lowMsg.includes('json') || lowMsg.includes('decompress') || lowMsg.includes('解压')) {
-          type = 'parse_error';
-          title = '⚠️ 数据解析或解压失败';
-          shortBadge = '⚠️ 格式解析异常';
+          title = '❌ 鉴权失败：同步口令不正确';
+          shortBadge = '❌ 口令错误(403)';
+          message = '服务端校验未通过，请确认当前设备输入的同步口令与服务端 Secret 一致。';
+          suggestion = '重新核对口令（注意首尾无多余空格）后重试。';
+        } else if (status === 500 && lowMsg.includes('sync_passcode')) {
+          type = 'server_unconfigured';
+          title = '⚙️ 服务端尚未配置 SYNC_PASSCODE';
+          shortBadge = '⚙️ 未设Secret(500)';
+          message = 'Cloudflare Worker 处于 fail-closed 安全模式，未配置口令时拒绝一切读写。';
+          suggestion = '请在终端执行 wrangler secret put SYNC_PASSCODE 配置口令后刷新重试。';
+        } else if (status === 404) {
+          type = 'api_missing';
+          title = 'ℹ️ 当前访问地址未挂载 /api/state';
+          shortBadge = 'ℹ️ 纯离线模式';
+          message = '当前站点（如本地静态预览或 GitHub Pages）没有挂载同源 Cloudflare Worker 同步接口。';
+          suggestion = '本地学习数据已安全保存在浏览器 IndexedDB；部署到 Cloudflare Workers 后即可启用自动跨端同步。';
+        } else if (status === 409) {
+          type = 'conflict';
+          title = '⚠️ 检测到并发版本更新 (409)';
+          shortBadge = '⚠️ 版本冲突';
+          message = '另一台设备刚刚写入了更新的进度，自动合并重推尚未完成。';
+          suggestion = '点击【立即重试同步】，系统会先做逐词无损合并再安全推送。';
+        } else if (status === 413) {
+          type = 'payload_too_large';
+          title = '📦 单次同步载荷超限 (413)';
+          shortBadge = '📦 载荷超限(413)';
           message = rawMsg;
-          suggestion = '云端存档可能损坏或被外部修改，可尝试使用【从上一版本云端镜像回滚】恢复。';
+          suggestion = '请使用【强制分片全量上传】自动按每批 400 词分片推送。';
+        } else if (lowMsg.includes('failed to fetch') || lowMsg.includes('networkerror') || lowMsg.includes('load failed')) {
+          type = 'network_blocked';
+          title = '🌐 网络受阻：无法连接同源 /api/state';
+          shortBadge = '🌐 离线待同步';
+          message = '当前设备处于弱网/断网状态，或 workers.dev 域名网络波动。';
+          suggestion = '离线学习不受任何影响！未同步变动已暂存在本地队列，恢复联网后会自动补传。';
+        } else if (err?.name === 'AbortError' || lowMsg.includes('超时') || lowMsg.includes('timeout')) {
+          type = 'timeout';
+          title = '⏱️ 同步请求超时';
+          shortBadge = '⏱️ 同步超时';
+          message = '连接 Cloudflare D1 同步接口超时。';
+          suggestion = '可稍后重试，或检查网络环境。';
         }
 
         lastDiagnosis = {
@@ -11021,46 +11105,261 @@
           suggestion,
           rawError: rawMsg,
           status,
-          timestamp: nowStr,
-          gistId: context.gistId || (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_gist_id') : '') || ''
+          timestamp: nowStr
         };
-
         lastErrorMessage = `${title}: ${message}`;
         return lastDiagnosis;
+      }
+
+      function mergeTwoWordStats(lStat, cStat) {
+        if (!lStat) return { ...cStat };
+        if (!cStat) return { ...lStat };
+
+        const cTime = Number(cStat.lastReviewed) || 0;
+        const lTime = Number(lStat.lastReviewed) || 0;
+        const useCloudLatest = cTime > lTime;
+
+        const activeMastery = useCloudLatest ? (cStat.masteryScore ?? lStat.masteryScore ?? 35) : (lStat.masteryScore ?? cStat.masteryScore ?? 35);
+        const activeBox = useCloudLatest ? (cStat.box || 1) : (lStat.box || 1);
+        const activeStreak = useCloudLatest ? (cStat.streak || 0) : (lStat.streak || 0);
+        const activeNextReview = useCloudLatest ? (cStat.nextReviewDate || 0) : (lStat.nextReviewDate || 0);
+        const activeLevel = (typeof Algorithms !== 'undefined' && Algorithms.Scoring)
+          ? Algorithms.Scoring.getMasteryLevel(activeMastery)
+          : (useCloudLatest ? (cStat.level || 2) : (lStat.level || 2));
+
+        const baseTested = Math.min(lStat.tested || 0, cStat.tested || 0);
+        const localTestedDelta = Math.max(0, (lStat.tested || 0) - baseTested);
+        const cloudTestedDelta = Math.max(0, (cStat.tested || 0) - baseTested);
+
+        const lTotalMistakes = (typeof lStat.totalMistakes === 'number') ? lStat.totalMistakes : (lStat.mistakes || 0);
+        const cTotalMistakes = (typeof cStat.totalMistakes === 'number') ? cStat.totalMistakes : (cStat.mistakes || 0);
+        const mergedTotalMistakes = Math.max(lTotalMistakes, cTotalMistakes);
+
+        const lErrorDebt = (typeof lStat.errorDebt === 'number') ? lStat.errorDebt : (lStat.mistakes || 0);
+        const cErrorDebt = (typeof cStat.errorDebt === 'number') ? cStat.errorDebt : (cStat.mistakes || 0);
+        const mergedErrorDebt = useCloudLatest ? cErrorDebt : lErrorDebt;
+
+        return {
+          box: activeBox,
+          level: activeLevel,
+          mistakes: mergedErrorDebt,
+          errorDebt: mergedErrorDebt,
+          totalMistakes: mergedTotalMistakes,
+          tested: baseTested + localTestedDelta + cloudTestedDelta,
+          streak: activeStreak,
+          lastReviewed: Math.max(lTime, cTime),
+          nextReviewDate: activeNextReview,
+          masteryScore: activeMastery,
+          stability: useCloudLatest ? (cStat.stability ?? lStat.stability) : (lStat.stability ?? cStat.stability),
+          difficulty: useCloudLatest ? (cStat.difficulty ?? lStat.difficulty) : (lStat.difficulty ?? cStat.difficulty),
+          isSuspended: useCloudLatest ? Boolean(cStat.isSuspended) : Boolean(lStat.isSuspended),
+          isFlagged: Boolean(lStat.isFlagged || cStat.isFlagged),
+          typingMistakes: Math.max(lStat.typingMistakes || 0, cStat.typingMistakes || 0),
+          typingKeyErrors: Math.max(lStat.typingKeyErrors || 0, cStat.typingKeyErrors || 0),
+          typingPasses: Math.max(lStat.typingPasses || 0, cStat.typingPasses || 0),
+          lastLatency: (useCloudLatest ? cStat.lastLatency : lStat.lastLatency) || cStat.lastLatency || lStat.lastLatency || 0
+        };
+      }
+
+      function isActiveWordStat(st) {
+        if (!st || typeof st !== 'object') return false;
+        return (
+          (st.tested || 0) > 0 ||
+          Boolean(st.isFlagged) ||
+          Boolean(st.isSuspended) ||
+          (st.mistakes || 0) > 0 ||
+          (st.totalMistakes || 0) > 0 ||
+          (st.typingMistakes || 0) > 0 ||
+          (st.lastReviewed || 0) > 0 ||
+          (st.box || 1) > 1 ||
+          (st.streak || 0) > 0
+        );
+      }
+
+      function buildCompactWordStat(st) {
+        if (!st || typeof st !== 'object') return null;
+        return {
+          box: Math.max(1, Math.min(5, Number(st.box) || 1)),
+          level: Number(st.level) || 2,
+          masteryScore: Number.isFinite(Number(st.masteryScore)) ? Math.round(Number(st.masteryScore) * 100) / 100 : 35,
+          mistakes: Math.max(0, Number(st.mistakes) || 0),
+          errorDebt: Math.max(0, Number((typeof st.errorDebt === 'number') ? st.errorDebt : (st.mistakes || 0))),
+          totalMistakes: Math.max(0, Number((typeof st.totalMistakes === 'number') ? st.totalMistakes : (st.mistakes || 0))),
+          tested: Math.max(0, Number(st.tested) || 0),
+          streak: Math.max(0, Number(st.streak) || 0),
+          lastReviewed: Math.max(0, Math.floor(Number(st.lastReviewed) || 0)),
+          nextReviewDate: Math.max(0, Math.floor(Number(st.nextReviewDate) || 0)),
+          ...(Number.isFinite(Number(st.stability)) ? { stability: Math.round(Number(st.stability) * 1000) / 1000 } : {}),
+          ...(Number.isFinite(Number(st.difficulty)) ? { difficulty: Math.round(Number(st.difficulty) * 1000) / 1000 } : {}),
+          ...(st.isSuspended ? { isSuspended: true } : {}),
+          ...(st.isFlagged ? { isFlagged: true } : {}),
+          ...(st.typingMistakes ? { typingMistakes: Number(st.typingMistakes) || 0 } : {}),
+          ...(st.typingKeyErrors ? { typingKeyErrors: Number(st.typingKeyErrors) || 0 } : {}),
+          ...(st.typingPasses ? { typingPasses: Number(st.typingPasses) || 0 } : {}),
+          ...(st.lastLatency ? { lastLatency: Math.floor(Number(st.lastLatency) || 0) } : {})
+        };
+      }
+
+      function getTargetPacksForWord(wordKey) {
+        const targetPacks = new Set();
+        const relatedPacks = (typeof App !== 'undefined' && App.getPacksForWord) ? App.getPacksForWord(wordKey) : [];
+        relatedPacks.forEach(p => targetPacks.add(p));
+        const allPacks = (typeof AppState !== 'undefined') ? (AppState.get('allPacks') || {}) : {};
+        const hasCet4 = relatedPacks.some(p => (typeof getTrackForPack === 'function' ? getTrackForPack(p) : 'cet4') === 'cet4') ||
+          Boolean(allPacks['all_2257']?.words?.some(w => normalizeWordKey(w.word) === wordKey));
+        const hasCet6 = relatedPacks.some(p => (typeof getTrackForPack === 'function' ? getTrackForPack(p) : 'cet4') === 'cet6') ||
+          Boolean(allPacks['cet6_all']?.words?.some(w => normalizeWordKey(w.word) === wordKey));
+        if (hasCet4 || targetPacks.size === 0) {
+          targetPacks.add('all_2257');
+          targetPacks.add('all_2800');
+        }
+        if (hasCet6) {
+          targetPacks.add('cet6_all');
+        }
+        return targetPacks;
+      }
+
+      function collectDeduplicatedWordMap(filterSet = null) {
+        const allPStats = (typeof AppState !== 'undefined') ? (AppState.get('packStats') || {}) : {};
+        const localAll = (typeof Storage !== 'undefined' && Storage.getAllLocalStats) ? Storage.getAllLocalStats() : {};
+        const mergedPacks = { ...localAll, ...allPStats };
+        const result = {};
+
+        for (const pData of Object.values(mergedPacks)) {
+          if (!pData || typeof pData !== 'object') continue;
+          for (const [rawWord, st] of Object.entries(pData)) {
+            if (!isActiveWordStat(st)) continue;
+            const key = String(rawWord || '').trim().toLowerCase();
+            if (!key) continue;
+            if (filterSet && !filterSet.has(key)) continue;
+            if (!result[key]) {
+              result[key] = { ...st };
+            } else {
+              result[key] = mergeTwoWordStats(result[key], st);
+            }
+          }
+        }
+
+        const compact = {};
+        for (const [k, v] of Object.entries(result)) {
+          const c = buildCompactWordStat(v);
+          if (c) compact[k] = c;
+        }
+        return compact;
+      }
+
+      function buildMetaObject() {
+        let typingSession = null;
+        if (typeof Views !== 'undefined' && Views.Typing && typeof Views.Typing.exportSession === 'function') {
+          typingSession = Views.Typing.exportSession();
+        } else if (typeof localStorage !== 'undefined') {
+          const rawSession = localStorage.getItem('morpho_typing_session');
+          if (rawSession) {
+            try { typingSession = JSON.parse(rawSession); } catch (_) {}
+          }
+        }
+        const deviceId = (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_device_id') : null) || Utils.randomId('dev');
+        if (typeof localStorage !== 'undefined' && !localStorage.getItem('morpho_device_id')) {
+          try { localStorage.setItem('morpho_device_id', deviceId); } catch (_) {}
+        }
+        return {
+          schema: 5,
+          deviceId,
+          activity: Storage.getActivity(),
+          notes: Storage.getNotes(),
+          dailyUniqueMap: Storage.getDailyUniqueMap ? Storage.getDailyUniqueMap() : {},
+          typingSession,
+          typingPoolLimit: (typeof AppState !== 'undefined' ? AppState.get('typingPoolLimit') : 60) || 60,
+          activeTrack: (typeof getActiveTrack === 'function') ? getActiveTrack() : 'cet4',
+          lastPackId: (typeof AppState !== 'undefined' ? AppState.get('currentPackId') : '') || ''
+        };
+      }
+
+      function saveConflictBackup(remotePayload, reason = 'conflict') {
+        if (typeof localStorage === 'undefined') return;
+        try {
+          localStorage.setItem(SYNC_BACKUP_STORAGE, JSON.stringify({
+            savedAt: Date.now(),
+            reason,
+            localVersion: readStoredMeta().version,
+            remoteVersion: remotePayload?.version || 0,
+            localMeta: buildMetaObject(),
+            dirtyWords: Array.from(dirtyWords).slice(0, 500)
+          }));
+        } catch (_) {}
+      }
+
+      function notifyOtherTabs(version) {
+        if (!bc) return;
+        try {
+          bc.postMessage({ type: 'synced', version, senderId: tabId, ts: Date.now() });
+        } catch (_) {}
+      }
+
+      // Cross-tab sync via BroadcastChannel (word stats live in IndexedDB, not a single localStorage key)
+      if (typeof BroadcastChannel !== 'undefined') {
+        try {
+          bc = new BroadcastChannel('morpho_sync_v1');
+          bc.onmessage = (ev) => {
+            if (!ev?.data || ev.data.senderId === tabId) return;
+            clearTimers();
+            if (ev.data.type === 'synced' && !isPulling && !isPushing && !isResolvingConflict) {
+              if (typeof Storage !== 'undefined' && Storage.initStorage) {
+                Storage.initStorage().then(() => {
+                  if (typeof App !== 'undefined' && App.onDataMerged) {
+                    App.onDataMerged({ refreshStage: false, silentAudio: true });
+                  }
+                }).catch(() => {});
+              }
+            }
+          };
+        } catch (_) {
+          bc = null;
+        }
       }
 
       if (typeof window !== 'undefined') {
         window.addEventListener('online', () => {
           if (Sync.hasUnsyncedChanges && Sync.hasUnsyncedChanges()) {
-            Sync.upload('network_online_restored');
+            Sync.pushNow({ triggerReason: 'network_online_restored' });
+          } else {
+            Sync.autoPullOnLaunch();
           }
         });
       }
 
-      async function compress(str) {
-        if (!hasNativeCompression) return null;
-        try {
-          const stream = new Blob([str]).stream().pipeThrough(new CompressionStream('gzip'));
-          const buf = await new Response(stream).arrayBuffer();
-          let binary = '';
-          const bytes = new Uint8Array(buf);
-          const chunk = 0x8000;
-          for (let i = 0; i < bytes.length; i += chunk) {
-            binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
-          }
-          return btoa(binary);
-        } catch (_) {
-          return null;
-        }
-      }
+      async function sendPutRequest(payloadObj, syncKey, { keepalive = false, allowGzip = true } = {}) {
+        const rawJson = JSON.stringify(payloadObj);
+        const rawBytes = getUtf8Length(rawJson);
+        const headers = {
+          'X-Sync-Key': syncKey,
+          'Content-Type': 'application/json'
+        };
+        let body = rawJson;
 
-      async function decompress(b64) {
-        if (!hasNativeCompression) throw new Error('No DecompressionStream');
-        const binary = atob(b64);
-        const bytes = new Uint8Array(binary.length);
-        for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
-        const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-        return await new Response(stream).text();
+        if (allowGzip && !keepalive && hasNativeCompression && rawBytes >= GZIP_THRESHOLD_BYTES) {
+          const gz = await gzipBytes(rawJson);
+          if (gz && gz.byteLength < rawBytes) {
+            headers['X-Payload-Encoding'] = 'gzip';
+            body = gz;
+          }
+        }
+
+        const resp = await resilientFetch(ENDPOINT, {
+          method: 'PUT',
+          headers,
+          body,
+          timeoutMs: 18000,
+          ...(keepalive ? { keepalive: true } : {})
+        }, keepalive ? 0 : 1);
+
+        let data = null;
+        try {
+          data = await resp.json();
+        } catch (_) {
+          data = null;
+        }
+        return { resp, data, rawBytes };
       }
 
       return {
@@ -11068,712 +11367,567 @@
         get lastErrorMessage() { return lastErrorMessage; },
         getLastDiagnosis() { return lastDiagnosis; },
         diagnoseSyncError(err, context) { return diagnoseSyncError(err, context); },
+        isHttpOrigin() { return isHttpOrigin(); },
+        stableStringify(v) { return stableStringify(v); },
+        matchesEtag(ifNoneMatch, etag) {
+          if (!ifNoneMatch || !etag) return false;
+          const target = normalizeEtagValue(etag);
+          return ifNoneMatch.split(',').map(normalizeEtagValue).includes(target);
+        },
+
+        getSyncKey() {
+          if (typeof localStorage === 'undefined') return '';
+          const stored = (localStorage.getItem(SYNC_KEY_STORAGE) || '').trim();
+          if (stored) return stored;
+          if (typeof document !== 'undefined') {
+            return (document.getElementById('sync-passcode')?.value || '').trim();
+          }
+          return '';
+        },
+
+        setSyncKey(rawKey) {
+          const clean = String(rawKey || '').trim();
+          if (typeof localStorage === 'undefined') return clean;
+          if (clean) localStorage.setItem(SYNC_KEY_STORAGE, clean);
+          else localStorage.removeItem(SYNC_KEY_STORAGE);
+          return clean;
+        },
+
+        getMeta() {
+          return readStoredMeta();
+        },
+
         hasUnsyncedChanges() {
-          if (typeof localStorage === 'undefined') return false;
-          const lastMod = parseInt(localStorage.getItem('morpho_last_modified_time') || '0', 10);
-          const lastSync = parseInt(localStorage.getItem('morpho_last_sync_time') || '0', 10);
-          const batchCount = parseInt(localStorage.getItem('morpho_auto_sync_batch_counter') || '0', 10);
-          const pending = Storage.getPendingEvents();
-          return (lastMod > lastSync) || (batchCount > 0) || (pending.length > 0) || (localStorage.getItem('morpho_sync_dirty') === '1');
+          const meta = readStoredMeta();
+          return Boolean(meta.dirty || metaDirty || dirtyWords.size > 0);
         },
 
-        scheduleDebouncedSync(delayMs = 20000) {
-          if (syncDebounceTimer) clearTimeout(syncDebounceTimer);
-          syncDebounceTimer = setTimeout(() => {
-            syncDebounceTimer = null;
+        markWordDirty(word) {
+          if (isApplyingRemote || !word) return;
+          const key = String(word).trim().toLowerCase();
+          if (!key) return;
+          dirtyWords.add(key);
+          localEditSeq++;
+          writeStoredMeta({ dirty: true });
+        },
+
+        markMetaDirty() {
+          if (isApplyingRemote) return;
+          metaDirty = true;
+          localEditSeq++;
+          writeStoredMeta({ dirty: true });
+        },
+
+        markDirtyAndSchedule(delayMs = DEBOUNCE_MS) {
+          if (isApplyingRemote) return;
+          writeStoredMeta({ dirty: true });
+
+          const pendingCount = dirtyWords.size + (metaDirty ? 1 : 0);
+          if (pendingCount > 0) {
+            this.setBadge('dirty', `☁️ 待同步 (${pendingCount})`);
+          }
+
+          if (!this.getSyncKey() || !isHttpOrigin()) return;
+
+          if (debounceTimer) clearTimeout(debounceTimer);
+          debounceTimer = setTimeout(() => {
+            debounceTimer = null;
+            if (maxWaitTimer) { clearTimeout(maxWaitTimer); maxWaitTimer = null; }
             if (this.hasUnsyncedChanges()) {
-              this.upload('debounce_idle');
+              this.pushNow({ triggerReason: 'debounce_idle' });
             }
-          }, delayMs);
+          }, Math.max(300, delayMs));
+
+          if (!maxWaitTimer) {
+            maxWaitTimer = setTimeout(() => {
+              maxWaitTimer = null;
+              if (debounceTimer) { clearTimeout(debounceTimer); debounceTimer = null; }
+              if (this.hasUnsyncedChanges()) {
+                this.pushNow({ triggerReason: 'max_wait' });
+              }
+            }, MAX_WAIT_MS);
+          }
         },
 
-        async buildPayload(targetRevision, isPatch = false) {
-          const curPack = AppState.get('currentPackId');
-          const allPStats = AppState.get('packStats');
-
-          if (curPack && allPStats[curPack]) {
-            Storage.saveStats(curPack, allPStats[curPack]);
-          }
-          for (const [pId, st] of Object.entries(allPStats)) {
-            if (st && Object.keys(st).length > 0) Storage.saveStats(pId, st);
-          }
-
-          const localStats = Storage.getAllLocalStats();
-          const localActivity = Storage.getActivity();
-          const localNotes = Storage.getNotes();
-          const localDailyUnique = Storage.getDailyUniqueMap ? Storage.getDailyUniqueMap() : {};
-          const pendingEvents = Storage.getPendingEvents();
-
-          const eventsToUpload = pendingEvents.slice(-MAX_LOG_EVENTS);
-          inFlightEventIds = new Set(eventsToUpload.map(e => e.id));
-
-          const trimmedStats = {};
-          for (const [pId, pData] of Object.entries(localStats)) {
-            if (!pData || typeof pData !== 'object') continue;
-            const activeWords = {};
-            for (const [w, st] of Object.entries(pData)) {
-              if (!st) continue;
-              if (
-                (st.tested || 0) > 0 ||
-                Boolean(st.isFlagged) ||
-                (st.mistakes || 0) > 0 ||
-                (st.typingMistakes || 0) > 0 ||
-                (st.lastReviewed || 0) > 0 ||
-                (st.box || 1) > 1 ||
-                (st.streak || 0) > 0
-              ) {
-                activeWords[w] = st;
-              }
-            }
-            if (Object.keys(activeWords).length > 0) {
-              trimmedStats[pId] = activeWords;
-            }
-          }
-
-          let typingSession = null;
-          if (typeof Views !== 'undefined' && Views.Typing && typeof Views.Typing.exportSession === 'function') {
-            typingSession = Views.Typing.exportSession();
-          } else if (typeof localStorage !== 'undefined') {
-            const rawSession = localStorage.getItem('morpho_typing_session');
-            if (rawSession) {
-              try { typingSession = JSON.parse(rawSession); } catch (_) {}
-            }
-          }
-          const typingPoolLimit = AppState.get('typingPoolLimit') || 60;
-
-          const activeTrack = (typeof getActiveTrack === 'function') ? getActiveTrack() : 'cet4';
-          const lastPackId = (typeof AppState !== 'undefined' ? AppState.get('currentPackId') : '') || '';
-          const internalState = {
-            snapshot: {
-              stats: trimmedStats,
-              activity: localActivity,
-              notes: localNotes,
-              dailyUniqueMap: localDailyUnique,
-              typingSession: typingSession,
-              typingPoolLimit: typingPoolLimit,
-              activeTrack: activeTrack,
-              lastPackId: lastPackId
-            },
-            typingSession: typingSession,
-            recentEvents: eventsToUpload
-          };
-
-          const rawJson = JSON.stringify(internalState);
-          const compressedB64 = await compress(rawJson);
-          const isCompressed = Boolean(compressedB64);
-          const checksumVal = isCompressed ? Utils.calculateChecksum(compressedB64) : Utils.calculateChecksum(rawJson);
-
-          const envelope = {
-            schema: SCHEMA,
-            format: isCompressed ? 'gzip-b64' : 'raw-json',
-            checksum: checksumVal,
-            revision: targetRevision,
-            deviceId: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_device_id') : null) || Utils.randomId('dev'),
-            timestamp: new Date().toISOString(),
-            modifiedTime: parseInt((typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_last_modified_time') : null) || String(Date.now()), 10),
-            activeTrack: activeTrack,
-            lastPackId: lastPackId,
-            typingSession: typingSession,
-            typingPoolLimit: typingPoolLimit,
-            payload: isCompressed ? compressedB64 : null,
-            snapshot: isCompressed ? null : internalState.snapshot,
-            recentEvents: isCompressed ? null : internalState.recentEvents
-          };
-
-          const files = {
-            [SYNC_FILE]: { content: JSON.stringify(envelope) }
-          };
-
-          const payload = {
-            description: 'MorphoSyntax Terminal Progress Backup (v4 Gzip+EventLog)',
-            files: files
-          };
-          if (!isPatch) payload.public = false;
-          return payload;
+        scheduleDebouncedSync(delayMs = DEBOUNCE_MS) {
+          if (isApplyingRemote) return;
+          this.markMetaDirty();
+          this.markDirtyAndSchedule(Math.min(delayMs, 4000));
         },
 
-        async fetchSafeGistFile(fileObj, token, gistId = '', timeoutMs = 15000) {
-          if (!fileObj) throw new Error('云端备份文件不存在');
+        performMerge(cloudData, options = {}) {
+          if (!cloudData || typeof cloudData !== 'object') return { mergedWordCount: 0 };
+          const prevApplying = isApplyingRemote;
+          isApplyingRemote = true;
+          let mergedWordCount = 0;
 
-          if (typeof fileObj.content === 'string' && fileObj.content.trim().length > 0) {
-            const trimmed = fileObj.content.trim();
-            if (!fileObj.truncated && trimmed.startsWith('{') && trimmed.endsWith('}')) {
-              return trimmed;
-            }
-          }
-
-          if (fileObj.raw_url) {
-            try {
-              const ctrl = new AbortController();
-              const tid = setTimeout(() => ctrl.abort(), timeoutMs);
-              const rawResp = await fetch(fileObj.raw_url, {
-                method: 'GET',
-                signal: ctrl.signal,
-                cache: 'no-store'
-              });
-              clearTimeout(tid);
-              if (rawResp && rawResp.ok) {
-                const text = await rawResp.text();
-                if (text && text.trim().length > 0) {
-                  return text.trim();
-                }
-              }
-            } catch (rawErr) {
-              console.warn('[Sync] raw_url fetch failed, trying API raw endpoint:', rawErr);
-            }
-          }
-
-          const cleanId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(gistId) : String(gistId || '').trim();
-          if (cleanId) {
-            try {
-              const cleanToken = (token || '').replace(/^(Bearer|token)\s+/i, '').trim();
-              const apiHeaders = {
-                'Accept': 'application/vnd.github.v3.raw'
-              };
-              if (cleanToken) {
-                apiHeaders['Authorization'] = `Bearer ${cleanToken}`;
-              }
-
-              const apiResp = await resilientFetch(`https://api.github.com/gists/${cleanId}`, {
-                method: 'GET',
-                headers: apiHeaders,
-                timeoutMs: timeoutMs
-              }, 2);
-
-              if (apiResp && apiResp.ok) {
-                const text = await apiResp.text();
-                if (text && text.trim().length > 0) {
-                  return text.trim();
-                }
-              }
-            } catch (apiErr) {
-              console.warn('[Sync] API raw endpoint failed:', apiErr);
-            }
-          }
-
-          if (typeof fileObj.content === 'string' && fileObj.content.trim().length > 0) {
-            return fileObj.content.trim();
-          }
-          throw new Error('未能从云端获取有效存档内容，请检查网络或 Gist ID');
-        },
-
-        async parseCloudData(fileContent) {
-          if (!fileContent || typeof fileContent !== 'string') {
-            throw new Error('拉取到的云端数据内容为空');
-          }
-
-          let envelope;
           try {
-            envelope = JSON.parse(fileContent.trim());
-          } catch (e) {
-            throw new Error(`云端数据非合法 JSON 格式: ${e.message.slice(0, 40)}`);
-          }
+            const packStats = (typeof AppState !== 'undefined') ? (AppState.get('packStats') || {}) : {};
+            const metaObj = cloudData.meta || cloudData.snapshot || cloudData;
 
-          if (!envelope || typeof envelope !== 'object') {
-            throw new Error('云端存档结构无效');
-          }
-
-          if (envelope.format === 'gzip-b64' && envelope.payload) {
-            try {
-              const cleanPayload = String(envelope.payload).replace(/\s/g, '');
-              const decomp = await decompress(cleanPayload);
-              const parsed = JSON.parse(decomp);
-              return {
-                ...envelope,
-                snapshot: parsed.snapshot || parsed || {},
-                typingSession: parsed.typingSession || parsed.snapshot?.typingSession || envelope.typingSession || null,
-                typingPoolLimit: parsed.typingPoolLimit || parsed.snapshot?.typingPoolLimit || envelope.typingPoolLimit || 60,
-                recentEvents: parsed.recentEvents || []
-              };
-            } catch (decompErr) {
-              console.warn('[Sync] Decompression failed:', decompErr);
-              if (envelope.snapshot && typeof envelope.snapshot === 'object') {
-                return {
-                  ...envelope,
-                  snapshot: envelope.snapshot,
-                  typingSession: envelope.typingSession || envelope.snapshot?.typingSession || null,
-                  typingPoolLimit: envelope.typingPoolLimit || envelope.snapshot?.typingPoolLimit || 60,
-                  recentEvents: envelope.recentEvents || []
-                };
-              }
-              throw new Error(`数据解压失败 (${decompErr.message})，当前浏览器环境不支持 DecompressionStream`);
-            }
-          }
-
-          return {
-            ...envelope,
-            snapshot: envelope.snapshot || envelope || {},
-            typingSession: envelope.typingSession || envelope.snapshot?.typingSession || null,
-            typingPoolLimit: envelope.typingPoolLimit || envelope.snapshot?.typingPoolLimit || 60,
-            recentEvents: envelope.recentEvents || []
-          };
-        },
-
-        replayEvents(events, targetStats, targetNotes) {
-          if (!Array.isArray(events) || events.length === 0) return;
-          const sorted = [...events].sort((a, b) => (a.t || 0) - (b.t || 0));
-
-          sorted.forEach(ev => {
-            const originPid = ev.pId || (typeof getTrackTotalPack === 'function' ? getTrackTotalPack() : 'all_2257');
-            const w = ev.w;
-            if (!w) return;
-            const wKey = String(w).trim().toLowerCase();
-
-            // 跨考纲共享五盒进度：按归一化小写词形同步映射至四/六级关联包与各自母包
-            const relatedPacks = (typeof App !== 'undefined' && App.getPacksForWord) ? App.getPacksForWord(wKey) : [];
-            const targetPacks = new Set(relatedPacks);
-            targetPacks.add(originPid);
-            const originTrack = (typeof getTrackForPack === 'function') ? getTrackForPack(originPid) : 'cet4';
-            targetPacks.add(originTrack === 'cet6' ? 'cet6_all' : 'all_2257');
-            if (originTrack === 'cet4') targetPacks.add('all_2800');
-            if (relatedPacks.some(p => String(p).startsWith('cet6'))) targetPacks.add('cet6_all');
-            if (relatedPacks.some(p => !String(p).startsWith('cet6'))) targetPacks.add('all_2257');
-
-            targetPacks.forEach(pId => {
-              if (!targetStats[pId]) targetStats[pId] = {};
-              if (!targetStats[pId][w]) {
-                targetStats[pId][w] = {
-                  box: 1,
-                  level: 2,
-                  masteryScore: 35,
-                  mistakes: 0,
-                  errorDebt: 0,
-                  totalMistakes: 0,
-                  tested: 0,
-                  streak: 0,
-                  lastReviewed: 0,
-                  nextReviewDate: 0,
-                  isFlagged: false,
-                  typingMistakes: 0,
-                  typingKeyErrors: 0
-                };
-              }
-              const st = targetStats[pId][w];
-
-              if (ev.type === 'ANSWER' || ev.type === 'TYPING_RECORD') {
-                st.tested = (st.tested || 0) + 1;
-                if (typeof st.totalMistakes !== 'number') st.totalMistakes = st.mistakes || 0;
-                if (typeof st.errorDebt !== 'number') st.errorDebt = st.mistakes || 0;
-                if (ev.d?.ok) {
-                  st.box = Math.max(st.box || 1, ev.d.box || 1);
-                  st.streak = (st.streak || 0) + 1;
-                  if (ev.d?.rating !== 2 && st.errorDebt > 0) st.errorDebt--;
-                  st.mistakes = st.errorDebt;
-                } else {
-                  if (ev.d?.box) {
-                    st.box = ev.d.box;
-                  } else {
-                    // 方案A：3盒黄金中枢守底准则 (盒3/4/5错题统一锁定3盒，盒1/2退回1盒)
-                    st.box = ((st.box || 1) >= 3) ? 3 : 1;
+            // 1. New D1 deduplicated format: { words: { wordLower: stat } }
+            if (cloudData.words && typeof cloudData.words === 'object') {
+              const touchedPacks = new Set();
+              for (const [rawWord, cStat] of Object.entries(cloudData.words)) {
+                const wordKey = String(rawWord || '').trim().toLowerCase();
+                if (!wordKey || !cStat || typeof cStat !== 'object') continue;
+                const targetPacks = getTargetPacksForWord(wordKey);
+                targetPacks.forEach(packId => {
+                  if (!packStats[packId]) {
+                    packStats[packId] = Storage.getStats(packId) || {};
                   }
-                  st.streak = 0;
-                  st.totalMistakes = (st.totalMistakes || 0) + 1;
-                  st.errorDebt = (st.errorDebt || 0) + 1;
-                  st.mistakes = st.errorDebt;
-                }
-                if (ev.d?.lvl) st.level = ev.d.lvl;
-                if (ev.d?.typingMistakes !== undefined) {
-                  st.typingMistakes = Math.max(st.typingMistakes || 0, ev.d.typingMistakes);
-                  st.typingKeyErrors = Math.max(st.typingKeyErrors || 0, ev.d.typingKeyErrors || 0);
-                }
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'BOX' || ev.type === 'BOX_REINFORCE_COMMIT') {
-                st.box = ev.d?.box || st.box || 1;
-                if (ev.d?.mastery) st.masteryScore = ev.d.mastery;
-                if (ev.d?.nextReviewDate) st.nextReviewDate = ev.d.nextReviewDate;
-                st.level = Algorithms.Scoring.getMasteryLevel(st.masteryScore || (st.box * 20));
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'FLAG') {
-                st.isFlagged = Boolean(ev.d?.isFlagged);
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'NOTE') {
-                if (ev.d?.note !== undefined) targetNotes[w] = ev.d.note;
-              } else if (ev.type === 'MISTAKE_CLEAR') {
-                st.errorDebt = 0;
-                st.mistakes = 0;
-                st.isFlagged = false;
-                st.level = 3;
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'TYPING_MISTAKE') {
-                st.typingMistakes = (st.typingMistakes || 0) + 1;
-                if (ev.d?.typingKeyErrors) {
-                  st.typingKeyErrors = (st.typingKeyErrors || 0) + ev.d.typingKeyErrors;
-                }
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'TYPING_PASS') {
-                st.typingPasses = (st.typingPasses || 0) + 1;
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'TYPING_MISTAKE_CLEAR') {
-                st.typingMistakes = 0;
-                st.typingKeyErrors = 0;
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              } else if (ev.type === 'TYPING_DRILL_CLEAR') {
-                if (ev.d?.lastDrillClearTime) st.lastDrillClearTime = ev.d.lastDrillClearTime;
-                if (ev.d?.nextReviewDate) st.nextReviewDate = ev.d.nextReviewDate;
-                st.lastReviewed = Math.max(st.lastReviewed || 0, ev.t || 0);
-              }
-            });
-          });
-        },
-
-        performMerge(cloudData) {
-          if (!cloudData) return;
-          const cloudSnapshot = cloudData.snapshot || cloudData;
-          const packStats = AppState.get('packStats');
-
-          if (cloudSnapshot.stats) {
-            for (const [packId, cloudPack] of Object.entries(cloudSnapshot.stats)) {
-              if (!packStats[packId]) {
-                packStats[packId] = Storage.getStats(packId);
-              }
-              const localPack = packStats[packId];
-
-              for (const [word, cStat] of Object.entries(cloudPack)) {
-                const lStat = localPack[word];
-                if (!lStat) {
-                  localPack[word] = { ...cStat };
-                } else {
-                  const cTime = cStat.lastReviewed || 0;
-                  const lTime = lStat.lastReviewed || 0;
-                  const useCloudLatest = (cTime > lTime);
-
-                  const activeMastery = useCloudLatest ? (cStat.masteryScore ?? 35) : (lStat.masteryScore ?? 35);
-                  const activeBox = useCloudLatest ? (cStat.box || 1) : (lStat.box || 1);
-                  const activeStreak = useCloudLatest ? (cStat.streak || 0) : (lStat.streak || 0);
-                  const activeNextReview = useCloudLatest ? (cStat.nextReviewDate || 0) : (lStat.nextReviewDate || 0);
-                  const activeLevel = Algorithms.Scoring.getMasteryLevel(activeMastery);
-
-                  const baseTested = Math.min(lStat.tested || 0, cStat.tested || 0);
-                  const localTestedDelta = Math.max(0, (lStat.tested || 0) - baseTested);
-                  const cloudTestedDelta = Math.max(0, (cStat.tested || 0) - baseTested);
-
-                  const lTotalMistakes = (typeof lStat.totalMistakes === 'number') ? lStat.totalMistakes : (lStat.mistakes || 0);
-                  const cTotalMistakes = (typeof cStat.totalMistakes === 'number') ? cStat.totalMistakes : (cStat.mistakes || 0);
-                  const mergedTotalMistakes = Math.max(lTotalMistakes, cTotalMistakes);
-
-                  const lErrorDebt = (typeof lStat.errorDebt === 'number') ? lStat.errorDebt : (lStat.mistakes || 0);
-                  const cErrorDebt = (typeof cStat.errorDebt === 'number') ? cStat.errorDebt : (cStat.mistakes || 0);
-                  const mergedErrorDebt = useCloudLatest ? cErrorDebt : lErrorDebt;
-
-                  localPack[word] = {
-                    box: activeBox,
-                    level: activeLevel,
-                    mistakes: mergedErrorDebt,
-                    errorDebt: mergedErrorDebt,
-                    totalMistakes: mergedTotalMistakes,
-                    tested: baseTested + localTestedDelta + cloudTestedDelta,
-                    streak: activeStreak,
-                    lastReviewed: Math.max(lTime, cTime),
-                    nextReviewDate: activeNextReview,
-                    masteryScore: activeMastery,
-                    stability: useCloudLatest ? (cStat.stability ?? lStat.stability) : (lStat.stability ?? cStat.stability),
-                    difficulty: useCloudLatest ? (cStat.difficulty ?? lStat.difficulty) : (lStat.difficulty ?? cStat.difficulty),
-                    isSuspended: useCloudLatest ? Boolean(cStat.isSuspended) : Boolean(lStat.isSuspended),
-                    isFlagged: Boolean(lStat.isFlagged || cStat.isFlagged),
-                    typingMistakes: Math.max(lStat.typingMistakes || 0, cStat.typingMistakes || 0),
-                    typingKeyErrors: Math.max(lStat.typingKeyErrors || 0, cStat.typingKeyErrors || 0),
-                    typingPasses: Math.max(lStat.typingPasses || 0, cStat.typingPasses || 0),
-                    lastLatency: cStat.lastLatency || lStat.lastLatency || 0
-                  };
-                }
-              }
-              Storage.saveStats(packId, localPack);
-            }
-          }
-
-          if (cloudSnapshot.activity) {
-            const localAct = Storage.getActivity();
-            const mergedAct = { ...localAct };
-            for (const [k, count] of Object.entries(cloudSnapshot.activity)) {
-              mergedAct[k] = Math.max(localAct[k] || 0, count || 0);
-            }
-            Storage.saveActivity(mergedAct);
-          }
-
-          if (cloudSnapshot.notes) {
-            const localNotes = Storage.getNotes();
-            const mergedNotes = { ...localNotes };
-            for (const [w, cNote] of Object.entries(cloudSnapshot.notes)) {
-              if (cNote && (!mergedNotes[w] || String(cNote).length > String(mergedNotes[w]).length)) {
-                mergedNotes[w] = cNote;
-              }
-            }
-            Storage.saveNotes(mergedNotes);
-          }
-
-          if (cloudSnapshot.dailyUniqueMap) {
-            const localMap = Storage.getDailyUniqueMap();
-            const mergedMap = { ...localMap };
-            for (const [dateStr, words] of Object.entries(cloudSnapshot.dailyUniqueMap)) {
-              if (Array.isArray(words)) {
-                const existingSet = new Set(mergedMap[dateStr] || []);
-                words.forEach(w => {
-                  if (w) existingSet.add(String(w).trim().toLowerCase());
+                  const localPack = packStats[packId];
+                  const matchKey = Object.keys(localPack).find(k => k.trim().toLowerCase() === wordKey) || wordKey;
+                  localPack[matchKey] = mergeTwoWordStats(localPack[matchKey], cStat);
+                  touchedPacks.add(packId);
                 });
-                mergedMap[dateStr] = Array.from(existingSet);
+                mergedWordCount++;
+              }
+              touchedPacks.forEach(packId => {
+                Storage.saveStats(packId, packStats[packId], true);
+              });
+            }
+
+            // 2. Legacy JSON backup format compatibility: { snapshot: { stats: { packId: { word: stat } } } }
+            if (metaObj.stats && typeof metaObj.stats === 'object') {
+              for (const [packId, cloudPack] of Object.entries(metaObj.stats)) {
+                if (!cloudPack || typeof cloudPack !== 'object') continue;
+                if (!packStats[packId]) {
+                  packStats[packId] = Storage.getStats(packId) || {};
+                }
+                const localPack = packStats[packId];
+                for (const [word, cStat] of Object.entries(cloudPack)) {
+                  localPack[word] = mergeTwoWordStats(localPack[word], cStat);
+                  mergedWordCount++;
+                }
+                Storage.saveStats(packId, localPack, true);
               }
             }
-            Storage.saveDailyUniqueMap(mergedMap);
-          }
 
-          const cloudLimit = cloudData.typingPoolLimit || cloudSnapshot?.typingPoolLimit;
-          if (cloudLimit) {
-            AppState.update('typingPoolLimit', cloudLimit);
-            if (typeof localStorage !== 'undefined') {
-              localStorage.setItem('morpho_typing_pool_limit', String(cloudLimit));
+            // 3. Meta fields (activity, notes, dailyUniqueMap, typingSession, typingPoolLimit)
+            if (metaObj.activity && typeof metaObj.activity === 'object') {
+              const localAct = Storage.getActivity();
+              const mergedAct = { ...localAct };
+              for (const [k, count] of Object.entries(metaObj.activity)) {
+                mergedAct[k] = Math.max(localAct[k] || 0, Number(count) || 0);
+              }
+              Storage.saveActivity(mergedAct);
             }
-            const limitSel = document.getElementById('typing-pool-limit-select');
-            if (limitSel) limitSel.value = String(cloudLimit);
-          }
 
-          const cloudSession = cloudData.typingSession || cloudSnapshot?.typingSession;
-          if (cloudSession) {
-            if (cloudSession.isRoundComplete) {
-              const localSaved = typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_typing_session') : null;
-              let localTime = 0;
-              if (localSaved) {
-                try { localTime = JSON.parse(localSaved).lastActiveTime || 0; } catch (_) {}
-              }
-              if ((cloudSession.lastActiveTime || 0) >= localTime) {
-                if (typeof Views !== 'undefined' && Views.Typing) {
-                  Views.Typing.isRoundComplete = true;
-                }
-                if (typeof localStorage !== 'undefined') {
-                  localStorage.setItem('morpho_typing_session', JSON.stringify(cloudSession));
+            if (metaObj.notes && typeof metaObj.notes === 'object') {
+              const localNotes = Storage.getNotes();
+              const mergedNotes = { ...localNotes };
+              for (const [w, cNote] of Object.entries(metaObj.notes)) {
+                if (cNote && (!mergedNotes[w] || String(cNote).length >= String(mergedNotes[w]).length)) {
+                  mergedNotes[w] = cNote;
                 }
               }
-            } else {
-              if (typeof Views !== 'undefined' && Views.Typing && typeof Views.Typing.restoreSession === 'function') {
+              Storage.saveNotes(mergedNotes);
+            }
+
+            if (metaObj.dailyUniqueMap && typeof metaObj.dailyUniqueMap === 'object') {
+              const localMap = Storage.getDailyUniqueMap();
+              const mergedMap = { ...localMap };
+              for (const [dateStr, words] of Object.entries(metaObj.dailyUniqueMap)) {
+                if (Array.isArray(words)) {
+                  const existingSet = new Set(mergedMap[dateStr] || []);
+                  words.forEach(w => { if (w) existingSet.add(String(w).trim().toLowerCase()); });
+                  mergedMap[dateStr] = Array.from(existingSet);
+                }
+              }
+              Storage.saveDailyUniqueMap(mergedMap);
+            }
+
+            const cloudLimit = metaObj.typingPoolLimit || cloudData.typingPoolLimit;
+            if (cloudLimit && typeof AppState !== 'undefined') {
+              AppState.update('typingPoolLimit', cloudLimit);
+              if (typeof localStorage !== 'undefined') {
+                localStorage.setItem('morpho_typing_pool_limit', String(cloudLimit));
+              }
+              const limitSel = (typeof document !== 'undefined') ? document.getElementById('typing-pool-limit-select') : null;
+              if (limitSel) limitSel.value = String(cloudLimit);
+            }
+
+            const cloudSession = metaObj.typingSession || cloudData.typingSession;
+            if (cloudSession) {
+              if (cloudSession.isRoundComplete) {
+                const localSaved = typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_typing_session') : null;
+                let localTime = 0;
+                if (localSaved) {
+                  try { localTime = JSON.parse(localSaved).lastActiveTime || 0; } catch (_) {}
+                }
+                if ((cloudSession.lastActiveTime || 0) >= localTime) {
+                  if (typeof Views !== 'undefined' && Views.Typing) Views.Typing.isRoundComplete = true;
+                  if (typeof localStorage !== 'undefined') {
+                    localStorage.setItem('morpho_typing_session', JSON.stringify(cloudSession));
+                  }
+                }
+              } else if (typeof Views !== 'undefined' && Views.Typing && typeof Views.Typing.restoreSession === 'function') {
                 Views.Typing.restoreSession(cloudSession);
               } else if (typeof localStorage !== 'undefined') {
                 localStorage.setItem('morpho_typing_session', JSON.stringify(cloudSession));
               }
             }
-          }
 
-          const pending = Storage.getPendingEvents();
-          if (pending.length > 0) {
-            const currentNotes = Storage.getNotes();
-            this.replayEvents(pending, packStats, currentNotes);
-            Storage.saveNotes(currentNotes);
-            for (const [pId, st] of Object.entries(packStats)) {
-              Storage.saveStats(pId, st, true);
+            if (typeof AppState !== 'undefined') {
+              AppState.update('packStats', packStats);
             }
-          }
-
-          if (typeof App !== 'undefined' && App.getAggregatedStatsForTotal) {
-            App.getAggregatedStatsForTotal();
-          }
-
-          const syncTimestamp = cloudData.timestamp ? new Date(cloudData.timestamp).getTime() : Date.now();
-          if (typeof localStorage !== 'undefined') {
-            localStorage.setItem('morpho_last_sync_time', String(syncTimestamp));
-            localStorage.setItem('morpho_last_modified_time', String(syncTimestamp));
-            if (cloudData.revision) {
-              localStorage.setItem('morpho_sync_revision', String(cloudData.revision));
+            if (typeof App !== 'undefined' && App.getAggregatedStatsForTotal) {
+              App.getAggregatedStatsForTotal();
             }
-            localStorage.setItem('morpho_auto_sync_batch_counter', '0');
-            localStorage.removeItem('morpho_sync_dirty');
+            if (!options.skipMetaSave && Number.isInteger(cloudData.version) && cloudData.version > 0) {
+              writeStoredMeta({
+                version: cloudData.version,
+                updatedAt: Number(cloudData.updatedAt) || Date.now(),
+                lastSyncAt: Date.now()
+              });
+            }
+            if (typeof localStorage !== 'undefined') {
+              localStorage.setItem('morpho_last_sync_time', String(Date.now()));
+              if (Number.isInteger(cloudData.version) && cloudData.version > 0) {
+                localStorage.setItem('morpho_sync_revision', String(cloudData.version));
+              }
+              localStorage.setItem('morpho_auto_sync_batch_counter', '0');
+              localStorage.removeItem('morpho_sync_dirty');
+            }
+          } finally {
+            isApplyingRemote = prevApplying;
           }
+
+          return { mergedWordCount };
         },
 
-        async upload(triggerReason = 'batch', keepalive = false) {
-          if (typeof localStorage === 'undefined') return false;
-          const rawToken = (localStorage.getItem('morpho_gist_token') || document.getElementById('gist-token')?.value || '').trim();
-          const rawGistId = (localStorage.getItem('morpho_gist_id') || document.getElementById('gist-id')?.value || '').trim();
-          const token = rawToken.replace(/^(Bearer|token)\s+/i, '').trim();
-          const cleanGistId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(rawGistId) : rawGistId;
-
-          if (!token) {
-            lastErrorMessage = '未配置有效的 GitHub Token';
+        async pushNow({ force = false, full = false, triggerReason = 'auto', retryCount = 0 } = {}) {
+          if (!isHttpOrigin()) return false;
+          const syncKey = this.getSyncKey();
+          if (!syncKey) {
+            lastErrorMessage = '未填写同步口令';
             return false;
           }
+          if (isPushing || isResolvingConflict) return false;
+          clearTimers();
 
-          if (isSyncing) return false;
-          isSyncing = true;
+          isPushing = true;
           lastErrorMessage = '';
           this.setBadge('syncing', '☁️ 同步中...');
 
+          const sentSeq = localEditSeq;
+          const sentWordsSnapshot = new Set(dirtyWords);
+          const sentMetaDirty = metaDirty;
+
           try {
-            let targetId = cleanGistId;
-            let currentRev = parseInt(localStorage.getItem('morpho_sync_revision') || '0', 10) || 0;
-            let nextRev = currentRev + 1;
+            const meta = readStoredMeta();
+            const baseVersion = meta.version || 0;
+            const needFullSeed = full || baseVersion === 0;
+            const wordsMap = needFullSeed
+              ? collectDeduplicatedWordMap(null)
+              : (sentWordsSnapshot.size > 0 ? collectDeduplicatedWordMap(sentWordsSnapshot) : {});
 
-            const isPatch = Boolean(targetId);
-            const reqPayload = await this.buildPayload(nextRev, isPatch);
-            const url = isPatch ? `https://api.github.com/gists/${encodeURIComponent(targetId)}` : 'https://api.github.com/gists';
-            const method = isPatch ? 'PATCH' : 'POST';
+            const wordEntries = Object.entries(wordsMap);
+            const includeMeta = needFullSeed || sentMetaDirty || force || wordEntries.length === 0;
+            const metaObj = includeMeta ? buildMetaObject() : undefined;
 
-            const resp = await resilientFetch(url, {
-              method: method,
-              headers: {
-                'Authorization': `Bearer ${token}`,
-                'Accept': 'application/vnd.github+json',
-                'Content-Type': 'application/json'
-              },
-              body: JSON.stringify(reqPayload),
-              timeoutMs: 18000
-            }, 2);
-
-            if (!resp.ok) {
-              if (resp.status === 409 && triggerReason !== 'rebase_convergence') {
-                console.warn('[AutoSync] Revision conflict (409) detected, auto-rebasing...');
-                await this.autoPullOnLaunch();
-                return await this.upload('rebase_convergence');
+            // Chunk large initial uploads/full pushes into <= 400 words per PUT
+            const chunks = [];
+            if (wordEntries.length === 0) {
+              chunks.push({});
+            } else {
+              for (let i = 0; i < wordEntries.length; i += CHUNK_WORD_LIMIT) {
+                chunks.push(Object.fromEntries(wordEntries.slice(i, i + CHUNK_WORD_LIMIT)));
               }
-              let msg = '';
-              let errorDetails = '';
-              try {
-                const errJson = await resp.json();
-                msg = errJson.message || '';
-                if (errJson.errors && Array.isArray(errJson.errors)) {
-                  errorDetails = errJson.errors.map(e => e.message || JSON.stringify(e)).join('; ');
+            }
+
+            let latestVersion = baseVersion;
+            let latestUpdatedAt = Date.now();
+            let totalSaved = 0;
+
+            for (let idx = 0; idx < chunks.length; idx++) {
+              const isFirst = idx === 0;
+              const reqBody = {
+                baseVersion: latestVersion,
+                ...(force && isFirst ? { force: true } : {}),
+                ...(isFirst && metaObj ? { meta: metaObj } : {}),
+                words: chunks[idx]
+              };
+
+              const { resp, data } = await sendPutRequest(reqBody, syncKey, { allowGzip: true });
+
+              if (resp.status === 409 && data && data.conflict) {
+                saveConflictBackup(data, 'put_409');
+                const remoteStable = stableStringify({ meta: data.meta || {}, words: data.words || {} });
+                const localCheckMeta = buildMetaObject();
+                const localCheckWords = collectDeduplicatedWordMap(null);
+                const isFalseConflict = (remoteStable === stableStringify({ meta: localCheckMeta, words: localCheckWords }));
+
+                if (isFalseConflict) {
+                  latestVersion = data.version || latestVersion;
+                  latestUpdatedAt = data.updatedAt || Date.now();
+                  writeStoredMeta({ version: latestVersion, updatedAt: latestUpdatedAt, lastSyncAt: Date.now(), dirty: false });
+                  continue;
                 }
-              } catch (_) {}
-              const combinedMsg = [msg, errorDetails].filter(Boolean).join(' - ') || resp.statusText;
-              const err = new Error(combinedMsg);
-              err.status = resp.status;
-              throw err;
+
+                // True divergence -> lossless field-level merge, then retry with updated baseVersion
+                isResolvingConflict = true;
+                try {
+                  this.performMerge(data, { skipMetaSave: true });
+                  writeStoredMeta({ version: data.version || 0, updatedAt: data.updatedAt || Date.now() });
+                  if (typeof App !== 'undefined' && App.onDataMerged) {
+                    App.onDataMerged({ refreshStage: false, silentAudio: true });
+                  }
+                } finally {
+                  isResolvingConflict = false;
+                }
+
+                if (retryCount < MAX_CONFLICT_RETRIES) {
+                  isPushing = false;
+                  return await this.pushNow({
+                    force: false,
+                    full: false,
+                    triggerReason: 'conflict_merged_retry',
+                    retryCount: retryCount + 1
+                  });
+                }
+                const err = new Error('云端并发冲突，已完成本地合并，请重试推送');
+                err.status = 409;
+                throw err;
+              }
+
+              if (!resp.ok) {
+                const err = new Error(data?.error || resp.statusText || `HTTP ${resp.status}`);
+                err.status = resp.status;
+                throw err;
+              }
+
+              latestVersion = Number(data?.version) || (latestVersion + 1);
+              latestUpdatedAt = Number(data?.updatedAt) || Date.now();
+              totalSaved += Number(data?.savedWords) || Object.keys(chunks[idx]).length;
             }
 
-            const resData = await resp.json();
-            if (!targetId && resData.id) {
-              targetId = resData.id;
-              localStorage.setItem('morpho_gist_id', targetId);
-              const gistInput = document.getElementById('gist-id');
-              if (gistInput) gistInput.value = targetId;
+            // Clear only edits captured in this flight (invariant #3: localEditSeq + sentSeq)
+            const stillDirty = localEditSeq !== sentSeq;
+            if (!stillDirty) {
+              dirtyWords.clear();
+              metaDirty = false;
+            } else {
+              sentWordsSnapshot.forEach(w => dirtyWords.delete(w));
             }
 
-            const retEtag = resp.headers.get('ETag') || '';
-            if (retEtag) localStorage.setItem('morpho_gist_etag', retEtag);
-            localStorage.setItem('morpho_sync_revision', String(nextRev));
-            localStorage.setItem('morpho_last_sync_time', String(Date.now()));
-            localStorage.setItem('morpho_auto_sync_batch_counter', '0');
-            localStorage.removeItem('morpho_sync_dirty');
-
-            const curPending = Storage.getPendingEvents();
-            const uploaded = curPending.filter(e => inFlightEventIds.has(e.id));
-            const remaining = curPending.filter(e => !inFlightEventIds.has(e.id));
-
-            Storage.archiveEvents(uploaded);
-            Storage.savePendingEvents(remaining);
-            inFlightEventIds.clear();
-
-            const pStats = AppState.get('packStats');
-            const cPack = AppState.get('currentPackId');
-            const syncedCount = Object.keys(pStats[cPack] || {}).filter(w => (pStats[cPack][w].tested || 0) > 0).length;
-
-            this.setBadge('synced', `☁️ 已同步到最新 (${syncedCount} 词)`);
-            if (triggerReason !== 'lifecycle_pagehide' && triggerReason !== 'lifecycle_visibility') {
-              this.showToast('☁️ 学习进度已安全存盘至云端', 'success', 1800);
+            writeStoredMeta({
+              version: latestVersion,
+              updatedAt: latestUpdatedAt,
+              lastSyncAt: Date.now(),
+              dirty: stillDirty
+            });
+            if (typeof localStorage !== 'undefined') {
+              localStorage.setItem('morpho_last_sync_time', String(Date.now()));
+              localStorage.setItem('morpho_sync_revision', String(latestVersion));
+              localStorage.setItem('morpho_auto_sync_batch_counter', '0');
+              if (!stillDirty) localStorage.removeItem('morpho_sync_dirty');
             }
-            setTimeout(() => {
-              if (!isSyncing && !this.hasUnsyncedChanges()) this.setBadge('', '☁️ 自动同步就绪');
-            }, 3500);
+
+            notifyOtherTabs(latestVersion);
+            if (typeof Views !== 'undefined' && Views.Manage && Views.Manage.updateSyncTimeUI) {
+              Views.Manage.updateSyncTimeUI();
+            }
+
+            this.setBadge(stillDirty ? 'dirty' : 'synced', stillDirty ? `☁️ 待同步 (${dirtyWords.size + (metaDirty ? 1 : 0)})` : `☁️ 已同步 v${latestVersion}`);
+            if (triggerReason === 'manual' || triggerReason === 'force_full_upload') {
+              this.showToast(`☁️ 已同步至 Cloudflare D1（v${latestVersion}，写入 ${totalSaved} 词）`, 'success', 2200);
+            }
+            if (!stillDirty) {
+              setTimeout(() => {
+                if (!isPushing && !this.hasUnsyncedChanges()) this.setBadge('', `☁️ D1 同步就绪 v${latestVersion}`);
+              }, 3000);
+            }
             return true;
           } catch (err) {
-            const diag = diagnoseSyncError(err, { status: err.status, gistId: cleanGistId });
-            console.warn('[AutoSync] Upload exception:', diag);
-            this.setBadge('error', diag.shortBadge);
-            if (triggerReason === 'manual' || triggerReason === 'force_create_new') {
-              this.showToast(`❌ 上传失败: ${diag.title}`, 'error', 4500);
+            const diag = diagnoseSyncError(err, { status: err.status });
+            console.warn('[D1Sync] push error:', diag);
+            this.setBadge(err.status === 404 ? '' : 'error', diag.shortBadge);
+            if (triggerReason === 'manual' || triggerReason === 'force_full_upload') {
+              this.showToast(`❌ 同步失败: ${diag.title}`, 'error', 4000);
             }
             return false;
           } finally {
-            isSyncing = false;
+            isPushing = false;
           }
         },
 
-        async autoPullOnLaunch() {
-          if (typeof localStorage === 'undefined') return;
-          const token = (localStorage.getItem('morpho_gist_token') || document.getElementById('gist-token')?.value || '').trim();
-          const rawGistId = (localStorage.getItem('morpho_gist_id') || document.getElementById('gist-id')?.value || '').trim();
-          const gistId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(rawGistId) : rawGistId;
-          if (!token || !gistId) return;
-          if (gistId !== rawGistId) {
-            localStorage.setItem('morpho_gist_id', gistId);
-            const gi = document.getElementById('gist-id');
-            if (gi) gi.value = gistId;
+        async upload(triggerReason = 'batch') {
+          const isFull = triggerReason === 'manual' || triggerReason === 'force_full_upload';
+          return await this.pushNow({ full: isFull, triggerReason });
+        },
+
+        /**
+         * Zero-await leave flush for pagehide / visibilitychange (invariant #4).
+         * Only sends when delta JSON <= 60 KiB so keepalive succeeds reliably.
+         */
+        flushOnLeave() {
+          if (!isHttpOrigin()) return false;
+          const syncKey = this.getSyncKey();
+          if (!syncKey || isPushing || isResolvingConflict || !this.hasUnsyncedChanges()) return false;
+
+          const meta = readStoredMeta();
+          if (meta.version === 0) {
+            // Initial full seed may exceed keepalive 64 KiB cap; defer safely to next launch
+            writeStoredMeta({ dirty: true });
+            return false;
           }
 
-          this.setBadge('syncing', '☁️ 检查云端进度...');
+          const wordsMap = dirtyWords.size > 0 ? collectDeduplicatedWordMap(dirtyWords) : {};
+          const payload = {
+            baseVersion: meta.version,
+            ...(metaDirty ? { meta: buildMetaObject() } : {}),
+            words: wordsMap
+          };
+          const body = JSON.stringify(payload);
+          if (getUtf8Length(body) > KEEPALIVE_LIMIT_BYTES) {
+            writeStoredMeta({ dirty: true });
+            return false;
+          }
 
           try {
-            const cachedETag = localStorage.getItem('morpho_gist_etag') || '';
-            const headers = { 'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github+json' };
-            if (cachedETag && Storage.getPendingEvents().length === 0 && localStorage.getItem('morpho_sync_dirty') !== '1') {
-              headers['If-None-Match'] = cachedETag;
+            fetch(ENDPOINT, {
+              method: 'PUT',
+              headers: {
+                'X-Sync-Key': syncKey,
+                'Content-Type': 'application/json'
+              },
+              body,
+              keepalive: true
+            }).catch(() => {});
+            writeStoredMeta({ dirty: true }); // Confirm clear only on next successful pull/push response
+            return true;
+          } catch (_) {
+            return false;
+          }
+        },
+
+        async pull({ force = false, full = false } = {}) {
+          if (!isHttpOrigin()) return false;
+          const syncKey = this.getSyncKey();
+          if (!syncKey || isPulling || isPushing || isResolvingConflict) return false;
+
+          const now = Date.now();
+          if (!force && (now - lastPullAttemptAt) < FOREGROUND_MIN_GAP_MS) {
+            return false;
+          }
+          lastPullAttemptAt = now;
+
+          const meta = readStoredMeta();
+          if (!force && !full && this.hasUnsyncedChanges()) {
+            return await this.pushNow({ triggerReason: 'pull_redirect_push' });
+          }
+
+          isPulling = true;
+          this.setBadge('syncing', '☁️ 检查云端...');
+
+          try {
+            const useSince = !full && meta.version > 0;
+            const url = useSince ? `${ENDPOINT}?since=${meta.version}` : ENDPOINT;
+            const headers = { 'X-Sync-Key': syncKey };
+            if (!force && !full && meta.lastSyncAt > 0 && meta.version > 0) {
+              headers['If-None-Match'] = `"v${meta.version}"`;
             }
 
-            const resp = await resilientFetch(`https://api.github.com/gists/${encodeURIComponent(gistId)}`, {
+            const resp = await resilientFetch(url, {
               method: 'GET',
               headers,
               timeoutMs: 18000
-            }, 2);
+            }, 1);
 
             if (resp.status === 304) {
-              if (this.hasUnsyncedChanges()) {
-                await this.upload('launch_push_pending');
-              } else {
-                this.setBadge('synced', '☁️ 进度已是最新');
-                setTimeout(() => this.setBadge('', '☁️ 自动同步就绪'), 2500);
-              }
-              return;
+              writeStoredMeta({ lastSyncAt: Date.now() });
+              this.setBadge('synced', `☁️ 已是最新 v${meta.version}`);
+              setTimeout(() => {
+                if (!isPulling && !isPushing && !this.hasUnsyncedChanges()) {
+                  this.setBadge('', `☁️ D1 同步就绪 v${meta.version}`);
+                }
+              }, 2500);
+              return true;
             }
 
             if (!resp.ok) {
-              let msg = '';
-              let errorDetails = '';
+              let errMsg = resp.statusText || `HTTP ${resp.status}`;
               try {
-                const errJson = await resp.json();
-                msg = errJson.message || '';
-                if (errJson.errors && Array.isArray(errJson.errors)) {
-                  errorDetails = errJson.errors.map(e => e.message || JSON.stringify(e)).join('; ');
-                }
+                const ej = await resp.json();
+                if (ej?.error) errMsg = ej.error;
               } catch (_) {}
-              const combinedMsg = [msg, errorDetails].filter(Boolean).join(' - ') || resp.statusText;
-              const err = new Error(combinedMsg);
+              const err = new Error(errMsg);
               err.status = resp.status;
               throw err;
             }
 
-            const newETag = resp.headers.get('ETag') || '';
-            if (newETag) localStorage.setItem('morpho_gist_etag', newETag);
+            const remote = await resp.json();
+            if (!remote.exists) {
+              const localWords = collectDeduplicatedWordMap(null);
+              if (Object.keys(localWords).length > 0) {
+                isPulling = false;
+                return await this.pushNow({ full: true, triggerReason: 'initial_seed' });
+              }
+              writeStoredMeta({ version: 0, lastSyncAt: Date.now(), dirty: false });
+              this.setBadge('', '☁️ D1 云端空档就绪');
+              return true;
+            }
 
-            const data = await resp.json();
-            const file = data.files && (data.files[SYNC_FILE] || data.files[Object.keys(data.files)[0]]);
-            if (!file) return;
-
-            const rawContent = await this.fetchSafeGistFile(file, token, gistId);
-            const cloudData = await this.parseCloudData(rawContent);
-            const hadLocal = this.hasUnsyncedChanges();
-
-            this.performMerge(cloudData);
-            localStorage.removeItem('morpho_sync_dirty');
+            const { mergedWordCount } = this.performMerge(remote);
+            if (!this.hasUnsyncedChanges()) {
+              dirtyWords.clear();
+              metaDirty = false;
+              writeStoredMeta({
+                version: remote.version,
+                updatedAt: remote.updatedAt || Date.now(),
+                lastSyncAt: Date.now(),
+                dirty: false
+              });
+            }
 
             if (typeof App !== 'undefined' && App.onDataMerged) {
               App.onDataMerged({ refreshStage: true, silentAudio: true });
             }
-
-            if (hadLocal) {
-              this.showToast('☁️ 已无缝合并云端与本地进度，正在同步双向版本...', 'info', 2200);
-              await this.upload('rebase_convergence');
-            } else {
-              this.showToast('☁️ 已自动同步云端最新进度与错题', 'success', 2000);
-              this.setBadge('synced', '☁️ 进度已是最新');
-              setTimeout(() => this.setBadge('', '☁️ 自动同步就绪'), 2500);
+            if (typeof Views !== 'undefined' && Views.Manage && Views.Manage.updateSyncTimeUI) {
+              Views.Manage.updateSyncTimeUI();
             }
+
+            if (force) {
+              this.showToast(`☁️ 已从 D1 拉取并合并（v${remote.version}，${mergedWordCount} 词）`, 'success', 2200);
+            }
+            this.setBadge('synced', `☁️ 已同步 v${remote.version}`);
+            setTimeout(() => {
+              if (!isPulling && !isPushing && !this.hasUnsyncedChanges()) {
+                this.setBadge('', `☁️ D1 同步就绪 v${remote.version}`);
+              }
+            }, 2500);
+            return true;
           } catch (err) {
-            console.warn('[AutoSync] Launch pull error:', err);
-            const diag = diagnoseSyncError(err, { status: err.status, gistId });
-            if (err.status === 401 || err.status === 403 || err.status === 404) {
+            const diag = diagnoseSyncError(err, { status: err.status });
+            console.warn('[D1Sync] pull error:', diag);
+            if (err.status === 404) {
+              this.setBadge('', '☁️ 纯本地离线');
+            } else if (err.status === 401 || err.status === 403) {
               this.setBadge('error', diag.shortBadge);
             } else if (this.hasUnsyncedChanges()) {
-              this.setBadge('dirty', `☁️ 等待同步 (${Storage.getPendingEvents().length} 变动)`);
+              this.setBadge('dirty', `☁️ 待同步 (${dirtyWords.size + (metaDirty ? 1 : 0)})`);
             } else {
-              this.setBadge('', '☁️ 自动同步就绪');
+              this.setBadge('', '☁️ D1 同步就绪');
             }
+            if (force) {
+              this.showToast(`❌ 拉取失败: ${diag.title}`, 'error', 4000);
+            }
+            return false;
+          } finally {
+            isPulling = false;
           }
+        },
+
+        async autoPullOnLaunch() {
+          if (!isHttpOrigin() || !this.getSyncKey()) return;
+          return await this.pull({ force: false, full: false });
+        },
+
+        async forceFullPull() {
+          writeStoredMeta({ version: 0, lastSyncAt: 0 });
+          return await this.pull({ force: true, full: true });
         },
 
         setBadge(state, text) {
@@ -11786,94 +11940,84 @@
           if (state === 'error') {
             const diag = lastDiagnosis;
             const errSummary = diag ? `${diag.title}\n原因: ${diag.message}` : (lastErrorMessage || '网络请求受阻');
-            badge.title = `❌ 同步异常: ${errSummary}\n(点击查看完整诊断报告与一键自愈建议)`;
+            badge.title = `❌ 同步异常: ${errSummary}\n(点击查看诊断报告)`;
             badge.onclick = (e) => {
               e.preventDefault();
               e.stopPropagation();
               this.showSyncDiagnosisModal();
             };
           } else {
-            badge.title = 'GitHub Gist 自动云同步状态 (点击进入配置与日志)';
+            badge.title = 'Cloudflare Workers + D1 自动增量同步状态 (点击进入配置)';
             badge.onclick = () => { if (window.switchMode) window.switchMode('manage'); };
           }
         },
 
         showSyncDiagnosisModal() {
+          const meta = readStoredMeta();
           const diag = lastDiagnosis || {
             type: 'unknown',
-            title: '❌ 未知云同步异常',
-            shortBadge: '❌ 同步失败',
-            message: lastErrorMessage || '尚未产生具体报错日志或当前网络受限',
-            suggestion: '请检查网络连接及 GitHub Token 设置。',
-            rawError: lastErrorMessage || '无详细技术堆栈',
+            title: '☁️ D1 同步状态与诊断',
+            shortBadge: '☁️ 同步诊断',
+            message: lastErrorMessage || '当前无未处理报错',
+            suggestion: '可点击下方按钮检测 /api/health 连通性或手动触发同步。',
+            rawError: lastErrorMessage || '无异常日志',
             status: null,
-            timestamp: new Date().toLocaleTimeString(),
-            gistId: (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_gist_id') : '') || ''
+            timestamp: new Date().toLocaleTimeString()
           };
 
-          const rawToken = (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_gist_token') : '') || '';
-          const maskedToken = rawToken ? (rawToken.slice(0, 6) + '...' + rawToken.slice(-4)) : '未设置';
-          const gistId = diag.gistId || (typeof localStorage !== 'undefined' ? localStorage.getItem('morpho_gist_id') : '') || '未设置';
-
-          const fullLogText = `[云同步诊断报告]
+          const hasKey = Boolean(this.getSyncKey());
+          const fullLogText = `[Cloudflare D1 同步诊断报告]
 时间: ${new Date().toLocaleString()}
 错误类型: ${diag.type}
-HTTP状态: ${diag.status || '无/网络层阻断'}
+HTTP状态: ${diag.status || '无/网络层'}
 诊断结论: ${diag.title}
 详细原因: ${diag.message}
 排查建议: ${diag.suggestion}
-Token掩码: ${maskedToken}
-Gist ID: ${gistId}
-原始日志: ${diag.rawError}
-浏览器内核: ${typeof navigator !== 'undefined' ? navigator.userAgent : '未知'}`;
+口令状态: ${hasKey ? '已填写' : '未填写'}
+本地版本: v${meta.version} · 待同步词数: ${dirtyWords.size} · metaDirty: ${metaDirty}
+原始日志: ${diag.rawError}`;
 
           this._cachedDiagnosisLog = fullLogText;
 
           const contentHtml = `
             <div style="text-align:left; font-size:0.9rem; line-height:1.6; color:var(--text);">
               <div style="background:var(--error-light, rgba(239,68,68,0.1)); border:1.5px solid var(--error, #ef4444); border-radius:10px; padding:12px 14px; margin-bottom:12px;">
-                <div style="font-weight:800; font-size:1.02rem; color:var(--error, #ef4444); display:flex; align-items:center; gap:6px;">
+                <div style="font-weight:800; font-size:1.02rem; color:var(--error, #ef4444);">
                   ${Utils.escapeHTML(diag.title)}
                 </div>
-                <div style="margin-top:6px; font-size:0.85rem; color:var(--text);">
+                <div style="margin-top:6px; font-size:0.85rem;">
                   <strong>核心原因：</strong>${Utils.escapeHTML(diag.message)}
                 </div>
-                ${diag.status ? `<div style="font-size:0.75rem; color:var(--muted); margin-top:4px;">HTTP 响应状态码: <code style="background:rgba(0,0,0,0.06); padding:2px 5px; border-radius:4px;">${diag.status}</code> · 发生时间: ${diag.timestamp}</div>` : `<div style="font-size:0.75rem; color:var(--muted); margin-top:4px;">网络层阻断 · 发生时间: ${diag.timestamp}</div>`}
+                <div style="font-size:0.75rem; color:var(--muted); margin-top:4px;">
+                  本地游标: v${meta.version} · 待传词: ${dirtyWords.size} · 时间: ${diag.timestamp}
+                </div>
               </div>
 
               <div style="margin-bottom:12px;">
-                <strong style="color:var(--primary); font-size:0.88rem;">💡 排查与自愈建议：</strong>
+                <strong style="color:var(--primary); font-size:0.88rem;">💡 排查建议：</strong>
                 <div style="background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin-top:4px; font-size:0.82rem; white-space:pre-wrap;">${Utils.escapeHTML(diag.suggestion)}</div>
                 <div id="sync-conn-test-result" style="display:none; margin-top:8px; padding:8px 12px; border-radius:8px; font-size:0.82rem; background:var(--bg); border:1px solid var(--border);"></div>
               </div>
 
-              <div style="margin-bottom:14px;">
-                <strong style="color:var(--muted); font-size:0.8rem;">📋 原始技术日志 (Raw Error):</strong>
-                <pre style="background:var(--card-bg); border:1px solid var(--border); border-radius:8px; padding:8px 12px; font-size:0.75rem; color:var(--muted); max-height:85px; overflow-y:auto; margin-top:4px; font-family:monospace; white-space:pre-wrap;">${Utils.escapeHTML(diag.rawError)}</pre>
-              </div>
-
               <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; border-top:1px dashed var(--border); padding-top:12px;">
                 <button class="btn btn-sm" id="btn-test-sync-conn" style="background:var(--bg); border:1px solid var(--border); font-size:0.8rem; cursor:pointer;" onclick="Services.Sync.testConnection()">
-                  🌐 测试网络连通性
+                  🌐 检测 /api/health
                 </button>
                 <button class="btn btn-sm" style="background:var(--bg); border:1px solid var(--border); font-size:0.8rem; cursor:pointer;" onclick="Services.Sync.copyDiagnosisLog()">
-                  📋 复制完整诊断日志
+                  📋 复制诊断日志
                 </button>
-                <button class="btn btn-sm" style="background:#f59e0b; color:#fff; border:none; font-weight:700; font-size:0.8rem; cursor:pointer;" onclick="UIModal.close(); Services.Sync.clearGistIdAndCreateNew();" title="遇到 404 或 Gist ID 无效时，一键清除无效 ID 并全新创建">
-                  🆕 清空 ID 自动新建
+                <button class="btn btn-sm" style="background:#f59e0b; color:#fff; border:none; font-weight:700; font-size:0.8rem; cursor:pointer;" onclick="UIModal.close(); Services.Sync.forceFullPull();">
+                  🔁 全量重拉并合并
                 </button>
-                <button class="btn btn-sm btn-primary" style="font-size:0.8rem; font-weight:700; cursor:pointer;" onclick="UIModal.close(); Services.Sync.upload('manual_retry');">
-                  🔄 立即重试同步
-                </button>
-                <button class="btn btn-sm" style="background:var(--bg); border:1px solid var(--border); font-size:0.8rem; cursor:pointer;" onclick="UIModal.close(); if(window.switchMode) window.switchMode('manage'); document.getElementById('gist-token')?.focus();">
-                  ⚙️ 前往修改 Token
+                <button class="btn btn-sm btn-primary" style="font-size:0.8rem; font-weight:700; cursor:pointer;" onclick="UIModal.close(); Services.Sync.pushNow({ triggerReason: 'manual', full: true });">
+                  ⬆️ 全量推送到 D1
                 </button>
               </div>
             </div>
           `;
 
           UIModal.alert({
-            title: '🛠️ 云同步故障深度诊断与自愈',
+            title: '🛠️ Cloudflare D1 同步诊断',
             message: contentHtml,
             isHtml: true,
             hideConfirm: true
@@ -11882,52 +12026,34 @@ Gist ID: ${gistId}
 
         async testConnection() {
           const btn = document.getElementById('btn-test-sync-conn');
-          if (btn) {
-            btn.disabled = true;
-            btn.innerText = '🌐 测速探测中...';
-          }
-          this.showToast('🌐 正在探测与 api.github.com 的实时连通性...', 'info', 2000);
-          const t0 = Date.now();
+          if (btn) { btn.disabled = true; btn.innerText = '🌐 探测中...'; }
           const infoEl = document.getElementById('sync-conn-test-result');
+          const t0 = Date.now();
           try {
-            const resp = await resilientFetch('https://api.github.com/zen', {
-              method: 'GET',
-              headers: { 'Accept': 'text/plain' },
-              timeoutMs: 10000
-            }, 1);
+            const resp = await resilientFetch(HEALTH_ENDPOINT, { method: 'GET', timeoutMs: 8000 }, 0);
             const latency = Date.now() - t0;
-            if (resp.ok) {
-              const text = await resp.text();
-              this.showToast(`✅ 网络通畅！延迟: ${latency}ms`, 'success', 3000);
+            const data = await resp.json().catch(() => ({}));
+            if (resp.ok && data.ok) {
+              const statusTxt = data.configured ? `Secret 已配置（${data.mode || 'single'} 模式）` : '⚠️ 尚未配置 SYNC_PASSCODE';
+              this.showToast(`✅ 同源 API 正常 (${latency}ms)`, 'success', 2500);
               if (infoEl) {
                 infoEl.style.display = 'block';
-                infoEl.style.borderColor = 'var(--success, #10b981)';
-                infoEl.style.color = 'var(--success, #10b981)';
-                infoEl.innerHTML = `✅ 网络连通正常！往返延迟: <strong>${latency}ms</strong> · 状态: HTTP ${resp.status} (GitHub: "${Utils.escapeHTML(text.trim())}")`;
+                infoEl.style.color = data.configured ? 'var(--success, #10b981)' : 'var(--warning, #f59e0b)';
+                infoEl.innerHTML = `✅ 连通正常！延迟: <strong>${latency}ms</strong> · ${Utils.escapeHTML(statusTxt)} · 支持多用户扩展`;
               }
             } else {
-              this.showToast(`⚠️ API 连通但响应异常 (HTTP ${resp.status})`, 'warning', 3000);
-              if (infoEl) {
-                infoEl.style.display = 'block';
-                infoEl.style.borderColor = 'var(--warning, #f59e0b)';
-                infoEl.style.color = 'var(--warning, #f59e0b)';
-                infoEl.innerHTML = `⚠️ 能够连接到服务器，但返回 HTTP ${resp.status}。`;
-              }
+              throw new Error(`HTTP ${resp.status}`);
             }
           } catch (e) {
             const latency = Date.now() - t0;
-            this.showToast(`❌ 连通失败 (${latency}ms): ${e.message}`, 'error', 4000);
+            this.showToast(`❌ 未检测到同源 Worker 接口 (${latency}ms)`, 'error', 3500);
             if (infoEl) {
               infoEl.style.display = 'block';
-              infoEl.style.borderColor = 'var(--error, #ef4444)';
               infoEl.style.color = 'var(--error, #ef4444)';
-              infoEl.innerHTML = `❌ 浏览器直连受阻！耗时: <strong>${latency}ms</strong><br>原因: 无法顺畅连接到 api.github.com。国内直连常被限速或丢包，建议开启代理/梯子全局模式或更换节点！`;
+              infoEl.innerHTML = `❌ 无法连接 /api/health (${latency}ms): ${Utils.escapeHTML(e.message || String(e))}<br>提示: 需通过 Cloudflare Workers 部署（或本地 wrangler dev）访问。`;
             }
           } finally {
-            if (btn) {
-              btn.disabled = false;
-              btn.innerText = '🌐 测试网络连通性';
-            }
+            if (btn) { btn.disabled = false; btn.innerText = '🌐 检测 /api/health'; }
           }
         },
 
@@ -11935,10 +12061,8 @@ Gist ID: ${gistId}
           const text = this._cachedDiagnosisLog || lastErrorMessage || '无可用日志';
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(text).then(() => {
-              this.showToast('📋 诊断日志已成功复制到剪贴板！', 'success', 2000);
-            }).catch(() => {
-              this._fallbackCopy(text);
-            });
+              this.showToast('📋 诊断日志已复制到剪贴板！', 'success', 2000);
+            }).catch(() => this._fallbackCopy(text));
           } else {
             this._fallbackCopy(text);
           }
@@ -11955,21 +12079,9 @@ Gist ID: ${gistId}
             document.execCommand('copy');
             this.showToast('📋 诊断日志已复制到剪贴板！', 'success', 2000);
           } catch (_) {
-            this.showToast('复制失败，请手动在弹窗中选中复制', 'warning', 2500);
+            this.showToast('复制失败，请手动选中复制', 'warning', 2500);
           }
           document.body.removeChild(ta);
-        },
-
-        async clearGistIdAndCreateNew() {
-          if (typeof localStorage !== 'undefined') {
-            localStorage.removeItem('morpho_gist_id');
-            localStorage.removeItem('morpho_gist_etag');
-            localStorage.setItem('morpho_sync_revision', '0');
-          }
-          const gistInput = document.getElementById('gist-id');
-          if (gistInput) gistInput.value = '';
-          this.showToast('🧹 已清除旧 Gist ID，正在为您创建全新云端存档...', 'info', 2500);
-          return await this.upload('force_create_new');
         },
 
         showToast(message, type = 'info', duration = 2000) {
@@ -17543,40 +17655,31 @@ Gist ID: ${gistId}
       updateSyncTimeUI() {
         const el = document.getElementById('manage-sync-time');
         if (!el) return;
-        const lastSync = localStorage.getItem('morpho_last_sync_time');
-        const rev = localStorage.getItem('morpho_sync_revision') || '0';
-        if (lastSync && parseInt(lastSync, 10) > 0) {
-          const d = new Date(parseInt(lastSync, 10));
-          el.innerText = `上次同步: ${d.toLocaleDateString()} ${d.toLocaleTimeString()} (r${rev})`;
+        const meta = Services.Sync.getMeta ? Services.Sync.getMeta() : { version: 0, lastSyncAt: 0 };
+        const lastSync = meta.lastSyncAt || parseInt(localStorage.getItem('morpho_last_sync_time') || '0', 10);
+        const rev = meta.version || parseInt(localStorage.getItem('morpho_sync_revision') || '0', 10) || 0;
+        if (lastSync && lastSync > 0) {
+          const d = new Date(lastSync);
+          el.innerText = `上次同步: ${d.toLocaleDateString()} ${d.toLocaleTimeString()} (v${rev})`;
         } else {
           el.innerText = '上次同步: 从未同步';
         }
       },
 
       async upload() {
-        const rawToken = (localStorage.getItem('morpho_gist_token') || document.getElementById('gist-token')?.value || '').trim();
-        const rawGistId = (localStorage.getItem('morpho_gist_id') || document.getElementById('gist-id')?.value || '').trim();
-        const token = rawToken.replace(/^(Bearer|token)\s+/i, '').trim();
-        const cleanGistId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(rawGistId) : rawGistId;
-
-        if (!token) {
-          Services.Sync.showToast('请先输入 GitHub Token (须具备 gist 权限)！', 'error', 3000);
+        const rawKey = (document.getElementById('sync-passcode')?.value || Services.Sync.getSyncKey() || '').trim();
+        if (!rawKey) {
+          Services.Sync.showToast('请先输入同步口令 (X-Sync-Key)！', 'error', 3000);
           return;
         }
-        localStorage.setItem('morpho_gist_token', token);
-        if (cleanGistId) localStorage.setItem('morpho_gist_id', cleanGistId);
-
-        Services.Sync.showToast('☁️ 正在上传备份至 GitHub Gist...', 'info', 3000);
-        const ok = await Services.Sync.upload('manual');
+        Services.Sync.setSyncKey(rawKey);
+        if (!Services.Sync.isHttpOrigin()) {
+          Services.Sync.showToast('本地 file:// 打开无法请求同源 /api/state，请通过 Cloudflare Workers 访问', 'warning', 3500);
+          return;
+        }
+        Services.Sync.showToast('☁️ 正在分片全量同步至 Cloudflare D1...', 'info', 2500);
+        const ok = await Services.Sync.pushNow({ full: true, triggerReason: 'manual' });
         if (ok) {
-          const curId = localStorage.getItem('morpho_gist_id') || cleanGistId;
-          Services.Sync.showToast(`🎉 云端备份成功！Gist ID: ${curId.slice(0, 10)}...`, 'success', 3000);
-          UIModal.alert({
-            title: '🎉 备份成功',
-            message: `已成功同步至 GitHub Gist。
-Gist ID: ${curId}
-多设备填入相同 Token 与 Gist ID 即可接力！`
-          });
           this.updateSyncTimeUI();
         } else {
           Services.Sync.showSyncDiagnosisModal();
@@ -17584,119 +17687,41 @@ Gist ID: ${curId}
       },
 
       async pull() {
-        const rawToken = (localStorage.getItem('morpho_gist_token') || document.getElementById('gist-token')?.value || '').trim();
-        const rawGistId = (localStorage.getItem('morpho_gist_id') || document.getElementById('gist-id')?.value || '').trim();
-        const gistId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(rawGistId) : rawGistId;
-        const token = rawToken;
-
-        if (!gistId) {
-          Services.Sync.showToast('请先输入有效的 Gist ID 或备份链接！', 'error', 3000);
+        const rawKey = (document.getElementById('sync-passcode')?.value || Services.Sync.getSyncKey() || '').trim();
+        if (!rawKey) {
+          Services.Sync.showToast('请先输入同步口令 (X-Sync-Key)！', 'error', 3000);
           return;
         }
-
-        localStorage.setItem('morpho_gist_id', gistId);
-        if (token) localStorage.setItem('morpho_gist_token', token);
-        const gistInput = document.getElementById('gist-id');
-        if (gistInput) gistInput.value = gistId;
-
-        Services.Sync.showToast('正在从云端拉取最新数据...', 'info', 3000);
-        Services.Sync.setBadge('syncing', '☁️ 正在拉取...');
-
-        try {
-          const headers = {
-            'Accept': 'application/vnd.github+json'
-          };
-          if (token) {
-            headers['Authorization'] = `Bearer ${token}`;
-          }
-
-          const resp = await resilientFetch(`https://api.github.com/gists/${encodeURIComponent(gistId)}`, {
-            method: 'GET',
-            headers,
-            timeoutMs: 16000
-          }, 2);
-
-          if (!resp.ok) {
-            let errorMsg = `HTTP ${resp.status}`;
-            if (resp.status === 404) errorMsg = '未找到对应的 Gist，请确认 Gist ID 是否准确';
-            if (resp.status === 401 || resp.status === 403) errorMsg = 'Token 鉴权失败或权限不足，若为私密 Gist 请确认 Token 是否勾选 gist 权限';
-            const err = new Error(errorMsg);
-            err.status = resp.status;
-            throw err;
-          }
-
-          const data = await resp.json();
-          const file = data.files && (data.files['morpho_sync_data.json'] || data.files[Object.keys(data.files)[0]]);
-          if (!file) throw new Error('未在 Gist 中找到有效的同步存档文件');
-
-          const rawContent = await Services.Sync.fetchSafeGistFile(file, token, gistId);
-          const cloudData = await Services.Sync.parseCloudData(rawContent);
-
-          Services.Sync.performMerge(cloudData);
-
-          App.onDataMerged({ refreshStage: true, silentAudio: true });
-
-          Services.Sync.setBadge('synced', '☁️ 同步成功');
-          Services.Sync.showToast('🎉 成功从云端拉取并合并学习进度！', 'success', 3000);
+        Services.Sync.setSyncKey(rawKey);
+        if (!Services.Sync.isHttpOrigin()) {
+          Services.Sync.showToast('本地 file:// 打开无法请求同源 /api/state，请通过 Cloudflare Workers 访问', 'warning', 3500);
+          return;
+        }
+        Services.Sync.showToast('☁️ 正在从 Cloudflare D1 拉取并合并...', 'info', 2500);
+        const ok = await Services.Sync.pull({ force: true, full: false });
+        if (ok) {
           this.updateSyncTimeUI();
-        } catch (err) {
-          console.error('[Sync Pull Error]', err);
-          const diag = Services.Sync.diagnoseSyncError(err, { status: err.status, gistId });
-          Services.Sync.setBadge('error', diag.shortBadge);
-          Services.Sync.showToast(`❌ 拉取失败: ${diag.title}`, 'error', 4000);
+        } else {
           Services.Sync.showSyncDiagnosisModal();
         }
       },
 
-      async rollback() {
-        const token = (localStorage.getItem('morpho_gist_token') || document.getElementById('gist-token')?.value || '').trim();
-        const gistId = (localStorage.getItem('morpho_gist_id') || document.getElementById('gist-id')?.value || '').trim();
-        if (!token || !gistId) { Services.Sync.showToast('请先配置 GitHub Token 与 Gist ID！', 'error', 3000); return; }
-
+      async forceFullPull() {
+        const rawKey = (document.getElementById('sync-passcode')?.value || Services.Sync.getSyncKey() || '').trim();
+        if (!rawKey) {
+          Services.Sync.showToast('请先输入同步口令 (X-Sync-Key)！', 'error', 3000);
+          return;
+        }
+        Services.Sync.setSyncKey(rawKey);
         const ok = await UIModal.confirm({
-          title: '云端备份回滚确认',
-          message: '确认从云端的上一版本镜像 (morpho_sync_backup.json) 回滚吗？此操作将覆盖本地近期数据。',
-          confirmText: '确定回滚',
-          danger: true
+          title: '全量重拉并合并确认',
+          message: '将忽略本地游标，从 Cloudflare D1 拉取全部单词记录并与本地无损合并。继续吗？',
+          confirmText: '开始全量重拉'
         });
         if (!ok) return;
-
-        Services.Sync.showToast('☁️ 正在拉取上一版本备份镜像...', 'info');
-        Services.Sync.setBadge('syncing', '☁️ 正在回滚...');
-
-        try {
-          const resp = await resilientFetch(`https://api.github.com/gists/${encodeURIComponent(gistId)}`, {
-            method: 'GET',
-            headers: {
-              'Authorization': `Bearer ${token}`,
-              'Accept': 'application/vnd.github+json'
-            },
-            timeoutMs: 16000
-          }, 2);
-          if (!resp.ok) {
-            const err = new Error(`HTTP ${resp.status}`);
-            err.status = resp.status;
-            throw err;
-          }
-          const data = await resp.json();
-          const backupFile = data.files && (data.files['morpho_sync_backup.json'] || data.files['morpho_sync_data.json.bak']);
-          if (!backupFile) throw new Error('未在 Gist 中找到上一版本备份镜像');
-
-          const cleanId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(gistId) : gistId;
-          const rawContent = await Services.Sync.fetchSafeGistFile(backupFile, token, cleanId);
-          const cloudData = await Services.Sync.parseCloudData(rawContent);
-          Services.Sync.performMerge(cloudData);
-
-          App.onDataMerged({ refreshStage: false, silentAudio: true });
-          Services.Sync.setBadge('synced', '☁️ 回滚完成');
-          Services.Sync.showToast('🎉 成功从云端上一版本备份镜像回滚！', 'success', 2500);
-        } catch (e) {
-          console.error('[Sync Rollback Error]', e);
-          const diag = Services.Sync.diagnoseSyncError(e, { status: e.status, gistId });
-          Services.Sync.setBadge('error', diag.shortBadge);
-          Services.Sync.showToast('回滚失败: ' + diag.title, 'error', 3500);
-          Services.Sync.showSyncDiagnosisModal();
-        }
+        const done = await Services.Sync.forceFullPull();
+        if (done) this.updateSyncTimeUI();
+        else Services.Sync.showSyncDiagnosisModal();
       },
 
       exportAnki() {
@@ -18752,7 +18777,7 @@ Gist ID: ${curId}
       if (_examplesLoadPromise) return _examplesLoadPromise;
       _examplesLoadPromise = new Promise((resolve) => {
         const s = document.createElement('script');
-        s.src = 'examples_data.js?v=4.64_fix';
+        s.src = 'examples_data.js?v=4.65_d1sync';
         s.async = true;
         s.onload = () => {
           const ok = Boolean(window.MORPHO_EXAMPLES_MAP);
@@ -18777,7 +18802,7 @@ Gist ID: ${curId}
       if (_paraphraseLoadPromise) return _paraphraseLoadPromise;
       _paraphraseLoadPromise = new Promise((resolve) => {
         const s = document.createElement('script');
-        s.src = 'paraphrase_clusters.js?v=4.64_fix';
+        s.src = 'paraphrase_clusters.js?v=4.65_d1sync';
         s.async = true;
         s.onload = () => {
           const ok = Boolean(window.MORPHO_PARAPHRASE_CLUSTERS);
@@ -18858,7 +18883,7 @@ Gist ID: ${curId}
           } else {
             finish(false);
           }
-        }, '4.64_fix');
+        }, '4.65_d1sync');
       });
       return _cet6LoadPromise;
     }
@@ -19404,6 +19429,9 @@ const App = (function() {
         });
 
         AppState.update('packStats', pStats);
+        if (typeof Services !== 'undefined' && Services.Sync && typeof Services.Sync.markWordDirty === 'function') {
+          Services.Sync.markWordDirty(wordKey);
+        }
         if (typeof Algorithms !== 'undefined') {
           if (Algorithms.ExamPriority && typeof Algorithms.ExamPriority.bumpStatsVersion === 'function') {
             Algorithms.ExamPriority.bumpStatsVersion();
@@ -20887,12 +20915,9 @@ const App = (function() {
 
       initCloudConfig() {
         if (typeof document === 'undefined') return;
-        const token = localStorage.getItem('morpho_gist_token') || '';
-        const gistId = localStorage.getItem('morpho_gist_id') || '';
-        const tokenInput = document.getElementById('gist-token');
-        const gistInput = document.getElementById('gist-id');
-        if (tokenInput) tokenInput.value = token;
-        if (gistInput) gistInput.value = gistId;
+        const syncKey = Services.Sync.getSyncKey ? Services.Sync.getSyncKey() : (localStorage.getItem('morpho_sync_key_v1') || '');
+        const keyInput = document.getElementById('sync-passcode');
+        if (keyInput) keyInput.value = syncKey;
         Views.Manage.updateSyncTimeUI();
       },
 
@@ -24241,14 +24266,8 @@ const App = (function() {
         const curBatch = parseInt(localStorage.getItem('morpho_auto_sync_batch_counter') || '0', 10) + count;
         localStorage.setItem('morpho_auto_sync_batch_counter', String(curBatch));
 
-        const pending = Services.Storage.getPendingEvents().length;
-        Services.Sync.setBadge('dirty', `☁️ 等待同步 (${pending} 变动)`);
-
-        Services.Sync.scheduleDebouncedSync(20000);
-
-        if (curBatch >= 10) {
-          Services.Sync.upload('batch_threshold');
-        }
+        Services.Sync.markMetaDirty();
+        Services.Sync.markDirtyAndSchedule(2000);
       },
 
       _dueStatsCache: {
@@ -25047,8 +25066,7 @@ const App = (function() {
         } catch (_) {}
         Services.Storage.flushAll();
         if (Services.Sync.hasUnsyncedChanges()) {
-          localStorage.setItem('morpho_sync_dirty', '1');
-          Services.Sync.upload('lifecycle_visibility');
+          Services.Sync.flushOnLeave();
         }
       }
     });
@@ -25068,7 +25086,7 @@ const App = (function() {
       } catch (_) {}
       Services.Storage.flushAll();
       if (Services.Sync.hasUnsyncedChanges()) {
-        localStorage.setItem('morpho_sync_dirty', '1');
+        Services.Sync.flushOnLeave();
       }
     });
 
@@ -26130,30 +26148,16 @@ const App = (function() {
     };
 
     window.saveCloudSyncConfig = (silent = false) => {
-      const rawToken = document.getElementById('gist-token')?.value || '';
-      const rawGistId = document.getElementById('gist-id')?.value || '';
-      const cleanToken = rawToken.replace(/^(Bearer|token)\s+/i, '').trim();
-      const cleanGistId = (typeof Utils !== 'undefined' && Utils.extractGistId) ? Utils.extractGistId(rawGistId) : rawGistId.trim();
-
-      if (cleanToken) localStorage.setItem('morpho_gist_token', cleanToken);
-      else localStorage.removeItem('morpho_gist_token');
-
-      if (cleanGistId) localStorage.setItem('morpho_gist_id', cleanGistId);
-      else localStorage.removeItem('morpho_gist_id');
-
-      const idInput = document.getElementById('gist-id');
-      if (idInput && cleanGistId && cleanGistId !== rawGistId) {
-        idInput.value = cleanGistId;
-      }
-
-      if (!silent) Services.Sync.showToast('☁️ 同步凭证已保存并提纯', 'success', 1500);
+      const rawKey = document.getElementById('sync-passcode')?.value || '';
+      Services.Sync.setSyncKey(rawKey);
+      if (!silent) Services.Sync.showToast('☁️ 同步口令已保存至本机', 'success', 1500);
     };
 
-    window.uploadToGitHubGist = () => Views.Manage.upload();
-    window.pullFromGitHubGist = () => Views.Manage.pull();
+    window.syncPushNow = () => Views.Manage.upload();
+    window.syncPullNow = () => Views.Manage.pull();
+    window.syncForceFullPull = () => Views.Manage.forceFullPull();
     window.refreshLifetimeAnalytics = (toast = true) => Views.Manage.refreshLifetimeAnalytics(toast);
     window.startHardestWordsDrill = () => Views.Manage.startHardestWordsDrill();
-    window.rollbackToPreviousGistBackup = () => Views.Manage.rollback();
 
     window.triggerPwaInstall = () => {
       if (!deferredInstall) {
